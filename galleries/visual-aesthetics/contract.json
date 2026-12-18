@@ -1,0 +1,201 @@
+{
+  "gallery_id": "visual-aesthetics",
+  "version": "1.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "本轮锁定 36 条代码原生可真实感知的视觉美学实例，已 100% 完成真实样本、受控切面、双向对照与 AI 调用面板；高度依赖真实摄影/油画笔触的风格已明确划归 Phase 2。",
+  "validation_boundary": "自动化脚本仅校验结构完整性、ID 唯一性、受控切面合法性、关系对称性与资产映射，不代替人工审美代表性抽检。",
+  "dimensions": [
+    {
+      "id": "style",
+      "name": "视觉与设计风格",
+      "entity_type": "visual_style",
+      "organization": "lineage_tree",
+      "description": "具有稳定视觉语法与流派脉络的整体风格系统（启用谱系树与有向演进关系）",
+      "branches": [
+        {
+          "id": "modernist-grid",
+          "name": "现代主义与网格秩序",
+          "description": "强调理性网格、几何构成、功能清晰与留白克制"
+        },
+        {
+          "id": "decorative-expressive",
+          "name": "装饰与反叛表达",
+          "description": "强调装饰几何、印刷触感、反常规拼贴或粗粝张力"
+        },
+        {
+          "id": "digital-systematic",
+          "name": "数字与系统图形",
+          "description": "源于等距投影、像素栅格、视错觉光学或复古数字屏幕语言"
+        }
+      ]
+    },
+    {
+      "id": "palette",
+      "name": "配色系统",
+      "entity_type": "color_palette",
+      "organization": "orthogonal_matrix",
+      "description": "按色温 × 对比度组织的色彩组合与 60/30/10 比例配方",
+      "branches": [
+        {
+          "id": "light-editorial",
+          "name": "浅底编辑与自然系",
+          "description": "适合阅读、出版、品牌手册与高信息密度界面"
+        },
+        {
+          "id": "dark-atmospheric",
+          "name": "深底沉浸与高能系",
+          "description": "适合数据看板、科技产品、夜间模式与高张力视觉"
+        },
+        {
+          "id": "chromatic-bold",
+          "name": "高辨识原色与大地系",
+          "description": "适合海报主视觉、强识别品牌与情绪鲜明的插画"
+        }
+      ]
+    },
+    {
+      "id": "typography",
+      "name": "字体与排版系统",
+      "entity_type": "typography_system",
+      "organization": "functional_groups",
+      "description": "字族性格、字阶比例、行距字距与混排层次规则",
+      "branches": [
+        {
+          "id": "editorial-reading",
+          "name": "编辑与长文阅读",
+          "description": "注重呼吸感、易读性与人文/出版气质"
+        },
+        {
+          "id": "systematic-display",
+          "name": "系统界面与海报冲击",
+          "description": "注重信息层级、等宽精度或大字号张力"
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "name": "构图法则",
+      "entity_type": "composition_rule",
+      "organization": "functional_groups",
+      "description": "画面空间分割、视觉焦点与视线流动结构（支持辅助线叠加）",
+      "branches": [
+        {
+          "id": "order-balance",
+          "name": "秩序与平衡",
+          "description": "稳定、可预期、强调结构感与仪式感"
+        },
+        {
+          "id": "tension-focus",
+          "name": "动势与聚焦",
+          "description": "制造视线牵引、张力或极简主体突出"
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "name": "材质与肌理",
+      "entity_type": "surface_material",
+      "organization": "functional_groups",
+      "description": "决定触感与光学反馈的表面材质（实时 SVG Filter 与 CSS 渲染）",
+      "branches": [
+        {
+          "id": "print-tactile",
+          "name": "纸墨与印刷触感",
+          "description": "模拟真实纸纤维、网点叠印与哑光吸墨"
+        },
+        {
+          "id": "optical-industrial",
+          "name": "光学与工业硬质",
+          "description": "模拟毛玻璃折射、金属拉丝与粗粝建筑表面"
+        }
+      ]
+    }
+  ],
+  "entity_types": {
+    "visual_style": "视觉与设计风格",
+    "color_palette": "配色系统",
+    "typography_system": "字体与排版系统",
+    "composition_rule": "构图法则",
+    "surface_material": "材质与肌理"
+  },
+  "facets": {
+    "contrast": {
+      "label": "对比度",
+      "values": {
+        "low": "低对比柔和",
+        "medium": "中对比均衡",
+        "high": "高对比强烈"
+      }
+    },
+    "density": {
+      "label": "视觉密度",
+      "values": {
+        "sparse": "疏朗留白",
+        "balanced": "均衡有序",
+        "dense": "高密丰盈"
+      }
+    },
+    "temperature": {
+      "label": "视觉色温",
+      "values": {
+        "cool": "冷调理性",
+        "neutral": "中性克制",
+        "warm": "暖调亲和"
+      }
+    },
+    "geometry": {
+      "label": "形态特征",
+      "values": {
+        "geometric": "硬朗几何",
+        "organic": "有机柔和",
+        "mixed": "混合张力"
+      }
+    },
+    "finish": {
+      "label": "表面质感",
+      "values": {
+        "flat": "纯粹扁平",
+        "tactile": "触感肌理",
+        "luminous": "光感发光"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "va-style-swiss-international",
+    "va-style-bauhaus-geometric",
+    "va-style-japanese-ma",
+    "va-style-midcentury-modern",
+    "va-style-art-deco",
+    "va-style-memphis-postmodern",
+    "va-style-neo-brutalism",
+    "va-style-risograph-editorial",
+    "va-style-isometric-technical",
+    "va-style-pixel-16bit",
+    "va-style-op-art-kinetic",
+    "va-style-synthwave-grid",
+    "va-palette-editorial-paper",
+    "va-palette-swiss-vermilion",
+    "va-palette-nordic-mist",
+    "va-palette-terracotta-earth",
+    "va-palette-obsidian-amber",
+    "va-palette-cyber-acid",
+    "va-palette-botanical-sage",
+    "va-palette-bauhaus-primary",
+    "va-type-editorial-serif",
+    "va-type-grotesk-swiss",
+    "va-type-mono-technical",
+    "va-type-humanist-warm",
+    "va-type-condensed-poster",
+    "va-type-serif-sans-pair",
+    "va-comp-rule-of-thirds",
+    "va-comp-swiss-modular-grid",
+    "va-comp-central-symmetry",
+    "va-comp-diagonal-tension",
+    "va-comp-negative-space",
+    "va-mat-archival-paper",
+    "va-mat-risograph-halftone",
+    "va-mat-frosted-glass",
+    "va-mat-brushed-metal",
+    "va-mat-raw-concrete"
+  ]
+}

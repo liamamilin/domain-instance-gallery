@@ -1,0 +1,483 @@
+{
+  "gallery_id": "visual-aesthetics",
+  "version": "1.0.0",
+  "total_assets": 36,
+  "assets": [
+    {
+      "asset_ref": "specimen-va-style-swiss-international",
+      "item_id": "va-style-swiss-international",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-bauhaus-geometric",
+      "item_id": "va-style-bauhaus-geometric",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-japanese-ma",
+      "item_id": "va-style-japanese-ma",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-midcentury-modern",
+      "item_id": "va-style-midcentury-modern",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-art-deco",
+      "item_id": "va-style-art-deco",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-memphis-postmodern",
+      "item_id": "va-style-memphis-postmodern",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-neo-brutalism",
+      "item_id": "va-style-neo-brutalism",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-risograph-editorial",
+      "item_id": "va-style-risograph-editorial",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-isometric-technical",
+      "item_id": "va-style-isometric-technical",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-pixel-16bit",
+      "item_id": "va-style-pixel-16bit",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-op-art-kinetic",
+      "item_id": "va-style-op-art-kinetic",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-style-synthwave-grid",
+      "item_id": "va-style-synthwave-grid",
+      "dimension": "style",
+      "render_engine": "svg-procedural",
+      "status": "ready",
+      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
+      "interactive_controls": [
+        "zoom-inspect"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-palette-editorial-paper",
+      "item_id": "va-palette-editorial-paper",
+      "dimension": "palette",
+      "render_engine": "palette-live",
+      "status": "ready",
+      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
+      "interactive_controls": [
+        "copy-hex",
+        "preview-mode"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-palette-swiss-vermilion",
+      "item_id": "va-palette-swiss-vermilion",
+      "dimension": "palette",
+      "render_engine": "palette-live",
+      "status": "ready",
+      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
+      "interactive_controls": [
+        "copy-hex",
+        "preview-mode"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-palette-nordic-mist",
+      "item_id": "va-palette-nordic-mist",
+      "dimension": "palette",
+      "render_engine": "palette-live",
+      "status": "ready",
+      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
+      "interactive_controls": [
+        "copy-hex",
+        "preview-mode"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-palette-terracotta-earth",
+      "item_id": "va-palette-terracotta-earth",
+      "dimension": "palette",
+      "render_engine": "palette-live",
+      "status": "ready",
+      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
+      "interactive_controls": [
+        "copy-hex",
+        "preview-mode"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-palette-obsidian-amber",
+      "item_id": "va-palette-obsidian-amber",
+      "dimension": "palette",
+      "render_engine": "palette-live",
+      "status": "ready",
+      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
+      "interactive_controls": [
+        "copy-hex",
+        "preview-mode"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-palette-cyber-acid",
+      "item_id": "va-palette-cyber-acid",
+      "dimension": "palette",
+      "render_engine": "palette-live",
+      "status": "ready",
+      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
+      "interactive_controls": [
+        "copy-hex",
+        "preview-mode"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-palette-botanical-sage",
+      "item_id": "va-palette-botanical-sage",
+      "dimension": "palette",
+      "render_engine": "palette-live",
+      "status": "ready",
+      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
+      "interactive_controls": [
+        "copy-hex",
+        "preview-mode"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-palette-bauhaus-primary",
+      "item_id": "va-palette-bauhaus-primary",
+      "dimension": "palette",
+      "render_engine": "palette-live",
+      "status": "ready",
+      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
+      "interactive_controls": [
+        "copy-hex",
+        "preview-mode"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-type-editorial-serif",
+      "item_id": "va-type-editorial-serif",
+      "dimension": "typography",
+      "render_engine": "typography-live",
+      "status": "ready",
+      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
+      "interactive_controls": [
+        "sample-lang"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-type-grotesk-swiss",
+      "item_id": "va-type-grotesk-swiss",
+      "dimension": "typography",
+      "render_engine": "typography-live",
+      "status": "ready",
+      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
+      "interactive_controls": [
+        "sample-lang"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-type-mono-technical",
+      "item_id": "va-type-mono-technical",
+      "dimension": "typography",
+      "render_engine": "typography-live",
+      "status": "ready",
+      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
+      "interactive_controls": [
+        "sample-lang"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-type-humanist-warm",
+      "item_id": "va-type-humanist-warm",
+      "dimension": "typography",
+      "render_engine": "typography-live",
+      "status": "ready",
+      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
+      "interactive_controls": [
+        "sample-lang"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-type-condensed-poster",
+      "item_id": "va-type-condensed-poster",
+      "dimension": "typography",
+      "render_engine": "typography-live",
+      "status": "ready",
+      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
+      "interactive_controls": [
+        "sample-lang"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-type-serif-sans-pair",
+      "item_id": "va-type-serif-sans-pair",
+      "dimension": "typography",
+      "render_engine": "typography-live",
+      "status": "ready",
+      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
+      "interactive_controls": [
+        "sample-lang"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-comp-rule-of-thirds",
+      "item_id": "va-comp-rule-of-thirds",
+      "dimension": "composition",
+      "render_engine": "composition-svg",
+      "status": "ready",
+      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
+      "interactive_controls": [
+        "toggle-grid"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-comp-swiss-modular-grid",
+      "item_id": "va-comp-swiss-modular-grid",
+      "dimension": "composition",
+      "render_engine": "composition-svg",
+      "status": "ready",
+      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
+      "interactive_controls": [
+        "toggle-grid"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-comp-central-symmetry",
+      "item_id": "va-comp-central-symmetry",
+      "dimension": "composition",
+      "render_engine": "composition-svg",
+      "status": "ready",
+      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
+      "interactive_controls": [
+        "toggle-grid"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-comp-diagonal-tension",
+      "item_id": "va-comp-diagonal-tension",
+      "dimension": "composition",
+      "render_engine": "composition-svg",
+      "status": "ready",
+      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
+      "interactive_controls": [
+        "toggle-grid"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-comp-negative-space",
+      "item_id": "va-comp-negative-space",
+      "dimension": "composition",
+      "render_engine": "composition-svg",
+      "status": "ready",
+      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
+      "interactive_controls": [
+        "toggle-grid"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-mat-archival-paper",
+      "item_id": "va-mat-archival-paper",
+      "dimension": "material",
+      "render_engine": "material-live",
+      "status": "ready",
+      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
+      "interactive_controls": [
+        "toggle-label"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-mat-risograph-halftone",
+      "item_id": "va-mat-risograph-halftone",
+      "dimension": "material",
+      "render_engine": "material-live",
+      "status": "ready",
+      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
+      "interactive_controls": [
+        "toggle-label"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-mat-frosted-glass",
+      "item_id": "va-mat-frosted-glass",
+      "dimension": "material",
+      "render_engine": "material-live",
+      "status": "ready",
+      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
+      "interactive_controls": [
+        "toggle-label"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-mat-brushed-metal",
+      "item_id": "va-mat-brushed-metal",
+      "dimension": "material",
+      "render_engine": "material-live",
+      "status": "ready",
+      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
+      "interactive_controls": [
+        "toggle-label"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    },
+    {
+      "asset_ref": "specimen-va-mat-raw-concrete",
+      "item_id": "va-mat-raw-concrete",
+      "dimension": "material",
+      "render_engine": "material-live",
+      "status": "ready",
+      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
+      "interactive_controls": [
+        "toggle-label"
+      ],
+      "source": "Original procedural specimen built for Domain Instance Gallery",
+      "license": "CC0-1.0 / MIT"
+    }
+  ]
+}

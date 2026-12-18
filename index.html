@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Base 领域实例图鉴 · Domain Instance Gallery</title>
+  <link rel="stylesheet" href="./assets/css/tokens.css" />
+  <link rel="stylesheet" href="./assets/css/portal.css" />
+</head>
+<body>
+  <main class="portal-shell">
+    <header class="portal-header">
+      <div>
+        <div class="portal-kicker">Base · Domain Instance Gallery</div>
+        <h1 class="portal-title">领域实例图鉴</h1>
+        <p class="portal-subtitle">
+          面向 AI 时代个人能力增强的认知补充插件。不建术语百科，只收录可直接感知、可并列对比、可一键复制给 AI 复现的高复用领域实例。
+        </p>
+      </div>
+      <div class="portal-stats" id="portal-stats"></div>
+    </header>
+
+    <div class="loop-strip" aria-label="核心闭环">
+      <span class="loop-step">发现可能性</span><span class="loop-arrow">→</span>
+      <span class="loop-step">感知可能性</span><span class="loop-arrow">→</span>
+      <span class="loop-step">辨别可能性</span><span class="loop-arrow">→</span>
+      <span class="loop-step">选择可能性</span><span class="loop-arrow">→</span>
+      <span class="loop-step">调用可能性</span><span class="loop-arrow">→</span>
+      <span class="loop-step">实现可能性</span>
+    </div>
+
+    <section class="module-grid" id="module-grid" aria-label="七大基础模块"></section>
+
+    <footer class="portal-footer">
+      <span>数据驱动纯静态架构 · 规范见 <code>docs/SPEC.md</code> 与 <code>docs/visual-aesthetics-contract.md</code></span>
+      <span id="portal-version"></span>
+    </footer>
+  </main>
+
+  <script src="./galleries/catalog-bundle.js"></script>
+  <script src="./assets/js/portal.js"></script>
+</body>
+</html>

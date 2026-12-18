@@ -1,36 +1,44 @@
 {
-  "version": "0.1",
+  "version": "0.2",
   "modules": [
     {
       "id": "visual-aesthetics",
       "name": "视觉美学",
       "examples": [
-        "艺术风格",
-        "配色",
-        "字体",
-        "构图",
-        "材质"
+        "视觉风格",
+        "配色系统",
+        "字体排版",
+        "构图法则",
+        "材质肌理"
       ],
       "media": [
-        "image"
+        "svg",
+        "interactive",
+        "css"
       ],
-      "status": "planned"
+      "status": "active",
+      "entry": "./visual-aesthetics/index.html",
+      "item_count": 36,
+      "delivery_level": "complete",
+      "summary": "5 大视觉本体、36 个本地原生可感知实例，支持谱系/维度导航、多切面筛选、并列对比与一键 AI 调用。"
     },
     {
-      "id": "music-and-sound",
-      "name": "音乐与声音",
+      "id": "document-and-presentation",
+      "name": "文档与演示版式",
       "examples": [
-        "音乐流派",
-        "音色",
-        "节奏",
-        "音效"
+        "幻灯片页型",
+        "一页纸简报",
+        "研究报告版式",
+        "简历与作品集",
+        "信息通讯"
       ],
       "media": [
-        "audio"
+        "html",
+        "svg",
+        "interactive"
       ],
-      "status": "external-reference",
-      "repository": "https://github.com/liamamilin/music-taxonomy",
-      "demo": "https://liamamilin.github.io/music-taxonomy/"
+      "status": "planned",
+      "summary": "覆盖 PPT 核心页型、一页纸简报、研究报告、作品集与 Newsletter 等知识交付物的结构化版式原型。"
     },
     {
       "id": "language-and-style",
