@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>文档与演示版式图鉴 · Document &amp; Presentation Gallery</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/gallery.css" />
+  <link rel="stylesheet" href="../assets/css/dp-gallery.css" />
+</head>
+<body>
+  <header class="va-topbar">
+    <div class="va-topbar-inner">
+      <div class="va-brand">
+        <a class="va-back" href="../index.html">← 七大模块</a>
+        <div class="va-title-group">
+          <h1>文档与演示版式图鉴</h1>
+          <p>Document &amp; Presentation · 五大交付物本体 · 感知结构 → 辨别选型 → 编排页面流 → 一键 AI 调用</p>
+        </div>
+      </div>
+
+      <div class="va-search-wrap">
+        <input
+          id="search-input"
+          class="va-search-input"
+          type="search"
+          placeholder="搜索页型、英文别名或场景（如 封面 / 便当盒 / 塔夫特 / ATS / 周报 / SOP）..."
+          autocomplete="off"
+        />
+        <button id="search-clear" class="va-search-clear" type="button" aria-label="清空搜索">×</button>
+      </div>
+
+      <div class="va-top-actions">
+        <span class="badge badge-active" id="delivery-badge">完整交付 · 35 版式</span>
+        <button id="open-flow-top" class="btn-primary" type="button">多页流编排 (0)</button>
+        <button id="open-compare-top" class="btn-outline" type="button">并列对比 (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="va-layout">
+    <aside class="va-sidebar" aria-label="版式维度导航与切面筛选">
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>五大交付物本体导航</span>
+          <button id="reset-nav" class="sidebar-reset" type="button">全部</button>
+        </div>
+        <div id="nav-tree" class="nav-tree"></div>
+      </section>
+
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>受控感知切面（可叠加）</span>
+          <button id="reset-facets" class="sidebar-reset" type="button">重置</button>
+        </div>
+        <div id="facet-filters"></div>
+      </section>
+    </aside>
+
+    <main class="va-main">
+      <div class="va-v2-toolbar" aria-label="版面透视与快捷预设栏">
+        <div class="toolbar-group">
+          <span class="toolbar-label">版面网格透视</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg is-active" data-grid-overlay="off">真实排版视图</button>
+            <button type="button" class="pill-seg" data-grid-overlay="on">透视栏格与比例标注</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">快捷编排预设</span>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-flow-preset="strategy-deck">6 页战略汇报流</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-flow-preset="product-launch">3 件套产品立项包</button>
+        </div>
+      </div>
+
+      <div class="va-status-bar">
+        <div id="result-meta" class="va-result-meta">正在加载版式原型数据...</div>
+        <div id="active-chips" class="active-chips"></div>
+      </div>
+      <div id="item-grid" class="va-grid"></div>
+    </main>
+  </div>
+
+  <footer class="va-footer-note">
+    <span id="footer-delivery"></span>
+    <span id="footer-boundary"></span>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detail-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="版式详情">
+    <div id="detail-modal" class="detail-modal"></div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compare-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="并列对比">
+    <div id="compare-modal" class="compare-modal"></div>
+  </div>
+
+  <!-- Multi-Page Deck / Document Flow Composer Modal -->
+  <div id="flow-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="多页演示与文档流编排面板">
+    <div id="flow-modal" class="composer-modal"></div>
+  </div>
+
+  <!-- Floating Compare Dock -->
+  <div id="compare-dock" class="compare-dock" aria-live="polite">
+    <span style="font-size:12px;font-weight:700;white-space:nowrap;">已选对比</span>
+    <div id="compare-dock-chips" class="compare-dock-chips"></div>
+    <button id="compare-launch" class="btn-accent" type="button">开始对比</button>
+    <button id="compare-clear" class="dock-chip" type="button">清空</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../galleries/document-and-presentation/data-bundle.js"></script>
+  <script src="../assets/js/dp-specimens.js"></script>
+  <script src="../assets/js/dp-app.js"></script>
+</body>
+</html>

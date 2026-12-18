@@ -1,0 +1,356 @@
+{
+  "gallery_id": "document-and-presentation",
+  "version": "1.0.0",
+  "assets": [
+    {
+      "asset_ref": "specimen-dp-slide-hero-title",
+      "item_id": "dp-slide-hero-title",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-hero-title",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "16:9 封面黄金视觉重心与元信息底栏"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-section-divider",
+      "item_id": "dp-slide-section-divider",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-section-divider",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "深色反差画布 + 超大章节序号地标"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-exec-summary",
+      "item_id": "dp-slide-exec-summary",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-exec-summary",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "顶部观点式 Action Title + 结论横幅 + 定量证据行"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-two-column-compare",
+      "item_id": "dp-slide-two-column-compare",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-two-column-compare",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "50/50 水平对齐双栏 + 弱左强右视觉引导"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-three-pillar",
+      "item_id": "dp-slide-three-pillar",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-three-pillar",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "三等宽同构卡片 + 底部指标锚点"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-2x2-matrix",
+      "item_id": "dp-slide-2x2-matrix",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-2x2-matrix",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "正交双轴 + 右上黄金象限高亮 + 右侧洞见栏"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-bento-grid",
+      "item_id": "dp-slide-bento-grid",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-bento-grid",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "不等大模块面积权重 + 严格统一间隙"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-kpi-hero",
+      "item_id": "dp-slide-kpi-hero",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-kpi-hero",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "超大表格式数字 + 同比基准标签"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-chart-insight",
+      "item_id": "dp-slide-chart-insight",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-chart-insight",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "65/35 图文非对称分栏 + 高亮数据拐点"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-timeline-roadmap",
+      "item_id": "dp-slide-timeline-roadmap",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-timeline-roadmap",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "横向时间脊柱 + 三态进度节点 + NOW 锚点"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-process-funnel",
+      "item_id": "dp-slide-process-funnel",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-process-funnel",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "有向递进链路 + 阶段转化率/瓶颈高亮"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-quote-cta",
+      "item_id": "dp-slide-quote-cta",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-quote-cta",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "高权重观点句 + 底部明确 Next Step 行动条"
+    },
+    {
+      "asset_ref": "specimen-dp-brief-exec-memo",
+      "item_id": "dp-brief-exec-memo",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-exec-memo",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "标准 Memo 眉栏 + 顶部决策摘要框 + 单栏叙述"
+    },
+    {
+      "asset_ref": "specimen-dp-brief-prd-onepager",
+      "item_id": "dp-brief-prd-onepager",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-prd-onepager",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "主规格区 + Non-Goals 边界 + 右侧指标/干系人栏"
+    },
+    {
+      "asset_ref": "specimen-dp-brief-project-status",
+      "item_id": "dp-brief-project-status",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-project-status",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "顶部 RAG 四维健康灯 + 底部红色阻塞升级表"
+    },
+    {
+      "asset_ref": "specimen-dp-brief-product-datasheet",
+      "item_id": "dp-brief-product-datasheet",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-product-datasheet",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "上 30% 亮点与图示 + 下 70% 精密双栏参数表"
+    },
+    {
+      "asset_ref": "specimen-dp-brief-cheatsheet-grid",
+      "item_id": "dp-brief-cheatsheet-grid",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-cheatsheet-grid",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "3 栏高密模块盒 + 等宽代码胶囊左右对齐"
+    },
+    {
+      "asset_ref": "specimen-dp-brief-comparison-matrix",
+      "item_id": "dp-brief-comparison-matrix",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-comparison-matrix",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "对称评估矩阵 + 推荐列高亮 + 符号化评分"
+    },
+    {
+      "asset_ref": "specimen-dp-report-two-col-academic",
+      "item_id": "dp-report-two-col-academic",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-two-col-academic",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "通栏标题摘要 + 严格双栏衬线正文 + 三线表"
+    },
+    {
+      "asset_ref": "specimen-dp-report-tufte-sidenote",
+      "item_id": "dp-report-tufte-sidenote",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-tufte-sidenote",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "65% 主叙述栏 + 35% 右侧对齐边注与微图"
+    },
+    {
+      "asset_ref": "specimen-dp-report-annual-editorial",
+      "item_id": "dp-report-annual-editorial",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-annual-editorial",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "杂志页眉线 + 导语 + 拉出金句与数据呼出块"
+    },
+    {
+      "asset_ref": "specimen-dp-report-consulting-deckdoc",
+      "item_id": "dp-report-consulting-deckdoc",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-consulting-deckdoc",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "横版自阅读文档：完整分析段落 + 带标注图表"
+    },
+    {
+      "asset_ref": "specimen-dp-report-api-handbook",
+      "item_id": "dp-report-api-handbook",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-api-handbook",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "左导航树 + 中正文/代码块 + 右页内目录"
+    },
+    {
+      "asset_ref": "specimen-dp-report-case-study",
+      "item_id": "dp-report-case-study",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-case-study",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "顶部 3-KPI 成果条 + 挑战/方案/结果三段叙事"
+    },
+    {
+      "asset_ref": "specimen-dp-profile-ats-single",
+      "item_id": "dp-profile-ats-single",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-ats-single",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "严格单栏线性流 + 右对齐时间标尺 + 零进度条"
+    },
+    {
+      "asset_ref": "specimen-dp-profile-two-col-modern",
+      "item_id": "dp-profile-two-col-modern",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-two-col-modern",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "30% 静态属性侧栏 + 70% 核心经历主栏"
+    },
+    {
+      "asset_ref": "specimen-dp-profile-academic-cv",
+      "item_id": "dp-profile-academic-cv",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-academic-cv",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "18% 左侧编年标尺 + 82% 学术成果悬挂列"
+    },
+    {
+      "asset_ref": "specimen-dp-profile-visual-portfolio",
+      "item_id": "dp-profile-visual-portfolio",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-visual-portfolio",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "70% 作品主展台 + 30% 策展元信息说明栏"
+    },
+    {
+      "asset_ref": "specimen-dp-profile-media-kit",
+      "item_id": "dp-profile-media-kit",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-media-kit",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "定位头图 + 4 维受众数据条 + 合作方案底栏"
+    },
+    {
+      "asset_ref": "specimen-dp-news-editorial-digest",
+      "item_id": "dp-news-editorial-digest",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-news-editorial-digest",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "640px 邮件安全宽度 + 报头 + 头条与快讯分层"
+    },
+    {
+      "asset_ref": "specimen-dp-news-curated-links",
+      "item_id": "dp-news-curated-links",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-news-curated-links",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "分类胶囊 + 标题 + 编辑点评同构条目流"
+    },
+    {
+      "asset_ref": "specimen-dp-news-mobile-longcard",
+      "item_id": "dp-news-mobile-longcard",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-news-mobile-longcard",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "390px 窄幅竖屏大字阶 + 编号独立知识卡"
+    },
+    {
+      "asset_ref": "specimen-dp-news-changelog-release",
+      "item_id": "dp-news-changelog-release",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-news-changelog-release",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "左版本号时间轨 + 右语义徽章变更列表"
+    },
+    {
+      "asset_ref": "specimen-dp-news-event-agenda",
+      "item_id": "dp-news-event-agenda",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-news-event-agenda",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "24h 等宽时间轴 + 议题讲者列 + 茶歇浅色带"
+    },
+    {
+      "asset_ref": "specimen-dp-news-sop-checklist",
+      "item_id": "dp-news-sop-checklist",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-news-sop-checklist",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "文档受控眉栏 + 分阶段实体勾选框 + 关键闸门警示"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "gallery_id": "document-and-presentation",
+  "version": "1.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "v1.0 完整交付：覆盖 5 大文档与演示本体共 35 条本地实时可感知版式原型，支持一键透视栏格/视觉动线标注层、多切面叠加筛选、并列对比、多页演示流组合与一键 AI 调用。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表版式审美与专业代表性已通过人工验收。",
+  "dimensions": [
+    {
+      "id": "slide",
+      "order": 1,
+      "name": "幻灯片核心页型",
+      "en_name": "Slide Layouts",
+      "entity_type": "slide_layout",
+      "organization": "functional_groups",
+      "description": "面向 16:9 演讲与汇报的高频核心页型，强调远距扫视、单一主旨与清晰视觉锚点",
+      "branches": [
+        {
+          "id": "opening-structure",
+          "name": "开场与结构页",
+          "description": "定调封面、章节切换与金字塔结论前置页"
+        },
+        {
+          "id": "argument-comparison",
+          "name": "论证与对比页",
+          "description": "二栏对照、三支柱、四象限矩阵与便当盒总览"
+        },
+        {
+          "id": "data-process-closing",
+          "name": "数据、流程与收束页",
+          "description": "KPI 大数字、左图右洞见、路线图、漏斗流程与收束页"
+        }
+      ]
+    },
+    {
+      "id": "one-pager",
+      "order": 2,
+      "name": "一页纸与决策简报",
+      "en_name": "One-Pagers & Briefs",
+      "entity_type": "one_pager",
+      "organization": "functional_groups",
+      "description": "限定在单页内完成决策传达、规格速查或状态同步的高效商业与产品单页",
+      "branches": [
+        {
+          "id": "exec-product",
+          "name": "高管与产品简报",
+          "description": "决策备忘录、PRD 一页纸与项目红黄绿状态单"
+        },
+        {
+          "id": "commercial-reference",
+          "name": "商业与速查单页",
+          "description": "技术规格单页、多栏速查表与方案选型对比单"
+        }
+      ]
+    },
+    {
+      "id": "long-form",
+      "order": 3,
+      "name": "长文档与研究报告",
+      "en_name": "Long-Form & Research Reports",
+      "entity_type": "long_form_report",
+      "organization": "functional_groups",
+      "description": "承载深度论证、学术发表、行业白皮书与技术手册的连续阅读版式体系",
+      "branches": [
+        {
+          "id": "academic-editorial",
+          "name": "学术与出版型",
+          "description": "双栏学术论文、塔夫特边注宽栏与杂志型白皮书"
+        },
+        {
+          "id": "technical-consulting",
+          "name": "咨询与技术交付",
+          "description": "咨询图文报告页、三栏技术手册与深度案例复盘"
+        }
+      ]
+    },
+    {
+      "id": "profile",
+      "order": 4,
+      "name": "简历与作品集",
+      "en_name": "Resumes & Portfolios",
+      "entity_type": "profile_portfolio",
+      "organization": "functional_groups",
+      "description": "用于个人能力证明、求职筛选、视觉作品展示与商业合作背书的档案版式",
+      "branches": [
+        {
+          "id": "resume-cv",
+          "name": "职业履历与学术 CV",
+          "description": "单栏 ATS 极简简历、双栏现代简历与学术长篇 CV"
+        },
+        {
+          "id": "portfolio-kit",
+          "name": "作品集与媒体包",
+          "description": "画册式作品集跨页与创作者/品牌合作一页通"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "order": 5,
+      "name": "信息通讯与说明单页",
+      "en_name": "Newsletters & Collateral",
+      "entity_type": "newsletter_collateral",
+      "organization": "functional_groups",
+      "description": "适配邮件客户端、移动端长图、版本更新与活动/流程执行的轻量化传播版式",
+      "branches": [
+        {
+          "id": "digital-digest",
+          "name": "数字通讯与长图",
+          "description": "杂志感邮件简报、精选清单周刊与移动端知识长图"
+        },
+        {
+          "id": "collateral-guide",
+          "name": "版本日志与执行单",
+          "description": "产品更新日志、活动日程单页与 SOP 核对清单"
+        }
+      ]
+    }
+  ],
+  "entity_types": {
+    "slide_layout": "幻灯片页型",
+    "one_pager": "一页纸简报",
+    "long_form_report": "长文档报告",
+    "profile_portfolio": "简历作品集",
+    "newsletter_collateral": "通讯说明页"
+  },
+  "facets": {
+    "aspect": {
+      "label": "画幅比例",
+      "values": {
+        "widescreen_16_9": "16:9 宽屏",
+        "portrait_a4": "竖版 A4/页",
+        "scroll_fluid": "流式长页"
+      }
+    },
+    "density": {
+      "label": "信息密度",
+      "values": {
+        "sparse": "疏朗留白",
+        "balanced": "均衡有序",
+        "dense": "高密紧凑"
+      }
+    },
+    "structure": {
+      "label": "空间结构",
+      "values": {
+        "single_col": "单栏通流",
+        "multi_col": "多栏分列",
+        "modular_grid": "模块网格"
+      }
+    },
+    "visual_ratio": {
+      "label": "图文比重",
+      "values": {
+        "text_led": "文字主导",
+        "balanced": "图文均衡",
+        "visual_led": "视觉主导"
+      }
+    },
+    "reading_mode": {
+      "label": "阅读方式",
+      "values": {
+        "glance": "演讲扫视",
+        "scan": "快速检索",
+        "deep_read": "深度通读"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "dp-slide-hero-title",
+    "dp-slide-section-divider",
+    "dp-slide-exec-summary",
+    "dp-slide-two-column-compare",
+    "dp-slide-three-pillar",
+    "dp-slide-2x2-matrix",
+    "dp-slide-bento-grid",
+    "dp-slide-kpi-hero",
+    "dp-slide-chart-insight",
+    "dp-slide-timeline-roadmap",
+    "dp-slide-process-funnel",
+    "dp-slide-quote-cta",
+    "dp-brief-exec-memo",
+    "dp-brief-prd-onepager",
+    "dp-brief-project-status",
+    "dp-brief-product-datasheet",
+    "dp-brief-cheatsheet-grid",
+    "dp-brief-comparison-matrix",
+    "dp-report-two-col-academic",
+    "dp-report-tufte-sidenote",
+    "dp-report-annual-editorial",
+    "dp-report-consulting-deckdoc",
+    "dp-report-api-handbook",
+    "dp-report-case-study",
+    "dp-profile-ats-single",
+    "dp-profile-two-col-modern",
+    "dp-profile-academic-cv",
+    "dp-profile-visual-portfolio",
+    "dp-profile-media-kit",
+    "dp-news-editorial-digest",
+    "dp-news-curated-links",
+    "dp-news-mobile-longcard",
+    "dp-news-changelog-release",
+    "dp-news-event-agenda",
+    "dp-news-sop-checklist"
+  ]
+}

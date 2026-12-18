@@ -35,17 +35,21 @@ window.__CATALOG_DATA__ = {
       "examples": [
         "幻灯片页型",
         "一页纸简报",
-        "研究报告版式",
+        "长文档报告",
         "简历与作品集",
-        "信息通讯"
+        "通讯与执行单"
       ],
       "media": [
         "html",
         "svg",
         "interactive"
       ],
-      "status": "planned",
-      "summary": "覆盖 PPT 核心页型、一页纸简报、研究报告、作品集与 Newsletter 等知识交付物的结构化版式原型。"
+      "status": "active",
+      "entry": "./document-and-presentation/index.html",
+      "item_count": 35,
+      "ready_count": 35,
+      "delivery_level": "complete",
+      "summary": "5 大知识交付物本体、35 条本地实时版式原型（100% 完整交付），支持一键透视栏格比例、并列对比、多页演示流编排与一键 AI 调用。"
     },
     {
       "id": "language-and-style",
