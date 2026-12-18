@@ -1,483 +1,1491 @@
 {
   "gallery_id": "visual-aesthetics",
-  "version": "1.0.0",
-  "total_assets": 36,
+  "version": "2.0.0",
+  "delivery_status": "partial_with_core_ready",
+  "ready_count": 108,
+  "pending_raster_count": 28,
   "assets": [
     {
-      "asset_ref": "specimen-va-style-swiss-international",
-      "item_id": "va-style-swiss-international",
+      "asset_ref": "specimen-va-style-renaissance",
+      "item_id": "va-style-renaissance",
       "dimension": "style",
-      "render_engine": "svg-procedural",
-      "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-renaissance-portrait.png",
+        "assets/raster/va-style-renaissance-object.png",
+        "assets/raster/va-style-renaissance-scene.png"
       ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "recipe_id": "recipe-va-style-renaissance",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
     },
     {
-      "asset_ref": "specimen-va-style-bauhaus-geometric",
-      "item_id": "va-style-bauhaus-geometric",
+      "asset_ref": "specimen-va-style-baroque",
+      "item_id": "va-style-baroque",
       "dimension": "style",
-      "render_engine": "svg-procedural",
-      "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-baroque-portrait.png",
+        "assets/raster/va-style-baroque-object.png",
+        "assets/raster/va-style-baroque-scene.png"
       ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "recipe_id": "recipe-va-style-baroque",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-rococo",
+      "item_id": "va-style-rococo",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-rococo-portrait.png",
+        "assets/raster/va-style-rococo-object.png",
+        "assets/raster/va-style-rococo-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-rococo",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-neoclassicism",
+      "item_id": "va-style-neoclassicism",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-neoclassicism-portrait.png",
+        "assets/raster/va-style-neoclassicism-object.png",
+        "assets/raster/va-style-neoclassicism-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-neoclassicism",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-impressionism",
+      "item_id": "va-style-impressionism",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-impressionism-portrait.png",
+        "assets/raster/va-style-impressionism-object.png",
+        "assets/raster/va-style-impressionism-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-impressionism",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-post-impressionism",
+      "item_id": "va-style-post-impressionism",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-post-impressionism-portrait.png",
+        "assets/raster/va-style-post-impressionism-object.png",
+        "assets/raster/va-style-post-impressionism-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-post-impressionism",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-expressionism",
+      "item_id": "va-style-expressionism",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-expressionism-portrait.png",
+        "assets/raster/va-style-expressionism-object.png",
+        "assets/raster/va-style-expressionism-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-expressionism",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-cubism",
+      "item_id": "va-style-cubism",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-cubism-portrait.png",
+        "assets/raster/va-style-cubism-object.png",
+        "assets/raster/va-style-cubism-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-cubism",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-surrealism",
+      "item_id": "va-style-surrealism",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-surrealism-portrait.png",
+        "assets/raster/va-style-surrealism-object.png",
+        "assets/raster/va-style-surrealism-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-surrealism",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-pop-art",
+      "item_id": "va-style-pop-art",
+      "dimension": "style",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-pop-art')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-style-japanese-ma",
       "item_id": "va-style-japanese-ma",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-japanese-ma')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-style-chinese-ink",
+      "item_id": "va-style-chinese-ink",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-chinese-ink-portrait.png",
+        "assets/raster/va-style-chinese-ink-object.png",
+        "assets/raster/va-style-chinese-ink-scene.png"
       ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "recipe_id": "recipe-va-style-chinese-ink",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-gongbi-aesthetic",
+      "item_id": "va-style-gongbi-aesthetic",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-gongbi-aesthetic-portrait.png",
+        "assets/raster/va-style-gongbi-aesthetic-object.png",
+        "assets/raster/va-style-gongbi-aesthetic-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-gongbi-aesthetic",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-dunhuang",
+      "item_id": "va-style-dunhuang",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-dunhuang-portrait.png",
+        "assets/raster/va-style-dunhuang-object.png",
+        "assets/raster/va-style-dunhuang-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-dunhuang",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-ukiyo-e",
+      "item_id": "va-style-ukiyo-e",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-ukiyo-e-portrait.png",
+        "assets/raster/va-style-ukiyo-e-object.png",
+        "assets/raster/va-style-ukiyo-e-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-ukiyo-e",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-swiss-international",
+      "item_id": "va-style-swiss-international",
+      "dimension": "style",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-swiss-international')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-style-bauhaus-geometric",
+      "item_id": "va-style-bauhaus-geometric",
+      "dimension": "style",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-bauhaus-geometric')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-style-midcentury-modern",
       "item_id": "va-style-midcentury-modern",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-midcentury-modern')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-style-art-deco",
       "item_id": "va-style-art-deco",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-art-deco')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-style-memphis-postmodern",
       "item_id": "va-style-memphis-postmodern",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
-    },
-    {
-      "asset_ref": "specimen-va-style-neo-brutalism",
-      "item_id": "va-style-neo-brutalism",
-      "dimension": "style",
-      "render_engine": "svg-procedural",
-      "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-memphis-postmodern')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-style-risograph-editorial",
       "item_id": "va-style-risograph-editorial",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-risograph-editorial')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-style-isometric-technical",
-      "item_id": "va-style-isometric-technical",
+      "asset_ref": "specimen-va-style-art-nouveau",
+      "item_id": "va-style-art-nouveau",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-art-nouveau')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-style-pixel-16bit",
-      "item_id": "va-style-pixel-16bit",
+      "asset_ref": "specimen-va-style-constructivism",
+      "item_id": "va-style-constructivism",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-constructivism')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-style-neo-brutalism",
+      "item_id": "va-style-neo-brutalism",
+      "dimension": "style",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-neo-brutalism')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-style-op-art-kinetic",
       "item_id": "va-style-op-art-kinetic",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-op-art-kinetic')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-style-synthwave-grid",
       "item_id": "va-style-synthwave-grid",
       "dimension": "style",
-      "render_engine": "svg-procedural",
       "status": "ready",
-      "focus_note": "去噪后的代表性构图与色彩语法缩微海报",
-      "interactive_controls": [
-        "zoom-inspect"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-synthwave-grid')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-palette-editorial-paper",
-      "item_id": "va-palette-editorial-paper",
-      "dimension": "palette",
-      "render_engine": "palette-live",
+      "asset_ref": "specimen-va-style-y2k-chrome",
+      "item_id": "va-style-y2k-chrome",
+      "dimension": "style",
       "status": "ready",
-      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
-      "interactive_controls": [
-        "copy-hex",
-        "preview-mode"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-y2k-chrome')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-palette-swiss-vermilion",
-      "item_id": "va-palette-swiss-vermilion",
-      "dimension": "palette",
-      "render_engine": "palette-live",
-      "status": "ready",
-      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
-      "interactive_controls": [
-        "copy-hex",
-        "preview-mode"
+      "asset_ref": "specimen-va-style-cyberpunk",
+      "item_id": "va-style-cyberpunk",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-cyberpunk-portrait.png",
+        "assets/raster/va-style-cyberpunk-object.png",
+        "assets/raster/va-style-cyberpunk-scene.png"
       ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "recipe_id": "recipe-va-style-cyberpunk",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
     },
     {
-      "asset_ref": "specimen-va-palette-nordic-mist",
-      "item_id": "va-palette-nordic-mist",
-      "dimension": "palette",
-      "render_engine": "palette-live",
+      "asset_ref": "specimen-va-style-vaporwave",
+      "item_id": "va-style-vaporwave",
+      "dimension": "style",
       "status": "ready",
-      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
-      "interactive_controls": [
-        "copy-hex",
-        "preview-mode"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-vaporwave')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-palette-terracotta-earth",
-      "item_id": "va-palette-terracotta-earth",
-      "dimension": "palette",
-      "render_engine": "palette-live",
+      "asset_ref": "specimen-va-style-isometric-technical",
+      "item_id": "va-style-isometric-technical",
+      "dimension": "style",
       "status": "ready",
-      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
-      "interactive_controls": [
-        "copy-hex",
-        "preview-mode"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-isometric-technical')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-palette-obsidian-amber",
-      "item_id": "va-palette-obsidian-amber",
-      "dimension": "palette",
-      "render_engine": "palette-live",
+      "asset_ref": "specimen-va-style-pixel-16bit",
+      "item_id": "va-style-pixel-16bit",
+      "dimension": "style",
       "status": "ready",
-      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
-      "interactive_controls": [
-        "copy-hex",
-        "preview-mode"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-pixel-16bit')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-palette-cyber-acid",
-      "item_id": "va-palette-cyber-acid",
-      "dimension": "palette",
-      "render_engine": "palette-live",
+      "asset_ref": "specimen-va-style-editorial-illustration",
+      "item_id": "va-style-editorial-illustration",
+      "dimension": "style",
       "status": "ready",
-      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
-      "interactive_controls": [
-        "copy-hex",
-        "preview-mode"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-editorial-illustration')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-palette-botanical-sage",
-      "item_id": "va-palette-botanical-sage",
-      "dimension": "palette",
-      "render_engine": "palette-live",
-      "status": "ready",
-      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
-      "interactive_controls": [
-        "copy-hex",
-        "preview-mode"
+      "asset_ref": "specimen-va-style-picture-book",
+      "item_id": "va-style-picture-book",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-picture-book-portrait.png",
+        "assets/raster/va-style-picture-book-object.png",
+        "assets/raster/va-style-picture-book-scene.png"
       ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "recipe_id": "recipe-va-style-picture-book",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-scientific-illustration",
+      "item_id": "va-style-scientific-illustration",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-scientific-illustration-portrait.png",
+        "assets/raster/va-style-scientific-illustration-object.png",
+        "assets/raster/va-style-scientific-illustration-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-scientific-illustration",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-film-analog",
+      "item_id": "va-style-film-analog",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-film-analog-portrait.png",
+        "assets/raster/va-style-film-analog-object.png",
+        "assets/raster/va-style-film-analog-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-film-analog",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-bw-documentary",
+      "item_id": "va-style-bw-documentary",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-bw-documentary-portrait.png",
+        "assets/raster/va-style-bw-documentary-object.png",
+        "assets/raster/va-style-bw-documentary-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-bw-documentary",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-style-cinematic-teal-orange",
+      "item_id": "va-style-cinematic-teal-orange",
+      "dimension": "style",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": true,
+      "expected_files": [
+        "assets/raster/va-style-cinematic-teal-orange-portrait.png",
+        "assets/raster/va-style-cinematic-teal-orange-object.png",
+        "assets/raster/va-style-cinematic-teal-orange-scene.png"
+      ],
+      "recipe_id": "recipe-va-style-cinematic-teal-orange",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
     },
     {
       "asset_ref": "specimen-va-palette-bauhaus-primary",
       "item_id": "va-palette-bauhaus-primary",
       "dimension": "palette",
-      "render_engine": "palette-live",
       "status": "ready",
-      "focus_note": "60/30/10 比例色带 + WCAG 对比度 + 实时微型版面预览",
-      "interactive_controls": [
-        "copy-hex",
-        "preview-mode"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-bauhaus-primary')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-monochromatic",
+      "item_id": "va-palette-monochromatic",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-monochromatic')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-analogous",
+      "item_id": "va-palette-analogous",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-analogous')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-complementary",
+      "item_id": "va-palette-complementary",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-complementary')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-split-complementary",
+      "item_id": "va-palette-split-complementary",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-split-complementary')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-tetradic",
+      "item_id": "va-palette-tetradic",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-tetradic')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-warm-cool-contrast",
+      "item_id": "va-palette-warm-cool-contrast",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-warm-cool-contrast')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-swiss-vermilion",
+      "item_id": "va-palette-swiss-vermilion",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-swiss-vermilion')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-nordic-mist",
+      "item_id": "va-palette-nordic-mist",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-nordic-mist')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-obsidian-amber",
+      "item_id": "va-palette-obsidian-amber",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-obsidian-amber')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-cyber-acid",
+      "item_id": "va-palette-cyber-acid",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-cyber-acid')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-achromatic-mono",
+      "item_id": "va-palette-achromatic-mono",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-achromatic-mono')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-editorial-paper",
+      "item_id": "va-palette-editorial-paper",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-editorial-paper')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-terracotta-earth",
+      "item_id": "va-palette-terracotta-earth",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-terracotta-earth')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-botanical-sage",
+      "item_id": "va-palette-botanical-sage",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-botanical-sage')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-morandi-muted",
+      "item_id": "va-palette-morandi-muted",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-morandi-muted')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-macaron-pastel",
+      "item_id": "va-palette-macaron-pastel",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-macaron-pastel')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-palette-jewel-tones",
+      "item_id": "va-palette-jewel-tones",
+      "dimension": "palette",
+      "status": "ready",
+      "medium": "live_swatch_ui_preview",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-palette-jewel-tones')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-type-editorial-serif",
       "item_id": "va-type-editorial-serif",
       "dimension": "typography",
-      "render_engine": "typography-live",
       "status": "ready",
-      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
-      "interactive_controls": [
-        "sample-lang"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-editorial-serif')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-type-grotesk-swiss",
       "item_id": "va-type-grotesk-swiss",
       "dimension": "typography",
-      "render_engine": "typography-live",
       "status": "ready",
-      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
-      "interactive_controls": [
-        "sample-lang"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-grotesk-swiss')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-type-mono-technical",
       "item_id": "va-type-mono-technical",
       "dimension": "typography",
-      "render_engine": "typography-live",
       "status": "ready",
-      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
-      "interactive_controls": [
-        "sample-lang"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-mono-technical')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-type-humanist-warm",
       "item_id": "va-type-humanist-warm",
       "dimension": "typography",
-      "render_engine": "typography-live",
       "status": "ready",
-      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
-      "interactive_controls": [
-        "sample-lang"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-humanist-warm')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-type-condensed-poster",
       "item_id": "va-type-condensed-poster",
       "dimension": "typography",
-      "render_engine": "typography-live",
       "status": "ready",
-      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
-      "interactive_controls": [
-        "sample-lang"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-condensed-poster')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-type-script-handwritten",
+      "item_id": "va-type-script-handwritten",
+      "dimension": "typography",
+      "status": "ready",
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-script-handwritten')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-type-serif-sans-pair",
       "item_id": "va-type-serif-sans-pair",
       "dimension": "typography",
-      "render_engine": "typography-live",
       "status": "ready",
-      "focus_note": "Display/Heading/Body/Meta 四级字阶与参数标尺实景渲染",
-      "interactive_controls": [
-        "sample-lang"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-serif-sans-pair')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-type-cjk-songti",
+      "item_id": "va-type-cjk-songti",
+      "dimension": "typography",
+      "status": "ready",
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-cjk-songti')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-type-cjk-heiti",
+      "item_id": "va-type-cjk-heiti",
+      "dimension": "typography",
+      "status": "ready",
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-cjk-heiti')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-type-cjk-kaiti-calligraphy",
+      "item_id": "va-type-cjk-kaiti-calligraphy",
+      "dimension": "typography",
+      "status": "ready",
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-cjk-kaiti-calligraphy')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-type-cjk-vertical",
+      "item_id": "va-type-cjk-vertical",
+      "dimension": "typography",
+      "status": "ready",
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-cjk-vertical')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-type-magazine-spread",
+      "item_id": "va-type-magazine-spread",
+      "dimension": "typography",
+      "status": "ready",
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-magazine-spread')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-type-dense-info",
+      "item_id": "va-type-dense-info",
+      "dimension": "typography",
+      "status": "ready",
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-dense-info')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-type-generous-whitespace",
+      "item_id": "va-type-generous-whitespace",
+      "dimension": "typography",
+      "status": "ready",
+      "medium": "live_html_typography",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-type-generous-whitespace')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-comp-rule-of-thirds",
       "item_id": "va-comp-rule-of-thirds",
       "dimension": "composition",
-      "render_engine": "composition-svg",
       "status": "ready",
-      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
-      "interactive_controls": [
-        "toggle-grid"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-rule-of-thirds')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-comp-swiss-modular-grid",
       "item_id": "va-comp-swiss-modular-grid",
       "dimension": "composition",
-      "render_engine": "composition-svg",
       "status": "ready",
-      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
-      "interactive_controls": [
-        "toggle-grid"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-swiss-modular-grid')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-comp-central-symmetry",
       "item_id": "va-comp-central-symmetry",
       "dimension": "composition",
-      "render_engine": "composition-svg",
       "status": "ready",
-      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
-      "interactive_controls": [
-        "toggle-grid"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-central-symmetry')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-golden-ratio",
+      "item_id": "va-comp-golden-ratio",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-golden-ratio')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-asymmetric-balance",
+      "item_id": "va-comp-asymmetric-balance",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-asymmetric-balance')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-comp-diagonal-tension",
       "item_id": "va-comp-diagonal-tension",
       "dimension": "composition",
-      "render_engine": "composition-svg",
       "status": "ready",
-      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
-      "interactive_controls": [
-        "toggle-grid"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-diagonal-tension')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-triangular-pyramid",
+      "item_id": "va-comp-triangular-pyramid",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-triangular-pyramid')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-s-curve",
+      "item_id": "va-comp-s-curve",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-s-curve')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-radial-burst",
+      "item_id": "va-comp-radial-burst",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-radial-burst')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-leading-lines",
+      "item_id": "va-comp-leading-lines",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-leading-lines')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-repetition-rhythm",
+      "item_id": "va-comp-repetition-rhythm",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-repetition-rhythm')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-comp-negative-space",
       "item_id": "va-comp-negative-space",
       "dimension": "composition",
-      "render_engine": "composition-svg",
       "status": "ready",
-      "focus_note": "抽象主体画面 + 可一键开关的几何构图辅助线与焦点锚点",
-      "interactive_controls": [
-        "toggle-grid"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-negative-space')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-framing",
+      "item_id": "va-comp-framing",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-framing')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-comp-layering-perspective",
+      "item_id": "va-comp-layering-perspective",
+      "dimension": "composition",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-comp-layering-perspective')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-mat-archival-paper",
       "item_id": "va-mat-archival-paper",
       "dimension": "material",
-      "render_engine": "material-live",
       "status": "ready",
-      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
-      "interactive_controls": [
-        "toggle-label"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-archival-paper')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
-      "asset_ref": "specimen-va-mat-risograph-halftone",
-      "item_id": "va-mat-risograph-halftone",
+      "asset_ref": "specimen-va-mat-natural-wood",
+      "item_id": "va-mat-natural-wood",
       "dimension": "material",
-      "render_engine": "material-live",
       "status": "ready",
-      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
-      "interactive_controls": [
-        "toggle-label"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-natural-wood')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-veined-stone",
+      "item_id": "va-mat-veined-stone",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-veined-stone')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-woven-fabric",
+      "item_id": "va-mat-woven-fabric",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-woven-fabric')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-raw-leather",
+      "item_id": "va-mat-raw-leather",
+      "dimension": "material",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-mat-raw-leather.png"
       ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "recipe_id": "recipe-va-mat-raw-leather",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-mat-matte-clay",
+      "item_id": "va-mat-matte-clay",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-matte-clay')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-mat-frosted-glass",
       "item_id": "va-mat-frosted-glass",
       "dimension": "material",
-      "render_engine": "material-live",
       "status": "ready",
-      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
-      "interactive_controls": [
-        "toggle-label"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-frosted-glass')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-mat-brushed-metal",
       "item_id": "va-mat-brushed-metal",
       "dimension": "material",
-      "render_engine": "material-live",
       "status": "ready",
-      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
-      "interactive_controls": [
-        "toggle-label"
-      ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-brushed-metal')",
+      "license": "Original procedural asset (MIT, repository native)"
     },
     {
       "asset_ref": "specimen-va-mat-raw-concrete",
       "item_id": "va-mat-raw-concrete",
       "dimension": "material",
-      "render_engine": "material-live",
       "status": "ready",
-      "focus_note": "原生 SVG Filter 与 CSS 光学/微粒肌理实时表面采样",
-      "interactive_controls": [
-        "toggle-label"
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-raw-concrete')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-mirror-chrome",
+      "item_id": "va-mat-mirror-chrome",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-mirror-chrome')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-matte-plastic",
+      "item_id": "va-mat-matte-plastic",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-matte-plastic')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-metallic-foil",
+      "item_id": "va-mat-metallic-foil",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-metallic-foil')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-risograph-halftone",
+      "item_id": "va-mat-risograph-halftone",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-risograph-halftone')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-film-grain",
+      "item_id": "va-mat-film-grain",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-film-grain')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-front-flat",
+      "item_id": "va-light-front-flat",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-front-flat')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-side-split",
+      "item_id": "va-light-side-split",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-side-split')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-backlight-rim",
+      "item_id": "va-light-backlight-rim",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-backlight-rim')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-top-overhead",
+      "item_id": "va-light-top-overhead",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-top-overhead')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-under-uplight",
+      "item_id": "va-light-under-uplight",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-under-uplight')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-hard-harsh",
+      "item_id": "va-light-hard-harsh",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-hard-harsh')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-soft-diffused",
+      "item_id": "va-light-soft-diffused",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-soft-diffused')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-volumetric-godrays",
+      "item_id": "va-light-volumetric-godrays",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-volumetric-godrays')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-high-key",
+      "item_id": "va-light-high-key",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-high-key')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-low-key-chiaroscuro",
+      "item_id": "va-light-low-key-chiaroscuro",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-low-key-chiaroscuro')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-rembrandt",
+      "item_id": "va-light-rembrandt",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-rembrandt')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-butterfly-paramount",
+      "item_id": "va-light-butterfly-paramount",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-butterfly-paramount')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-dual-multicolor",
+      "item_id": "va-light-dual-multicolor",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-dual-multicolor')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-geometric-pure",
+      "item_id": "va-form-geometric-pure",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-geometric-pure')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-organic-biomorphic",
+      "item_id": "va-form-organic-biomorphic",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-organic-biomorphic')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-fluid-metaball",
+      "item_id": "va-form-fluid-metaball",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-fluid-metaball')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-parametric-wave",
+      "item_id": "va-form-parametric-wave",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-parametric-wave')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-fractal-recursive",
+      "item_id": "va-form-fractal-recursive",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-fractal-recursive')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-origami-lowpoly",
+      "item_id": "va-form-origami-lowpoly",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-origami-lowpoly')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-straight-orthogonal",
+      "item_id": "va-form-straight-orthogonal",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-straight-orthogonal')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-curve-wave",
+      "item_id": "va-form-curve-wave",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-curve-wave')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-continuous-monoline",
+      "item_id": "va-form-continuous-monoline",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-continuous-monoline')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-variable-calligraphic",
+      "item_id": "va-form-variable-calligraphic",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-variable-calligraphic')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-repeating-motif",
+      "item_id": "va-form-repeating-motif",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-repeating-motif')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-form-tessellation",
+      "item_id": "va-form-tessellation",
+      "dimension": "form",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-form-tessellation')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-pencil-sketch",
+      "item_id": "va-tech-pencil-sketch",
+      "dimension": "technique",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-tech-pencil-sketch.png"
       ],
-      "source": "Original procedural specimen built for Domain Instance Gallery",
-      "license": "CC0-1.0 / MIT"
+      "recipe_id": "recipe-va-tech-pencil-sketch",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-tech-watercolor",
+      "item_id": "va-tech-watercolor",
+      "dimension": "technique",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-tech-watercolor.png"
+      ],
+      "recipe_id": "recipe-va-tech-watercolor",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-tech-oil-impasto",
+      "item_id": "va-tech-oil-impasto",
+      "dimension": "technique",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-tech-oil-impasto.png"
+      ],
+      "recipe_id": "recipe-va-tech-oil-impasto",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-tech-gouache-acrylic",
+      "item_id": "va-tech-gouache-acrylic",
+      "dimension": "technique",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-tech-gouache-acrylic.png"
+      ],
+      "recipe_id": "recipe-va-tech-gouache-acrylic",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-tech-ink-wash",
+      "item_id": "va-tech-ink-wash",
+      "dimension": "technique",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-tech-ink-wash.png"
+      ],
+      "recipe_id": "recipe-va-tech-ink-wash",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-tech-fine-line-ink",
+      "item_id": "va-tech-fine-line-ink",
+      "dimension": "technique",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-tech-fine-line-ink')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-woodcut-linocut",
+      "item_id": "va-tech-woodcut-linocut",
+      "dimension": "technique",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-tech-woodcut-linocut')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-copperplate-engraving",
+      "item_id": "va-tech-copperplate-engraving",
+      "dimension": "technique",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-tech-copperplate-engraving.png"
+      ],
+      "recipe_id": "recipe-va-tech-copperplate-engraving",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-tech-screenprint",
+      "item_id": "va-tech-screenprint",
+      "dimension": "technique",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-tech-screenprint')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-stippling-pointillism",
+      "item_id": "va-tech-stippling-pointillism",
+      "dimension": "technique",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-tech-stippling-pointillism')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-mixed-collage",
+      "item_id": "va-tech-mixed-collage",
+      "dimension": "technique",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-tech-mixed-collage')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-flat-vector",
+      "item_id": "va-tech-flat-vector",
+      "dimension": "technique",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-tech-flat-vector')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-3d-clay-pbr",
+      "item_id": "va-tech-3d-clay-pbr",
+      "dimension": "technique",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-tech-3d-clay-pbr.png"
+      ],
+      "recipe_id": "recipe-va-tech-3d-clay-pbr",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-tech-photographic-capture",
+      "item_id": "va-tech-photographic-capture",
+      "dimension": "technique",
+      "status": "pending_raster",
+      "medium": "raster_image_required",
+      "supports_subjects": false,
+      "expected_files": [
+        "assets/raster/va-tech-photographic-capture.png"
+      ],
+      "recipe_id": "recipe-va-tech-photographic-capture",
+      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
     }
   ]
 }

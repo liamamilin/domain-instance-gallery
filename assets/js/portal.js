@@ -14,9 +14,15 @@
 
   function statusMeta(mod) {
     if (mod.status === 'active') {
+      const label =
+        mod.delivery_level === 'complete'
+          ? `完整交付 · ${mod.item_count} 实例`
+          : mod.delivery_level === 'partial_with_core_ready'
+          ? `V2 部分交付 · ${mod.ready_count || 0}/${mod.item_count} 实时`
+          : '建设中';
       return {
         badgeClass: 'badge-active',
-        label: mod.delivery_level === 'complete' ? `已发布 · ${mod.item_count} 实例` : '建设中',
+        label,
         cta: '进入图鉴 →',
         href: mod.entry,
         external: false,

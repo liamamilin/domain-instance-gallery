@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>视觉美学图鉴 · Visual Aesthetics Gallery</title>
+  <title>视觉美学图鉴 V2 · Visual Aesthetics Gallery</title>
   <link rel="stylesheet" href="../assets/css/tokens.css" />
   <link rel="stylesheet" href="../assets/css/gallery.css" />
 </head>
@@ -13,8 +13,8 @@
       <div class="va-brand">
         <a class="va-back" href="../index.html">← 七大模块</a>
         <div class="va-title-group">
-          <h1>视觉美学图鉴</h1>
-          <p>Visual Aesthetics · 感知 → 辨别 → 对比 → 一键 AI 调用</p>
+          <h1>视觉美学图鉴 V2</h1>
+          <p>Visual Aesthetics · 八大基础维度 · 感知 → 辨别 → 对比 → 跨维组合 → AI 调用</p>
         </div>
       </div>
 
@@ -23,14 +23,15 @@
           id="search-input"
           class="va-search-input"
           type="search"
-          placeholder="搜索名称、英文别名、特征或参数（如 瑞士 / Riso / 网格 / 暗色）..."
+          placeholder="搜索名称、英文别名、特征或参数（如 瑞士 / 伦勃朗 / 宋体 / 莫兰迪 / 浮世绘）..."
           autocomplete="off"
         />
         <button id="search-clear" class="va-search-clear" type="button" aria-label="清空搜索">×</button>
       </div>
 
       <div class="va-top-actions">
-        <span class="badge badge-active" id="delivery-badge">完整交付 · 36 实例</span>
+        <span class="badge badge-partial" id="delivery-badge">加载中...</span>
+        <button id="open-composer-top" class="btn-primary" type="button">视觉方案组合 (0/8)</button>
         <button id="open-compare-top" class="btn-outline" type="button">并列对比 (0)</button>
       </div>
     </div>
@@ -40,7 +41,7 @@
     <aside class="va-sidebar" aria-label="维度导航与切面筛选">
       <section class="sidebar-panel">
         <div class="sidebar-heading">
-          <span>本体维度与结构导航</span>
+          <span>八大本体维度导航</span>
           <button id="reset-nav" class="sidebar-reset" type="button">全部</button>
         </div>
         <div id="nav-tree" class="nav-tree"></div>
@@ -56,6 +57,26 @@
     </aside>
 
     <main class="va-main">
+      <div class="va-v2-toolbar" aria-label="资产状态与同题材切换控制栏">
+        <div class="toolbar-group">
+          <span class="toolbar-label">资产状态</span>
+          <div class="pill-seg-group" id="asset-filter-group">
+            <button type="button" class="pill-seg is-active" data-asset-filter="all">全部</button>
+            <button type="button" class="pill-seg" data-asset-filter="ready">本地实时 ready</button>
+            <button type="button" class="pill-seg" data-asset-filter="pending_raster">待补光栅 pending</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">风格统一题材（同题材·跨风格对比）</span>
+          <div class="pill-seg-group" id="subject-filter-group">
+            <button type="button" class="pill-seg is-active" data-global-subject="default">默认样本</button>
+            <button type="button" class="pill-seg" data-global-subject="portrait">人物</button>
+            <button type="button" class="pill-seg" data-global-subject="object">产品/静物</button>
+            <button type="button" class="pill-seg" data-global-subject="scene">环境/场景</button>
+          </div>
+        </div>
+      </div>
+
       <div class="va-status-bar">
         <div id="result-meta" class="va-result-meta">正在加载实例数据...</div>
         <div id="active-chips" class="active-chips"></div>
@@ -79,6 +100,11 @@
     <div id="compare-modal" class="compare-modal"></div>
   </div>
 
+  <!-- Cross-Dimension Visual Scheme Composer Modal -->
+  <div id="composer-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="跨维度视觉方案组合面板">
+    <div id="composer-modal" class="composer-modal"></div>
+  </div>
+
   <!-- Floating Compare Dock -->
   <div id="compare-dock" class="compare-dock" aria-live="polite">
     <span style="font-size:12px;font-weight:700;white-space:nowrap;">已选对比</span>
@@ -91,6 +117,7 @@
 
   <script src="../galleries/visual-aesthetics/data-bundle.js"></script>
   <script src="../assets/js/specimens.js"></script>
+  <script src="../assets/js/specimens-ext.js"></script>
   <script src="../assets/js/gallery-app.js"></script>
 </body>
 </html>

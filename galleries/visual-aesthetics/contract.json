@@ -1,122 +1,278 @@
 {
   "gallery_id": "visual-aesthetics",
-  "version": "1.0.0",
-  "delivery_status": "complete",
-  "delivery_note": "本轮锁定 36 条代码原生可真实感知的视觉美学实例，已 100% 完成真实样本、受控切面、双向对照与 AI 调用面板；高度依赖真实摄影/油画笔触的风格已明确划归 Phase 2。",
-  "validation_boundary": "自动化脚本仅校验结构完整性、ID 唯一性、受控切面合法性、关系对称性与资产映射，不代替人工审美代表性抽检。",
+  "version": "2.0.0",
+  "delivery_status": "partial_with_core_ready",
+  "delivery_note": "V2 已扩展至八大基础维度共 136 条实例：其中 108 条代码原生高保真实时样本已完成（ready），28 条依赖绘画/摄影/3D/真实皮革的光栅资产已显式标为 pending_raster 并附带批量生成配方（batch-raster-recipes.json），未伪造外链或低保真替代。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表审美与专业代表性已通过人工验收。",
+  "taxonomy_basis_labels": {
+    "historical_consensus": "历史公认",
+    "industry_convention": "行业惯用",
+    "practical_curation": "实用编目"
+  },
+  "subjects": [
+    {
+      "id": "portrait",
+      "label": "人物",
+      "en": "Portrait"
+    },
+    {
+      "id": "object",
+      "label": "产品/静物",
+      "en": "Object"
+    },
+    {
+      "id": "scene",
+      "label": "环境/场景",
+      "en": "Scene"
+    }
+  ],
   "dimensions": [
     {
       "id": "style",
-      "name": "视觉与设计风格",
+      "order": 1,
+      "name": "视觉风格",
+      "en_name": "Visual Styles",
       "entity_type": "visual_style",
       "organization": "lineage_tree",
-      "description": "具有稳定视觉语法与流派脉络的整体风格系统（启用谱系树与有向演进关系）",
+      "supports_subjects": true,
+      "description": "具有稳定视觉语法与流派辨识度的整体视觉风格（支持同风格三题材与同题材跨风格对照）",
       "branches": [
         {
-          "id": "modernist-grid",
-          "name": "现代主义与网格秩序",
-          "description": "强调理性网格、几何构成、功能清晰与留白克制"
+          "id": "classical-art",
+          "name": "古典艺术",
+          "description": "文艺复兴至新古典主义的西方古典造型与光影传统"
         },
         {
-          "id": "decorative-expressive",
-          "name": "装饰与反叛表达",
-          "description": "强调装饰几何、印刷触感、反常规拼贴或粗粝张力"
+          "id": "modern-art",
+          "name": "现代艺术",
+          "description": "19 世纪末至 20 世纪中叶的色彩、形式与观念突破"
         },
         {
-          "id": "digital-systematic",
-          "name": "数字与系统图形",
-          "description": "源于等距投影、像素栅格、视错觉光学或复古数字屏幕语言"
+          "id": "eastern-aesthetics",
+          "name": "东方美学",
+          "description": "中国水墨、工笔、敦煌、浮世绘与日式留白侘寂体系"
+        },
+        {
+          "id": "graphic-design",
+          "name": "平面设计",
+          "description": "从新艺术运动、包豪斯、瑞士风到孟菲斯与孔版印刷的平面流派"
+        },
+        {
+          "id": "contemporary-digital",
+          "name": "当代数字美学",
+          "description": "Y2K、赛博朋克、蒸汽波、合成波、新粗野与欧普视错觉"
+        },
+        {
+          "id": "illustration-aesthetics",
+          "name": "插画美学",
+          "description": "编辑插画、儿童绘本、科学博物、等距技术与 16-bit 像素"
+        },
+        {
+          "id": "photographic-visual",
+          "name": "摄影视觉",
+          "description": "胶片质感、黑白纪实与电影感叙事影像语言"
         }
       ]
     },
     {
       "id": "palette",
+      "order": 2,
       "name": "配色系统",
-      "entity_type": "color_palette",
+      "en_name": "Color Systems",
+      "entity_type": "color_system",
       "organization": "orthogonal_matrix",
-      "description": "按色温 × 对比度组织的色彩组合与 60/30/10 比例配方",
+      "supports_subjects": false,
+      "description": "区分配色关系、明度饱和度属性与具体情绪色板的实用色彩配方（含 HEX/RGB 与比例）",
       "branches": [
         {
-          "id": "light-editorial",
-          "name": "浅底编辑与自然系",
-          "description": "适合阅读、出版、品牌手册与高信息密度界面"
+          "id": "color-harmony",
+          "name": "色轮关系配色",
+          "description": "单色、类似、互补、分裂互补、三角、四角与冷暖对比"
         },
         {
-          "id": "dark-atmospheric",
-          "name": "深底沉浸与高能系",
-          "description": "适合数据看板、科技产品、夜间模式与高张力视觉"
+          "id": "tonal-attributes",
+          "name": "明度与饱和度属性",
+          "description": "黑白灰、高反差信号、低饱和冷雾、暗夜与荧光酸色"
         },
         {
-          "id": "chromatic-bold",
-          "name": "高辨识原色与大地系",
-          "description": "适合海报主视觉、强识别品牌与情绪鲜明的插画"
+          "id": "curated-moods",
+          "name": "经典情绪与文化色系",
+          "description": "典藏纸墨、莫兰迪、马卡龙、大地陶土、宝石与植物鼠尾草"
         }
       ]
     },
     {
       "id": "typography",
-      "name": "字体与排版系统",
-      "entity_type": "typography_system",
+      "order": 3,
+      "name": "字体与排版",
+      "en_name": "Typography & Layout",
+      "entity_type": "typography_layout",
       "organization": "functional_groups",
-      "description": "字族性格、字阶比例、行距字距与混排层次规则",
+      "supports_subjects": false,
+      "description": "覆盖拉丁字族、中文传统书体与多类版式密度的真实文本渲染体系",
       "branches": [
         {
-          "id": "editorial-reading",
-          "name": "编辑与长文阅读",
-          "description": "注重呼吸感、易读性与人文/出版气质"
+          "id": "western-type-families",
+          "name": "西文与通用字族",
+          "description": "衬线、无衬线、等宽、人文、窄体海报与手写笔刷"
         },
         {
-          "id": "systematic-display",
-          "name": "系统界面与海报冲击",
-          "description": "注重信息层级、等宽精度或大字号张力"
+          "id": "cjk-typography",
+          "name": "中文书体与混排",
+          "description": "宋体、黑体、楷体书法、传统竖排与中英混排"
+        },
+        {
+          "id": "layout-architectures",
+          "name": "版式密度与结构",
+          "description": "杂志多栏、高密度规格信息与大留白宣言版式"
         }
       ]
     },
     {
       "id": "composition",
-      "name": "构图法则",
-      "entity_type": "composition_rule",
+      "order": 4,
+      "name": "构图与空间",
+      "en_name": "Composition & Space",
+      "entity_type": "composition_space",
       "organization": "functional_groups",
-      "description": "画面空间分割、视觉焦点与视线流动结构（支持辅助线叠加）",
+      "supports_subjects": false,
+      "description": "基于统一主体控制变量的 14 种画面空间组织法则，支持一键切换构图辅助线",
       "branches": [
         {
           "id": "order-balance",
           "name": "秩序与平衡",
-          "description": "稳定、可预期、强调结构感与仪式感"
+          "description": "中轴对称、三分法、黄金比例、非对称平衡与模块化网格"
         },
         {
-          "id": "tension-focus",
-          "name": "动势与聚焦",
-          "description": "制造视线牵引、张力或极简主体突出"
+          "id": "dynamics-rhythm",
+          "name": "动势、引导与节奏",
+          "description": "对角线、三角形、S 形、放射式、引导线与重复节奏"
+        },
+        {
+          "id": "space-depth",
+          "name": "框景、留白与层叠",
+          "description": "框架式构图、负空间与前中后景透视层叠"
         }
       ]
     },
     {
       "id": "material",
+      "order": 5,
       "name": "材质与肌理",
-      "entity_type": "surface_material",
+      "en_name": "Materials & Textures",
+      "entity_type": "material_texture",
       "organization": "functional_groups",
-      "description": "决定触感与光学反馈的表面材质（实时 SVG Filter 与 CSS 渲染）",
+      "supports_subjects": false,
+      "description": "区分自然本体、工业表面处理与印刷光学颗粒的统一观察台材质对照",
       "branches": [
         {
-          "id": "print-tactile",
-          "name": "纸墨与印刷触感",
-          "description": "模拟真实纸纤维、网点叠印与哑光吸墨"
+          "id": "natural-organic",
+          "name": "自然本体材质",
+          "description": "纸张、木材、石材、织物布料、皮革与素烧黏土陶瓷"
         },
         {
-          "id": "optical-industrial",
-          "name": "光学与工业硬质",
-          "description": "模拟毛玻璃折射、金属拉丝与粗粝建筑表面"
+          "id": "industrial-synthetic",
+          "name": "工业与表面处理",
+          "description": "清水混凝土、拉丝金属、镜面镀铬、磨砂玻璃、哑光塑料与金属箔"
+        },
+        {
+          "id": "print-optical-grain",
+          "name": "印刷与光学颗粒",
+          "description": "孔版半调网点与 35mm 银盐胶片颗粒"
+        }
+      ]
+    },
+    {
+      "id": "lighting",
+      "order": 6,
+      "name": "光影",
+      "en_name": "Lighting & Shadow",
+      "entity_type": "lighting_shadow",
+      "organization": "functional_groups",
+      "supports_subjects": false,
+      "description": "基于统一哑光球体/胸像影棚控制变量的光位、光质与经典布光对照",
+      "branches": [
+        {
+          "id": "direction-geometry",
+          "name": "光位与方向",
+          "description": "正面光、侧光、逆光轮廓光、顶光与底光"
+        },
+        {
+          "id": "quality-atmosphere",
+          "name": "光质与氛围",
+          "description": "硬光锐影、柔光漫射与体积光束"
+        },
+        {
+          "id": "classic-setups",
+          "name": "经典布光体系",
+          "description": "高调、低调明暗对照、伦勃朗光、蝴蝶光与双色凝胶光"
+        }
+      ]
+    },
+    {
+      "id": "form",
+      "order": 7,
+      "name": "形态与线条",
+      "en_name": "Forms & Lines",
+      "entity_type": "form_line",
+      "organization": "functional_groups",
+      "supports_subjects": false,
+      "description": "剥离复杂色彩与材质干扰的纯黑白基础形态、线条语法与重复密铺纹样",
+      "branches": [
+        {
+          "id": "form-morphology",
+          "name": "基础形态语言",
+          "description": "几何、有机生物、流体、参数化、分形与折纸低多边形"
+        },
+        {
+          "id": "line-grammar",
+          "name": "线条语法",
+          "description": "直线折线、曲线波浪、连续一笔线描与粗细变化笔触"
+        },
+        {
+          "id": "pattern-tessellation",
+          "name": "纹样与密铺",
+          "description": "周期重复纹样与无缝镶嵌密铺"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "order": 8,
+      "name": "图像表现技法",
+      "en_name": "Image Rendering Techniques",
+      "entity_type": "rendering_technique",
+      "organization": "functional_groups",
+      "supports_subjects": false,
+      "description": "将视觉对象转化为图像的具体媒介与绘制技法（严格独立于整体视觉风格）",
+      "branches": [
+        {
+          "id": "traditional-media",
+          "name": "传统绘画媒介",
+          "description": "素描、水彩、油画厚涂、水粉丙烯、水墨晕染与精细线描"
+        },
+        {
+          "id": "printmaking-collage",
+          "name": "版画、拼贴与点彩",
+          "description": "木刻、铜版蚀刻、丝网印刷、点彩与纸艺拼贴"
+        },
+        {
+          "id": "digital-3d-photo",
+          "name": "数字、三维与摄影",
+          "description": "扁平矢量、三维黏土/PBR 渲染与光学摄影表现"
         }
       ]
     }
   ],
   "entity_types": {
-    "visual_style": "视觉与设计风格",
-    "color_palette": "配色系统",
-    "typography_system": "字体与排版系统",
-    "composition_rule": "构图法则",
-    "surface_material": "材质与肌理"
+    "visual_style": "视觉风格",
+    "color_system": "配色系统",
+    "typography_layout": "字体与排版",
+    "composition_space": "构图与空间",
+    "material_texture": "材质与肌理",
+    "lighting_shadow": "光影方案",
+    "form_line": "形态与线条",
+    "rendering_technique": "表现技法"
   },
   "facets": {
     "contrast": {
@@ -161,41 +317,141 @@
     }
   },
   "coverage_checklist": [
+    "va-style-renaissance",
+    "va-style-baroque",
+    "va-style-rococo",
+    "va-style-neoclassicism",
+    "va-style-impressionism",
+    "va-style-post-impressionism",
+    "va-style-expressionism",
+    "va-style-cubism",
+    "va-style-surrealism",
+    "va-style-pop-art",
+    "va-style-japanese-ma",
+    "va-style-chinese-ink",
+    "va-style-gongbi-aesthetic",
+    "va-style-dunhuang",
+    "va-style-ukiyo-e",
     "va-style-swiss-international",
     "va-style-bauhaus-geometric",
-    "va-style-japanese-ma",
     "va-style-midcentury-modern",
     "va-style-art-deco",
     "va-style-memphis-postmodern",
-    "va-style-neo-brutalism",
     "va-style-risograph-editorial",
-    "va-style-isometric-technical",
-    "va-style-pixel-16bit",
+    "va-style-art-nouveau",
+    "va-style-constructivism",
+    "va-style-neo-brutalism",
     "va-style-op-art-kinetic",
     "va-style-synthwave-grid",
-    "va-palette-editorial-paper",
+    "va-style-y2k-chrome",
+    "va-style-cyberpunk",
+    "va-style-vaporwave",
+    "va-style-isometric-technical",
+    "va-style-pixel-16bit",
+    "va-style-editorial-illustration",
+    "va-style-picture-book",
+    "va-style-scientific-illustration",
+    "va-style-film-analog",
+    "va-style-bw-documentary",
+    "va-style-cinematic-teal-orange",
+    "va-palette-bauhaus-primary",
+    "va-palette-monochromatic",
+    "va-palette-analogous",
+    "va-palette-complementary",
+    "va-palette-split-complementary",
+    "va-palette-tetradic",
+    "va-palette-warm-cool-contrast",
     "va-palette-swiss-vermilion",
     "va-palette-nordic-mist",
-    "va-palette-terracotta-earth",
     "va-palette-obsidian-amber",
     "va-palette-cyber-acid",
+    "va-palette-achromatic-mono",
+    "va-palette-editorial-paper",
+    "va-palette-terracotta-earth",
     "va-palette-botanical-sage",
-    "va-palette-bauhaus-primary",
+    "va-palette-morandi-muted",
+    "va-palette-macaron-pastel",
+    "va-palette-jewel-tones",
     "va-type-editorial-serif",
     "va-type-grotesk-swiss",
     "va-type-mono-technical",
     "va-type-humanist-warm",
     "va-type-condensed-poster",
+    "va-type-script-handwritten",
     "va-type-serif-sans-pair",
+    "va-type-cjk-songti",
+    "va-type-cjk-heiti",
+    "va-type-cjk-kaiti-calligraphy",
+    "va-type-cjk-vertical",
+    "va-type-magazine-spread",
+    "va-type-dense-info",
+    "va-type-generous-whitespace",
     "va-comp-rule-of-thirds",
     "va-comp-swiss-modular-grid",
     "va-comp-central-symmetry",
+    "va-comp-golden-ratio",
+    "va-comp-asymmetric-balance",
     "va-comp-diagonal-tension",
+    "va-comp-triangular-pyramid",
+    "va-comp-s-curve",
+    "va-comp-radial-burst",
+    "va-comp-leading-lines",
+    "va-comp-repetition-rhythm",
     "va-comp-negative-space",
+    "va-comp-framing",
+    "va-comp-layering-perspective",
     "va-mat-archival-paper",
-    "va-mat-risograph-halftone",
+    "va-mat-natural-wood",
+    "va-mat-veined-stone",
+    "va-mat-woven-fabric",
+    "va-mat-raw-leather",
+    "va-mat-matte-clay",
     "va-mat-frosted-glass",
     "va-mat-brushed-metal",
-    "va-mat-raw-concrete"
+    "va-mat-raw-concrete",
+    "va-mat-mirror-chrome",
+    "va-mat-matte-plastic",
+    "va-mat-metallic-foil",
+    "va-mat-risograph-halftone",
+    "va-mat-film-grain",
+    "va-light-front-flat",
+    "va-light-side-split",
+    "va-light-backlight-rim",
+    "va-light-top-overhead",
+    "va-light-under-uplight",
+    "va-light-hard-harsh",
+    "va-light-soft-diffused",
+    "va-light-volumetric-godrays",
+    "va-light-high-key",
+    "va-light-low-key-chiaroscuro",
+    "va-light-rembrandt",
+    "va-light-butterfly-paramount",
+    "va-light-dual-multicolor",
+    "va-form-geometric-pure",
+    "va-form-organic-biomorphic",
+    "va-form-fluid-metaball",
+    "va-form-parametric-wave",
+    "va-form-fractal-recursive",
+    "va-form-origami-lowpoly",
+    "va-form-straight-orthogonal",
+    "va-form-curve-wave",
+    "va-form-continuous-monoline",
+    "va-form-variable-calligraphic",
+    "va-form-repeating-motif",
+    "va-form-tessellation",
+    "va-tech-pencil-sketch",
+    "va-tech-watercolor",
+    "va-tech-oil-impasto",
+    "va-tech-gouache-acrylic",
+    "va-tech-ink-wash",
+    "va-tech-fine-line-ink",
+    "va-tech-woodcut-linocut",
+    "va-tech-copperplate-engraving",
+    "va-tech-screenprint",
+    "va-tech-stippling-pointillism",
+    "va-tech-mixed-collage",
+    "va-tech-flat-vector",
+    "va-tech-3d-clay-pbr",
+    "va-tech-photographic-capture"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "modules": [
     {
       "id": "visual-aesthetics",
@@ -8,19 +8,25 @@
         "视觉风格",
         "配色系统",
         "字体排版",
-        "构图法则",
-        "材质肌理"
+        "构图空间",
+        "材质肌理",
+        "光影方案",
+        "形态线条",
+        "表现技法"
       ],
       "media": [
         "svg",
         "interactive",
-        "css"
+        "css",
+        "raster"
       ],
       "status": "active",
       "entry": "./visual-aesthetics/index.html",
-      "item_count": 36,
-      "delivery_level": "complete",
-      "summary": "5 大视觉本体、36 个本地原生可感知实例，支持谱系/维度导航、多切面筛选、并列对比与一键 AI 调用。"
+      "item_count": 136,
+      "ready_count": 108,
+      "pending_raster_count": 28,
+      "delivery_level": "partial_with_core_ready",
+      "summary": "V2 八大视觉本体、136 条实例（108 条本地实时高保真样本 + 28 条待补光栅资产与批量生成配方），支持同风格三题材/同题材跨风格对照、跨维度视觉方案组合与一键 AI 调用。"
     },
     {
       "id": "document-and-presentation",
