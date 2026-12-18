@@ -1,0 +1,111 @@
+{
+  "version": "0.1",
+  "modules": [
+    {
+      "id": "visual-aesthetics",
+      "name": "视觉美学",
+      "examples": [
+        "艺术风格",
+        "配色",
+        "字体",
+        "构图",
+        "材质"
+      ],
+      "media": [
+        "image"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "music-and-sound",
+      "name": "音乐与声音",
+      "examples": [
+        "音乐流派",
+        "音色",
+        "节奏",
+        "音效"
+      ],
+      "media": [
+        "audio"
+      ],
+      "status": "external-reference",
+      "repository": "https://github.com/liamamilin/music-taxonomy",
+      "demo": "https://liamamilin.github.io/music-taxonomy/"
+    },
+    {
+      "id": "language-and-style",
+      "name": "语言与文风",
+      "examples": [
+        "文风",
+        "语气",
+        "叙事形式",
+        "表达方式"
+      ],
+      "media": [
+        "text"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "video-and-animation",
+      "name": "影像与动画",
+      "examples": [
+        "镜头",
+        "运镜",
+        "转场",
+        "动画风格",
+        "特效"
+      ],
+      "media": [
+        "video",
+        "animation"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "ui-and-interaction",
+      "name": "界面与交互",
+      "examples": [
+        "UI 风格",
+        "页面布局",
+        "组件",
+        "交互模式"
+      ],
+      "media": [
+        "interactive"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "information-visualization",
+      "name": "信息可视化",
+      "examples": [
+        "统计图表",
+        "知识图谱",
+        "关系图",
+        "信息图",
+        "结构图"
+      ],
+      "media": [
+        "image",
+        "interactive"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "digital-product-forms",
+      "name": "数字产品形态",
+      "examples": [
+        "模拟器",
+        "编辑器",
+        "交互式教程",
+        "数据看板",
+        "工具型应用"
+      ],
+      "media": [
+        "interactive"
+      ],
+      "status": "planned"
+    }
+  ]
+}
