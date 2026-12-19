@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>协作、沟通与会议仪式图鉴 · Collaboration, Communication &amp; Team Rituals</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/gallery.css" />
+  <link rel="stylesheet" href="../assets/css/col-gallery.css" />
+</head>
+<body>
+  <header class="va-topbar">
+    <div class="va-topbar-inner">
+      <div class="va-brand">
+        <a class="va-back" href="../index.html">← 全部模块</a>
+        <div class="va-title-group">
+          <h1>协作、沟通与会议仪式图鉴</h1>
+          <p>Collaboration, Communication &amp; Team Rituals · 五大正交协作本体 · 16:9 泳道/时间盒/决策流 SVG → 三档团队规模试算 → 内耗失效透视 → 五维团队 OS 配方器</p>
+        </div>
+      </div>
+
+      <div class="va-search-wrap">
+        <input
+          id="search-input"
+          class="va-search-input"
+          type="search"
+          placeholder="搜索决策框架、会议仪式、异步协议与排雷（如 DACI / 六页纸 / 无会日 / SBI / 强钢人 / HiPPO / 僵尸会）..."
+          autocomplete="off"
+        />
+        <button id="search-clear" class="va-search-clear" type="button" aria-label="清空搜索">×</button>
+      </div>
+
+      <div class="va-top-actions">
+        <span class="badge badge-active" id="delivery-badge">完整交付 · 60 协作仪式</span>
+        <button id="open-recipe-top" class="btn-primary" type="button">五维团队 OS (0/5)</button>
+        <button id="open-compare-top" class="btn-outline" type="button">并列对比 (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="va-layout">
+    <aside class="va-sidebar" aria-label="协作与仪式本体导航与切面筛选">
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>五大协作与仪式本体</span>
+          <button id="reset-nav" class="sidebar-reset" type="button">全部</button>
+        </div>
+        <div id="nav-tree" class="nav-tree"></div>
+      </section>
+
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>受控协作切面（可叠加）</span>
+          <button id="reset-facets" class="sidebar-reset" type="button">重置</button>
+        </div>
+        <div id="facet-filters"></div>
+      </section>
+    </aside>
+
+    <main class="va-main">
+      <div class="va-v2-toolbar" aria-label="团队规模试算、内耗透视与团队 OS 预设栏">
+        <div class="toolbar-group">
+          <span class="toolbar-label">团队规模试算</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg" data-team-size="small">小团队 5–10 人</button>
+            <button type="button" class="pill-seg is-active" data-team-size="medium">成长期 15–50 人</button>
+            <button type="button" class="pill-seg" data-team-size="large">规模化 100+ 人</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">内耗/失效透视层</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg is-active" data-friction-overlay="off">协作流程与仪式图谱</button>
+            <button type="button" class="pill-seg" data-friction-overlay="on">内耗风险与失效条件</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">团队 OS 预设</span>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-col-preset="startup-fast-loop">早期创业极速闭环</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-col-preset="remote-async-first">全球远程异步优先</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-col-preset="product-engineering-triad">产研设铁三角节律</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-col-preset="high-stakes-launch">重大发布风控作战</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-col-preset="scaleup-cross-team">百人跨部门治理</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-col-preset="design-studio-critique">设计创意评审流</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-col-preset="incident-recovery-ops">事故复盘改进闭环</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-col-preset="coaching-feedback-culture">高坦诚辅导文化</button>
+        </div>
+      </div>
+
+      <div class="va-status-bar">
+        <div id="result-meta" class="va-result-meta">正在加载 60 条协作机制、会议仪式与沟通协议样本...</div>
+        <div id="active-chips" class="active-chips"></div>
+      </div>
+      <div id="item-grid" class="va-grid"></div>
+    </main>
+  </div>
+
+  <footer class="va-footer-note">
+    <span id="footer-delivery"></span>
+    <span id="footer-boundary"></span>
+  </footer>
+
+  <div id="detail-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="协作与仪式实例详情">
+    <div id="detail-modal" class="detail-modal"></div>
+  </div>
+
+  <div id="compare-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="实时并列对比">
+    <div id="compare-modal" class="compare-modal"></div>
+  </div>
+
+  <div id="recipe-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="五维团队 OS 协作配方组合器">
+    <div id="recipe-modal" class="composer-modal"></div>
+  </div>
+
+  <div id="compare-dock" class="compare-dock" aria-live="polite">
+    <span style="font-size:12px;font-weight:700;white-space:nowrap;">已选对比</span>
+    <div id="compare-dock-chips" class="compare-dock-chips"></div>
+    <button id="compare-launch" class="btn-accent" type="button">并列对比</button>
+    <button id="compare-clear" class="dock-chip" type="button">清空</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../galleries/collaboration-and-rituals/data-bundle.js"></script>
+  <script src="../assets/js/col-specimens.js"></script>
+  <script src="../assets/js/col-app.js"></script>
+</body>
+</html>

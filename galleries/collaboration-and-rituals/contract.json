@@ -1,0 +1,208 @@
+{
+  "module_id": "collaboration-and-rituals",
+  "name": "协作、沟通与会议仪式",
+  "english_name": "Collaboration, Communication & Team Rituals",
+  "version": "3.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "完整交付 v3.0 · 60 条协作机制、会议仪式与异步协议 SVG 样本 · 支持三档团队规模试算与内耗失效透视",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与协作图谱渲染器映射完整，不代表具体组织在真实文化背景下的推行阻力或绩效改进幅度已通过实证审计。",
+  "entity_types": {
+    "decision_governance": "决策机制与权责分工",
+    "meeting_ritual": "会议仪式与同步节律",
+    "async_protocol": "异步协作与书面流转",
+    "feedback_alignment": "反馈沟通与冲突对齐",
+    "collaboration_antipattern": "协作反模式与会议黑洞"
+  },
+  "taxonomy_basis_labels": {
+    "decision_authority": "按决策权归属与收敛方式划分",
+    "sync_ritual_cadence": "按同步会议目的与主持结构划分",
+    "async_artifact_flow": "按异步文档载体与专注保护机制划分",
+    "interpersonal_alignment": "按反馈结构与跨组对齐机制划分",
+    "coordination_antipattern": "按高频组织内耗与会议黑洞划分"
+  },
+  "dimensions": [
+    {
+      "id": "decision-governance",
+      "order": 1,
+      "name": "决策机制与权责分工",
+      "entity_type": "decision_governance",
+      "description": "明确谁来拍板、谁来驱动、何时锁版以及如何避免集体负责等于无人负责。",
+      "branches": [
+        {
+          "id": "decision-frameworks",
+          "name": "权责切分与单点问责"
+        },
+        {
+          "id": "alignment-models",
+          "name": "书面征询、风控与收敛"
+        }
+      ]
+    },
+    {
+      "id": "meeting-rituals",
+      "order": 2,
+      "name": "会议仪式与同步节律",
+      "entity_type": "meeting_ritual",
+      "description": "将高带宽同步时间严格留给深度评审、共创决策与复盘辅导，而非念流水账。",
+      "branches": [
+        {
+          "id": "execution-cadence",
+          "name": "日常执行、评审与复盘"
+        },
+        {
+          "id": "facilitation-formats",
+          "name": "共创工作坊与对齐仪式"
+        }
+      ]
+    },
+    {
+      "id": "async-documentation",
+      "order": 3,
+      "name": "异步协作与书面流转",
+      "entity_type": "async_protocol",
+      "description": "用清晰书面载体、录屏提案与通道 SLA 替代低效同步打断，守护深度工作时间块。",
+      "branches": [
+        {
+          "id": "async-artifacts",
+          "name": "书面载体与跨区交接"
+        },
+        {
+          "id": "deep-work-protocols",
+          "name": "专注保护与信息 Hygiene"
+        }
+      ]
+    },
+    {
+      "id": "feedback-alignment",
+      "order": 4,
+      "name": "反馈沟通、冲突与对齐",
+      "entity_type": "feedback_alignment",
+      "description": "通过结构化反馈、强钢人辩论与前置对齐，把人身防御转化为高质量事实讨论。",
+      "branches": [
+        {
+          "id": "constructive-feedback",
+          "name": "结构化反馈与清晰表达"
+        },
+        {
+          "id": "conflict-negotiation",
+          "name": "冲突化解与干系人对齐"
+        }
+      ]
+    },
+    {
+      "id": "collaboration-antipatterns",
+      "order": 5,
+      "name": "协作反模式与会议黑洞",
+      "entity_type": "collaboration_antipattern",
+      "description": "反面教材与组织排雷图鉴：直观拆解僵尸例会、HiPPO 拍板、全员抄送与私聊暗箱及其破解之道。",
+      "branches": [
+        {
+          "id": "meeting-bloats",
+          "name": "会议膨胀与同步过载"
+        },
+        {
+          "id": "dysfunctional-dynamics",
+          "name": "沟通失真与组织内耗"
+        }
+      ]
+    }
+  ],
+  "facets": {
+    "sync_mode": {
+      "label": "同步 / 异步模式",
+      "values": {
+        "sync_live": "实时同步（高带宽）",
+        "async_first": "异步优先（书面/录屏）",
+        "hybrid_loop": "先异步后同步闭环",
+        "anti_pattern": "失衡反模式（避坑）"
+      }
+    },
+    "team_scale": {
+      "label": "最佳团队规模",
+      "values": {
+        "small_squad": "小队敏捷 (2–10人)",
+        "mid_org": "跨职能成长 (10–50人)",
+        "large_org": "规模化多部门 (50+人)",
+        "all_scales": "全规模通用 / 排雷"
+      }
+    },
+    "cadence": {
+      "label": "触发节律",
+      "values": {
+        "daily_continuous": "日常 / 按需触发",
+        "weekly_sprint": "周度 / 迭代周期",
+        "milestone_quarterly": "里程碑 / 季度评审"
+      }
+    },
+    "risk_profile": {
+      "label": "推行风险等级",
+      "values": {
+        "safe_default": "推荐默认基线",
+        "facilitation_needed": "需主持人/契约护航",
+        "red_flag": "组织内耗红牌"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "col-dec-daci-driver",
+    "col-dec-raci-matrix",
+    "col-dec-rapids-bain",
+    "col-dec-one-way-two-way-door",
+    "col-dec-disagree-and-commit",
+    "col-dec-dri-single-owner",
+    "col-dec-consent-vs-consensus",
+    "col-dec-rfc-comment-window",
+    "col-dec-adr-arch-decision",
+    "col-dec-escalation-ladder",
+    "col-dec-red-team-premortem",
+    "col-dec-dot-voting-nwg",
+    "col-mtg-silent-six-pager",
+    "col-mtg-daily-standup-board",
+    "col-mtg-weekly-mbr-metrics",
+    "col-mtg-design-critique-framed",
+    "col-mtg-blameless-postmortem",
+    "col-mtg-sprint-retro-4ls",
+    "col-mtg-one-on-one-coaching",
+    "col-mtg-demo-day-show-tell",
+    "col-mtg-lightning-decision-jam",
+    "col-mtg-open-space-unconference",
+    "col-mtg-kickoff-working-agreement",
+    "col-mtg-quarterly-okr-alignment",
+    "col-asy-loom-video-brief",
+    "col-asy-handbook-first",
+    "col-asy-working-backwards-prfaq",
+    "col-asy-async-standup-bot",
+    "col-asy-decision-digest-log",
+    "col-asy-public-channel-default",
+    "col-asy-maker-schedule-blocks",
+    "col-asy-follow-the-sun-handoff",
+    "col-asy-tiered-response-sla",
+    "col-asy-readme-user-manual",
+    "col-asy-pr-stacked-review",
+    "col-asy-meeting-notes-action-owner",
+    "col-fbk-sbi-model",
+    "col-fbk-radical-candor",
+    "col-fbk-nvc-four-step",
+    "col-fbk-pyramid-bluf",
+    "col-fbk-steelmanning-debate",
+    "col-fbk-feedforward-coaching",
+    "col-fbk-skip-level-listening",
+    "col-fbk-stakeholder-map-sync",
+    "col-fbk-psychological-safety-check",
+    "col-fbk-crucial-conversation-pool",
+    "col-fbk-two-tier-feedback-level",
+    "col-fbk-retro-action-accountability",
+    "col-trp-zombie-recurring-meeting",
+    "col-trp-hippo-highest-paid",
+    "col-trp-bikeshedding-trivial",
+    "col-trp-meeting-after-meeting",
+    "col-trp-cc-everyone-cya",
+    "col-trp-fake-urgency-ping",
+    "col-trp-consensus-paralysis",
+    "col-trp-status-theater-standup",
+    "col-trp-drive-by-feedback",
+    "col-trp-orphan-action-items",
+    "col-trp-siloed-dm-decisions",
+    "col-trp-calendar-tetris-burnout"
+  ]
+}

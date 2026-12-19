@@ -16,6 +16,7 @@
     { id: 'experimentation-and-evidence', globalKey: '__EXP_GALLERY_DATA__', entry: '../experimentation-and-evidence/index.html' },
     { id: 'spatial-and-lighting', globalKey: '__SPA_GALLERY_DATA__', entry: '../spatial-and-lighting/index.html' },
     { id: 'system-and-architecture', globalKey: '__SYS_GALLERY_DATA__', entry: '../system-and-architecture/index.html' },
+    { id: 'collaboration-and-rituals', globalKey: '__COL_GALLERY_DATA__', entry: '../collaboration-and-rituals/index.html' },
   ];
 
   const STUDIO_PRESETS = {
@@ -38,7 +39,7 @@
     },
     'exec-strategy-deck': {
       label: '高管季度战略汇报包',
-      desc: '典藏纸墨 + 结论先行页 + 金字塔简报 + 瀑布拆解',
+      desc: '典藏纸墨 + 结论先行页 + 金字塔简报 + 瀑布拆解 + 静音六页纸',
       projectTitle: '季度经营复盘与战略汇报',
       ids: [
         'va-palette-editorial-paper',
@@ -47,6 +48,7 @@
         'vid-style-data-story-motion',
         'viz-cmp-waterfall',
         'dpf-ana-exec-dashboard',
+        'col-mtg-silent-six-pager',
       ],
     },
     'explorable-essay': {
@@ -342,7 +344,21 @@
       );
     }
 
-    // 10. Instruction dilution when stack exceeds 10 items
+    // 10. Module 12 collaboration anti-pattern red flag & enterprise RAPID vs solo business clash
+    const colTraps = items.filter((it) => it._moduleId === 'collaboration-and-rituals' && it.dimension === 'collaboration-antipatterns');
+    if (colTraps.length > 0) {
+      warnings.push(
+        `跨模块协作反模式红牌：项目栈中包含了协作排雷反模式（${colTraps.map((x) => x.name).join(' / ')}），请移除后再生成正式项目 Brief。`
+      );
+    }
+    const hasHeavyGov = idSet.has('col-dec-rapids-bain') || idSet.has('col-mtg-quarterly-okr-alignment');
+    if (hasHeavyGov && hasLeanBiz) {
+      warnings.push(
+        '跨模块组织过载冲突：为「产品化服务 / 订阅内容会员」等精益团队套用集团级「RAPID 决策权 / 跨部门季度 OKR 校准」会造成严重流程内耗，建议改用「单双向门分级 + DRI + 创造者无会日」。'
+      );
+    }
+
+    // 11. Instruction dilution when stack exceeds 10 items
     if (items.length > 10) {
       warnings.push(
         `指令稀释提醒：当前跨模块已选 ${items.length} 条规范，单次喂给 AI 容易触发注意力分散，建议收敛至 5–8 条核心锚点。`

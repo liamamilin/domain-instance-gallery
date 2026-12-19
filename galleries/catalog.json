@@ -1,5 +1,5 @@
 {
-  "version": "0.9",
+  "version": "1.0",
   "modules": [
     {
       "id": "visual-aesthetics",
@@ -244,6 +244,27 @@
       "ready_count": 60,
       "delivery_level": "complete",
       "summary": "v3.0 五大正交系统架构本体、60 条 16:9 动态数据流拓扑 SVG 样本（每维度 12 条，100% 完整交付），覆盖模块化单体、Outbox+CDC、熔断/舱壁/令牌桶、LLM 路由网关、智能体沙箱与 12 大架构反模式排雷，全量对照 >= 2、零搭配孤岛，支持 100/10k/100k+ QPS 三档并发试算、故障注入透视层及 8 套零冲突架构蓝图预设。"
+    },
+    {
+      "id": "collaboration-and-rituals",
+      "name": "协作、沟通与会议仪式",
+      "examples": [
+        "决策机制与权责分工",
+        "会议仪式与同步节律",
+        "异步协作与书面流转",
+        "反馈沟通与冲突对齐",
+        "协作反模式与会议黑洞"
+      ],
+      "media": [
+        "svg",
+        "interactive"
+      ],
+      "status": "active",
+      "entry": "./collaboration-and-rituals/index.html",
+      "item_count": 60,
+      "ready_count": 60,
+      "delivery_level": "complete",
+      "summary": "v3.0 五大正交协作与仪式本体、60 条 16:9 泳道/时间盒/决策流 SVG 样本（每维度 12 条，100% 完整交付），覆盖 DACI/DRI/RFC/ADR、亚马逊六页纸、走板站会、无指责复盘、创造者无会日、SBI/强钢人与 12 大协作反模式排雷，全量对照 >= 2、零搭配孤岛，支持 5–10/15–50/100+ 人三档团队规模试算、内耗失效透视层及 8 套零冲突团队 OS 预设。"
     }
   ]
 }

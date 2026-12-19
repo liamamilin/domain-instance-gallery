@@ -1,0 +1,426 @@
+{
+  "module_id": "collaboration-and-rituals",
+  "version": "3.0.0",
+  "assets": [
+    {
+      "asset_ref": "specimen-col-dec-daci-driver",
+      "item_id": "col-dec-daci-driver",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-raci-matrix",
+      "item_id": "col-dec-raci-matrix",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-rapids-bain",
+      "item_id": "col-dec-rapids-bain",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-one-way-two-way-door",
+      "item_id": "col-dec-one-way-two-way-door",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-disagree-and-commit",
+      "item_id": "col-dec-disagree-and-commit",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-dri-single-owner",
+      "item_id": "col-dec-dri-single-owner",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-consent-vs-consensus",
+      "item_id": "col-dec-consent-vs-consensus",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-rfc-comment-window",
+      "item_id": "col-dec-rfc-comment-window",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-adr-arch-decision",
+      "item_id": "col-dec-adr-arch-decision",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-escalation-ladder",
+      "item_id": "col-dec-escalation-ladder",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-red-team-premortem",
+      "item_id": "col-dec-red-team-premortem",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-dec-dot-voting-nwg",
+      "item_id": "col-dec-dot-voting-nwg",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-silent-six-pager",
+      "item_id": "col-mtg-silent-six-pager",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-daily-standup-board",
+      "item_id": "col-mtg-daily-standup-board",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-weekly-mbr-metrics",
+      "item_id": "col-mtg-weekly-mbr-metrics",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-design-critique-framed",
+      "item_id": "col-mtg-design-critique-framed",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-blameless-postmortem",
+      "item_id": "col-mtg-blameless-postmortem",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-sprint-retro-4ls",
+      "item_id": "col-mtg-sprint-retro-4ls",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-one-on-one-coaching",
+      "item_id": "col-mtg-one-on-one-coaching",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-demo-day-show-tell",
+      "item_id": "col-mtg-demo-day-show-tell",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-lightning-decision-jam",
+      "item_id": "col-mtg-lightning-decision-jam",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-open-space-unconference",
+      "item_id": "col-mtg-open-space-unconference",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-kickoff-working-agreement",
+      "item_id": "col-mtg-kickoff-working-agreement",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-mtg-quarterly-okr-alignment",
+      "item_id": "col-mtg-quarterly-okr-alignment",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-loom-video-brief",
+      "item_id": "col-asy-loom-video-brief",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-handbook-first",
+      "item_id": "col-asy-handbook-first",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-working-backwards-prfaq",
+      "item_id": "col-asy-working-backwards-prfaq",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-async-standup-bot",
+      "item_id": "col-asy-async-standup-bot",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-decision-digest-log",
+      "item_id": "col-asy-decision-digest-log",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-public-channel-default",
+      "item_id": "col-asy-public-channel-default",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-maker-schedule-blocks",
+      "item_id": "col-asy-maker-schedule-blocks",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-follow-the-sun-handoff",
+      "item_id": "col-asy-follow-the-sun-handoff",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-tiered-response-sla",
+      "item_id": "col-asy-tiered-response-sla",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-readme-user-manual",
+      "item_id": "col-asy-readme-user-manual",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-pr-stacked-review",
+      "item_id": "col-asy-pr-stacked-review",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-asy-meeting-notes-action-owner",
+      "item_id": "col-asy-meeting-notes-action-owner",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-sbi-model",
+      "item_id": "col-fbk-sbi-model",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-radical-candor",
+      "item_id": "col-fbk-radical-candor",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-nvc-four-step",
+      "item_id": "col-fbk-nvc-four-step",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-pyramid-bluf",
+      "item_id": "col-fbk-pyramid-bluf",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-steelmanning-debate",
+      "item_id": "col-fbk-steelmanning-debate",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-feedforward-coaching",
+      "item_id": "col-fbk-feedforward-coaching",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-skip-level-listening",
+      "item_id": "col-fbk-skip-level-listening",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-stakeholder-map-sync",
+      "item_id": "col-fbk-stakeholder-map-sync",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-psychological-safety-check",
+      "item_id": "col-fbk-psychological-safety-check",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-crucial-conversation-pool",
+      "item_id": "col-fbk-crucial-conversation-pool",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-two-tier-feedback-level",
+      "item_id": "col-fbk-two-tier-feedback-level",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-fbk-retro-action-accountability",
+      "item_id": "col-fbk-retro-action-accountability",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-zombie-recurring-meeting",
+      "item_id": "col-trp-zombie-recurring-meeting",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-hippo-highest-paid",
+      "item_id": "col-trp-hippo-highest-paid",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-bikeshedding-trivial",
+      "item_id": "col-trp-bikeshedding-trivial",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-meeting-after-meeting",
+      "item_id": "col-trp-meeting-after-meeting",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-cc-everyone-cya",
+      "item_id": "col-trp-cc-everyone-cya",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-fake-urgency-ping",
+      "item_id": "col-trp-fake-urgency-ping",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-consensus-paralysis",
+      "item_id": "col-trp-consensus-paralysis",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-status-theater-standup",
+      "item_id": "col-trp-status-theater-standup",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-drive-by-feedback",
+      "item_id": "col-trp-drive-by-feedback",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-orphan-action-items",
+      "item_id": "col-trp-orphan-action-items",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-siloed-dm-decisions",
+      "item_id": "col-trp-siloed-dm-decisions",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-col-trp-calendar-tetris-burnout",
+      "item_id": "col-trp-calendar-tetris-burnout",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/col-specimens.js"
+    }
+  ]
+}

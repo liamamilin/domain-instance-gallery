@@ -345,8 +345,16 @@ def main():
         allow_lineage_for_types=set(),
         catalog=catalog,
     )
+    col_res = validate_module(
+        "collaboration-and-rituals",
+        expected_dims=5,
+        renderer_files=[ROOT / "assets" / "js" / "col-specimens.js"],
+        allow_pending=False,
+        allow_lineage_for_types=set(),
+        catalog=catalog,
+    )
 
-    all_results = (va_res, dp_res, ls_res, vid_res, ui_res, viz_res, dpf_res, biz_res, exp_res, spa_res, sys_res)
+    all_results = (va_res, dp_res, ls_res, vid_res, ui_res, viz_res, dpf_res, biz_res, exp_res, spa_res, sys_res, col_res)
     for res in all_results:
         all_errors.extend(res[0])
         all_warnings.extend(res[1])
@@ -433,7 +441,13 @@ def main():
             {"contract": sys_res[3], "items": sys_res[4], "manifest": sys_res[5]},
             "Auto-generated from galleries/system-and-architecture/*.json for file:// fallback",
         )
-        print("[SYNC] Updated catalog-bundle.js and 11 active module data-bundle.js files")
+        write_bundle(
+            ROOT / "galleries" / "collaboration-and-rituals" / "data-bundle.js",
+            "__COL_GALLERY_DATA__",
+            {"contract": col_res[3], "items": col_res[4], "manifest": col_res[5]},
+            "Auto-generated from galleries/collaboration-and-rituals/*.json for file:// fallback",
+        )
+        print("[SYNC] Updated catalog-bundle.js and 12 active module data-bundle.js files")
 
     for res in all_results:
         st = res[2]
