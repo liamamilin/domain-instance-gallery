@@ -1,0 +1,184 @@
+{
+  "gallery_id": "ui-and-interaction",
+  "name": "界面与交互图鉴",
+  "version": "2.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交界面与交互本体、10 个子分支、60 条规范实例（100% 原生可感知微界面样本 + 浅/暗画布切换 + 交互热区标注层 + 7 套五维界面配方预设）。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体产品在真实业务数据、无障碍（WCAG）或极端屏幕分辨率下的可用性已通过人工验收。",
+  "scope": {
+    "core_object": "面向 AI 前端生成与产品交互设计的可感知、可体验、可对照、可组合、可调用的界面视觉范式、页面骨架、导航架构、核心组件与状态反馈原型。",
+    "production_scenarios": [
+      "向 AI 前端工具（v0 / Cursor / Claude / Gemini）精准下达界面风格、布局骨架与微交互规范",
+      "产品经理与设计师快速辨别易混组件与导航模式（如模态框 vs 抽屉、乐观更新 vs 骨架屏）",
+      "跨维度组合五维界面配方（视觉范式 × 页面骨架 × 导航 × 核心组件 × 交互反馈）"
+    ],
+    "explicit_exclusions": [
+      "React / Vue / CSS 框架语法教程与组件库 API 文档",
+      "完整垂直数字产品形态整站（归入模块 07 数字产品形态）",
+      "纯艺术流派与平面色彩学基础理论（已归入模块 01 视觉美学）"
+    ]
+  },
+  "entity_types": {
+    "ui_style": "视觉范式",
+    "page_layout": "页面骨架",
+    "navigation_pattern": "导航架构",
+    "core_component": "核心组件",
+    "interaction_feedback": "交互反馈"
+  },
+  "dimensions": [
+    {
+      "id": "style",
+      "order": 1,
+      "name": "界面视觉范式",
+      "entity_type": "ui_style",
+      "branches": [
+        { "id": "classic-system", "name": "经典系统范式" },
+        { "id": "expressive-surface", "name": "材质与表现范式" }
+      ]
+    },
+    {
+      "id": "layout",
+      "order": 2,
+      "name": "页面骨架与空间布局",
+      "entity_type": "page_layout",
+      "branches": [
+        { "id": "app-shells", "name": "应用工作台骨架" },
+        { "id": "content-grids", "name": "内容与展示布局" }
+      ]
+    },
+    {
+      "id": "navigation",
+      "order": 3,
+      "name": "导航与信息架构",
+      "entity_type": "navigation_pattern",
+      "branches": [
+        { "id": "global-nav", "name": "全局定位与切换" },
+        { "id": "local-nav", "name": "局部定位与进度" }
+      ]
+    },
+    {
+      "id": "component",
+      "order": 4,
+      "name": "核心交互组件",
+      "entity_type": "core_component",
+      "branches": [
+        { "id": "overlay-selection", "name": "浮层与选择组件" },
+        { "id": "data-action", "name": "数据与操作组件" }
+      ]
+    },
+    {
+      "id": "interaction",
+      "order": 5,
+      "name": "交互模式与状态反馈",
+      "entity_type": "interaction_feedback",
+      "branches": [
+        { "id": "loading-feedback", "name": "加载与系统反馈" },
+        { "id": "direct-manipulation", "name": "直接操控与 AI 交互" }
+      ]
+    }
+  ],
+  "facets": {
+    "density": {
+      "label": "信息密度",
+      "values": {
+        "spacious": "舒朗呼吸",
+        "balanced": "标准均衡",
+        "compact": "高密紧凑"
+      }
+    },
+    "platform": {
+      "label": "适配终端",
+      "values": {
+        "web_desktop": "桌面 Web",
+        "responsive": "全端响应",
+        "mobile_first": "移动优先"
+      }
+    },
+    "interruption": {
+      "label": "打断层级",
+      "values": {
+        "ambient": "静默无打断",
+        "contextual": "就地轻量",
+        "modal_focus": "强聚焦打断"
+      }
+    },
+    "complexity": {
+      "label": "结构粒度",
+      "values": {
+        "atomic": "原子/轻量",
+        "composite": "复合模块",
+        "system_shell": "整页/体系"
+      }
+    },
+    "scenario_fit": {
+      "label": "最佳场景",
+      "values": {
+        "saas_tool": "效率/SaaS",
+        "content_brand": "内容/品牌",
+        "ai_workflow": "AI/数据工作流"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "ui-style-minimal-saas",
+    "ui-style-swiss-editorial",
+    "ui-style-bento-modular",
+    "ui-style-dense-pro",
+    "ui-style-editorial-commerce",
+    "ui-style-glassmorphism",
+    "ui-style-neobrutalism",
+    "ui-style-soft-tactile",
+    "ui-style-dark-ambient",
+    "ui-style-warm-paper",
+    "ui-layout-sidebar-main",
+    "ui-layout-three-pane",
+    "ui-layout-split-pane",
+    "ui-layout-canvas-inspector",
+    "ui-layout-holy-grail",
+    "ui-layout-bento-grid",
+    "ui-layout-masonry-feed",
+    "ui-layout-sticky-scrollytelling",
+    "ui-layout-centered-reading",
+    "ui-layout-master-detail",
+    "ui-nav-command-palette",
+    "ui-nav-collapsible-rail",
+    "ui-nav-top-mega-menu",
+    "ui-nav-bottom-tab-bar",
+    "ui-nav-workspace-switcher",
+    "ui-nav-segmented-tabs",
+    "ui-nav-breadcrumbs",
+    "ui-nav-stepper-wizard",
+    "ui-nav-anchor-toc",
+    "ui-nav-filter-chips",
+    "ui-comp-modal-dialog",
+    "ui-comp-slide-drawer",
+    "ui-comp-popover-menu",
+    "ui-comp-combobox-search",
+    "ui-comp-bottom-sheet",
+    "ui-comp-data-table",
+    "ui-comp-kanban-board",
+    "ui-comp-inline-edit",
+    "ui-comp-split-button",
+    "ui-comp-kpi-stat-card",
+    "ui-inter-skeleton-shimmer",
+    "ui-inter-toast-undo",
+    "ui-inter-optimistic-ui",
+    "ui-inter-empty-state",
+    "ui-inter-inline-validation",
+    "ui-inter-drag-reorder",
+    "ui-inter-progressive-disclosure",
+    "ui-inter-streaming-response",
+    "ui-inter-keyboard-shortcuts",
+    "ui-inter-hover-micro-reveal",
+    "ui-style-terminal-mono",
+    "ui-style-mobile-native",
+    "ui-layout-chat-composer",
+    "ui-layout-hero-funnel",
+    "ui-nav-mobile-drawer",
+    "ui-nav-pagination-bar",
+    "ui-comp-file-dropzone",
+    "ui-comp-activity-timeline",
+    "ui-inter-swipe-actions",
+    "ui-inter-destructive-confirm"
+  ]
+}

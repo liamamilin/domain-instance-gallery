@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
 """
 Builds galleries/document-and-presentation/items.json and assets-manifest.json
-with 35 canonical document & presentation layout archetypes, auto-symmetrized
-bidirectional contrasts_with relations, verified pairs_with links, and production AI prompts.
+with 49 canonical document & presentation layout archetypes across 6 dimensions,
+auto-symmetrized bidirectional contrasts_with relations, verified pairs_with links,
+and production AI prompts.
 """
 import json
 from pathlib import Path
+
+from v2_dp_additions import (
+    V2_CONTRAST_PAIRS,
+    V2_EXTRA_BRANCHES,
+    V2_EXTRA_DIM_META,
+    V2_NEW_ITEMS,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 DP_DIR = ROOT / "galleries" / "document-and-presentation"
@@ -846,12 +854,19 @@ CONTRAST_PAIRS = [
 
 
 def main():
-    item_map = {it["id"]: it for it in RAW_ITEMS}
+    dim_meta = {k: (v[0], v[1], dict(v[2])) for k, v in DIM_META.items()}
+    dim_meta.update({k: (v[0], v[1], dict(v[2])) for k, v in V2_EXTRA_DIM_META.items()})
+    for dim_id, extra_branches in V2_EXTRA_BRANCHES.items():
+        dim_meta[dim_id][2].update(extra_branches)
+
+    all_raw_items = list(RAW_ITEMS) + list(V2_NEW_ITEMS)
+    all_contrast_pairs = list(CONTRAST_PAIRS) + list(V2_CONTRAST_PAIRS)
+
     built_items = []
     manifest_assets = []
 
-    for it in RAW_ITEMS:
-        dim_name, entity_type, branch_map = DIM_META[it["dimension"]]
+    for it in all_raw_items:
+        dim_name, entity_type, branch_map = dim_meta[it["dimension"]]
         branch_name = branch_map[it["branch"]]
         iid = it["id"]
         asset_ref = f"specimen-{iid}"
@@ -890,7 +905,7 @@ def main():
     built_map = {x["id"]: x for x in built_items}
 
     # Apply symmetric contrasts_with
-    for a, b, reason, focus in CONTRAST_PAIRS:
+    for a, b, reason, focus in all_contrast_pairs:
         assert a in built_map and b in built_map, f"Bad contrast pair: {a}, {b}"
         built_map[a]["relations"]["contrasts_with"].append({
             "target_id": b,
@@ -909,11 +924,11 @@ def main():
 
     DP_DIR.mkdir(parents=True, exist_ok=True)
     (DP_DIR / "items.json").write_text(
-        json.dumps({"gallery_id": "document-and-presentation", "version": "1.0.0", "items": built_items}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"gallery_id": "document-and-presentation", "version": "2.0.0", "items": built_items}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     (DP_DIR / "assets-manifest.json").write_text(
-        json.dumps({"gallery_id": "document-and-presentation", "version": "1.0.0", "assets": manifest_assets}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"gallery_id": "document-and-presentation", "version": "2.0.0", "assets": manifest_assets}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     print(f"[BUILD DP] Generated {len(built_items)} items and {len(manifest_assets)} ready assets in {DP_DIR.relative_to(ROOT)}")

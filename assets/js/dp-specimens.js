@@ -823,6 +823,393 @@
     `${gRect(118, 16, 164, 28)}${gRect(118, 116, 164, 32)}${gTag(122, 126, 'IRREVERSIBLE GATE')}`
   );
 
+  // ==================== V2 ADDITIONS (+14) ====================
+  function landscapePrintFrame(inner, overlay = '', bg = '#FFFFFF', label = 'LANDSCAPE PRINT') {
+    return svgWrap(`
+      <rect x="24" y="23" width="356" height="209" rx="3" fill="rgba(17,17,17,0.09)"/>
+      <rect x="20" y="19" width="360" height="211" rx="2" fill="${bg}" stroke="#D5D0C5" stroke-width="1"/>
+      <g>${inner}</g>
+      <g class="dp-grid-overlay">${overlay}</g>
+      <text x="382" y="248" text-anchor="end" font-family="ui-monospace,monospace" font-size="8" fill="#7A766E">${label}</text>
+    `);
+  }
+
+  // --- Slides (+4) ---
+  RENDERERS['specimen-dp-slide-agenda-toc'] = () => slideFrame(
+    `
+      <rect x="30" y="34" width="106" height="178" rx="3" fill="#141518"/>
+      <text x="42" y="60" font-family="ui-monospace,monospace" font-size="8" fill="#E03C28" letter-spacing="1.2">AGENDA</text>
+      <text x="42" y="84" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">汇报议程</text>
+      ${lines(42, 96, 82, 3, 6.5, '#A6A39B', 2.6)}
+      <rect x="42" y="182" width="66" height="16" rx="8" fill="#2A2C32"/>
+      <text x="75" y="192.5" text-anchor="middle" font-family="ui-monospace,monospace" font-size="7" fill="#FFFFFF">TOTAL 35 MIN</text>
+      ${[
+        { n: '01', t: '核心结论与业务现状', m: '05m', active: true },
+        { n: '02', t: '产品方案与技术架构', m: '10m', active: false },
+        { n: '03', t: '增长实验与财务测算', m: '10m', active: false },
+        { n: '04', t: '季度路线图与资源申请', m: '10m', active: false },
+      ].map((r, i) => {
+        const y = 42 + i * 42;
+        return `
+          <rect x="148" y="${y}" width="218" height="34" rx="3" fill="${r.active ? '#FCECE9' : '#FAF8F4'}" stroke="${r.active ? '#E03C28' : '#E5E1D8'}"/>
+          <text x="158" y="${y + 21}" font-family="ui-monospace,monospace" font-size="13" font-weight="800" fill="${r.active ? '#E03C28' : '#7A766E'}">${r.n}</text>
+          <text x="184" y="${y + 15}" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="9.5" font-weight="700" fill="#111111">${r.t}</text>
+          ${lines(184, y + 21, 126, 1, 5, '#8A867E', 2.4)}
+          <text x="356" y="${y + 20}" text-anchor="end" font-family="ui-monospace,monospace" font-size="7.5" fill="#66625B">${r.m}</text>
+        `;
+      }).join('')}
+    `,
+    `${gRect(30, 34, 106, 178)}${gRect(148, 34, 218, 178)}${gTag(34, 46, '32% INTRO')}${gTag(152, 46, '68% INDEXED AGENDA')}`
+  );
+
+  RENDERERS['specimen-dp-slide-layered-architecture'] = () => slideFrame(
+    `
+      <text x="30" y="40" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="11.5" font-weight="800" fill="#111111">四层解耦平台架构：通过标准协议实现引擎与场景独立演进</text>
+      ${[
+        { name: '体验层', fill: '#FCECE9', stroke: '#E03C28', labelBg: '#E03C28', pills: ['Web Portal', 'CLI', 'Studio'] },
+        { name: '编排层', fill: '#F5F3EE', stroke: '#DCD8CE', labelBg: '#2E2D2A', pills: ['Router', 'Composer', 'Validator'] },
+        { name: '引擎层', fill: '#EFECE5', stroke: '#D2CDC2', labelBg: '#4A4945', pills: ['SVG Core', 'Prompt Kit', 'Diff Engine'] },
+        { name: '数据层', fill: '#E8E4DA', stroke: '#C8C3B8', labelBg: '#141518', pills: ['Contract JSON', 'Manifest', 'Bundles'] },
+      ].map((layer, idx) => {
+        const y = 52 + idx * 41;
+        return `
+          <rect x="30" y="${y}" width="286" height="35" rx="3" fill="${layer.fill}" stroke="${layer.stroke}"/>
+          <rect x="30" y="${y}" width="58" height="35" rx="3" fill="${layer.labelBg}"/>
+          <text x="59" y="${y + 20.5}" text-anchor="middle" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">${layer.name}</text>
+          ${layer.pills.map((p, pi) => `
+            <rect x="${96 + pi * 72}" y="${y + 8}" width="66" height="19" rx="3" fill="#FFFFFF" stroke="#DCD8CE"/>
+            <text x="${129 + pi * 72}" y="${y + 20}" text-anchor="middle" font-family="ui-monospace,monospace" font-size="7" font-weight="600" fill="#111111">${p}</text>
+          `).join('')}
+        `;
+      }).join('')}
+      <rect x="324" y="52" width="44" height="158" rx="3" fill="#141518"/>
+      <text x="346" y="114" text-anchor="middle" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">安全</text>
+      <text x="346" y="130" text-anchor="middle" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="8.5" font-weight="700" fill="#E03C28">治理</text>
+      <text x="346" y="146" text-anchor="middle" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">观测</text>
+    `,
+    `${gRect(30, 52, 286, 158)}${gRect(324, 52, 44, 158)}${gTag(34, 64, '4 HORIZONTAL BANDS')}${gTag(310, 64, 'PILLAR')}`
+  );
+
+  RENDERERS['specimen-dp-slide-device-mockup'] = () => slideFrame(
+    `
+      <text x="30" y="41" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="11.5" font-weight="800" fill="#111111">交互演示：3 步完成从风格筛选到一键 AI 调用</text>
+      <rect x="30" y="52" width="194" height="158" rx="5" fill="#141518"/>
+      <rect x="36" y="58" width="182" height="10" rx="2" fill="#2A2C32"/>
+      <circle cx="43" cy="63" r="2" fill="#E06C5A"/><circle cx="50" cy="63" r="2" fill="#E6B84C"/><circle cx="57" cy="63" r="2" fill="#52B778"/>
+      <rect x="36" y="72" width="182" height="132" rx="2" fill="#FAF8F4"/>
+      <rect x="42" y="78" width="44" height="120" rx="2" fill="#ECE9E1"/>
+      <rect x="92" y="78" width="120" height="56" rx="2" fill="#FFFFFF" stroke="#DCD8CE"/>
+      <rect x="92" y="140" width="120" height="58" rx="2" fill="#141518"/>
+      <circle cx="64" cy="96" r="8" fill="#E03C28"/><text x="64" y="99" text-anchor="middle" font-family="ui-monospace,monospace" font-size="8" font-weight="800" fill="#FFFFFF">1</text>
+      <circle cx="152" cy="106" r="8" fill="#E03C28"/><text x="152" y="109" text-anchor="middle" font-family="ui-monospace,monospace" font-size="8" font-weight="800" fill="#FFFFFF">2</text>
+      <circle cx="152" cy="168" r="8" fill="#E03C28"/><text x="152" y="171" text-anchor="middle" font-family="ui-monospace,monospace" font-size="8" font-weight="800" fill="#FFFFFF">3</text>
+      ${[
+        { n: '1', t: '多维切面即时筛', y: 56 },
+        { n: '2', t: '控制变量并列辨别', y: 110 },
+        { n: '3', t: '结构化 Prompt 复制', y: 164 },
+      ].map((c) => `
+        <rect x="236" y="${c.y}" width="132" height="44" rx="3" fill="#FAF8F4" stroke="#DCD8CE"/>
+        <circle cx="250" cy="${c.y + 14}" r="7" fill="#E03C28"/>
+        <text x="250" y="${c.y + 17}" text-anchor="middle" font-family="ui-monospace,monospace" font-size="7.5" font-weight="800" fill="#FFFFFF">${c.n}</text>
+        <text x="262" y="${c.y + 17}" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="9" font-weight="700" fill="#111111">${c.t}</text>
+        ${lines(244, c.y + 26, 114, 2, 5.5, '#7A766E', 2.4)}
+      `).join('')}
+    `,
+    `${gRect(30, 52, 194, 158)}${gRect(236, 52, 132, 158)}${gTag(34, 64, '58% DEVICE MOCKUP')}${gTag(240, 64, '42% 3 CALLOUTS')}`
+  );
+
+  RENDERERS['specimen-dp-slide-team-grid'] = () => slideFrame(
+    `
+      <text x="30" y="42" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="11.5" font-weight="800" fill="#111111">核心创始团队：深耕设计系统与 AI 工程落地 10+ 年</text>
+      ${[
+        { n: 'Lin Chen', r: 'Founder · CEO', b: 'Ex-Design Lead' },
+        { n: 'Mei Wu', r: 'Co-Founder · CTO', b: 'Ex-Staff Eng' },
+        { n: 'Ken Zhou', r: 'Head of Research', b: 'Ph.D. HCI' },
+        { n: 'Sora Lin', r: 'Product Lead', b: 'Ex-PM Systems' },
+      ].map((m, i) => {
+        const x = 30 + i * 86;
+        return `
+          <rect x="${x}" y="54" width="78" height="132" rx="4" fill="#FAF8F4" stroke="#DCD8CE"/>
+          <rect x="${x + 11}" y="62" width="56" height="50" rx="3" fill="#2A2C32"/>
+          <circle cx="${x + 39}" cy="81" r="10" fill="#8A867E"/>
+          <path d="M${x + 23},108 C${x + 25},95 ${x + 53},95 ${x + 55},108 Z" fill="#66625B"/>
+          <text x="${x + 39}" y="126" text-anchor="middle" font-family="Helvetica Neue,sans-serif" font-size="8.5" font-weight="800" fill="#111111">${m.n}</text>
+          <text x="${x + 39}" y="137" text-anchor="middle" font-family="ui-monospace,monospace" font-size="6.2" font-weight="700" fill="#E03C28">${m.r}</text>
+          ${lines(x + 9, 145, 60, 2, 6, '#7A766E', 2.4)}
+          <rect x="${x + 9}" y="166" width="60" height="13" rx="2" fill="#ECE9E1"/>
+          <text x="${x + 39}" y="175" text-anchor="middle" font-family="ui-monospace,monospace" font-size="5.8" fill="#4A4945">${m.b}</text>
+        `;
+      }).join('')}
+      <rect x="30" y="194" width="336" height="20" rx="3" fill="#141518"/>
+      <text x="198" y="207" text-anchor="middle" font-family="ui-monospace,monospace" font-size="7.5" fill="#FFFFFF">ADVISORY BOARD · 3 INDUSTRY FELLOWS · 14 PATENTS</text>
+    `,
+    `${gRect(30, 54, 78, 132)}${gRect(116, 54, 78, 132)}${gRect(202, 54, 78, 132)}${gRect(288, 54, 78, 132)}${gTag(34, 66, '4 UNIFORM BIO CARDS')}`
+  );
+
+  // --- Long-Form Academic & Learning (+3) ---
+  RENDERERS['specimen-dp-report-academic-poster'] = () => landscapePrintFrame(
+    `
+      <rect x="20" y="19" width="360" height="38" fill="#141518"/>
+      <text x="32" y="34" font-family="Helvetica Neue,sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF">Domain-Grounded Layout Synthesis for AI Workflows</text>
+      <text x="32" y="47" font-family="ui-monospace,monospace" font-size="6.5" fill="#A6A39B">L. Chen, M. Wu · Visual Systems Lab · Conference 2026</text>
+      <rect x="346" y="26" width="24" height="24" rx="2" fill="#FFFFFF"/>
+      <rect x="350" y="30" width="7" height="7" fill="#111111"/><rect x="359" y="39" width="7" height="7" fill="#111111"/>
+      <rect x="30" y="65" width="106" height="156" rx="2" fill="#FAF8F4" stroke="#DCD8CE"/>
+      <rect x="30" y="65" width="106" height="14" fill="#1E4E8C"/>
+      <text x="36" y="74.5" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#FFFFFF">1. PROBLEM &amp; METHOD</text>
+      ${lines(36, 86, 94, 10, 6.5, '#66625B', 2.5)}
+      <rect x="36" y="156" width="94" height="56" rx="2" fill="#ECE9E1"/>
+      <rect x="147" y="65" width="106" height="156" rx="2" fill="#FFFFFF" stroke="#E03C28" stroke-width="1"/>
+      <rect x="147" y="65" width="106" height="14" fill="#E03C28"/>
+      <text x="153" y="74.5" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#FFFFFF">2. HERO RESULT FIGURE</text>
+      <rect x="154" y="86" width="92" height="72" rx="2" fill="#FCECE9"/>
+      <polyline points="162,146 184,132 206,118 228,98 240,94" fill="none" stroke="#E03C28" stroke-width="2"/>
+      <rect x="154" y="166" width="92" height="46" rx="2" fill="#141518"/>
+      <text x="200" y="188" text-anchor="middle" font-family="ui-monospace,monospace" font-size="13" font-weight="800" fill="#FFFFFF">+48.2%</text>
+      <text x="200" y="201" text-anchor="middle" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="6.5" fill="#E03C28">一次命中率提升</text>
+      <rect x="264" y="65" width="106" height="156" rx="2" fill="#FAF8F4" stroke="#DCD8CE"/>
+      <rect x="264" y="65" width="106" height="14" fill="#1F6E43"/>
+      <text x="270" y="74.5" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#FFFFFF">3. RESULTS &amp; REFS</text>
+      ${lines(270, 86, 94, 8, 6.5, '#66625B', 2.5)}
+      <line x1="270" y1="146" x2="364" y2="146" stroke="#111111" stroke-width="0.8"/>
+      ${lines(270, 152, 94, 9, 6.5, '#7A766E', 2.2)}
+    `,
+    `${gRect(30, 65, 106, 156)}${gRect(147, 65, 106, 156)}${gRect(264, 65, 106, 156)}${gTag(150, 77, 'A0 3-COL HERO CENTER')}`,
+    '#FFFFFF',
+    'A0 POSTER'
+  );
+
+  RENDERERS['specimen-dp-report-cornell-handout'] = () => a4Frame(
+    `
+      <rect x="118" y="16" width="164" height="22" rx="2" fill="#F5F3EE" stroke="#111111" stroke-width="0.8"/>
+      <text x="124" y="26" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="7.5" font-weight="800" fill="#111111">第 04 讲：信息层级与眼动路径</text>
+      <text x="124" y="34" font-family="ui-monospace,monospace" font-size="5.6" fill="#66625B">CORNELL STUDY SHEET · GOAL: ACTIVE RECALL</text>
+      <line x1="164" y1="42" x2="164" y2="196" stroke="#111111" stroke-width="1"/>
+      <text x="120" y="52" font-family="ui-monospace,monospace" font-size="6" font-weight="700" fill="#E03C28">CUES / 提问</text>
+      <text x="170" y="52" font-family="ui-monospace,monospace" font-size="6" font-weight="700" fill="#111111">STRUCTURED NOTES / 主笔记</text>
+      ${[0, 1, 2].map((i) => {
+        const y = 60 + i * 44;
+        return `
+          ${lines(120, y, 38, 3, 5.5, '#E03C28', 2.4)}
+          ${lines(170, y, 110, 5, 6, '#55524C', 2.5)}
+          <line x1="118" y1="${y + 38}" x2="282" y2="${y + 38}" stroke="#ECE9E1"/>
+        `;
+      }).join('')}
+      <rect x="118" y="200" width="164" height="40" rx="2" fill="#FAF8F3" stroke="#111111" stroke-width="0.8"/>
+      <text x="124" y="211" font-family="ui-monospace,monospace" font-size="6" font-weight="700" fill="#111111">SUMMARY &amp; SELF-CHECK (18%)</text>
+      ${lines(124, 217, 152, 3, 6, '#66625B', 2.5)}
+    `,
+    `${gRect(118, 42, 46, 154)}${gRect(164, 42, 118, 154)}${gRect(118, 200, 164, 40)}${gTag(120, 52, '28%')}${gTag(168, 52, '72% NOTES')}${gTag(120, 210, '18% SUMMARY')}`
+  );
+
+  RENDERERS['specimen-dp-report-exam-worksheet'] = () => a4Frame(
+    `
+      <text x="120" y="24" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="8.5" font-weight="800" fill="#111111">版式设计原理 · 单元测评卷</text>
+      <rect x="246" y="14" width="34" height="22" fill="#FFFFFF" stroke="#111111" stroke-width="1"/>
+      <text x="263" y="23" text-anchor="middle" font-family="ui-monospace,monospace" font-size="5.5" fill="#66625B">SCORE</text>
+      <text x="263" y="33" text-anchor="middle" font-family="ui-monospace,monospace" font-size="7" font-weight="700" fill="#111111">/100</text>
+      <text x="120" y="34" font-family="ui-monospace,monospace" font-size="5.8" fill="#66625B">NAME: ____________  DATE: ________</text>
+      <line x1="120" y1="40" x2="280" y2="40" stroke="#111111" stroke-width="1.2"/>
+      <text x="120" y="53" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#111111">Q1. 下列哪项最适合 1.5 米外扫读？</text>
+      <rect x="252" y="45" width="28" height="10" rx="2" fill="#F2EFE8"/>
+      <text x="266" y="52" text-anchor="middle" font-family="ui-monospace,monospace" font-size="5.5" font-weight="700" fill="#111111">[10 pts]</text>
+      ${['A. 双栏论文', 'B. A0 海报', 'C. 公函', 'D. 协议'].map((o, i) => `
+        <rect x="${126 + (i % 2) * 76}" y="${60 + Math.floor(i / 2) * 14}" width="7" height="7" rx="1" fill="#FFFFFF" stroke="#111111"/>
+        <text x="${137 + (i % 2) * 76}" y="${66 + Math.floor(i / 2) * 14}" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="6.5" fill="#4A4945">${o}</text>
+      `).join('')}
+      <text x="120" y="102" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#111111">Q2. 简述 ATS 单栏简历与双栏简历适用边界</text>
+      <rect x="252" y="94" width="28" height="10" rx="2" fill="#F2EFE8"/>
+      <text x="266" y="101" text-anchor="middle" font-family="ui-monospace,monospace" font-size="5.5" font-weight="700" fill="#111111">[20 pts]</text>
+      ${Array.from({ length: 4 }).map((_, i) => `<line x1="124" y1="${118 + i * 15}" x2="278" y2="${118 + i * 15}" stroke="#C8C3B8" stroke-dasharray="2,1"/>`).join('')}
+      <text x="120" y="182" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#111111">Q3. 绘制 65/35 塔夫特边注网格草图</text>
+      <rect x="252" y="174" width="28" height="10" rx="2" fill="#F2EFE8"/>
+      <text x="266" y="181" text-anchor="middle" font-family="ui-monospace,monospace" font-size="5.5" font-weight="700" fill="#111111">[30 pts]</text>
+      <rect x="124" y="188" width="154" height="48" fill="#FAF8F4" stroke="#B5B0A6" stroke-dasharray="3,2"/>
+    `,
+    `${gRect(250, 44, 30, 140)}${gRect(124, 110, 154, 56)}${gTag(242, 42, 'POINTS')}${gTag(128, 122, 'WRITING SPACE')}`
+  );
+
+  // --- Profile & Proposal (+1) ---
+  RENDERERS['specimen-dp-profile-proposal-cover'] = () => a4Frame(
+    `
+      <rect x="111" y="9" width="178" height="132" fill="#141518"/>
+      <text x="124" y="30" font-family="ui-monospace,monospace" font-size="6" fill="#E03C28" letter-spacing="1">PREPARED FOR · ACME CORP</text>
+      <text x="124" y="62" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">新一代知识系统</text>
+      <text x="124" y="80" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">设计提案与范围书</text>
+      <line x1="124" y1="96" x2="176" y2="96" stroke="#E03C28" stroke-width="2"/>
+      <text x="124" y="114" font-family="ui-monospace,monospace" font-size="6" fill="#A6A39B">REF: PROP-2026-089</text>
+      <text x="124" y="125" font-family="ui-monospace,monospace" font-size="6" fill="#A6A39B">VALID UNTIL: 2027-01-31</text>
+      ${[
+        { h: 'DELIVERABLES', v: '3 模块', x: 118 },
+        { h: 'TIMELINE', v: '6 Weeks', x: 173 },
+        { h: 'INVESTMENT', v: '¥180K', x: 228 },
+      ].map((b) => `
+        <rect x="${b.x}" y="152" width="51" height="58" rx="2" fill="#F5F3EE" stroke="#DCD8CE"/>
+        <text x="${b.x + 6}" y="164" font-family="ui-monospace,monospace" font-size="5.2" font-weight="700" fill="#7A766E">${b.h}</text>
+        <text x="${b.x + 6}" y="182" font-family="ui-monospace,monospace" font-size="9.5" font-weight="800" fill="#111111">${b.v}</text>
+        ${lines(b.x + 6, 190, 38, 2, 5, '#8A867E', 2.2)}
+      `).join('')}
+      <line x1="118" y1="224" x2="282" y2="224" stroke="#DCD8CE"/>
+      <text x="118" y="236" font-family="ui-monospace,monospace" font-size="6" fill="#7A766E">LINTHESIS STUDIO · CONFIDENTIAL PROPOSAL</text>
+    `,
+    `${gRect(111, 9, 178, 132)}${gRect(118, 152, 162, 58)}${gTag(122, 22, '55% CLIENT COVER')}${gTag(122, 162, '45% SCOPE BAND')}`
+  );
+
+  // --- Newsletters & Collateral (+2) ---
+  RENDERERS['specimen-dp-news-social-carousel'] = () => svgWrap(`
+    ${[
+      { x: 22, bg: '#141518', idx: '01/05', dark: true, title: '为什么你的', title2: 'PPT 像 Word？', sub: 'SWIPE →' },
+      { x: 146, bg: '#FFFFFF', idx: '02/05', dark: false, title: '单页只讲 1 件事', title2: '字数 ≤ 45 字', sub: 'KEEP READING →' },
+      { x: 270, bg: '#FCECE9', idx: '05/05', dark: false, title: '收藏这份清单', title2: '下次汇报直接套', sub: 'SAVE · FOLLOW' },
+    ].map((c, i) => `
+      <rect x="${c.x + 3}" y="48" width="108" height="148" rx="8" fill="rgba(17,17,17,0.09)"/>
+      <rect x="${c.x}" y="44" width="108" height="148" rx="7" fill="${c.bg}" stroke="${i === 2 ? '#E03C28' : '#D5D0C5'}"/>
+      <text x="${c.x + 98}" y="58" text-anchor="end" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="${c.dark ? '#E03C28' : '#7A766E'}">${c.idx}</text>
+      <text x="${c.x + 10}" y="94" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="10.5" font-weight="800" fill="${c.dark ? '#FFFFFF' : '#111111'}">${c.title}</text>
+      <text x="${c.x + 10}" y="110" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="10.5" font-weight="800" fill="${i === 2 ? '#E03C28' : c.dark ? '#FFFFFF' : '#111111'}">${c.title2}</text>
+      ${i === 1 ? lines(c.x + 10, 122, 86, 3, 6.5, '#66625B', 2.8) : `<rect x="${c.x + 10}" y="124" width="38" height="3" fill="#E03C28"/>`}
+      <rect x="${c.x + 10}" y="168" width="88" height="15" rx="7.5" fill="${c.dark ? '#E03C28' : '#141518'}"/>
+      <text x="${c.x + 54}" y="178" text-anchor="middle" font-family="ui-monospace,monospace" font-size="6.2" font-weight="700" fill="#FFFFFF">${c.sub}</text>
+    `).join('')}
+    <g class="dp-grid-overlay">${gRect(22, 44, 108, 148)}${gRect(146, 44, 108, 148)}${gRect(270, 44, 108, 148)}${gTag(26, 38, 'HOOK')}${gTag(150, 38, 'SINGLE IDEA')}${gTag(274, 38, 'SAVE CTA')}</g>
+    <text x="382" y="248" text-anchor="end" font-family="ui-monospace,monospace" font-size="8" fill="#7A766E">1:1 / 4:5 CAROUSEL</text>
+  `);
+
+  RENDERERS['specimen-dp-news-trifold-brochure'] = () => landscapePrintFrame(
+    `
+      <rect x="20" y="19" width="120" height="211" fill="#FAF8F4"/>
+      <rect x="140" y="19" width="120" height="211" fill="#FFFFFF"/>
+      <rect x="260" y="19" width="120" height="211" fill="#F5F3EE"/>
+      <line x1="140" y1="19" x2="140" y2="230" stroke="#8A867E" stroke-dasharray="4,3"/>
+      <line x1="260" y1="19" x2="260" y2="230" stroke="#8A867E" stroke-dasharray="4,3"/>
+      <text x="32" y="42" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#E03C28">PANEL 01 · STORY</text>
+      <text x="32" y="58" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="10" font-weight="800" fill="#111111">核心价值主张</text>
+      ${lines(32, 68, 96, 10, 7, '#66625B', 2.8)}
+      <text x="152" y="42" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#111111">PANEL 02 · VISUAL</text>
+      <rect x="152" y="50" width="96" height="72" rx="3" fill="#141518"/>
+      <circle cx="200" cy="86" r="20" fill="#E03C28"/>
+      ${lines(152, 132, 96, 9, 7, '#55524C', 2.8)}
+      <text x="272" y="42" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#111111">PANEL 03 · SPECS &amp; QR</text>
+      ${lines(272, 52, 96, 8, 7, '#55524C', 2.8)}
+      <rect x="272" y="168" width="38" height="38" rx="2" fill="#FFFFFF" stroke="#111111"/>
+      <rect x="278" y="174" width="10" height="10" fill="#111111"/><rect x="292" y="188" width="10" height="10" fill="#111111"/>
+      ${lines(316, 174, 52, 4, 7, '#66625B', 2.4)}
+    `,
+    `${gRect(28, 28, 104, 194)}${gRect(148, 28, 104, 194)}${gRect(268, 28, 104, 194)}${gTag(122, 32, 'FOLD 1')}${gTag(242, 32, 'FOLD 2')}`,
+    '#FFFFFF',
+    'A4 TRI-FOLD'
+  );
+
+  // --- 06. Formal Business Documents (+4) ---
+  RENDERERS['specimen-dp-formal-meeting-minutes'] = () => a4Frame(
+    `
+      <text x="121" y="25" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="9.5" font-weight="800" fill="#111111">会议纪要与行动追踪单</text>
+      <line x1="121" y1="30" x2="279" y2="30" stroke="#111111" stroke-width="1.2"/>
+      <text x="121" y="40" font-family="ui-monospace,monospace" font-size="5.8" fill="#66625B">DATE: 2026-12-18  CHAIR: Lin  ATTENDEES: 6</text>
+      <rect x="121" y="47" width="158" height="36" rx="2" fill="#E6F4EC" stroke="#1F6E43" stroke-width="0.8"/>
+      <text x="127" y="58" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="7" font-weight="800" fill="#1F6E43">✓ 已拍板核心决议 (DECISIONS)</text>
+      ${lines(127, 64, 146, 3, 5.5, '#1F6E43', 2.4)}
+      <text x="121" y="96" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="7" font-weight="700" fill="#111111">讨论要点摘要</text>
+      ${lines(121, 102, 158, 6, 6, '#7A766E', 2.5)}
+      <text x="121" y="150" font-family="Helvetica Neue,PingFang SC,sans-serif" font-size="7.5" font-weight="800" fill="#E03C28">行动项追踪表 (ACTION ITEMS)</text>
+      <rect x="121" y="155" width="158" height="12" fill="#141518"/>
+      <text x="125" y="163.5" font-family="ui-monospace,monospace" font-size="5.5" font-weight="700" fill="#FFFFFF">TASK</text>
+      <text x="206" y="163.5" font-family="ui-monospace,monospace" font-size="5.5" font-weight="700" fill="#FFFFFF">OWNER</text>
+      <text x="246" y="163.5" font-family="ui-monospace,monospace" font-size="5.5" font-weight="700" fill="#FFFFFF">DUE</text>
+      ${Array.from({ length: 5 }).map((_, i) => `
+        <rect x="121" y="${167 + i * 14}" width="158" height="14" fill="${i % 2 === 0 ? '#FAF8F4' : '#FFFFFF'}" stroke="#ECE9E1"/>
+        <rect x="125" y="${172 + i * 14}" width="72" height="3.2" fill="#4A4945"/>
+        <rect x="206" y="${172 + i * 14}" width="26" height="3.2" fill="#111111"/>
+        <rect x="246" y="${171 + i * 14}" width="26" height="5" rx="2" fill="${i === 0 ? '#FCECE9' : '#E6F4EC'}"/>
+      `).join('')}
+    `,
+    `${gRect(121, 47, 158, 36)}${gRect(121, 155, 158, 82)}${gTag(124, 57, 'DECISIONS')}${gTag(124, 165, 'OWNER + DUE TABLE')}`
+  );
+
+  RENDERERS['specimen-dp-formal-business-letter'] = () => a4Frame(
+    `
+      <text x="128" y="28" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#111111">LIN CHEN</text>
+      <text x="272" y="28" text-anchor="end" font-family="ui-monospace,monospace" font-size="5.5" fill="#7A766E">lin@example.com · +86 138-0000</text>
+      <line x1="128" y1="33" x2="272" y2="33" stroke="#111111" stroke-width="0.9"/>
+      <text x="128" y="48" font-family="ui-monospace,monospace" font-size="6" fill="#66625B">December 18, 2026</text>
+      ${lines(128, 56, 68, 3, 5.5, '#7A766E', 2.4)}
+      <text x="128" y="82" font-family="Georgia,serif" font-size="7" font-weight="700" fill="#111111">Dear Hiring Committee,</text>
+      ${lines(128, 90, 144, 5, 6.2, '#4A4945', 2.5)}
+      ${lines(128, 128, 144, 6, 6.2, '#4A4945', 2.5)}
+      ${lines(128, 172, 144, 4, 6.2, '#4A4945', 2.5)}
+      <text x="128" y="206" font-family="Georgia,serif" font-size="7" fill="#111111">Sincerely,</text>
+      <path d="M128,224 C138,214 148,228 158,218 C166,212 174,224 184,220" fill="none" stroke="#111111" stroke-width="1.1"/>
+      <text x="128" y="236" font-family="Helvetica Neue,sans-serif" font-size="6.8" font-weight="700" fill="#111111">Lin Chen · Principal Systems Designer</text>
+    `,
+    `${gRect(128, 18, 144, 220)}${gTag(130, 44, '25MM GENEROUS MARGINS')}${gTag(188, 224, 'SIGN-OFF')}`
+  );
+
+  RENDERERS['specimen-dp-formal-invoice-quote'] = () => a4Frame(
+    `
+      <text x="121" y="28" font-family="Helvetica Neue,sans-serif" font-size="12" font-weight="800" fill="#111111">INVOICE</text>
+      <text x="121" y="38" font-family="ui-monospace,monospace" font-size="6" fill="#66625B">LINTHESIS DESIGN STUDIO</text>
+      <rect x="210" y="16" width="69" height="32" rx="2" fill="#141518"/>
+      <text x="216" y="26" font-family="ui-monospace,monospace" font-size="5.5" fill="#A6A39B">AMOUNT DUE</text>
+      <text x="273" y="40" text-anchor="end" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">¥48,600</text>
+      <text x="121" y="56" font-family="ui-monospace,monospace" font-size="5.8" fill="#66625B">BILL TO: Acme Corp   INV #2026-118   DUE: 2027-01-15</text>
+      <line x1="121" y1="62" x2="279" y2="62" stroke="#111111" stroke-width="1"/>
+      <text x="121" y="72" font-family="ui-monospace,monospace" font-size="5.8" font-weight="700" fill="#66625B">DESCRIPTION</text>
+      <text x="224" y="72" text-anchor="end" font-family="ui-monospace,monospace" font-size="5.8" font-weight="700" fill="#66625B">QTY</text>
+      <text x="279" y="72" text-anchor="end" font-family="ui-monospace,monospace" font-size="5.8" font-weight="700" fill="#66625B">AMOUNT</text>
+      <line x1="121" y1="76" x2="279" y2="76" stroke="#DCD8CE"/>
+      ${[
+        { a: '¥24,000', q: '1' },
+        { a: '¥16,000', q: '2' },
+        { a: '¥5,000', q: '1' },
+        { a: '¥3,600', q: '1' },
+      ].map((r, i) => `
+        <rect x="121" y="${84 + i * 18}" width="76" height="3.5" fill="#4A4945"/>
+        <text x="224" y="${87 + i * 18}" text-anchor="end" font-family="ui-monospace,monospace" font-size="6.2" fill="#66625B">${r.q}</text>
+        <text x="279" y="${87 + i * 18}" text-anchor="end" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#111111">${r.a}</text>
+        <line x1="121" y1="${95 + i * 18}" x2="279" y2="${95 + i * 18}" stroke="#F0EDE6"/>
+      `).join('')}
+      <rect x="198" y="162" width="81" height="38" rx="2" fill="#F5F3EE"/>
+      <text x="204" y="173" font-family="ui-monospace,monospace" font-size="5.8" fill="#66625B">SUBTOTAL</text>
+      <text x="274" y="173" text-anchor="end" font-family="ui-monospace,monospace" font-size="6" fill="#111111">¥45,849</text>
+      <text x="204" y="183" font-family="ui-monospace,monospace" font-size="5.8" fill="#66625B">TAX (6%)</text>
+      <text x="274" y="183" text-anchor="end" font-family="ui-monospace,monospace" font-size="6" fill="#111111">¥2,751</text>
+      <line x1="204" y1="187" x2="274" y2="187" stroke="#111111"/>
+      <text x="204" y="196" font-family="ui-monospace,monospace" font-size="6.5" font-weight="800" fill="#E03C28">TOTAL</text>
+      <text x="274" y="196" text-anchor="end" font-family="ui-monospace,monospace" font-size="7" font-weight="800" fill="#E03C28">¥48,600</text>
+      <line x1="121" y1="212" x2="279" y2="212" stroke="#DCD8CE"/>
+      <text x="121" y="222" font-family="ui-monospace,monospace" font-size="5.8" font-weight="700" fill="#111111">PAYMENT TERMS · BANK TRANSFER</text>
+      ${lines(121, 227, 140, 2, 5.5, '#7A766E', 2.2)}
+    `,
+    `${gRect(236, 66, 44, 134)}${gTag(212, 60, 'RIGHT-ALIGNED NUMS')}`
+  );
+
+  RENDERERS['specimen-dp-formal-contract-clauses'] = () => a4Frame(
+    `
+      <text x="200" y="24" text-anchor="middle" font-family="Georgia,serif" font-size="9" font-weight="700" fill="#111111">MASTER SERVICES AGREEMENT</text>
+      <text x="200" y="33" text-anchor="middle" font-family="ui-monospace,monospace" font-size="5.6" fill="#66625B">EFFECTIVE DATE: DEC 18, 2026 · REF MSA-2026-04</text>
+      <line x1="121" y1="38" x2="279" y2="38" stroke="#111111" stroke-width="1"/>
+      ${[
+        { idx: '1.1', y: 48, title: 'Scope of Deliverables' },
+        { idx: '1.2', y: 84, title: 'Intellectual Property Rights' },
+        { idx: '2.1', y: 120, title: 'Confidentiality &amp; Data Security' },
+        { idx: '3.1', y: 156, title: 'Termination &amp; Governing Law' },
+      ].map((c) => `
+        <text x="121" y="${c.y + 6}" font-family="ui-monospace,monospace" font-size="6.5" font-weight="700" fill="#111111">${c.idx}</text>
+        <text x="139" y="${c.y + 6}" font-family="Georgia,serif" font-size="6.8" font-weight="700" fill="#111111">${c.title}</text>
+        ${lines(139, c.y + 11, 138, 3, 5.5, '#55524C', 2.3)}
+      `).join('')}
+      <line x1="121" y1="194" x2="279" y2="194" stroke="#111111" stroke-width="0.9"/>
+      <text x="121" y="205" font-family="ui-monospace,monospace" font-size="5.8" font-weight="700" fill="#111111">PARTY A (CLIENT)</text>
+      <line x1="121" y1="224" x2="192" y2="224" stroke="#111111" stroke-width="0.8"/>
+      <text x="121" y="232" font-family="ui-monospace,monospace" font-size="5.2" fill="#7A766E">Signature / Date</text>
+      <text x="206" y="205" font-family="ui-monospace,monospace" font-size="5.8" font-weight="700" fill="#111111">PARTY B (PROVIDER)</text>
+      <line x1="206" y1="224" x2="279" y2="224" stroke="#111111" stroke-width="0.8"/>
+      <text x="206" y="232" font-family="ui-monospace,monospace" font-size="5.2" fill="#7A766E">Signature / Date</text>
+      <text x="279" y="244" text-anchor="end" font-family="ui-monospace,monospace" font-size="5.5" fill="#7A766E">PAGE 4 OF 4</text>
+    `,
+    `${gRect(121, 44, 17, 144)}${gRect(121, 194, 158, 44)}${gTag(122, 54, '1.1')}${gTag(124, 204, '2-COL EXECUTION BLOCK')}`
+  );
+
   window.DPSpecimens = {
     render(assetRef) {
       const fn = RENDERERS[assetRef];

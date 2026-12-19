@@ -1,0 +1,487 @@
+{
+  "gallery_id": "digital-product-forms",
+  "version": "2.0.0",
+  "asset_count": 60,
+  "assets": [
+    {
+      "asset_ref": "specimen-dpf-cre-block-editor",
+      "item_id": "dpf-cre-block-editor",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "结构化块树 + `/` 斜杠唤出 + 拖拽重排"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-infinite-whiteboard",
+      "item_id": "dpf-cre-infinite-whiteboard",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "无限二维世界坐标 + 悬浮工具坞 + 便签自由聚类"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-node-flow-editor",
+      "item_id": "dpf-cre-node-flow-editor",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "类型化输入输出端口 + 贝塞尔数据连线 + 拓扑运行高亮"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-markdown-split",
+      "item_id": "dpf-cre-markdown-split",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左源码右成品实时渲染 + 可调分栏 + 零黑盒可控"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-timeline-sequencer",
+      "item_id": "dpf-cre-timeline-sequencer",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "上方监视器 + 下方多轨片段 + 播放头毫秒级联动"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-vector-canvas",
+      "item_id": "dpf-cre-vector-canvas",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左图层树 + 中固定画板 + 右上下文属性精修"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-slide-deck-maker",
+      "item_id": "dpf-cre-slide-deck-maker",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左缩略图页序 + 中 16:9 版式画布 + 主题一键换肤放映"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-form-builder",
+      "item_id": "dpf-cre-form-builder",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "拖放题型 + 条件跳转逻辑 + 构建/填写双态无缝切换"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-spreadsheet-app",
+      "item_id": "dpf-cre-spreadsheet-app",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "强类型单元格 + 公式自动重算 + 一数多视图切换"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-code-ide",
+      "item_id": "dpf-cre-code-ide",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "文件树 + 多标签源码 + 底部终端 + 命令面板"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-whatif-calculator",
+      "item_id": "dpf-sim-whatif-calculator",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "零提交实时滑块 + 情景预设 + 盈亏临界点联动"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-physics-sandbox",
+      "item_id": "dpf-sim-physics-sandbox",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "连续时间步引擎 + 直接操纵画布 + 观察规律涌现"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-api-playground",
+      "item_id": "dpf-sim-api-playground",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左参数/提示词配置 + 右实时响应与耗时/Token 遥测"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-ab-configurator",
+      "item_id": "dpf-sim-ab-configurator",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "实时变装主舞台 + 互斥约束校验 + 吸底实时报价"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-algorithm-visualizer",
+      "item_id": "dpf-sim-algorithm-visualizer",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "离散状态快照可回退 + 伪代码行与数据结构三方同步"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-explorable-explanation",
+      "item_id": "dpf-sim-explorable-explanation",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "叙事正文 + 行内可拖参数 + 嵌入式微实验验证洞察"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-interactive-tutorial",
+      "item_id": "dpf-sim-interactive-tutorial",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左分步任务 + 右真实沙盒 + 自动断言即时绿勾闯关"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-spaced-flashcard",
+      "item_id": "dpf-sim-spaced-flashcard",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "单卡主动回忆翻转 + 1–4 键自评 + 动态遗忘曲线排期"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-branching-scenario",
+      "item_id": "dpf-sim-branching-scenario",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "两难情景抉择 + 多维指标实时权衡 + 结局路径复盘"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-diagnostic-quiz",
+      "item_id": "dpf-sim-diagnostic-quiz",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "一屏一题加权测评 + 终点多维画像报告 + 定制行动建议"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-exec-dashboard",
+      "item_id": "dpf-ana-exec-dashboard",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "顶部全局筛选 + 4 KPI 大数 + 2 主图 + 异常明细金字塔"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-realtime-ops",
+      "item_id": "dpf-ana-realtime-ops",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "Live 实时心跳 + 仅异常高亮告警 + 尖峰下钻排查"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-bi-explorer",
+      "item_id": "dpf-ana-bi-explorer",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "字段货架自由切片 + 即席聚合切图 + 点击下钻明细"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-notebook-lab",
+      "item_id": "dpf-ana-notebook-lab",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "叙事 + 代码 + 输出纵向单元格串联，可复现可隐藏代码发布"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-log-trace-viewer",
+      "item_id": "dpf-ana-log-trace-viewer",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "查询直方图 + 级别过滤 + Span 耗时瀑布树 + JSON 载荷"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-faceted-directory",
+      "item_id": "dpf-ana-faceted-directory",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左侧多维切面计数 + 主区可感知卡片网格 + 详情与对比"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-comparison-matrix",
+      "item_id": "dpf-ana-comparison-matrix",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "吸顶 2–4 列并列 + 一键仅看差异项 + 统一口径收口决策"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-map-explorer",
+      "item_id": "dpf-ana-map-explorer",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左列表右地图双向悬停联动 + 视野内实时重查"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-semantic-search",
+      "item_id": "dpf-ana-semantic-search",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "来源卡片置顶 + 句级 `[1]` 可点击溯源 + 追问闭环"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-benchmark-leaderboard",
+      "item_id": "dpf-ana-benchmark-leaderboard",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "多维可排天梯榜 + 行内得分条 + 评测版本/误差透明"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-project-tracker",
+      "item_id": "dpf-wfl-project-tracker",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "强状态机议题 + 列表/看板切换 + 抽屉详情与键盘流转"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-crm-pipeline",
+      "item_id": "dpf-wfl-crm-pipeline",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "金额加权商机阶段 + 停滞告警 + 客户 360° 沟通时间轴"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-calendar-scheduler",
+      "item_id": "dpf-wfl-calendar-scheduler",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "自动扣减忙闲冲突 + 跨时区换算 + 3 步自助预约闭环"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-inbox-triage",
+      "item_id": "dpf-wfl-inbox-triage",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "单键分拣自动跳下一条 + 撤销兜底 + Inbox Zero 闭环"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-habit-tracker",
+      "item_id": "dpf-wfl-habit-tracker",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "今日一键低摩擦打卡 + 连续天数 + 日历热力图长期正反馈"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-converter-utility",
+      "item_id": "dpf-wfl-converter-utility",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "零登录打开即用 + 本地瞬时处理 + 前后对比一键带走"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-diff-reviewer",
+      "item_id": "dpf-wfl-diff-reviewer",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "红删绿增行词级对比 + 逐块采纳/批注 + AI 修改把关利器"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-automation-rules",
+      "item_id": "dpf-wfl-automation-rules",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "垂直 When→If→Do 卡片链 + 变量胶囊映射 + 单步试运行"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-checklist-runner",
+      "item_id": "dpf-wfl-checklist-runner",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "模板实例化运行 + 关键步骤硬门禁 + 时间戳审计留痕"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-bookmark-vault",
+      "item_id": "dpf-wfl-bookmark-vault",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "稍后读收件箱 + 净化阅读划线 + 标签归档随时反哺创作"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-chat-artifact",
+      "item_id": "dpf-ai-chat-artifact",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左对话迭代 + 右实体交付物画布（版本/预览/源码切换）"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-inline-copilot",
+      "item_id": "dpf-ai-inline-copilot",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "光标浅灰幽灵补全 + `Cmd+K` 原地 Diff + Tab 秒级采纳"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-voice-multimodal",
+      "item_id": "dpf-ai-voice-multimodal",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "呼吸声波态 + 全双工随时打断 + 画面共享免手交互"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-generative-ui",
+      "item_id": "dpf-ai-generative-ui",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "一句意图即刻生长专属交互微组件，融合对话灵活性与 GUI 效率"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-source-notebook",
+      "item_id": "dpf-ai-source-notebook",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左选一手源 + 中封闭溯源问答 + 右多形态笔记转化"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-autonomous-runner",
+      "item_id": "dpf-ai-autonomous-runner",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "左实时计划清单与纠偏 + 右终端/浏览器/文件透明直播"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-human-in-loop",
+      "item_id": "dpf-ai-human-in-loop",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "高风险动作挂起队列 + 副作用预览 + 批准/改参放行/驳回"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-multi-agent-room",
+      "item_id": "dpf-ai-multi-agent-room",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "多专长角色带张力分工辩论 + 人类主持 + 右侧共识风险板"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-eval-harness",
+      "item_id": "dpf-ai-eval-harness",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "黄金用例行 × 模型/提示词列矩阵 + 回归退化一键过滤"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-batch-studio",
+      "item_id": "dpf-ai-batch-studio",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "批量变量 × 风格矩阵并行出图/出文 + 标星单格重摇打包"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-outliner-graph",
+      "item_id": "dpf-cre-outliner-graph",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "无限缩进大纲聚焦 + `[[双链]]` 自动反链 + 局部图谱"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-page-builder",
+      "item_id": "dpf-cre-page-builder",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "三端断点实时切换 + 语义区块流式排布 + 一键上线"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-scenario-planner",
+      "item_id": "dpf-sim-scenario-planner",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "基准+多情景假设覆写 + 叠加预测曲线 + 安全边际预警"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-practice-drill",
+      "item_id": "dpf-sim-practice-drill",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "高频单题输出 + 毫秒级自动判题解析 + 错题回流训练"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-product-analytics",
+      "item_id": "dpf-ana-product-analytics",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "步骤转化漏斗定量定位 + 会话回放定性复现 UX 卡点"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-curated-feed",
+      "item_id": "dpf-ana-curated-feed",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "多信源去重聚类 + 一句话要点简报 + 有限终点线防信息过载"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-service-desk",
+      "item_id": "dpf-wfl-service-desk",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "SLA 倒计时 + 对外回复/对内私密备注强隔离 + 客户透明进度"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-config-vault",
+      "item_id": "dpf-wfl-config-vault",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "Dev/Staging/Prod 横向对齐 + 默认脱敏遮罩 + 变更审计"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-media-canvas",
+      "item_id": "dpf-ai-media-canvas",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "参考图权重 + 涂抹蒙版局部重绘/外扩 + 历史变体胶片带"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-scheduled-agent",
+      "item_id": "dpf-ai-scheduled-agent",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "Cron/事件触发 + 条件静默门禁 + 运行状态灯与成本护栏"
+    }
+  ]
+}

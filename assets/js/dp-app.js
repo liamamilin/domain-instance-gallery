@@ -10,6 +10,24 @@
       'dp-slide-timeline-roadmap',
       'dp-slide-quote-cta',
     ],
+    'pitch-deck': [
+      'dp-slide-hero-title',
+      'dp-slide-agenda-toc',
+      'dp-slide-exec-summary',
+      'dp-slide-device-mockup',
+      'dp-slide-kpi-hero',
+      'dp-slide-layered-architecture',
+      'dp-slide-team-grid',
+      'dp-slide-quote-cta',
+    ],
+    'tech-review': [
+      'dp-slide-hero-title',
+      'dp-slide-agenda-toc',
+      'dp-slide-layered-architecture',
+      'dp-slide-two-column-compare',
+      'dp-slide-chart-insight',
+      'dp-slide-timeline-roadmap',
+    ],
     'product-launch': [
       'dp-brief-exec-memo',
       'dp-brief-prd-onepager',
@@ -140,7 +158,7 @@
     const allActive = !state.dimension && !state.branch;
     let html = `
       <button type="button" class="nav-item-btn ${allActive ? 'is-active' : ''}" data-nav-dim="" data-nav-branch="">
-        <span>全部五大本体</span>
+        <span>全部六大本体</span>
         <span class="nav-count">${baseMatches.length}/${state.items.length}</span>
       </button>
     `;
@@ -201,7 +219,7 @@
       ? `${dimObj.name} / ${branchObj.name}`
       : dimObj
       ? dimObj.name
-      : '全部五大文档与演示本体';
+      : '全部六大文档与演示本体';
 
     document.getElementById('result-meta').innerHTML = `
       当前视图：<strong>${escapeHtml(scopeLabel)}</strong> · 显示 <strong>${filteredCount}</strong> / ${state.items.length} 条本地实时版式原型
@@ -612,6 +630,8 @@
             <p style="margin:0 0 14px;font-size:12.5px;">可以直接载入下方经典骨架，或在主列表中点击「+ 加入流」自由拼接。</p>
             <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
               <button type="button" class="btn-primary" data-flow-preset="strategy-deck">载入 6 页战略汇报流</button>
+              <button type="button" class="btn-outline" data-flow-preset="pitch-deck">载入 8 页融资路演流</button>
+              <button type="button" class="btn-outline" data-flow-preset="tech-review">载入 6 页技术架构评审</button>
               <button type="button" class="btn-outline" data-flow-preset="product-launch">载入 3 件套产品立项包</button>
             </div>
           </div>`

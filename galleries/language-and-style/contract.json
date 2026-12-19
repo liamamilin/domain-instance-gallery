@@ -1,0 +1,185 @@
+{
+  "gallery_id": "language-and-style",
+  "name": "语言与文风图鉴",
+  "version": "2.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交语言本体、10 个子分支、52 条规范实例（104 份双母题控制变量文本样本 + 52 组对称易混对照 + 6 套黄金写作配方），100% 本地实时可用。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表示范文本的文采、语感精度与专业代表性已通过人工验收。",
+  "scope": {
+    "core_object": "面向 AI 写作与专业表达的可感知、可对照、可组合、可调用的语言与文风原型。",
+    "production_scenarios": [
+      "职场汇报、战略备忘录、技术文档与法务条款撰写",
+      "深度专栏评论、非虚构特稿、口播与播客脚本创作",
+      "品牌口吻定义、产品发布文案与跨维度 AI 写作 System Prompt 编排"
+    ],
+    "explicit_exclusions": [
+      "基础语法规范、标点教学与词汇词典",
+      "通用大模型提示词工程技巧（如 CoT / Few-Shot）",
+      "特定内容平台的流量运营与起号攻略"
+    ]
+  },
+  "anchor_topics": {
+    "workplace": {
+      "label": "母题 A · 职场决策",
+      "brief": "40 人团队取消传统周五周报，改用实时异步进度看板"
+    },
+    "product": {
+      "label": "母题 B · 产品发布",
+      "brief": "售价 1999 元、仅配黑白墨水屏且无浏览器的极简专注写作终端发布"
+    }
+  },
+  "entity_types": {
+    "writing_style": "文风体裁",
+    "tone_voice": "语气姿态",
+    "narrative_structure": "叙事结构",
+    "rhetorical_device": "表达技法",
+    "rhythm_pacing": "句式节奏"
+  },
+  "dimensions": [
+    {
+      "id": "register",
+      "order": 1,
+      "name": "文风与体裁",
+      "entity_type": "writing_style",
+      "branches": [
+        { "id": "editorial-pro", "name": "专业与出版体" },
+        { "id": "literary-media", "name": "叙事与传播体" }
+      ]
+    },
+    {
+      "id": "tone",
+      "order": 2,
+      "name": "语气与人设姿态",
+      "entity_type": "tone_voice",
+      "branches": [
+        { "id": "rational-authoritative", "name": "理性与权威姿态" },
+        { "id": "relational-expressive", "name": "共情与锋芒姿态" }
+      ]
+    },
+    {
+      "id": "narrative",
+      "order": 3,
+      "name": "叙事结构与推进骨架",
+      "entity_type": "narrative_structure",
+      "branches": [
+        { "id": "persuasion-logic", "name": "说服与论证骨架" },
+        { "id": "story-sequence", "name": "故事与时间骨架" }
+      ]
+    },
+    {
+      "id": "rhetoric",
+      "order": 4,
+      "name": "表达技法与修辞装置",
+      "entity_type": "rhetorical_device",
+      "branches": [
+        { "id": "clarity-framing", "name": "降维与重构技法" },
+        { "id": "sensory-impact", "name": "画面与留白技法" }
+      ]
+    },
+    {
+      "id": "rhythm",
+      "order": 5,
+      "name": "句式节奏与呼吸密度",
+      "entity_type": "rhythm_pacing",
+      "branches": [
+        { "id": "pacing-architecture", "name": "句长与呼吸控制" }
+      ]
+    }
+  ],
+  "facets": {
+    "formality": {
+      "label": "正式度",
+      "values": {
+        "casual": "口语松弛",
+        "professional": "专业克制",
+        "formal": "正式庄重"
+      }
+    },
+    "temperature": {
+      "label": "情绪温度",
+      "values": {
+        "cool": "冷静抽离",
+        "balanced": "理性温和",
+        "warm_sharp": "热忱/锋芒"
+      }
+    },
+    "density": {
+      "label": "信息密度",
+      "values": {
+        "airy": "留白呼吸",
+        "moderate": "均衡易读",
+        "dense": "高密凝练"
+      }
+    },
+    "abstraction": {
+      "label": "抽象度",
+      "values": {
+        "concrete": "具象画面",
+        "mixed": "夹叙夹议",
+        "analytical": "抽象框架"
+      }
+    },
+    "medium_fit": {
+      "label": "最佳载体",
+      "values": {
+        "long_read": "深度长文",
+        "workplace_doc": "职场文档",
+        "spoken_social": "口播/社媒"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "ls-style-mckinsey-brief",
+    "ls-style-economist-essay",
+    "ls-style-academic-paper",
+    "ls-style-tech-docs",
+    "ls-style-legal-precise",
+    "ls-style-newyorker-feature",
+    "ls-style-hemingway-iceberg",
+    "ls-style-spoken-script",
+    "ls-style-classic-chinese-modern",
+    "ls-style-internet-sharp",
+    "ls-style-apple-launch",
+    "ls-style-ap-newswire",
+    "ls-style-feynman-explainer",
+    "ls-tone-clinical-objective",
+    "ls-tone-decisive-executive",
+    "ls-tone-skeptical-analytical",
+    "ls-tone-manifesto-bold",
+    "ls-tone-warm-peer",
+    "ls-tone-empathetic-reassuring",
+    "ls-tone-witty-dry",
+    "ls-tone-provocative-contrarian",
+    "ls-tone-urgent-action",
+    "ls-tone-diplomatic-tactful",
+    "ls-tone-accountable-apology",
+    "ls-tone-socratic-mentor",
+    "ls-narr-scqa",
+    "ls-narr-prep-pyramid",
+    "ls-narr-pas-copy",
+    "ls-narr-dialectic-synthesis",
+    "ls-narr-in-medias-res",
+    "ls-narr-before-after-bridge",
+    "ls-narr-zoom-in-out",
+    "ls-narr-hero-journey-compact",
+    "ls-narr-inverted-pyramid",
+    "ls-narr-star-postmortem",
+    "ls-rhet-concrete-analogy",
+    "ls-rhet-steelman-reframe",
+    "ls-rhet-contrast-antithesis",
+    "ls-rhet-rule-of-three",
+    "ls-rhet-show-dont-tell",
+    "ls-rhet-data-humanize",
+    "ls-rhet-rhetorical-question",
+    "ls-rhet-understatement-punch",
+    "ls-rhet-myth-vs-reality",
+    "ls-rhet-aphorism-compression",
+    "ls-rhythm-staccato-punch",
+    "ls-rhythm-long-short-wave",
+    "ls-rhythm-modular-scannable",
+    "ls-rhythm-flowing-periodic",
+    "ls-rhythm-dialogue-qa",
+    "ls-rhythm-listicle-atomic",
+    "ls-rhythm-airy-whitespace"
+  ]
+}

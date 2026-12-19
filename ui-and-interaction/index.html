@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>界面与交互图鉴 · UI &amp; Interaction Gallery</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/gallery.css" />
+  <link rel="stylesheet" href="../assets/css/ui-gallery.css" />
+</head>
+<body>
+  <header class="va-topbar">
+    <div class="va-topbar-inner">
+      <div class="va-brand">
+        <a class="va-back" href="../index.html">← 七大模块</a>
+        <div class="va-title-group">
+          <h1>界面与交互图鉴</h1>
+          <p>UI &amp; Interaction · 五大正交界面与交互本体 · 实时微交互感知 → 辨别边界 → 组合五维界面系统 → 一键 AI 前端调用</p>
+        </div>
+      </div>
+
+      <div class="va-search-wrap">
+        <input
+          id="search-input"
+          class="va-search-input"
+          type="search"
+          placeholder="搜索 UI 风格、布局、导航、组件或交互反馈（如 便当盒 / 命令面板 / 三栏 / 骨架屏 / 乐观更新 / 流式输出）..."
+          autocomplete="off"
+        />
+        <button id="search-clear" class="va-search-clear" type="button" aria-label="清空搜索">×</button>
+      </div>
+
+      <div class="va-top-actions">
+        <span class="badge badge-active" id="delivery-badge">完整交付 · 60 实时样本</span>
+        <button id="open-recipe-top" class="btn-primary" type="button">五维界面配方 (0/5)</button>
+        <button id="open-compare-top" class="btn-outline" type="button">并列对比 (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="va-layout">
+    <aside class="va-sidebar" aria-label="界面本体导航与切面筛选">
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>五大界面与交互本体</span>
+          <button id="reset-nav" class="sidebar-reset" type="button">全部</button>
+        </div>
+        <div id="nav-tree" class="nav-tree"></div>
+      </section>
+
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>受控感知切面（可叠加）</span>
+          <button id="reset-facets" class="sidebar-reset" type="button">重置</button>
+        </div>
+        <div id="facet-filters"></div>
+      </section>
+    </aside>
+
+    <main class="va-main">
+      <div class="va-v2-toolbar" aria-label="浅暗色预览切换、交互热区标注与界面系统预设栏">
+        <div class="toolbar-group">
+          <span class="toolbar-label">样本主题</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg is-active" data-preview-theme="light">浅色 Light</button>
+            <button type="button" class="pill-seg" data-preview-theme="dark">暗色 Dark</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">规格透视</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg is-active" data-specs-overlay="off">纯净体验</button>
+            <button type="button" class="pill-seg" data-specs-overlay="on">标注交互热区</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">界面系统预设</span>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-ui-preset="linear-saas">极简效率 SaaS</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-ui-preset="ai-workspace">AI 对话与工作流</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-ui-preset="docs-knowledge">技术文档与知识库</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-ui-preset="editorial-launch">品牌发布与阅读</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-ui-preset="pro-console">高密数据管理后台</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-ui-preset="mobile-consumer">移动端消费级应用</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-ui-preset="dev-cli">开发者极客控制台</button>
+        </div>
+      </div>
+
+      <div class="va-status-bar">
+        <div id="result-meta" class="va-result-meta">正在加载界面与交互实时微交互样本...</div>
+        <div id="active-chips" class="active-chips"></div>
+      </div>
+      <div id="item-grid" class="va-grid"></div>
+    </main>
+  </div>
+
+  <footer class="va-footer-note">
+    <span id="footer-delivery"></span>
+    <span id="footer-boundary"></span>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detail-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="界面与交互实例详情">
+    <div id="detail-modal" class="detail-modal"></div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compare-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="实时并列对比">
+    <div id="compare-modal" class="compare-modal"></div>
+  </div>
+
+  <!-- 5-Slot UI System Recipe Composer Modal -->
+  <div id="recipe-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="五维界面系统配方组合器">
+    <div id="recipe-modal" class="composer-modal"></div>
+  </div>
+
+  <!-- Floating Compare Dock -->
+  <div id="compare-dock" class="compare-dock" aria-live="polite">
+    <span style="font-size:12px;font-weight:700;white-space:nowrap;">已选对比</span>
+    <div id="compare-dock-chips" class="compare-dock-chips"></div>
+    <button id="compare-launch" class="btn-accent" type="button">并列对比</button>
+    <button id="compare-clear" class="dock-chip" type="button">清空</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../galleries/ui-and-interaction/data-bundle.js"></script>
+  <script src="../assets/js/ui-specimens.js"></script>
+  <script src="../assets/js/ui-app.js"></script>
+</body>
+</html>

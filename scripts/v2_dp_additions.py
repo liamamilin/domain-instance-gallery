@@ -1,0 +1,360 @@
+#!/usr/bin/env python3
+"""
+V2 additive data for Document & Presentation Gallery (14 new high-value archetypes),
+imported by scripts/build_dp_data.py to produce the complete 6-dimension / 49-item dataset.
+"""
+
+V2_EXTRA_DIM_META = {
+    "formal-docs": ("正式商务单据与函件", "formal_document", {
+        "meetings-correspondence": "会议与正式函件",
+        "commercial-legal": "商业单据与条款",
+    }),
+}
+
+V2_EXTRA_BRANCHES = {
+    "long-form": {
+        "academic-learning": "学术展示与教学讲义",
+    }
+}
+
+V2_NEW_ITEMS = [
+    # ==================== SLIDES (+4) ====================
+    {
+        "id": "dp-slide-agenda-toc",
+        "name": "目录与议程页",
+        "aliases": ["Agenda / TOC Slide", "Session Roadmap"],
+        "dimension": "slide",
+        "branch": "opening-structure",
+        "summary": "在封面之后建立整场汇报的心智地图，以 3–5 项编号章节与预计时长管理听众注意力预期。",
+        "distinguishing_features": [
+            "左侧放汇报总旨与总时长（约 32%），右侧纵向排列 3–5 条编号议程项（约 68%）",
+            "每条议程由等宽大序号（01–05）+ 加粗章节名 + 1 行核心交付/时长标尺构成",
+            "支持在后续章节复用为“当前高亮进度目录”，强化长汇报方向感",
+        ],
+        "production_use_cases": ["超过 10 页的正式汇报第 2 页", "客户提案与评审会开场议程", "课程/工作坊全天大纲"],
+        "facets": {"aspect": "widescreen_16_9", "density": "sparse", "structure": "multi_col", "visual_ratio": "text_led", "reading_mode": "glance"},
+        "ai_invocation": {
+            "prompt": "Design a 16:9 Presentation Agenda / Table of Contents slide: split asymmetrically 32% left / 68% right. Left column features a bold 'AGENDA' title, 1-line meeting objective, and total duration badge; right column lists 4 to 5 numbered chapters (01–05) separated by crisp horizontal hairlines, each with a bold title, 1-line preview, and right-aligned time/page indicator.",
+            "negative_guardrails": "禁止列出超过 6 条细碎小节；禁止只写空洞序号不写章节核心议题。",
+            "parameters": {"aspect_ratio": "16:9", "split_ratio": "32% Intro / 68% Index", "max_chapters": "3–5 items", "indicators": "Monospace index + time/page"},
+        },
+        "pairs_with": ["dp-slide-hero-title", "dp-slide-section-divider", "dp-slide-exec-summary"],
+        "focus_note": "32/68 左导语右编号议程 + 时长/页码右对齐",
+    },
+    {
+        "id": "dp-slide-layered-architecture",
+        "name": "分层架构堆叠页",
+        "aliases": ["Layered Architecture Stack", "System Layers Slide"],
+        "dimension": "slide",
+        "branch": "argument-comparison",
+        "summary": "以自底向上的 3–4 层水平堆叠带清晰表达技术栈、平台能力分层或商业生态依赖关系。",
+        "distinguishing_features": [
+            "3–4 条全宽水平分层带（如基础设施层 → 引擎层 → 应用层），每层左侧标层名、右侧并列模块胶囊",
+            "右侧或左侧可加一条贯穿所有层级的纵向“横切支撑柱”（如安全/治理/运维）",
+            "用明度渐变而非杂乱彩虹色区分层级，一眼看清上下依赖与归属",
+        ],
+        "production_use_cases": ["技术平台与系统架构评审", "AI 产品技术栈与中台说明", "商业生态与业务分层全景"],
+        "facets": {"aspect": "widescreen_16_9", "density": "dense", "structure": "modular_grid", "visual_ratio": "visual_led", "reading_mode": "scan"},
+        "ai_invocation": {
+            "prompt": "Design a 16:9 Layered System Architecture slide: stack 4 clean horizontal architectural bands vertically (Experience, Orchestration, Core Engine, Infrastructure), each with a dark left layer label (18%) and evenly distributed modular component pills inside (68%), flanked on the far right (14%) by a vertical cross-cutting Governance/Security pillar.",
+            "negative_guardrails": "禁止画成蜘蛛网式乱连线拓扑图；禁止超过 5 层导致文字小到无法投影辨认。",
+            "parameters": {"aspect_ratio": "16:9", "layers": "3–4 horizontal bands", "cross_cutting": "1 vertical side pillar", "color_coding": "Monochrome luminance steps + 1 accent"},
+        },
+        "pairs_with": ["dp-slide-process-funnel", "dp-slide-bento-grid", "dp-report-api-handbook"],
+        "focus_note": "4 层水平堆叠能力带 + 右侧纵向横切治理柱",
+    },
+    {
+        "id": "dp-slide-device-mockup",
+        "name": "产品界面样机标注页",
+        "aliases": ["Device Mockup + Callouts", "Product Demo Slide"],
+        "dimension": "slide",
+        "branch": "argument-comparison",
+        "summary": "将真实软件/App 界面置入克制设备框中占据主舞台，配以编号指示线精准解说 3 个核心交互亮点。",
+        "distinguishing_features": [
+            "左侧或居中偏左 58% 展示带极简浏览器/手机外框的产品真实界面截图",
+            "右侧 42% 纵向排布 3 条带编号徽章（①②③）的价值解说，与界面上的对应热点一一呼应",
+            "拒绝把整屏密密麻麻的后台截图直接裸贴而不做视觉引导",
+        ],
+        "production_use_cases": ["SaaS / App 产品功能发布会", "融资路演 Product Demo 页", "客户售前方案交互演示"],
+        "facets": {"aspect": "widescreen_16_9", "density": "balanced", "structure": "multi_col", "visual_ratio": "visual_led", "reading_mode": "glance"},
+        "ai_invocation": {
+            "prompt": "Design a 16:9 Product UI Showcase slide: place a crisp minimal browser or mobile device mockup on the left 58% displaying a focused UI screen with 3 numbered accent hotspot badges (1, 2, 3); allocate the right 42% to 3 aligned callout blocks explaining user value rather than button labels.",
+            "negative_guardrails": "禁止同时堆砌 4 张缩小到看不清的界面截图；禁止标注超过 3 个交互热点。",
+            "parameters": {"aspect_ratio": "16:9", "split_ratio": "58% Device Frame / 42% Callouts", "hotspots": "Max 3 numbered callouts", "frame_style": "Flat minimal bezel"},
+        },
+        "pairs_with": ["dp-slide-bento-grid", "dp-slide-three-pillar", "dp-profile-visual-portfolio"],
+        "focus_note": "58% 极简设备框 + 3 编号热点对应右侧价值标注",
+    },
+    {
+        "id": "dp-slide-team-grid",
+        "name": "团队与人物矩阵页",
+        "aliases": ["Team / Bio Grid Slide", "Leadership Showcase"],
+        "dimension": "slide",
+        "branch": "data-process-closing",
+        "summary": "用统一头像裁切、头衔与过往履历背书条建立团队可信度，常见于融资路演与项目启动会。",
+        "distinguishing_features": [
+            "3–4 列等宽人物卡，头像严格统一比例与色调处理（如统一圆角或黑白去色）",
+            "每张卡固定 4 要素：头像 → 姓名与角色 → 1–2 行关键履历 → 底部前雇主/院校背书标",
+            "底部可加一条顾问团或团队规模汇总横条，增强整体阵容厚度",
+        ],
+        "production_use_cases": ["创业融资 Pitch Deck 团队页", "咨询/外包项目核心交付团队介绍", "峰会嘉宾阵容总览页"],
+        "facets": {"aspect": "widescreen_16_9", "density": "balanced", "structure": "modular_grid", "visual_ratio": "balanced", "reading_mode": "scan"},
+        "ai_invocation": {
+            "prompt": "Design a 16:9 Team & Leadership Grid slide: Action Title highlighting collective domain credentials; 4 equal-width clean member cards in a row, each with a uniform square monochrome portrait slot, bold Name, accent Role label, 2-line track-record bio, and a muted bottom strip of prior company/university credentials.",
+            "negative_guardrails": "禁止混用风格迥异的自拍与证件照而不做统一裁切；禁止每张卡片写超过 40 字个人小传。",
+            "parameters": {"aspect_ratio": "16:9", "columns": "3–4 equal bio cards", "portrait_treatment": "Uniform crop & tone", "bio_limit": "≤ 2 lines + credential tags"},
+        },
+        "pairs_with": ["dp-slide-hero-title", "dp-slide-quote-cta", "dp-profile-media-kit"],
+        "focus_note": "4 等宽人物卡 + 统一裁切头像 + 履历背书底条",
+    },
+
+    # ==================== LONG-FORM ACADEMIC & LEARNING (+3) ====================
+    {
+        "id": "dp-report-academic-poster",
+        "name": "学术会议大型海报",
+        "aliases": ["Academic Conference Poster", "A0 Research Poster"],
+        "dimension": "long-form",
+        "branch": "academic-learning",
+        "summary": "面向国际学术会议展板的横版三栏大画幅结构，确保观众在 1.5 米外 30 秒抓住核心发现。",
+        "distinguishing_features": [
+            "顶部通栏深色标题带（论文标题、作者、机构与右下角论文二维码）",
+            "主体采用严格 3 栏阅读流：左栏（背景与方法）→ 中栏（核心大图与主结果）→ 右栏（消融结论与引用）",
+            "高对比区块标题盒与醒目关键结论条，杜绝把整篇论文纯文字直接贴上展板",
+        ],
+        "production_use_cases": ["NeurIPS/CHI/IEEE 等学术会议展板", "科研实验室成果展示墙", "毕业设计与课题结题展板"],
+        "facets": {"aspect": "landscape_print", "density": "dense", "structure": "multi_col", "visual_ratio": "balanced", "reading_mode": "scan"},
+        "ai_invocation": {
+            "prompt": "Design a landscape A0 Academic Conference Poster (3-column grid): full-width dark top header banner with bold paper title, authors, institutional badge, and a scannable QR code on the right; 3 balanced vertical columns below—Left (Problem & Method), Center (Hero Architecture/Result Figure + Takeaway Callout), Right (Quantitative Results, Conclusion, References).",
+            "negative_guardrails": "禁止把超过 1000 字密密麻麻的纯段落塞满展板；禁止中栏缺少核心视觉大图锚点。",
+            "parameters": {"aspect_ratio": "A0 Landscape (1189x841mm)", "columns": "3 balanced vertical columns", "viewing_distance": "1.5m headline readability", "qr_anchor": "Top-right or bottom-right"},
+        },
+        "pairs_with": ["dp-report-two-col-academic", "dp-profile-academic-cv", "dp-slide-chart-insight"],
+        "focus_note": "横版 A0 三栏展板 + 中栏核心结果大图 + QR 入口",
+    },
+    {
+        "id": "dp-report-cornell-handout",
+        "name": "康奈尔笔记与教学讲义页",
+        "aliases": ["Cornell Study Handout", "Structured Lecture Sheet"],
+        "dimension": "long-form",
+        "branch": "academic-learning",
+        "summary": "基于康奈尔笔记法的三区学习版式：左线索提问栏 + 右核心讲义区 + 底部自测总结栏，专为记忆与复盘优化。",
+        "distinguishing_features": [
+            "固定三区黄金比例：左 28% 关键词/引导提问栏、右 72% 主体知识笔记区、底 18% 总结提炼框",
+            "右侧内容区与左侧线索问题水平对齐，支持遮挡右侧进行主动回忆（Active Recall）",
+            "顶部保留课程主题、日期与学习目标眉栏，适合打印装订或平板批注",
+        ],
+        "production_use_cases": ["大学/培训课程课堂讲义", "自学读书笔记与复盘模板", "知识博主可打印学习单"],
+        "facets": {"aspect": "portrait_a4", "density": "balanced", "structure": "multi_col", "visual_ratio": "text_led", "reading_mode": "deep_read"},
+        "ai_invocation": {
+            "prompt": "Design a printable A4 Cornell Study Handout: top metadata strip (Topic, Module, Date, Learning Goal); main body split 28% left Cue/Question column and 72% right structured Notes & Diagrams column separated by a crisp vertical rule; bottom 18% full-width shaded 'Key Summary & Self-Check' synthesis box.",
+            "negative_guardrails": "禁止把左侧线索栏塞满大段解释（应保持短问题/关键词）；禁止省略底部总结提炼区。",
+            "parameters": {"aspect_ratio": "A4 Portrait", "zone_split": "28% Cues / 72% Notes + 18% Bottom Summary", "print_ready": "High-contrast monochrome friendly", "pedagogy": "Active recall cue alignment"},
+        },
+        "pairs_with": ["dp-report-exam-worksheet", "dp-brief-cheatsheet-grid", "dp-report-tufte-sidenote"],
+        "focus_note": "28% 左线索栏 + 72% 右笔记区 + 底部 18% 总结框",
+    },
+    {
+        "id": "dp-report-exam-worksheet",
+        "name": "结构化测评卷与练习册",
+        "aliases": ["Exam / Assessment Worksheet", "Structured Problem Set"],
+        "dimension": "long-form",
+        "branch": "academic-learning",
+        "summary": "面向教学测验与技能考核的严谨题纸版式，强调题号悬挂对齐、分值显式标注与充足作答留白。",
+        "distinguishing_features": [
+            "顶部考生/学员信息条（姓名、日期、总分框）与清晰作答说明框",
+            "每道题目采用「悬挂题号 + 右对齐分值胶囊 `[10 pts]` + 明确作答横线/勾选选项」",
+            "黑白高对比无装饰干扰，严格按题型分节并保证分页不把题干与选项撕裂",
+        ],
+        "production_use_cases": ["学科考试试卷与课后练习题", "企业认证与入职笔试题纸", "工作坊实战练习单"],
+        "facets": {"aspect": "portrait_a4", "density": "balanced", "structure": "single_col", "visual_ratio": "text_led", "reading_mode": "scan"},
+        "ai_invocation": {
+            "prompt": "Design a clean A4 Structured Exam & Worksheet layout: formal top header with Title, Name/Date fill-in fields, and Score box; concise Instructions bar; numbered problem sections using hanging question indices, right-aligned point value badges ([10 pts]), clear multiple-choice grids or ruled answer lines with generous writing space.",
+            "negative_guardrails": "禁止省去作答空间把题目挤在一起；禁止把一道题的选项跨页拆断。",
+            "parameters": {"aspect_ratio": "A4 Portrait", "numbering": "Hanging indices + right-aligned points", "answer_space": "Explicit ruled lines / checkboxes", "ink_budget": "Pure B&W print safe"},
+        },
+        "pairs_with": ["dp-report-cornell-handout", "dp-news-sop-checklist", "dp-report-two-col-academic"],
+        "focus_note": "考生评分眉栏 + 悬挂题号分值 + 预留作答区",
+    },
+
+    # ==================== PROFILE & PROPOSAL (+1) ====================
+    {
+        "id": "dp-profile-proposal-cover",
+        "name": "商业提案封面与范围页",
+        "aliases": ["Proposal Cover & Scope", "Client Engagement Brief"],
+        "dimension": "profile",
+        "branch": "portfolio-kit",
+        "summary": "面向客户投标与咨询立项的首页版式，将客户定制抬头、项目范围摘要与交付周期凝练于第一眼信任建立。",
+        "distinguishing_features": [
+            "上 55% 为极简高信任度封面区（项目名、致客户名称 Prepared For、提案编号与有效期）",
+            "下 45% 直接前置「交付范围（Scope）」「总周期」「估算投入」三联摘要栏，拒绝纯装饰空封面",
+            "兼具高级出版物克制感与 B2B 商务决策效率",
+        ],
+        "production_use_cases": ["设计/开发外包商业提案首页", "管理咨询项目建议书封面", "大客户定制合作方案首屏"],
+        "facets": {"aspect": "portrait_a4", "density": "sparse", "structure": "modular_grid", "visual_ratio": "balanced", "reading_mode": "glance"},
+        "ai_invocation": {
+            "prompt": "Design an A4 Commercial Proposal Cover & Scope front page: top 55% features an authoritative editorial header with 'PREPARED FOR [Client]', bold Proposal Title, proposal reference ID, and validity date; bottom 45% presents a clean 3-column summary band outlining Deliverables Scope, Timeline, and Investment Summary above a minimal studio footer.",
+            "negative_guardrails": "禁止做成廉价素材网渐变蓝封面；禁止省略客户名称与提案有效期。",
+            "parameters": {"aspect_ratio": "A4 Portrait", "top_bottom_split": "55% Title/Client / 45% Scope Band", "mandatory_meta": "Prepared For / Ref ID / Valid Until", "tone": "Executive B2B trust"},
+        },
+        "pairs_with": ["dp-formal-invoice-quote", "dp-profile-media-kit", "dp-report-case-study"],
+        "focus_note": "客户定制抬头 + 下半区范围/周期/预算三联摘要",
+    },
+
+    # ==================== NEWSLETTER & COLLATERAL (+2) ====================
+    {
+        "id": "dp-news-social-carousel",
+        "name": "社媒多图滑屏卡片",
+        "aliases": ["Social Carousel Card", "1:1 / 4:5 Swipe Deck"],
+        "dimension": "newsletter",
+        "branch": "digital-digest",
+        "summary": "专为小红书、Instagram 与 LinkedIn 横滑图集设计的 1:1 / 4:5 连续卡片版式，强钩子封面 + 统一页码指示。",
+        "distinguishing_features": [
+            "展示连续 3 帧协同关系：第 1 帧大字强钩子封面 → 中间帧单点干货卡 → 末帧互动/收藏 CTA",
+            "每张卡片固定安全边距、统一角标页码（02/06）与右向滑动提示箭头（→）",
+            "单张卡片只讲 1 个观点（≤45 字），保证信息流中一眼可读",
+        ],
+        "production_use_cases": ["小红书/Instagram 干货知识图集", "LinkedIn 职场与产品方法论滑屏", "品牌新品卖点拆解组图"],
+        "facets": {"aspect": "square_card", "density": "sparse", "structure": "single_col", "visual_ratio": "visual_led", "reading_mode": "glance"},
+        "ai_invocation": {
+            "prompt": "Design a cohesive 3-frame Social Carousel set (4:5 or 1:1 ratio): Frame 1 is a high-contrast typographic Hook Cover with a bold headline and swipe arrow; Frame 2 is a clean single-idea Content Card with top page index (02/06), one crisp takeaway, and minimal diagram; Frame 3 is a Save/Follow CTA closing card. Enforce consistent header/footer rails and <=45 words per card.",
+            "negative_guardrails": "禁止单张卡片塞入 3 个以上要点；禁止各页页码与边距位置跳动不统一。",
+            "parameters": {"aspect_ratio": "1:1 (1080x1080) or 4:5 (1080x1350)", "words_per_card": "≤ 45 words", "continuity": "Fixed page counter + swipe cue", "frame_roles": "Hook → Content → Save CTA"},
+        },
+        "pairs_with": ["dp-news-mobile-longcard", "dp-slide-three-pillar", "dp-slide-quote-cta"],
+        "focus_note": "多帧横滑连贯骨架：钩子封面 → 单点内容 → 收藏收束",
+    },
+    {
+        "id": "dp-news-trifold-brochure",
+        "name": "三折页宣传单展开版",
+        "aliases": ["Tri-Fold Brochure Spread", "6-Panel Print Pamphlet"],
+        "dimension": "newsletter",
+        "branch": "collateral-guide",
+        "summary": "按真实物理折叠逻辑划分的三等分横版印刷折页，兼顾合起时的封面聚焦与展开后的三栏连贯叙事。",
+        "distinguishing_features": [
+            "横版 A4 严格按两条折痕线（Fold Lines）划分为 3 个独立视觉面板（各 99mm 宽）",
+            "内页三栏遵循左→中→右递进叙事（痛点/品牌故事 → 核心产品与图示 → 规格/联系方式）",
+            "每条折痕左右预留充足安全内边距，避免文字被折痕截断",
+        ],
+        "production_use_cases": ["展会与门店印刷宣传三折页", "博物馆/展览导览折页", "医疗/机构服务指南折页"],
+        "facets": {"aspect": "landscape_print", "density": "balanced", "structure": "multi_col", "visual_ratio": "balanced", "reading_mode": "scan"},
+        "ai_invocation": {
+            "prompt": "Design a landscape A4 Tri-Fold Brochure inside spread divided cleanly by two vertical fold guides into 3 equal panels (99mm each) with safe inner margins on every fold edge: Left Panel introduces the core promise, Center Panel highlights flagship features with a clean visual anchor, Right Panel presents pricing/specs and contact QR.",
+            "negative_guardrails": "禁止把关键标题或人像跨越折痕线摆放；禁止 3 栏塞满无呼吸的碎字。",
+            "parameters": {"aspect_ratio": "A4 Landscape (297x210mm)", "panels": "3 equal panels (99mm each)", "fold_safe_margin": "≥ 8mm each side of fold", "print_bleed": "3mm outer bleed"},
+        },
+        "pairs_with": ["dp-brief-product-datasheet", "dp-news-event-agenda", "dp-profile-proposal-cover"],
+        "focus_note": "横版 A4 双折痕线 + 三等分独立安全面板",
+    },
+
+    # ==================== 06. FORMAL BUSINESS DOCUMENTS (+4) ====================
+    {
+        "id": "dp-formal-meeting-minutes",
+        "name": "会议纪要与行动项单",
+        "aliases": ["Meeting Minutes & Action Tracker", "Decision Log Sheet"],
+        "dimension": "formal-docs",
+        "branch": "meetings-correspondence",
+        "summary": "以「已拍板决议」与「带责任人/截止日的行动项表」为核心，彻底终结“开完会没人落地”的流水账纪要。",
+        "distinguishing_features": [
+            "顶部标准化会议元信息条（会议名、时间、参会人、记录人、缺席人）",
+            "中部突出「核心决议（Decisions Made）」高亮区，与普通讨论记录严格分离",
+            "底部强制配备「行动项追踪表（Action Item | Owner | Due Date | Status）」",
+        ],
+        "production_use_cases": ["周例会与跨部门评审纪要", "客户需求沟通确认单", "董事会与战略委员会决议记录"],
+        "facets": {"aspect": "portrait_a4", "density": "balanced", "structure": "single_col", "visual_ratio": "text_led", "reading_mode": "scan"},
+        "ai_invocation": {
+            "prompt": "Design an A4 Structured Meeting Minutes & Action Tracker: top metadata grid (Meeting Title, Date, Attendees, Note-taker); highlighted 'Key Decisions Confirmed' box; brief grouped Discussion Notes; and a prominent bottom Action Items table with columns for Task, Owner, Due Date, and Status pill.",
+            "negative_guardrails": "禁止写成按时间顺序的逐字稿流水账；禁止行动项缺少唯一责任人或明确截止日期。",
+            "parameters": {"aspect_ratio": "A4 Portrait / Web", "core_blocks": "Meta + Decisions + Notes + Action Table", "action_columns": "Task / Owner / Due / Status", "distribution": "Send within 24h"},
+        },
+        "pairs_with": ["dp-brief-project-status", "dp-brief-exec-memo", "dp-news-sop-checklist"],
+        "focus_note": "高亮决议区 + 底部强制 Owner/Due 行动项表",
+    },
+    {
+        "id": "dp-formal-business-letter",
+        "name": "正式公函与求职信",
+        "aliases": ["Formal Business Letter", "Cover Letter"],
+        "dimension": "formal-docs",
+        "branch": "meetings-correspondence",
+        "summary": "遵循国际标准商务信函礼仪的单栏克制版式，通过精致信头、对齐称谓与落款签章区传递庄重信任感。",
+        "distinguishing_features": [
+            "顶部极简信头（发件人/机构名 + 一行联系信息 + 细底线），右侧或左上标注日期与收件人地址块",
+            "正文严格单栏 3–4 段（开门见山 → 核心论据/匹配度 → 明确请求与致谢），行距宽松易读",
+            "底部预留标准敬语、手写签名位与打印姓名职务落款区",
+        ],
+        "production_use_cases": ["求职申请 Cover Letter", "企业对外正式商务函件/邀请函", "学术推荐信与官方声明信"],
+        "facets": {"aspect": "portrait_a4", "density": "sparse", "structure": "single_col", "visual_ratio": "text_led", "reading_mode": "deep_read"},
+        "ai_invocation": {
+            "prompt": "Design a Formal Business / Cover Letter on A4: refined minimalist letterhead at top with subtle bottom hairline, date and recipient block, formal salutation, 3–4 concise single-column paragraphs with generous 1.55 line height and 25mm page margins, concluding with a clean sign-off, signature space, and printed name/title block.",
+            "negative_guardrails": "禁止使用花哨彩色侧栏或密集项目符号破坏信函礼仪感；禁止超过 1 页。",
+            "parameters": {"aspect_ratio": "A4 / US Letter (1 page)", "margins": "25mm generous margins", "paragraphs": "3–4 concise paragraphs", "signature_zone": "Dedicated sign-off block"},
+        },
+        "pairs_with": ["dp-profile-ats-single", "dp-profile-proposal-cover", "dp-formal-contract-clauses"],
+        "focus_note": "精致信头细线 + 25mm 宽页边距 + 标准签章落款区",
+    },
+    {
+        "id": "dp-formal-invoice-quote",
+        "name": "商业报价单与发票",
+        "aliases": ["Commercial Quote & Invoice", "Billing Statement"],
+        "dimension": "formal-docs",
+        "branch": "commercial-legal",
+        "summary": "以极致清晰的财务数字右对齐与汇总栏为核心，确保客户、采购与财务团队零歧义核对每一笔款项。",
+        "distinguishing_features": [
+            "顶部左右分栏：左侧出票方信息与单据标题（INVOICE / QUOTE），右侧单号、开票日、到期日与应付总额突出卡",
+            "中部明细表严格「左项描述 + 右对齐等宽单价/数量/小计」，杜绝数字错位",
+            "右下角独立汇总区（小计、税率、总计加粗底线）+ 底部银行收款账户与付款条款",
+        ],
+        "production_use_cases": ["独立开发者/工作室项目报价单", "B2B 服务结算发票与账单", "采购订单明细确认单"],
+        "facets": {"aspect": "portrait_a4", "density": "balanced", "structure": "modular_grid", "visual_ratio": "text_led", "reading_mode": "scan"},
+        "ai_invocation": {
+            "prompt": "Design a crisp A4 Commercial Invoice / Quote sheet: top header splitting Sender branding on left and Invoice #, Issue Date, Due Date, and Total Due highlight box on right; Bill-To block below; clean itemized table with right-aligned tabular monospace numbers (Qty, Unit Price, Amount); right-aligned Subtotal/Tax/Grand Total block; bottom payment instructions & terms.",
+            "negative_guardrails": "禁止把金额数字左对齐；禁止遗漏币种、税率口径与付款截止日期。",
+            "parameters": {"aspect_ratio": "A4 Portrait", "number_alignment": "Right-aligned tabular monospace", "mandatory_fields": "Invoice # / Dates / Currency / Tax / Bank Info", "total_emphasis": "Bold bottom summary + top due callout"},
+        },
+        "pairs_with": ["dp-profile-proposal-cover", "dp-formal-contract-clauses", "dp-brief-comparison-matrix"],
+        "focus_note": "单号/应付总额高亮 + 右对齐等宽财务明细表",
+    },
+    {
+        "id": "dp-formal-contract-clauses",
+        "name": "条款与协议审阅版式",
+        "aliases": ["Structured Agreement & Clauses", "Legal Contract Layout"],
+        "dimension": "formal-docs",
+        "branch": "commercial-legal",
+        "summary": "专为法律协议、服务条款与保密协议设计的多级编号排版，确保条款交叉引用精确且签署区无可争议。",
+        "distinguishing_features": [
+            "顶部协议名称、生效日期与甲乙双方主体信息框，右侧可选留批注边栏",
+            "严格多级条款编号（1. / 1.1 / 1.2）配悬挂缩进，定义词首字母大写或加粗，便于精准引用",
+            "末页独立双栏签署区（甲方/乙方签名线、打印姓名、职位、日期与盖章位）",
+        ],
+        "production_use_cases": ["自由职业/工作室服务协议", "保密协议（NDA）与合作备忘录", "产品服务条款（ToS）可打印归档版"],
+        "facets": {"aspect": "portrait_a4", "density": "dense", "structure": "single_col", "visual_ratio": "text_led", "reading_mode": "deep_read"},
+        "ai_invocation": {
+            "prompt": "Design a formal A4 Structured Agreement & Contract layout: centered uppercase agreement title with Effective Date and Parties block; hierarchical numbered clauses (1., 1.1, 1.2) using clean hanging indentation and bold clause lead-ins for effortless cross-referencing; concluding with a symmetrical 2-column Signature & Seal execution block with running page X of Y footers.",
+            "negative_guardrails": "禁止省略多级条款编号或页码（Page X of Y）；禁止把签署区挤在正文末尾半行。",
+            "parameters": {"aspect_ratio": "A4 Portrait (Multi-page)", "numbering": "Hierarchical 1. / 1.1 / 1.2 hanging indent", "footer": "Page X of Y + Document Version", "execution_block": "2-column Party A / Party B sign-off"},
+        },
+        "pairs_with": ["dp-formal-invoice-quote", "dp-formal-business-letter", "dp-profile-proposal-cover"],
+        "focus_note": "多级悬挂条款编号 + 页码防篡改 + 双栏签署区",
+    },
+]
+
+# Additional symmetric contrasts_with pairs to cover all 14 new items + densify existing items
+V2_CONTRAST_PAIRS = [
+    ("dp-slide-agenda-toc", "dp-slide-section-divider", "两者都用于交代汇报结构与章节推进", "目录议程页位于开场一次性展示全局章节与时长；章节过场页位于中途以反色大序号制造单章切换停顿。"),
+    ("dp-slide-agenda-toc", "dp-slide-exec-summary", "两者常作为汇报第 2 页出现", "目录议程页只交代“接下来讲什么顺序”；执行摘要页直接给出“最终结论与核心证据”，高管汇报优先用后者。"),
+    ("dp-slide-layered-architecture", "dp-slide-process-funnel", "两者都是结构化框图页型", "分层架构页自底向上表达静态能力层级与依赖关系；步骤漏斗页从左到右表达时间顺序与转化衰减。"),
+    ("dp-slide-layered-architecture", "dp-slide-bento-grid", "两者都由多个模块化矩形块组成", "分层架构页强调严格的上下层级依赖与横切柱；便当盒总览强调大小面积权重展示亮点，不表达调用层级。"),
+    ("dp-slide-device-mockup", "dp-profile-visual-portfolio", "两者都以界面/视觉作品为主体占 60% 以上画面", "界面样机标注页强调功能热点编号（①②③）与交互价值解说；作品集跨页强调策展审美与角色成果元信息。"),
+    ("dp-slide-device-mockup", "dp-slide-three-pillar", "两者常用于讲解产品三大卖点", "样机标注页围绕同一张真实软件界面做局部拆解；三支柱页用于抽象概念或无单一界面的三大战略能力。"),
+    ("dp-slide-team-grid", "dp-profile-media-kit", "两者都用于展示人物/团队背书", "团队矩阵页是 16:9 演讲中展示 3–4 位核心成员阵容；媒体合作一页通是竖版 A4 面向商业招商的受众数据与报价单。"),
+    ("dp-report-academic-poster", "dp-report-two-col-academic", "两者都承载同一篇学术研究的成果", "双栏论文面向桌面深度通读与完整推导；会议海报是横版三栏大展板，面向 1.5 米外 30 秒扫读核心图表与结论。"),
+    ("dp-report-academic-poster", "dp-brief-cheatsheet-grid", "两者都是三栏高密度信息布局", "学术海报按“背景→核心大图→结论”单向叙事；速查表按独立功能盒平行排布，供操作者随机跳查指令。"),
+    ("dp-report-cornell-handout", "dp-report-tufte-sidenote", "两者都是主栏 + 窄侧栏的非对称双栏版式", "塔夫特报告侧栏在右侧放作者补充注释与微图（供阅读）；康奈尔讲义侧栏在左侧放提问线索且底部带总结框（供主动回忆复习）。"),
+    ("dp-report-cornell-handout", "dp-report-exam-worksheet", "两者都是教学与学习场景打印页", "康奈尔讲义用于知识输入、整理与复习；测评练习卷用于输出考核，带分值标注与专用作答空白区。"),
+    ("dp-profile-proposal-cover", "dp-brief-exec-memo", "两者都是单页推进商业决策的文档", "商业提案封面页对外面向客户，突出品牌信任与范围/周期/预算摘要；高管备忘录对内面向管理层，以完整叙述论证拍板。"),
+    ("dp-profile-proposal-cover", "dp-formal-invoice-quote", "两者都涉及项目范围与报价金额", "提案封面页只给高层级范围与估算区间用于前期说服；商业报价单/发票列出精确分项单价、税率与银行收款细则用于结算。"),
+    ("dp-news-social-carousel", "dp-news-mobile-longcard", "两者都是面向手机端的干货视觉分享", "移动端知识长图是一张纵向连贯长图（适合一次性保存）；社媒滑屏卡片拆为 1:1/4:5 多帧横滑，首帧强依赖封面钩子。"),
+    ("dp-news-trifold-brochure", "dp-brief-product-datasheet", "两者都用于展会与线下产品宣传", "三折页受物理折痕约束分 3 个叙事面板，偏品牌故事与导览；规格单页以精密双栏参数表为主，偏工程选型核对。"),
+    ("dp-formal-meeting-minutes", "dp-brief-project-status", "两者都是项目推进过程中的同步记录", "会议纪要围绕单次会议沉淀“已拍板决议 + 具体行动项”；RAG 状态周报按周期汇总整体进度灯与跨周风险。"),
+    ("dp-formal-business-letter", "dp-brief-exec-memo", "两者都是单栏纯文字正式沟通文档", "正式公函/求职信遵循对外信函礼仪（信头、称谓、宽边距与签名区）；高管备忘录采用对内 TO/FROM 眉栏与顶部高亮结论框。"),
+    ("dp-formal-invoice-quote", "dp-formal-contract-clauses", "两者都是商业交易中的正式法定/财务文档", "报价单/发票聚焦分项金额、税率与收款路径（表格数字主导）；条款协议聚焦权利义务、多级编号条文与双方签署页（条文主导）。"),
+]

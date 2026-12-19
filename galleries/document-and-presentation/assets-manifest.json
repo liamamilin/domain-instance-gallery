@@ -1,6 +1,6 @@
 {
   "gallery_id": "document-and-presentation",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "assets": [
     {
       "asset_ref": "specimen-dp-slide-hero-title",
@@ -351,6 +351,146 @@
       "renderer": "assets/js/dp-specimens.js#specimen-dp-news-sop-checklist",
       "license": "CC0-1.0 (Original code-generated layout archetype)",
       "focus_note": "文档受控眉栏 + 分阶段实体勾选框 + 关键闸门警示"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-agenda-toc",
+      "item_id": "dp-slide-agenda-toc",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-agenda-toc",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "32/68 左导语右编号议程 + 时长/页码右对齐"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-layered-architecture",
+      "item_id": "dp-slide-layered-architecture",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-layered-architecture",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "4 层水平堆叠能力带 + 右侧纵向横切治理柱"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-device-mockup",
+      "item_id": "dp-slide-device-mockup",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-device-mockup",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "58% 极简设备框 + 3 编号热点对应右侧价值标注"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-team-grid",
+      "item_id": "dp-slide-team-grid",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-team-grid",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "4 等宽人物卡 + 统一裁切头像 + 履历背书底条"
+    },
+    {
+      "asset_ref": "specimen-dp-report-academic-poster",
+      "item_id": "dp-report-academic-poster",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-academic-poster",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "横版 A0 三栏展板 + 中栏核心结果大图 + QR 入口"
+    },
+    {
+      "asset_ref": "specimen-dp-report-cornell-handout",
+      "item_id": "dp-report-cornell-handout",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-cornell-handout",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "28% 左线索栏 + 72% 右笔记区 + 底部 18% 总结框"
+    },
+    {
+      "asset_ref": "specimen-dp-report-exam-worksheet",
+      "item_id": "dp-report-exam-worksheet",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-exam-worksheet",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "考生评分眉栏 + 悬挂题号分值 + 预留作答区"
+    },
+    {
+      "asset_ref": "specimen-dp-profile-proposal-cover",
+      "item_id": "dp-profile-proposal-cover",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-proposal-cover",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "客户定制抬头 + 下半区范围/周期/预算三联摘要"
+    },
+    {
+      "asset_ref": "specimen-dp-news-social-carousel",
+      "item_id": "dp-news-social-carousel",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-news-social-carousel",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "多帧横滑连贯骨架：钩子封面 → 单点内容 → 收藏收束"
+    },
+    {
+      "asset_ref": "specimen-dp-news-trifold-brochure",
+      "item_id": "dp-news-trifold-brochure",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-news-trifold-brochure",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "横版 A4 双折痕线 + 三等分独立安全面板"
+    },
+    {
+      "asset_ref": "specimen-dp-formal-meeting-minutes",
+      "item_id": "dp-formal-meeting-minutes",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-meeting-minutes",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "高亮决议区 + 底部强制 Owner/Due 行动项表"
+    },
+    {
+      "asset_ref": "specimen-dp-formal-business-letter",
+      "item_id": "dp-formal-business-letter",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-business-letter",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "精致信头细线 + 25mm 宽页边距 + 标准签章落款区"
+    },
+    {
+      "asset_ref": "specimen-dp-formal-invoice-quote",
+      "item_id": "dp-formal-invoice-quote",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-invoice-quote",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "单号/应付总额高亮 + 右对齐等宽财务明细表"
+    },
+    {
+      "asset_ref": "specimen-dp-formal-contract-clauses",
+      "item_id": "dp-formal-contract-clauses",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-contract-clauses",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "多级悬挂条款编号 + 页码防篡改 + 双栏签署区"
     }
   ]
 }

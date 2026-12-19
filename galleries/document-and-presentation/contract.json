@@ -1,8 +1,8 @@
 {
   "gallery_id": "document-and-presentation",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "delivery_status": "complete",
-  "delivery_note": "v1.0 完整交付：覆盖 5 大文档与演示本体共 35 条本地实时可感知版式原型，支持一键透视栏格/视觉动线标注层、多切面叠加筛选、并列对比、多页演示流组合与一键 AI 调用。",
+  "delivery_note": "v2.0 完整交付：扩展至 6 大知识交付物本体共 49 条本地实时可感知版式原型（在 v1.0 的 35 条基础上补齐幻灯片高频页型、学术海报/讲义、社媒滑屏/三折页与正式商务单据函件），支持一键透视栏格标注层、多切面筛选、并列对比与多页流编排。",
   "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表版式审美与专业代表性已通过人工验收。",
   "dimensions": [
     {
@@ -12,22 +12,22 @@
       "en_name": "Slide Layouts",
       "entity_type": "slide_layout",
       "organization": "functional_groups",
-      "description": "面向 16:9 演讲与汇报的高频核心页型，强调远距扫视、单一主旨与清晰视觉锚点",
+      "description": "面向 16:9 演讲与汇报的高频核心页型，涵盖开场结构、论证架构、样机展示、数据流程与团队收束",
       "branches": [
         {
           "id": "opening-structure",
           "name": "开场与结构页",
-          "description": "定调封面、章节切换与金字塔结论前置页"
+          "description": "定调封面、目录议程、章节切换与金字塔结论前置页"
         },
         {
           "id": "argument-comparison",
-          "name": "论证与对比页",
-          "description": "二栏对照、三支柱、四象限矩阵与便当盒总览"
+          "name": "论证、架构与产品页",
+          "description": "二栏对照、三支柱、四象限、便当盒、分层架构与界面样机"
         },
         {
           "id": "data-process-closing",
-          "name": "数据、流程与收束页",
-          "description": "KPI 大数字、左图右洞见、路线图、漏斗流程与收束页"
+          "name": "数据、流程、团队与收束",
+          "description": "KPI 大数字、左图右洞见、路线图、漏斗、团队矩阵与收束页"
         }
       ]
     },
@@ -59,7 +59,7 @@
       "en_name": "Long-Form & Research Reports",
       "entity_type": "long_form_report",
       "organization": "functional_groups",
-      "description": "承载深度论证、学术发表、行业白皮书与技术手册的连续阅读版式体系",
+      "description": "承载深度论证、学术发表、教学讲义、行业白皮书与技术手册的连续阅读与学术展示版式",
       "branches": [
         {
           "id": "academic-editorial",
@@ -70,6 +70,11 @@
           "id": "technical-consulting",
           "name": "咨询与技术交付",
           "description": "咨询图文报告页、三栏技术手册与深度案例复盘"
+        },
+        {
+          "id": "academic-learning",
+          "name": "学术展示与教学讲义",
+          "description": "学术会议三栏海报、康奈尔学习讲义与结构化测评卷"
         }
       ]
     },
@@ -80,7 +85,7 @@
       "en_name": "Resumes & Portfolios",
       "entity_type": "profile_portfolio",
       "organization": "functional_groups",
-      "description": "用于个人能力证明、求职筛选、视觉作品展示与商业合作背书的档案版式",
+      "description": "用于个人能力证明、求职筛选、视觉作品展示、媒体背书与商业提案的档案版式",
       "branches": [
         {
           "id": "resume-cv",
@@ -89,8 +94,8 @@
         },
         {
           "id": "portfolio-kit",
-          "name": "作品集与媒体包",
-          "description": "画册式作品集跨页与创作者/品牌合作一页通"
+          "name": "作品集、媒体包与提案",
+          "description": "画册式作品集跨页、媒体合作一页通与商业提案封面范围页"
         }
       ]
     },
@@ -101,17 +106,38 @@
       "en_name": "Newsletters & Collateral",
       "entity_type": "newsletter_collateral",
       "organization": "functional_groups",
-      "description": "适配邮件客户端、移动端长图、版本更新与活动/流程执行的轻量化传播版式",
+      "description": "适配邮件客户端、移动端长图/滑屏卡、版本更新、线下三折页与活动执行单的传播版式",
       "branches": [
         {
           "id": "digital-digest",
-          "name": "数字通讯与长图",
-          "description": "杂志感邮件简报、精选清单周刊与移动端知识长图"
+          "name": "数字通讯与社媒卡片",
+          "description": "杂志感邮件简报、精选清单周刊、移动端长图与社媒滑屏卡片"
         },
         {
           "id": "collateral-guide",
-          "name": "版本日志与执行单",
-          "description": "产品更新日志、活动日程单页与 SOP 核对清单"
+          "name": "版本日志、折页与执行单",
+          "description": "产品更新日志、活动日程单、SOP 核对清单与三折页宣传单"
+        }
+      ]
+    },
+    {
+      "id": "formal-docs",
+      "order": 6,
+      "name": "正式商务单据与函件",
+      "en_name": "Formal Business Documents",
+      "entity_type": "formal_document",
+      "organization": "functional_groups",
+      "description": "强调严谨受控眉栏、法律/财务字段对齐与可归档性的高频商务正式文档",
+      "branches": [
+        {
+          "id": "meetings-correspondence",
+          "name": "会议与正式函件",
+          "description": "结构化会议纪要与行动项单、正式公函与求职信"
+        },
+        {
+          "id": "commercial-legal",
+          "name": "商业单据与条款",
+          "description": "商业报价单/发票与条款协议审阅版式"
         }
       ]
     }
@@ -121,7 +147,8 @@
     "one_pager": "一页纸简报",
     "long_form_report": "长文档报告",
     "profile_portfolio": "简历作品集",
-    "newsletter_collateral": "通讯说明页"
+    "newsletter_collateral": "通讯说明页",
+    "formal_document": "正式单据函件"
   },
   "facets": {
     "aspect": {
@@ -129,6 +156,8 @@
       "values": {
         "widescreen_16_9": "16:9 宽屏",
         "portrait_a4": "竖版 A4/页",
+        "landscape_print": "横版海报/折页",
+        "square_card": "方形/滑屏卡",
         "scroll_fluid": "流式长页"
       }
     },
@@ -167,16 +196,20 @@
   },
   "coverage_checklist": [
     "dp-slide-hero-title",
+    "dp-slide-agenda-toc",
     "dp-slide-section-divider",
     "dp-slide-exec-summary",
     "dp-slide-two-column-compare",
     "dp-slide-three-pillar",
     "dp-slide-2x2-matrix",
     "dp-slide-bento-grid",
+    "dp-slide-layered-architecture",
+    "dp-slide-device-mockup",
     "dp-slide-kpi-hero",
     "dp-slide-chart-insight",
     "dp-slide-timeline-roadmap",
     "dp-slide-process-funnel",
+    "dp-slide-team-grid",
     "dp-slide-quote-cta",
     "dp-brief-exec-memo",
     "dp-brief-prd-onepager",
@@ -190,16 +223,26 @@
     "dp-report-consulting-deckdoc",
     "dp-report-api-handbook",
     "dp-report-case-study",
+    "dp-report-academic-poster",
+    "dp-report-cornell-handout",
+    "dp-report-exam-worksheet",
     "dp-profile-ats-single",
     "dp-profile-two-col-modern",
     "dp-profile-academic-cv",
     "dp-profile-visual-portfolio",
     "dp-profile-media-kit",
+    "dp-profile-proposal-cover",
     "dp-news-editorial-digest",
     "dp-news-curated-links",
     "dp-news-mobile-longcard",
+    "dp-news-social-carousel",
     "dp-news-changelog-release",
     "dp-news-event-agenda",
-    "dp-news-sop-checklist"
+    "dp-news-sop-checklist",
+    "dp-news-trifold-brochure",
+    "dp-formal-meeting-minutes",
+    "dp-formal-business-letter",
+    "dp-formal-invoice-quote",
+    "dp-formal-contract-clauses"
   ]
 }

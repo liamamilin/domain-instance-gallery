@@ -1,0 +1,159 @@
+/* Information Visualization Gallery — Live SVG Chart Stage, Colorblind/Print Palettes & Encoding Blueprint */
+
+:root {
+  --v-bg: #FFFFFF;
+  --v-surface: #F8FAFC;
+  --v-grid: #E2E8F0;
+  --v-axis: #94A3B8;
+  --v-ink: #0F172A;
+  --v-muted: #64748B;
+  --v-c1: #2563EB;
+  --v-c2: #0D9488;
+  --v-c3: #F59E0B;
+  --v-c4: #E11D48;
+  --v-c5: #6366F1;
+  --v-c6: #CBD5E1;
+}
+
+/* Okabe-Ito Colorblind-Safe Palette (Deuteranopia / Protanopia / Tritanopia Safe) */
+body.viz-palette-okabe {
+  --v-c1: #0072B2;
+  --v-c2: #E69F00;
+  --v-c3: #009E73;
+  --v-c4: #D55E00;
+  --v-c5: #CC79A7;
+  --v-c6: #CBD5E1;
+}
+
+/* Monochrome Print-Safe Grayscale Palette */
+body.viz-palette-mono {
+  --v-c1: #111827;
+  --v-c2: #4B5563;
+  --v-c3: #6B7280;
+  --v-c4: #374151;
+  --v-c5: #9CA3AF;
+  --v-c6: #E5E7EB;
+}
+
+.viz-stage-override {
+  padding: 0 !important;
+  overflow: hidden;
+  position: relative;
+  background: var(--v-surface) !important;
+}
+
+.viz-canvas {
+  width: 100%;
+  height: 100%;
+  min-height: 174px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--v-bg);
+  padding: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.viz-canvas svg {
+  width: 100%;
+  height: 158px;
+  display: block;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif;
+}
+
+.viz-detail-frame .viz-canvas svg {
+  height: 220px;
+}
+
+.viz-compare-stage .viz-canvas svg {
+  height: 170px;
+}
+
+/* Encoding Blueprint Overlay */
+.viz-enc-tag {
+  position: absolute;
+  top: 7px;
+  right: 8px;
+  background: rgba(15, 23, 42, 0.88);
+  color: #FDE047;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px dashed #F59E0B;
+  opacity: 0;
+  transform: translateY(-2px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.show-viz-guides .viz-enc-tag {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.viz-guide-layer {
+  opacity: 0;
+  transition: opacity 0.18s ease;
+  pointer-events: none;
+}
+
+.show-viz-guides .viz-guide-layer {
+  opacity: 1;
+}
+
+/* 5-Slot Data Story Recipe Composer */
+.viz-slot-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.viz-slot-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.viz-slot-card.is-filled {
+  border-color: var(--ink);
+}
+
+.viz-slot-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-slot-dim {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.viz-slot-empty {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.viz-slot-name {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.viz-slot-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}

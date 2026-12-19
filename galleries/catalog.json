@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.8",
   "modules": [
     {
       "id": "visual-aesthetics",
@@ -34,9 +34,10 @@
       "examples": [
         "幻灯片页型",
         "一页纸简报",
-        "长文档报告",
-        "简历与作品集",
-        "通讯与执行单"
+        "长文档与教学",
+        "简历与提案",
+        "通讯与折页",
+        "正式商务单据"
       ],
       "media": [
         "html",
@@ -45,40 +46,54 @@
       ],
       "status": "active",
       "entry": "./document-and-presentation/index.html",
-      "item_count": 35,
-      "ready_count": 35,
+      "item_count": 49,
+      "ready_count": 49,
       "delivery_level": "complete",
-      "summary": "5 大知识交付物本体、35 条本地实时版式原型（100% 完整交付），支持一键透视栏格比例、并列对比、多页演示流编排与一键 AI 调用。"
+      "summary": "v2.0 六大知识交付物本体、49 条本地实时版式原型（100% 完整交付），新增正式商务单据与学术教学版式，支持一键透视栏格比例、并列对比、4 套多页演示流预设与一键 AI 调用。"
     },
     {
       "id": "language-and-style",
       "name": "语言与文风",
       "examples": [
-        "文风",
-        "语气",
-        "叙事形式",
-        "表达方式"
+        "文风体裁",
+        "语气姿态",
+        "叙事结构",
+        "表达技法",
+        "句式节奏"
       ],
       "media": [
-        "text"
+        "text",
+        "interactive"
       ],
-      "status": "planned"
+      "status": "active",
+      "entry": "./language-and-style/index.html",
+      "item_count": 52,
+      "ready_count": 52,
+      "delivery_level": "complete",
+      "summary": "v2.0 五大正交语言本体、52 条双母题控制变量文本原型（100% 完整交付），补齐品牌宣发/新闻通稿/费曼科普、委婉拒绝/担责致歉/导师启发与倒金字塔/STAR 复盘，支持 6 套黄金写作配方。"
     },
     {
       "id": "video-and-animation",
       "name": "影像与动画",
       "examples": [
-        "镜头",
-        "运镜",
-        "转场",
-        "动画风格",
-        "特效"
+        "景别视角",
+        "运镜运动",
+        "剪辑转场",
+        "物理缓动",
+        "动效风格"
       ],
       "media": [
-        "video",
-        "animation"
+        "svg",
+        "css",
+        "animation",
+        "interactive"
       ],
-      "status": "planned"
+      "status": "active",
+      "entry": "./video-and-animation/index.html",
+      "item_count": 54,
+      "ready_count": 54,
+      "delivery_level": "complete",
+      "summary": "v2.0 五大正交影像与动效本体、54 条 16:9 实时可播放动态样本（100% 完整交付），新增 POV/斜俯视、移焦/FPV 穿越、交叉剪辑/分屏、慢进快出/错峰连锁与纸艺定格/UI 演播，支持 6 套五维导演分镜配方。"
     },
     {
       "id": "ui-and-interaction",
@@ -86,44 +101,64 @@
       "examples": [
         "UI 风格",
         "页面布局",
-        "组件",
-        "交互模式"
+        "导航架构",
+        "核心组件",
+        "交互反馈"
       ],
       "media": [
+        "html",
+        "css",
         "interactive"
       ],
-      "status": "planned"
+      "status": "active",
+      "entry": "./ui-and-interaction/index.html",
+      "item_count": 60,
+      "ready_count": 60,
+      "delivery_level": "complete",
+      "summary": "v2.0 五大正交界面与交互本体、60 条原生 HTML/CSS 实时微交互样本（100% 完整交付），补齐终端极客风/移动原生风、AI 对话壳层/落地页、汉堡抽屉/分页、拖拽上传/时间轴与左滑手势/高危输入确认，支持 7 套五维界面系统配方。"
     },
     {
       "id": "information-visualization",
       "name": "信息可视化",
       "examples": [
-        "统计图表",
-        "知识图谱",
-        "关系图",
-        "信息图",
-        "结构图"
+        "对比与趋势",
+        "分布与相关",
+        "层级与流向",
+        "网络与结构",
+        "时空与信息图"
       ],
       "media": [
-        "image",
+        "svg",
         "interactive"
       ],
-      "status": "planned"
+      "status": "active",
+      "entry": "./information-visualization/index.html",
+      "item_count": 60,
+      "ready_count": 60,
+      "delivery_level": "complete",
+      "summary": "v2.0 五大正交可视化本体、60 条实时色板响应矢量图表与结构图样本（100% 完整交付），新增置信带预测、误差棒/森林图、发散条形图、UpSet 多集交集、同期群留存、DAG 血缘、鱼骨图与比例符号地图，支持三色板切换、编码防误区透视与 7 套五维数据叙事配方。"
     },
     {
       "id": "digital-product-forms",
       "name": "数字产品形态",
       "examples": [
-        "模拟器",
-        "编辑器",
-        "交互式教程",
-        "数据看板",
-        "工具型应用"
+        "创作与编辑",
+        "模拟与教学",
+        "分析与探索",
+        "流程与工具",
+        "AI 原生与智能体"
       ],
       "media": [
+        "html",
+        "css",
         "interactive"
       ],
-      "status": "planned"
+      "status": "active",
+      "entry": "./digital-product-forms/index.html",
+      "item_count": 60,
+      "ready_count": 60,
+      "delivery_level": "complete",
+      "summary": "v2.0 五大正交数字产品形态本体、60 条原生 HTML/CSS 实时微缩产品原型（100% 完整交付），新增大纲双链图谱、可视化网页搭建器、多情景财务沙盒、刷题判题训练场、产品漏斗回放、智能简报聚合、客户服务台、配置保险库、AI 视觉重绘画布与定时后台智能体，支持产品窗口/线框透视、交互闭环标注及 7 套五维产品能力栈预设。"
     }
   ]
 }

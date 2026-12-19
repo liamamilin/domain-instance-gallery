@@ -1,0 +1,295 @@
+/* UI & Interaction Gallery — Live Micro-UI Stage, Theme Preview & Spec Overlay */
+
+.ui-stage-override {
+  padding: 0 !important;
+  overflow: hidden;
+  position: relative;
+  background: #F1F5F9 !important;
+}
+
+.ui-dark-preview .ui-stage-override,
+.ui-dark-preview .ui-detail-frame,
+.ui-dark-preview .ui-compare-stage {
+  background: #0B0F17 !important;
+}
+
+.ui-mini {
+  width: 100%;
+  height: 100%;
+  min-height: 174px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif;
+  color: #0F172A;
+  background: #F8FAFC;
+  overflow: hidden;
+  user-select: none;
+  --u-bg: #F8FAFC;
+  --u-surface: #FFFFFF;
+  --u-surface-2: #F1F5F9;
+  --u-border: #E2E8F0;
+  --u-ink: #0F172A;
+  --u-muted: #64748B;
+  --u-accent: #2563EB;
+  --u-accent-soft: rgba(37, 99, 235, 0.12);
+}
+
+.ui-dark-preview .ui-mini:not(.ui-lock-theme) {
+  color: #F1F5F9;
+  background: #0F141E;
+  --u-bg: #0F141E;
+  --u-surface: #171E2C;
+  --u-surface-2: #1E293B;
+  --u-border: #2B3648;
+  --u-ink: #F1F5F9;
+  --u-muted: #94A3B8;
+  --u-accent: #38BDF8;
+  --u-accent-soft: rgba(56, 189, 248, 0.16);
+}
+
+/* Spec / Hotspot Blueprint Overlay */
+.ui-spec-tag {
+  position: absolute;
+  top: 7px;
+  right: 8px;
+  background: rgba(15, 23, 42, 0.86);
+  color: #FDE047;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px dashed #F59E0B;
+  opacity: 0;
+  transform: translateY(-2px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.show-ui-specs .ui-spec-tag {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.show-ui-specs .ui-hot {
+  outline: 1px dashed #F59E0B !important;
+  outline-offset: 1px;
+}
+
+/* Shared Micro-UI Primitives */
+.um-shell {
+  width: 100%;
+  height: 146px;
+  border: 1px solid var(--u-border);
+  border-radius: 8px;
+  background: var(--u-surface);
+  overflow: hidden;
+  display: flex;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+.um-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.um-row {
+  display: flex;
+  align-items: center;
+}
+
+.um-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--u-surface-2);
+  color: var(--u-ink);
+  border: 1px solid var(--u-border);
+}
+
+.um-pill.is-on {
+  background: var(--u-accent);
+  color: #FFFFFF;
+  border-color: var(--u-accent);
+}
+
+.um-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9.5px;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: 6px;
+  background: var(--u-accent);
+  color: #FFFFFF;
+  border: none;
+}
+
+.um-btn-ghost {
+  background: transparent;
+  color: var(--u-ink);
+  border: 1px solid var(--u-border);
+}
+
+.um-line {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--u-border);
+}
+
+.um-line-strong {
+  background: var(--u-muted);
+  opacity: 0.45;
+}
+
+.um-kbd {
+  font-family: ui-monospace, monospace;
+  font-size: 8.5px;
+  font-weight: 700;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: var(--u-surface-2);
+  border: 1px solid var(--u-border);
+  color: var(--u-muted);
+}
+
+/* Live Micro-Interaction Animations */
+@keyframes ui-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.ui-shimmer-bar {
+  background: linear-gradient(90deg, var(--u-surface-2) 25%, var(--u-border) 50%, var(--u-surface-2) 75%);
+  background-size: 220% 100%;
+  animation: ui-shimmer 1.6s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+@keyframes ui-caret-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.ui-caret {
+  display: inline-block;
+  width: 6px;
+  height: 11px;
+  background: var(--u-accent);
+  vertical-align: -1px;
+  margin-left: 2px;
+  animation: ui-caret-blink 0.9s steps(1, end) infinite;
+}
+
+@keyframes ui-pulse-dot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.35); opacity: 0.5; }
+}
+
+.ui-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10B981;
+  animation: ui-pulse-dot 1.6s ease-in-out infinite;
+}
+
+@keyframes ui-drag-float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
+  50% { transform: translateY(-6px) rotate(-1.2deg); box-shadow: 0 10px 18px rgba(37,99,235,0.22); }
+}
+
+.ui-drag-card {
+  animation: ui-drag-float 2.4s ease-in-out infinite;
+}
+
+/* Hover micro-reveal demo */
+.ui-hover-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 5px;
+  font-size: 9.5px;
+  transition: background 0.15s ease;
+}
+
+.ui-hover-row:hover,
+.ui-hover-row.is-demo-hover {
+  background: var(--u-surface-2);
+}
+
+.ui-hover-actions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.ui-hover-row:hover .ui-hover-actions,
+.ui-hover-row.is-demo-hover .ui-hover-actions {
+  opacity: 1;
+}
+
+/* 5-Slot UI System Recipe Composer */
+.ui-slot-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ui-slot-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ui-slot-card.is-filled {
+  border-color: var(--ink);
+}
+
+.ui-slot-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.ui-slot-dim {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.ui-slot-empty {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.ui-slot-name {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ui-slot-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}

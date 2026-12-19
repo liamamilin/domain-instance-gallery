@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>语言与文风图鉴 · Language &amp; Style Gallery</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/gallery.css" />
+  <link rel="stylesheet" href="../assets/css/ls-gallery.css" />
+</head>
+<body>
+  <header class="va-topbar">
+    <div class="va-topbar-inner">
+      <div class="va-brand">
+        <a class="va-back" href="../index.html">← 七大模块</a>
+        <div class="va-title-group">
+          <h1>语言与文风图鉴</h1>
+          <p>Language &amp; Style · 五大正交语言本体 · 同母题感知语感 → 辨别边界 → 组合五维配方 → 一键 AI 调用</p>
+        </div>
+      </div>
+
+      <div class="va-search-wrap">
+        <input
+          id="search-input"
+          class="va-search-input"
+          type="search"
+          placeholder="搜索文风、语气、叙事骨架或技法（如 经济学人 / 海明威 / SCQA / 冷幽默 / 长短句 / 口播）..."
+          autocomplete="off"
+        />
+        <button id="search-clear" class="va-search-clear" type="button" aria-label="清空搜索">×</button>
+      </div>
+
+      <div class="va-top-actions">
+        <span class="badge badge-active" id="delivery-badge">完整交付 · 52 原型</span>
+        <button id="open-recipe-top" class="btn-primary" type="button">五维文风配方 (0/5)</button>
+        <button id="open-compare-top" class="btn-outline" type="button">并列对比 (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="va-layout">
+    <aside class="va-sidebar" aria-label="语言本体导航与切面筛选">
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>五大语言本体导航</span>
+          <button id="reset-nav" class="sidebar-reset" type="button">全部</button>
+        </div>
+        <div id="nav-tree" class="nav-tree"></div>
+      </section>
+
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>受控感知切面（可叠加）</span>
+          <button id="reset-facets" class="sidebar-reset" type="button">重置</button>
+        </div>
+        <div id="facet-filters"></div>
+      </section>
+    </aside>
+
+    <main class="va-main">
+      <div class="va-v2-toolbar" aria-label="控制变量母题、技法透视与配方预设栏">
+        <div class="toolbar-group">
+          <span class="toolbar-label">控制变量母题</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg is-active" data-anchor-topic="workplace">母题 A · 职场决策</button>
+            <button type="button" class="pill-seg" data-anchor-topic="product">母题 B · 产品发布</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">内联技法透视</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg is-active" data-marks-overlay="off">纯净阅读</button>
+            <button type="button" class="pill-seg" data-marks-overlay="on">高亮技法锚点</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">黄金写作配方</span>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-voice-preset="exec-memo">高管决策备忘录</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-voice-preset="columnist">深度锐评专栏</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-voice-preset="product-launch">新品发布宣言</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-voice-preset="spoken-script">知识口播稿</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-voice-preset="diplomatic-pushback">委婉推进/拒绝</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-voice-preset="incident-apology">担责复盘公告</button>
+        </div>
+      </div>
+
+      <div id="topic-banner" class="ls-topic-banner"></div>
+
+      <div class="va-status-bar">
+        <div id="result-meta" class="va-result-meta">正在加载语言与文风原型数据...</div>
+        <div id="active-chips" class="active-chips"></div>
+      </div>
+      <div id="item-grid" class="va-grid"></div>
+    </main>
+  </div>
+
+  <footer class="va-footer-note">
+    <span id="footer-delivery"></span>
+    <span id="footer-boundary"></span>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detail-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="语言原型详情">
+    <div id="detail-modal" class="detail-modal"></div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compare-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="同母题并列对比">
+    <div id="compare-modal" class="compare-modal"></div>
+  </div>
+
+  <!-- 5-Slot Cross-Dimension Voice & Style Recipe Composer Modal -->
+  <div id="recipe-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="五维语言与文风配方组合器">
+    <div id="recipe-modal" class="composer-modal"></div>
+  </div>
+
+  <!-- Floating Compare Dock -->
+  <div id="compare-dock" class="compare-dock" aria-live="polite">
+    <span style="font-size:12px;font-weight:700;white-space:nowrap;">已选对比</span>
+    <div id="compare-dock-chips" class="compare-dock-chips"></div>
+    <button id="compare-launch" class="btn-accent" type="button">开始对比</button>
+    <button id="compare-clear" class="dock-chip" type="button">清空</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../galleries/language-and-style/data-bundle.js"></script>
+  <script src="../assets/js/ls-specimens.js"></script>
+  <script src="../assets/js/ls-app.js"></script>
+</body>
+</html>

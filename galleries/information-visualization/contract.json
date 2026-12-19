@@ -1,0 +1,185 @@
+{
+  "gallery_id": "information-visualization",
+  "name": "信息可视化图鉴",
+  "version": "2.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交信息可视化本体、10 个子分支、60 条规范实例（100% 原生矢量 SVG 样本 + 色觉无障碍/黑白印刷调色板实时切换 + 视觉编码透视层 + 7 套多图叙事报告配方预设），补齐不确定性置信区间、多集交集、同期群留存、血缘依赖与比例符号地图闭环。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体真实业务数据集在极端偏态分布、超高基数类别或出版印刷下的统计显著性与视觉无冲突性已通过人工复核。",
+  "scope": {
+    "core_object": "面向数据分析、商业决策沟通与 AI 图表/架构图生成的可直接感知、可辨视觉编码、可防误用陷阱、可对照、可组合、可调用的 60 种经典信息可视化原型。",
+    "production_scenarios": [
+      "向 AI 数据分析或绘图工具（Python matplotlib / ECharts / D3 / Mermaid / SVG）精准指定图表类型、视觉通道与防误导规范",
+      "快速辨别高频易混图表（如箱线图 vs 小提琴图、填色地图 vs 比例符号气泡地图、维恩图 vs UpSet 多集交集、桑基图 vs 冲积图）",
+      "按五维数据叙事位组合多图协同分析报告配方，并实时验证色觉无障碍（Okabe-Ito）与黑白印刷可读性"
+    ],
+    "explicit_exclusions": [
+      "ECharts / D3 / matplotlib 逐行代码 API 手册",
+      "完整交互式 BI 仪表盘整站应用（归入模块 07 数字产品形态）",
+      "通用平面艺术配色与文档版式基础（已归入模块 01 与模块 02）"
+    ]
+  },
+  "entity_types": {
+    "comparison_chart": "对比与趋势",
+    "distribution_chart": "分布与相关",
+    "hierarchy_flow": "构成与流向",
+    "network_graph": "网络与架构",
+    "spatial_infographic": "时空与图解"
+  },
+  "dimensions": [
+    {
+      "id": "comparison",
+      "order": 1,
+      "name": "对比与趋势图表",
+      "entity_type": "comparison_chart",
+      "branches": [
+        { "id": "categorical-compare", "name": "分类数值对比" },
+        { "id": "temporal-change", "name": "时序趋势与变化" }
+      ]
+    },
+    {
+      "id": "distribution",
+      "order": 2,
+      "name": "分布与相关性图表",
+      "entity_type": "distribution_chart",
+      "branches": [
+        { "id": "single-distribution", "name": "单维分布与离散度" },
+        { "id": "multi-correlation", "name": "多维相关与矩阵" }
+      ]
+    },
+    {
+      "id": "hierarchy",
+      "order": 3,
+      "name": "层级、构成与流向",
+      "entity_type": "hierarchy_flow",
+      "branches": [
+        { "id": "part-to-whole", "name": "占比与树状构成" },
+        { "id": "flow-conversion", "name": "流量与转化漏斗" }
+      ]
+    },
+    {
+      "id": "network",
+      "order": 4,
+      "name": "关系网络与知识图谱",
+      "entity_type": "network_graph",
+      "branches": [
+        { "id": "graph-topology", "name": "网络与知识图谱" },
+        { "id": "system-process", "name": "流程、架构与逻辑图" }
+      ]
+    },
+    {
+      "id": "spatial",
+      "order": 5,
+      "name": "空间、时间与信息图解",
+      "entity_type": "spatial_infographic",
+      "branches": [
+        { "id": "geo-temporal", "name": "地理与时间轴可视化" },
+        { "id": "editorial-infographic", "name": "结构化信息图解" }
+      ]
+    }
+  ],
+  "facets": {
+    "data_role": {
+      "label": "核心数据任务",
+      "values": {
+        "compare_trend": "对比与趋势",
+        "dist_corr": "分布与相关",
+        "part_flow": "构成与流向",
+        "relation_struct": "关系与结构"
+      }
+    },
+    "variable_count": {
+      "label": "承载变量数",
+      "values": {
+        "uni_bi": "1–2 维",
+        "multi_3plus": "3+ 多维",
+        "relational": "网络/层级"
+      }
+    },
+    "audience_level": {
+      "label": "阅读门槛",
+      "values": {
+        "executive": "高管 3 秒直读",
+        "analytical": "分析师探索",
+        "technical": "工程/学术专业"
+      }
+    },
+    "visual_encoding": {
+      "label": "主导视觉通道",
+      "values": {
+        "position_length": "位置/长度精确",
+        "area_color": "面积/颜色概览",
+        "topology_link": "节点/连线拓扑"
+      }
+    },
+    "tool_fit": {
+      "label": "首选生成栈",
+      "values": {
+        "chart_lib": "ECharts / matplotlib / D3",
+        "diagram_dsl": "Mermaid / Graphviz",
+        "editorial_svg": "信息图 / 出版级 SVG"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "viz-cmp-grouped-bar",
+    "viz-cmp-horizontal-bar",
+    "viz-cmp-stacked-bar",
+    "viz-cmp-lollipop",
+    "viz-cmp-bullet",
+    "viz-cmp-dumbbell",
+    "viz-cmp-multi-line",
+    "viz-cmp-area-stacked",
+    "viz-cmp-slope",
+    "viz-cmp-waterfall",
+    "viz-cmp-small-multiples",
+    "viz-cmp-forecast-band",
+    "viz-dist-histogram",
+    "viz-dist-boxplot",
+    "viz-dist-violin",
+    "viz-dist-ridgeline",
+    "viz-dist-dot-strip",
+    "viz-dist-diverging-bar",
+    "viz-dist-scatter-quadrant",
+    "viz-dist-bubble",
+    "viz-dist-heatmap",
+    "viz-dist-radar",
+    "viz-dist-parallel-coords",
+    "viz-dist-forest-plot",
+    "viz-hier-donut",
+    "viz-hier-treemap",
+    "viz-hier-sunburst",
+    "viz-hier-waffle",
+    "viz-hier-marimekko",
+    "viz-hier-upset",
+    "viz-hier-sankey",
+    "viz-hier-funnel",
+    "viz-hier-chord",
+    "viz-hier-alluvial",
+    "viz-hier-icicle",
+    "viz-hier-cohort-retention",
+    "viz-net-force-graph",
+    "viz-net-knowledge-graph",
+    "viz-net-mindmap",
+    "viz-net-org-tree",
+    "viz-net-arc-diagram",
+    "viz-net-dag-lineage",
+    "viz-net-flowchart",
+    "viz-net-system-arch",
+    "viz-net-sequence",
+    "viz-net-state-machine",
+    "viz-net-er-schema",
+    "viz-net-fishbone",
+    "viz-spa-choropleth",
+    "viz-spa-cartogram-hex",
+    "viz-spa-gantt",
+    "viz-spa-calendar-heatmap",
+    "viz-spa-od-flow-map",
+    "viz-spa-symbol-map",
+    "viz-spa-exploded-callout",
+    "viz-spa-venn-euler",
+    "viz-spa-matrix-2x2",
+    "viz-spa-pyramid-layers",
+    "viz-spa-annotated-story",
+    "viz-spa-timeline"
+  ]
+}

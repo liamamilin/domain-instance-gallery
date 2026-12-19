@@ -3,11 +3,13 @@
 Deterministic multi-gallery validator & offline-bundle syncer for Domain Instance Gallery.
 Validates:
   1. visual-aesthetics (V2: 8 dimensions, 136 items: 108 ready + 28 pending_raster + recipes)
-  2. document-and-presentation (v1.0: 5 dimensions, 35 items: 100% ready, non-evolutionary)
+  2. document-and-presentation (v2.0: 6 dimensions, 49 items: 100% ready, non-evolutionary)
+  3. language-and-style (v1.0: 5 dimensions, 41 items: 100% ready dual-topic text specimens, non-evolutionary)
 Syncs file:// fallback bundles when --sync-bundle is passed.
 """
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -26,6 +28,7 @@ def validate_module(
     allow_pending: bool = False,
     allow_lineage_for_types: set[str] | None = None,
     catalog: dict | None = None,
+    specimen_mode: str = "per_id_renderer",
 ):
     errors = []
     warnings = []
@@ -194,9 +197,22 @@ def validate_module(
         if missing_recipes:
             errors.append(f"[{module_id}] batch-raster-recipes.json missing: {sorted(missing_recipes)}")
 
-    # 6. Renderer registration check
+    # 6. Renderer / specimen verification
     combined_js = "\n".join(p.read_text(encoding="utf-8") for p in renderer_files if p.exists())
-    if combined_js:
+    if specimen_mode == "embedded_text":
+        if not combined_js:
+            errors.append(f"[{module_id}] Missing text specimen renderer file")
+        mark_re = re.compile(r"\[\[[^|\[\]]+\|[^\[\]]+\]\]")
+        required_topics = list((contract.get("anchor_topics") or {}).keys()) or ["workplace", "product"]
+        for iid, item in id_map.items():
+            specs = item.get("specimens") or {}
+            for tkey in required_topics:
+                txt = (specs.get(tkey) or "").strip()
+                if len(txt) < 40:
+                    errors.append(f"[{module_id}] {iid}: specimen '{tkey}' missing or too short")
+                elif not mark_re.search(txt):
+                    errors.append(f"[{module_id}] {iid}: specimen '{tkey}' missing [[tag|phrase]] annotation")
+    elif combined_js:
         still_missing = []
         for ref in sorted(ready_refs):
             iid = ref.replace("specimen-", "", 1)
@@ -244,14 +260,56 @@ def main():
     )
     dp_res = validate_module(
         "document-and-presentation",
-        expected_dims=5,
+        expected_dims=6,
         renderer_files=[ROOT / "assets" / "js" / "dp-specimens.js"],
         allow_pending=False,
         allow_lineage_for_types=set(),
         catalog=catalog,
     )
+    ls_res = validate_module(
+        "language-and-style",
+        expected_dims=5,
+        renderer_files=[ROOT / "assets" / "js" / "ls-specimens.js"],
+        allow_pending=False,
+        allow_lineage_for_types=set(),
+        catalog=catalog,
+        specimen_mode="embedded_text",
+    )
+    vid_res = validate_module(
+        "video-and-animation",
+        expected_dims=5,
+        renderer_files=[ROOT / "assets" / "js" / "vid-specimens.js"],
+        allow_pending=False,
+        allow_lineage_for_types=set(),
+        catalog=catalog,
+    )
+    ui_res = validate_module(
+        "ui-and-interaction",
+        expected_dims=5,
+        renderer_files=[ROOT / "assets" / "js" / "ui-specimens.js"],
+        allow_pending=False,
+        allow_lineage_for_types=set(),
+        catalog=catalog,
+    )
+    viz_res = validate_module(
+        "information-visualization",
+        expected_dims=5,
+        renderer_files=[ROOT / "assets" / "js" / "viz-specimens.js"],
+        allow_pending=False,
+        allow_lineage_for_types=set(),
+        catalog=catalog,
+    )
+    dpf_res = validate_module(
+        "digital-product-forms",
+        expected_dims=5,
+        renderer_files=[ROOT / "assets" / "js" / "dpf-specimens.js"],
+        allow_pending=False,
+        allow_lineage_for_types=set(),
+        catalog=catalog,
+    )
 
-    for res in (va_res, dp_res):
+    all_results = (va_res, dp_res, ls_res, vid_res, ui_res, viz_res, dpf_res)
+    for res in all_results:
         all_errors.extend(res[0])
         all_warnings.extend(res[1])
 
@@ -283,9 +341,39 @@ def main():
             {"contract": dp_res[3], "items": dp_res[4], "manifest": dp_res[5]},
             "Auto-generated from galleries/document-and-presentation/*.json for file:// fallback",
         )
-        print("[SYNC] Updated catalog-bundle.js, visual-aesthetics/data-bundle.js, and document-and-presentation/data-bundle.js")
+        write_bundle(
+            ROOT / "galleries" / "language-and-style" / "data-bundle.js",
+            "__LS_GALLERY_DATA__",
+            {"contract": ls_res[3], "items": ls_res[4], "manifest": ls_res[5]},
+            "Auto-generated from galleries/language-and-style/*.json for file:// fallback",
+        )
+        write_bundle(
+            ROOT / "galleries" / "video-and-animation" / "data-bundle.js",
+            "__VID_GALLERY_DATA__",
+            {"contract": vid_res[3], "items": vid_res[4], "manifest": vid_res[5]},
+            "Auto-generated from galleries/video-and-animation/*.json for file:// fallback",
+        )
+        write_bundle(
+            ROOT / "galleries" / "ui-and-interaction" / "data-bundle.js",
+            "__UI_GALLERY_DATA__",
+            {"contract": ui_res[3], "items": ui_res[4], "manifest": ui_res[5]},
+            "Auto-generated from galleries/ui-and-interaction/*.json for file:// fallback",
+        )
+        write_bundle(
+            ROOT / "galleries" / "information-visualization" / "data-bundle.js",
+            "__VIZ_GALLERY_DATA__",
+            {"contract": viz_res[3], "items": viz_res[4], "manifest": viz_res[5]},
+            "Auto-generated from galleries/information-visualization/*.json for file:// fallback",
+        )
+        write_bundle(
+            ROOT / "galleries" / "digital-product-forms" / "data-bundle.js",
+            "__DPF_GALLERY_DATA__",
+            {"contract": dpf_res[3], "items": dpf_res[4], "manifest": dpf_res[5]},
+            "Auto-generated from galleries/digital-product-forms/*.json for file:// fallback",
+        )
+        print("[SYNC] Updated catalog-bundle.js and 7 active module data-bundle.js files")
 
-    for res in (va_res, dp_res):
+    for res in all_results:
         st = res[2]
         pct = (st["ready"] / st["total"] * 100.0) if st["total"] else 0.0
         print(
@@ -293,7 +381,7 @@ def main():
             f"{st['total']} items ({st['ready']} ready = {pct:.1f}%, {st['pending_raster']} pending_raster), "
             f"0 dangling refs, 100% symmetric relations."
         )
-    print(f"[NOTE] {dp_res[3]['validation_boundary']}")
+    print(f"[NOTE] {dpf_res[3]['validation_boundary']}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,177 @@
+{
+  "gallery_id": "video-and-animation",
+  "name": "影像与动画图鉴",
+  "version": "2.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交影像与动效本体、9 个子分支、54 条规范实例（100% 本地实时可播放 16:9 动态样本 + 技术辅助透视层 + 倍速控制 + 6 套五维导演分镜配方）。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表动画节奏的艺术表现力或特定 AI 视频模型在真实生成中的画面一致性已通过人工验收。",
+  "scope": {
+    "core_object": "面向 AI 视频生成、代码动效与导演分镜的可感知、实时可播放、可对照、可组合、可调用的影像与动画原型。",
+    "production_scenarios": [
+      "AI 文生视频/图生视频（Veo / Sora / Runway / Kling）的精准景别、运镜与转场提示词",
+      "知识口播、产品发布片、动态信息图与 UI 微动效的节奏与物理缓动规范",
+      "跨维度导演分镜配方组合（景别 × 运镜 × 剪辑 × 物理曲线 × 动效风格）"
+    ],
+    "explicit_exclusions": [
+      "非线性剪辑软件（Premiere / DaVinci / AE）的菜单操作教程",
+      "摄影机机身与镜头硬件评测及灯光器材选购",
+      "音频混音工程与配乐作曲理论"
+    ]
+  },
+  "entity_types": {
+    "shot_framing": "景别视角",
+    "camera_movement": "运镜运动",
+    "editing_transition": "剪辑转场",
+    "motion_physics": "物理缓动",
+    "animation_style": "动效风格"
+  },
+  "dimensions": [
+    {
+      "id": "shot",
+      "order": 1,
+      "name": "景别与机位视角",
+      "entity_type": "shot_framing",
+      "branches": [
+        { "id": "shot-scale", "name": "景别尺度" },
+        { "id": "camera-angle", "name": "机位视角" }
+      ]
+    },
+    {
+      "id": "camera",
+      "order": 2,
+      "name": "运镜与机位运动",
+      "entity_type": "camera_movement",
+      "branches": [
+        { "id": "axis-motion", "name": "推拉摇移基础" },
+        { "id": "spatial-motion", "name": "空间位移高级" }
+      ]
+    },
+    {
+      "id": "editing",
+      "order": 3,
+      "name": "剪辑语法与转场",
+      "entity_type": "editing_transition",
+      "branches": [
+        { "id": "narrative-cuts", "name": "叙事剪辑切法" },
+        { "id": "optical-transitions", "name": "视觉与变速转场" }
+      ]
+    },
+    {
+      "id": "physics",
+      "order": 4,
+      "name": "运动曲线与物理缓动",
+      "entity_type": "motion_physics",
+      "branches": [
+        { "id": "easing-curves", "name": "时间缓动与物理弹性" }
+      ]
+    },
+    {
+      "id": "style",
+      "order": 5,
+      "name": "动态视觉与动画风格",
+      "entity_type": "animation_style",
+      "branches": [
+        { "id": "graphic-motion", "name": "平面与信息动效" },
+        { "id": "expressive-motion", "name": "质感与空间动画" }
+      ]
+    }
+  ],
+  "facets": {
+    "pace": {
+      "label": "节奏感",
+      "values": {
+        "calm": "舒缓沉浸",
+        "measured": "克制稳健",
+        "energetic": "紧凑高能"
+      }
+    },
+    "energy": {
+      "label": "视觉张力",
+      "values": {
+        "subtle": "克制低噪",
+        "focused": "聚焦引导",
+        "dramatic": "强烈戏剧"
+      }
+    },
+    "spatial_depth": {
+      "label": "空间纵深",
+      "values": {
+        "flat_2d": "平面二维",
+        "layered_25d": "多层纵深",
+        "cinematic_3d": "三维影院"
+      }
+    },
+    "production_mode": {
+      "label": "实现路径",
+      "values": {
+        "camera_ai_video": "实拍/AI视频",
+        "motion_2d": "2D动效/代码",
+        "hybrid": "混合通用"
+      }
+    },
+    "scenario_fit": {
+      "label": "最佳场景",
+      "values": {
+        "explainer_edu": "口播/知识解说",
+        "product_brand": "产品/品牌宣发",
+        "cinema_social": "叙事/短视频"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "vid-shot-ews",
+    "vid-shot-ws",
+    "vid-shot-ms",
+    "vid-shot-mcu",
+    "vid-shot-cu",
+    "vid-shot-ecu",
+    "vid-shot-low-angle",
+    "vid-shot-birds-eye",
+    "vid-shot-ots",
+    "vid-shot-dutch",
+    "vid-shot-pov",
+    "vid-shot-high-angle",
+    "vid-cam-static",
+    "vid-cam-push-in",
+    "vid-cam-pull-out",
+    "vid-cam-pan",
+    "vid-cam-tilt",
+    "vid-cam-rack-focus",
+    "vid-cam-truck",
+    "vid-cam-orbit",
+    "vid-cam-crane",
+    "vid-cam-dolly-zoom",
+    "vid-cam-handheld",
+    "vid-cam-fpv",
+    "vid-edit-hard-cut",
+    "vid-edit-jl-cut",
+    "vid-edit-match-cut",
+    "vid-edit-jump-cut",
+    "vid-edit-smash-cut",
+    "vid-edit-cross-cut",
+    "vid-edit-dissolve",
+    "vid-edit-dip-black",
+    "vid-edit-whip-wipe",
+    "vid-edit-speed-ramp",
+    "vid-edit-split-screen",
+    "vid-phys-linear",
+    "vid-phys-ease-in",
+    "vid-phys-ease-out",
+    "vid-phys-ease-in-out",
+    "vid-phys-spring",
+    "vid-phys-anticipation",
+    "vid-phys-squash-stretch",
+    "vid-phys-stepped-12fps",
+    "vid-phys-stagger",
+    "vid-style-swiss-editorial",
+    "vid-style-kinetic-type",
+    "vid-style-line-infographic",
+    "vid-style-isometric-explode",
+    "vid-style-ui-motion",
+    "vid-style-parallax-25d",
+    "vid-style-cel-frame",
+    "vid-style-liquid-morph",
+    "vid-style-glitch-analog",
+    "vid-style-stop-motion"
+  ]
+}

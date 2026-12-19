@@ -1,0 +1,184 @@
+{
+  "gallery_id": "digital-product-forms",
+  "name": "数字产品形态图鉴",
+  "version": "2.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交数字产品形态本体、10 个子分支、60 条规范实例（100% 原生 HTML/CSS 微缩产品原型 + 核心交互闭环透视层 + 线框结构模式 + 7 套复合产品能力栈预设）。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体业务产品在真实生产环境下的高并发性能、安全鉴权或商业变现可行性已通过人工复核。",
+  "scope": {
+    "core_object": "面向产品规划与 AI 编程原型生成的可直接感知、可辨核心交互闭环（输入→引擎→产出）、可对照、可组合、可调用的 60 种经典数字产品形态原型。",
+    "production_scenarios": [
+      "向 AI 编程与原型工具精准定义待开发产品的核心形态、状态模型与交互闭环",
+      "快速辨别易混产品形态（如无限画布白板 vs 节点流编排器、高管驾驶舱 vs 产品事件漏斗回放台、对话交付物工作台 vs 定时后台智能体）",
+      "通过五维产品能力栈组合器设计复合型数字产品并自动排查定位与复杂度冲突"
+    ],
+    "explicit_exclusions": [
+      "具体前后端框架语法教程（React / Vue / SQL / FastAPI）",
+      "单纯的静态视觉风格、布局组件或单一统计图表（已归入模块 01、05、06）"
+    ]
+  },
+  "entity_types": {
+    "creation_form": "创作与编辑",
+    "simulation_form": "模拟与叙事",
+    "analytics_form": "分析与探索",
+    "workflow_form": "效率与流程",
+    "ai_product_form": "AI 原生形态"
+  },
+  "dimensions": [
+    {
+      "id": "creation",
+      "order": 1,
+      "name": "创作与编辑形态",
+      "entity_type": "creation_form",
+      "branches": [
+        { "id": "doc-canvas", "name": "文档与画布创作" },
+        { "id": "asset-studio", "name": "媒体与表单工坊" }
+      ]
+    },
+    {
+      "id": "simulation",
+      "order": 2,
+      "name": "模拟、沙盒与交互叙事",
+      "entity_type": "simulation_form",
+      "branches": [
+        { "id": "calc-sandbox", "name": "参数模拟与实时沙盒" },
+        { "id": "learn-story", "name": "交互教程与认知玩具" }
+      ]
+    },
+    {
+      "id": "analytics",
+      "order": 3,
+      "name": "数据看板与探索分析",
+      "entity_type": "analytics_form",
+      "branches": [
+        { "id": "monitor-bi", "name": "指标监控与指挥大屏" },
+        { "id": "compare-curate", "name": "检索、比对与图鉴库" }
+      ]
+    },
+    {
+      "id": "workflow",
+      "order": 4,
+      "name": "效率工具与协作工作流",
+      "entity_type": "workflow_form",
+      "branches": [
+        { "id": "task-ops", "name": "任务调度与记录管理" },
+        { "id": "micro-utility", "name": "垂直轻量工具与自动化" }
+      ]
+    },
+    {
+      "id": "ai-agent",
+      "order": 5,
+      "name": "AI 原生与对话协同形态",
+      "entity_type": "ai_product_form",
+      "branches": [
+        { "id": "copilot-canvas", "name": "对话协同与副驾驶" },
+        { "id": "agent-orchestration", "name": "智能体编排与自主执行" }
+      ]
+    }
+  ],
+  "facets": {
+    "interaction_loop": {
+      "label": "核心交互闭环",
+      "values": {
+        "author_render": "编辑 → 实时渲染",
+        "param_simulate": "调参 → 即时推演",
+        "query_insight": "检索/筛选 → 洞察",
+        "delegate_verify": "委派/流转 → 确认"
+      }
+    },
+    "state_complexity": {
+      "label": "前端状态复杂度",
+      "values": {
+        "stateless_light": "轻量/单页本地",
+        "rich_document": "富文档/画布状态",
+        "realtime_async": "实时流/异步任务"
+      }
+    },
+    "collaboration_mode": {
+      "label": "使用与协作模式",
+      "values": {
+        "solo_tool": "个人高频单兵",
+        "team_sync": "团队协作与流转",
+        "human_ai": "人机协同共创"
+      }
+    },
+    "build_scope": {
+      "label": "AI 原型构建难度",
+      "values": {
+        "single_file_mvp": "单页极速可跑",
+        "fullstack_app": "需后端/持久化",
+        "engine_heavy": "重引擎/复杂协议"
+      }
+    },
+    "monetization_fit": {
+      "label": "典型产品定位",
+      "values": {
+        "saas_workspace": "商业 SaaS 工作台",
+        "content_growth": "内容/教育/获客",
+        "internal_dev": "研发/内部效率"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "dpf-cre-block-editor",
+    "dpf-cre-infinite-whiteboard",
+    "dpf-cre-node-flow-editor",
+    "dpf-cre-markdown-split",
+    "dpf-cre-timeline-sequencer",
+    "dpf-cre-vector-canvas",
+    "dpf-cre-slide-deck-maker",
+    "dpf-cre-form-builder",
+    "dpf-cre-spreadsheet-app",
+    "dpf-cre-code-ide",
+    "dpf-cre-outliner-graph",
+    "dpf-cre-page-builder",
+    "dpf-sim-whatif-calculator",
+    "dpf-sim-physics-sandbox",
+    "dpf-sim-api-playground",
+    "dpf-sim-ab-configurator",
+    "dpf-sim-algorithm-visualizer",
+    "dpf-sim-explorable-explanation",
+    "dpf-sim-interactive-tutorial",
+    "dpf-sim-spaced-flashcard",
+    "dpf-sim-branching-scenario",
+    "dpf-sim-diagnostic-quiz",
+    "dpf-sim-scenario-planner",
+    "dpf-sim-practice-drill",
+    "dpf-ana-exec-dashboard",
+    "dpf-ana-realtime-ops",
+    "dpf-ana-bi-explorer",
+    "dpf-ana-notebook-lab",
+    "dpf-ana-log-trace-viewer",
+    "dpf-ana-faceted-directory",
+    "dpf-ana-comparison-matrix",
+    "dpf-ana-map-explorer",
+    "dpf-ana-semantic-search",
+    "dpf-ana-benchmark-leaderboard",
+    "dpf-ana-product-analytics",
+    "dpf-ana-curated-feed",
+    "dpf-wfl-project-tracker",
+    "dpf-wfl-crm-pipeline",
+    "dpf-wfl-calendar-scheduler",
+    "dpf-wfl-inbox-triage",
+    "dpf-wfl-habit-tracker",
+    "dpf-wfl-converter-utility",
+    "dpf-wfl-diff-reviewer",
+    "dpf-wfl-automation-rules",
+    "dpf-wfl-checklist-runner",
+    "dpf-wfl-bookmark-vault",
+    "dpf-wfl-service-desk",
+    "dpf-wfl-config-vault",
+    "dpf-ai-chat-artifact",
+    "dpf-ai-inline-copilot",
+    "dpf-ai-voice-multimodal",
+    "dpf-ai-generative-ui",
+    "dpf-ai-source-notebook",
+    "dpf-ai-autonomous-runner",
+    "dpf-ai-human-in-loop",
+    "dpf-ai-multi-agent-room",
+    "dpf-ai-eval-harness",
+    "dpf-ai-batch-studio",
+    "dpf-ai-media-canvas",
+    "dpf-ai-scheduled-agent"
+  ]
+}

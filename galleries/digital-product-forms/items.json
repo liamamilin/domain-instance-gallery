@@ -1,0 +1,3909 @@
+{
+  "gallery_id": "digital-product-forms",
+  "version": "2.0.0",
+  "item_count": 60,
+  "items": [
+    {
+      "id": "dpf-cre-block-editor",
+      "name": "块级富文档编辑器",
+      "aliases": [
+        "Block-Based Document Editor",
+        "Notion-Style Modular Doc"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "doc-canvas",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "文档与画布创作"
+      ],
+      "summary": "将文档拆解为可拖拽重排、可斜杠（`/`）唤出变换类型的结构化内容块（段落、待办、提示框、嵌入表格与代码），兼顾流畅写作与模块化信息组织。",
+      "distinguishing_features": [
+        "每个段落/组件都是带独立 ID 的数据块（Block Tree），支持左侧手柄拖拽排序与 `/command` 无鼠标插入",
+        "选中任意文本即浮现轻量行内格式工具条，界面默认无传统 Word 顶部密密麻麻的固定菜单栏",
+        "支持块级引用、折叠开关（Toggle）与嵌入子页面，是从纯文本跃升至个人/团队知识库的核心引擎"
+      ],
+      "production_use_cases": [
+        "团队 Wiki、PRD 需求文档与个人数字花园（Notion / Craft）",
+        "带交互嵌入块的现代长文写作与课程讲义系统",
+        "项目复盘与会议纪要结构化沉淀平台"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Block-Based Document Editor web app: clean centered canvas with slash-command (`/`) block insertion menu (Heading, Callout, Checklist, Code, Divider), hover drag handles for block reordering, floating selection toolbar for inline formatting, and structured JSON block-tree state with undo/redo.",
+        "negative_guardrails": "禁止堆砌 40 个固定顶部格式按钮破坏写作沉浸感；底层必须维护结构化 Block 数组状态而非脆弱的裸 `innerHTML` 拼接。",
+        "parameters": {
+          "core_loop": "Slash/Type → Block Tree State → Clean Live Doc",
+          "key_affordance": "`/` menu + drag handle + selection popover"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-markdown-split",
+            "reason": "两者都是现代高频文档写作与知识沉淀编辑器",
+            "focus": "块级编辑器所见即所得、支持斜杠插入与拖拽重组，适合非技术团队协作与富媒体知识库；双栏源码预览器保留 100% 纯文本源码可控性，更适合开发者、Git 版本控制与公式/图表写作。"
+          },
+          {
+            "target_id": "dpf-cre-infinite-whiteboard",
+            "reason": "两者都常用于整理项目方案、想法与个人知识体系",
+            "focus": "块级文档是线性自上而下的结构化阅读流，适合成文输出与严谨沉淀；无限画布白板打破线性边界，适合发散头脑风暴、空间聚类与二维关系映射。"
+          },
+          {
+            "target_id": "dpf-wfl-bookmark-vault",
+            "reason": "两者共同构成现代个人知识管理（PKM）的“输入 → 输出”闭环",
+            "focus": "剪藏库负责“输入端”的网页收纳、阅读与高亮摘录；块级编辑器负责“输出端”的原创写作、结构重组与观点成文。"
+          },
+          {
+            "target_id": "dpf-cre-outliner-graph",
+            "reason": "两者都是高频个人与团队结构化文档知识库工具",
+            "focus": "块级富文档以树状页面和富媒体排版见长，适合对外交付与团队 Wiki；大纲双链图谱以可无限缩进节点与 `[[双向反链]]` 见长，适合网状长期研究与碎片灵感复利连接。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-inline-copilot",
+          "dpf-wfl-bookmark-vault",
+          "dpf-cre-spreadsheet-app"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-block-editor"
+    },
+    {
+      "id": "dpf-cre-infinite-whiteboard",
+      "name": "无限画布白板",
+      "aliases": [
+        "Infinite Spatial Whiteboard",
+        "FigJam / Miro / Excalidraw"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "doc-canvas",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "文档与画布创作"
+      ],
+      "summary": "打破线性文档边界的二维无限空间画布：支持自由平移缩放（Pan & Zoom）、便签聚类、连线箭头与区域分组，专攻发散脑暴、用户旅程与空间思考。",
+      "distinguishing_features": [
+        "核心空间引擎：点阵/网格背景随缩放倍率平滑响应，空格拖拽平移、滚轮缩放与右下角小地图（Minimap）导航",
+        "底部悬浮极简工具坞（选择 / 便签 / 形状 / 连线 / 文本），强调 3 秒上手零学习成本",
+        "支持框选批量移动、智能磁吸对齐线以及将零散便签一键归组为结构化框架（Section）"
+      ],
+      "production_use_cases": [
+        "远程团队头脑风暴、用户旅程地图与敏捷回顾会（FigJam / Miro）",
+        "架构草图、思维发散与手绘风技术图解（Excalidraw）",
+        "空间笔记与多资料并排视觉情绪板（Heptabase）"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Infinite Spatial Whiteboard web app: pan-and-zoom dot-grid viewport with world-to-screen coordinate transform, floating bottom tool dock (Select, Sticky Note, Shape, Connector Arrow), drag-to-move/resize nodes, marquee multi-select, and a zoom-level indicator with fit-to-screen reset.",
+        "negative_guardrails": "禁止把节点写死在固定 800×600 容器内无法平移缩放；必须区分屏幕坐标与画布世界坐标，防止缩放后拖拽偏移。",
+        "parameters": {
+          "core_loop": "Pan/Zoom World → Place/Connect Notes → Spatial Cluster",
+          "viewport": "World-space transform + minimap"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-block-editor",
+            "reason": "两者都常用于整理项目方案、想法与个人知识体系",
+            "focus": "块级文档是线性自上而下的结构化阅读流，适合成文输出与严谨沉淀；无限画布白板打破线性边界，适合发散头脑风暴、空间聚类与二维关系映射。"
+          },
+          {
+            "target_id": "dpf-cre-node-flow-editor",
+            "reason": "两者都依托可缩放平移的二维无限点阵画布连线排版",
+            "focus": "无限画布白板以自由便签和示意箭头为主，追求零门槛发散表达；节点流编排器的每个节点都带严格输入/输出类型端口与可执行逻辑，连线代表真实数据流与拓扑运行。"
+          },
+          {
+            "target_id": "dpf-cre-vector-canvas",
+            "reason": "两者都在二维画布上直接拖拽、缩放与对齐图形元素",
+            "focus": "无限画布白板无固定边界、重发散协作；图层设计工坊围绕固定尺寸画板（如 16:9 / 3:4）配图层树与属性检查器，重像素级视觉精修与成品导出。"
+          },
+          {
+            "target_id": "dpf-cre-outliner-graph",
+            "reason": "两者都用于打破线性文档束缚、建立非线性知识连接",
+            "focus": "无限画布通过二维空间位置和显式连线做即兴发散聚类；大纲双链图谱保持高密键盘文本输入效率，通过双向链接与局部图谱管理数千条长期沉淀的文字节点。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-node-flow-editor",
+          "dpf-cre-block-editor",
+          "dpf-ai-multi-agent-room"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-infinite-whiteboard"
+    },
+    {
+      "id": "dpf-cre-node-flow-editor",
+      "name": "节点流编排器",
+      "aliases": [
+        "Node-Based Flow Editor",
+        "DAG Visual Workflow Studio"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "doc-canvas",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "文档与画布创作"
+      ],
+      "summary": "以带明确“输入/输出类型端口（Ports）”的功能节点卡片和贝塞尔数据连线，可视化编排数据管道、AI 智能体工作流或图像着色器执行链路（ComfyUI / n8n 范式）。",
+      "distinguishing_features": [
+        "与自由白板的本质区别：每个节点都有严格定义的输入/输出端口与可执行逻辑，连线代表真实数据流与执行依赖",
+        "支持拓扑排序执行（Run Flow）、实时高亮当前运行节点、检查每个端口的中间输出快照",
+        "右侧或节点内嵌参数表单，允许拖拽调整计算图而无需手写胶水代码"
+      ],
+      "production_use_cases": [
+        "AI Agent 与大模型多步骤提示词工作流编排（Dify / n8n / Coze）",
+        "AI 图像/视频生成节点管线（ComfyUI）与 3D 材质着色器",
+        "ETL 数据清洗、自动化集成与音频信号流路由"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Node-Based Flow Editor (DAG Workflow Studio): zoomable grid canvas with typed node cards (Input, Transform/LLM, Output) featuring distinct left input and right output port handles, smooth cubic Bezier edges, right inspector for selected node parameters, and a 'Run Flow' execution stepper highlighting active nodes.",
+        "negative_guardrails": "禁止允许无类型校验的任意回环死循环连线；必须清晰区分“可拖拽端口”与“可拖拽节点体”。",
+        "parameters": {
+          "core_loop": "Wire Typed Nodes → Configure Params → Execute DAG",
+          "paradigm": "ComfyUI / n8n / Dify visual pipeline"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-infinite-whiteboard",
+            "reason": "两者都依托可缩放平移的二维无限点阵画布连线排版",
+            "focus": "无限画布白板以自由便签和示意箭头为主，追求零门槛发散表达；节点流编排器的每个节点都带严格输入/输出类型端口与可执行逻辑，连线代表真实数据流与拓扑运行。"
+          },
+          {
+            "target_id": "dpf-wfl-automation-rules",
+            "reason": "两者都用于零代码/低代码可视化编排自动化执行流程",
+            "focus": "节点流编排器采用自由二维 DAG 画布，胜任多分支合并与复杂 AI/数据管线；触发器-动作规则器采用线性垂直卡片链（When→If→Do），上手门槛低 80%。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-automation-rules",
+          "dpf-ai-eval-harness",
+          "dpf-sim-api-playground"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-node-flow-editor"
+    },
+    {
+      "id": "dpf-cre-markdown-split",
+      "name": "双栏代码与预览编辑器",
+      "aliases": [
+        "Split Live-Preview Editor",
+        "Markdown / CodePen Workbench"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "doc-canvas",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "文档与画布创作"
+      ],
+      "summary": "左侧为纯文本等宽源码/Markdown/Mermaid 编辑区，右侧为毫秒级同步渲染的最终成品预览区，以可拖拽分栏条实现“写即所见”的高效创作闭环。",
+      "distinguishing_features": [
+        "零隐藏格式黑盒：左侧保留 100% 可控纯文本源码（易版本控制、易 AI 生成），右侧即时反馈排版或运行结果",
+        "支持可拖拽调整左右宽度比例、同步滚动锁定（Sync Scroll）以及一键导出源码或成品 HTML/PDF",
+        "极佳适配 Markdown 写作、Mermaid 图表、LaTeX 公式与前端代码演练场（CodePen / Observable）"
+      ],
+      "production_use_cases": [
+        "技术文档、博客与 Markdown/LaTeX 实时写作（Typora / StackEdit）",
+        "Mermaid 图表、SVG 与前端 HTML/CSS 在线沙盒（CodePen）",
+        "邮件模板与简历源码即时渲染器"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Split Live-Preview Editor: resizable two-pane layout with a monospace syntax-highlighted source editor on the left and a live debounced rendered preview on the right, synchronized scroll toggle, view-mode switcher (Editor / Split / Preview), and one-click copy/export actions.",
+        "negative_guardrails": "禁止每次按键都引发整页闪烁或丢失滚动位置；预览区渲染用户输入 HTML 时须做 XSS 安全隔离（如 sandbox iframe）。",
+        "parameters": {
+          "core_loop": "Edit Plain Source → Instant Parse → Live Rendered Preview",
+          "modes": "Source | Split | Preview"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-block-editor",
+            "reason": "两者都是现代高频文档写作与知识沉淀编辑器",
+            "focus": "块级编辑器所见即所得、支持斜杠插入与拖拽重组，适合非技术团队协作与富媒体知识库；双栏源码预览器保留 100% 纯文本源码可控性，更适合开发者、Git 版本控制与公式/图表写作。"
+          },
+          {
+            "target_id": "dpf-cre-code-ide",
+            "reason": "两者都提供等宽字体源码编辑与即时反馈能力",
+            "focus": "双栏源码预览器专注单文档/单片段的“左写右看”极简体验；集成 IDE 面向多文件大型工程，配备文件树、多标签、终端控制台与复杂调试诊断。"
+          },
+          {
+            "target_id": "dpf-wfl-converter-utility",
+            "reason": "两者都是极轻量、单页即可运行的个人高频效率小工具",
+            "focus": "双栏源码预览器面向持续创作与编辑结构化文本；单任务转换工具面向“拖入文件/粘贴数据 → 瞬时转换压缩 → 立即下载拿走”的一次性处理。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-chat-artifact",
+          "dpf-wfl-diff-reviewer",
+          "dpf-cre-code-ide"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-markdown-split"
+    },
+    {
+      "id": "dpf-cre-timeline-sequencer",
+      "name": "多轨时间轴剪辑器",
+      "aliases": [
+        "Multi-Track Timeline Editor",
+        "Video / Audio / Motion NLE"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "doc-canvas",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "文档与画布创作"
+      ],
+      "summary": "上方为实时画布监视器，下方为带精确时间标尺、红色播放头（Playhead）与音视频/字幕/关键帧多轨堆叠的非线性剪辑工作台。",
+      "distinguishing_features": [
+        "时间驱动状态核心：拖动垂直播放头（Scrubbing）毫秒级联动上方预览画布与右侧属性检查器",
+        "多轨道分层（视频轨 / 字幕轨 / 音频轨 / 动效轨）支持片段裁切、对齐吸附、静音与锁定开关",
+        "顶部/底部配精简播控条（播放/暂停、时间码 `00:01:14:08`、缩放时间轴粒度滑块）"
+      ],
+      "production_use_cases": [
+        "在线短视频剪辑、口播字幕对齐与播客音频精剪（CapCut / Descript）",
+        "Web 动效关键帧编排器与交互原型时间轴（Rive / Lottie）",
+        "屏幕录制后处理与教学视频快速封装工具"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Multi-Track Timeline Editor workspace: top 16:9 preview monitor with transport controls and timecode readout, bottom multi-track timeline (Video, Text/Subtitle, Audio) with draggable clip blocks, scrubbable red playhead synced to the preview, track mute/lock toggles, and timeline zoom slider.",
+        "negative_guardrails": "禁止把时间轴做成无法拖动播放头或缩放刻度的静态进度条；多轨片段编辑必须明确区分选中态与裁切边界。",
+        "parameters": {
+          "core_loop": "Arrange Multi-Track Clips → Scrub Playhead → Preview & Export",
+          "sync": "Playhead ↔ Monitor ↔ Inspector"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-vector-canvas",
+            "reason": "两者都是专业的创意多媒体内容制作工坊",
+            "focus": "图层设计工坊处理静态二维空间构图（X/Y/图层层级）；多轨时间轴剪辑器引入核心“时间维度（Playhead + 音视频/字幕/关键帧轨道）”处理动态时序内容。"
+          },
+          {
+            "target_id": "dpf-cre-slide-deck-maker",
+            "reason": "两者都按先后时间顺序组织视觉叙事内容",
+            "focus": "幻灯片编排器以离散静态页为单位、由演讲者手动翻页掌控节奏；多轨时间轴以连续精确时间码与多轨音视频同步驱动自动连续播放。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-vector-canvas",
+          "dpf-ai-batch-studio",
+          "dpf-wfl-converter-utility"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-timeline-sequencer"
+    },
+    {
+      "id": "dpf-cre-vector-canvas",
+      "name": "图层与属性设计工坊",
+      "aliases": [
+        "Layered Vector & Design Studio",
+        "Figma / Canva Workbench"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "asset-studio",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "媒体与表单工坊"
+      ],
+      "summary": "左图层树 + 中间固定尺寸画板（Artboard）+ 右侧上下文属性检查器的经典三栏创作工坊，专攻海报、界面原型、封面与矢量图形的像素级精修。",
+      "distinguishing_features": [
+        "固定画板边界（如 1920×1080 / 3:4 封面）配智能居中吸附辅助线，确保最终导出构图严丝合缝",
+        "左侧图层面板支持显隐眼睛、锁定与层级拖拽；右侧检查器严格按当前选中对象动态切换（X/Y/W/H、填充、字号、圆角）",
+        "支持一键多比例画板切换与模板套用，兼顾专业精修（Figma）与轻量出图（Canva）"
+      ],
+      "production_use_cases": [
+        "社交媒体封面、海报、Logo 与 UI 高保真设计工具（Figma / Canva）",
+        "电商主图与营销物料在线模板编辑器",
+        "矢量图标、SVG 徽章与可打印卡片设计工坊"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Layered Design Studio web app: left collapsible layer tree (reorder, hide, lock), central fixed-ratio artboard canvas with drag/resize selection handles and snap guides, right context-sensitive property inspector (Position, Size, Fill, Typography, Radius), and one-click PNG/SVG export.",
+        "negative_guardrails": "未选中任何图层时右侧应展示画板背景与尺寸属性而非空白死区；禁止把工具栏与属性面板堆成超过 3 层嵌套弹窗。",
+        "parameters": {
+          "core_loop": "Select Layer → Edit Canvas/Inspector → Export Asset",
+          "trinity": "Layers (L) + Artboard (C) + Properties (R)"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-infinite-whiteboard",
+            "reason": "两者都在二维画布上直接拖拽、缩放与对齐图形元素",
+            "focus": "无限画布白板无固定边界、重发散协作；图层设计工坊围绕固定尺寸画板（如 16:9 / 3:4）配图层树与属性检查器，重像素级视觉精修与成品导出。"
+          },
+          {
+            "target_id": "dpf-cre-timeline-sequencer",
+            "reason": "两者都是专业的创意多媒体内容制作工坊",
+            "focus": "图层设计工坊处理静态二维空间构图（X/Y/图层层级）；多轨时间轴剪辑器引入核心“时间维度（Playhead + 音视频/字幕/关键帧轨道）”处理动态时序内容。"
+          },
+          {
+            "target_id": "dpf-cre-slide-deck-maker",
+            "reason": "两者都围绕固定比例画板提供可视化拖拽排版与主题定制",
+            "focus": "图层设计工坊聚焦单张或少量海报/UI 页面的自由像素精修；幻灯片编排器强绑定多页线性叙事、智能版式预设、演讲者备注与全屏放映。"
+          },
+          {
+            "target_id": "dpf-ai-batch-studio",
+            "reason": "两者都在现代 AI 设计与内容生产流程中承担视觉产出环节",
+            "focus": "批量变体工坊擅长 1 秒铺出 20 张风格方向候选并快速筛选重摇；图层设计工坊擅长把选中的 1 张主视觉拿来做精确文字排版、对齐与像素级终稿精修。"
+          },
+          {
+            "target_id": "dpf-cre-page-builder",
+            "reason": "两者都提供可视化拖拽画布与右侧属性检查器排版界面",
+            "focus": "矢量设计工坊（Figma）产出静态视觉设计稿，自由度最高但需研发二次切图还原；可视化网页搭建器严格遵循 CSS 盒模型与响应式断点，编辑完直接一键发布线上网站。"
+          },
+          {
+            "target_id": "dpf-ai-media-canvas",
+            "reason": "两者都在画布上直接创作和修改视觉设计作品",
+            "focus": "矢量设计工坊（Figma）基于确定性路径、图层与精确排版控制像素；AI 视觉重绘画布基于扩散模型、参考图权重与涂抹蒙版按自然语言生成与重绘图像区域。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-slide-deck-maker",
+          "dpf-ai-batch-studio",
+          "dpf-cre-infinite-whiteboard",
+          "dpf-ai-media-canvas"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-vector-canvas"
+    },
+    {
+      "id": "dpf-cre-slide-deck-maker",
+      "name": "幻灯片与版式编排器",
+      "aliases": [
+        "Slide & Deck Authoring Tool",
+        "Pitch / Gamma / Keynote"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "asset-studio",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "媒体与表单工坊"
+      ],
+      "summary": "左侧缩略图页序胶片条 + 中间 16:9 演示画布 + 一键主题/版式切换与全屏放映模式，专为线性的叙事汇报与商业提案打造。",
+      "distinguishing_features": [
+        "以“离散页（Slides）”而非连续滚动画布为基本单元，强制每页聚焦单一论点与清晰视觉层次",
+        "内置智能版式预设（封面 / 双栏对照 / 大数指标 / 时间轴）与全局主题色一键换肤，降低手工微调像素成本",
+        "支持全屏演示模式（键盘左右翻页 + 演讲者备注视图）与 PDF/PPTX 导出"
+      ],
+      "production_use_cases": [
+        "商业路演 Deck、季度经营复盘与教学课件在线制作（Pitch / Gamma）",
+        "AI 一键大纲转结构化演示文稿并支持逐页微调",
+        "内部产品评审与方案汇报在线放映工具"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Slide Deck Authoring & Presentation app: left vertical slide thumbnail strip (add, duplicate, drag-reorder), central 16:9 editable slide stage with smart layout template switcher and global theme tokens, bottom speaker-notes drawer, and keyboard-driven fullscreen Present mode.",
+        "negative_guardrails": "禁止让单页幻灯片出现内部滚动条破坏 16:9 完整演示比例；主题切换必须全局同步所有页面。",
+        "parameters": {
+          "core_loop": "Outline/Pick Layout → Edit 16:9 Slide → Present/Export",
+          "views": "Edit | Grid Sorter | Fullscreen Present"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-timeline-sequencer",
+            "reason": "两者都按先后时间顺序组织视觉叙事内容",
+            "focus": "幻灯片编排器以离散静态页为单位、由演讲者手动翻页掌控节奏；多轨时间轴以连续精确时间码与多轨音视频同步驱动自动连续播放。"
+          },
+          {
+            "target_id": "dpf-cre-vector-canvas",
+            "reason": "两者都围绕固定比例画板提供可视化拖拽排版与主题定制",
+            "focus": "图层设计工坊聚焦单张或少量海报/UI 页面的自由像素精修；幻灯片编排器强绑定多页线性叙事、智能版式预设、演讲者备注与全屏放映。"
+          },
+          {
+            "target_id": "dpf-cre-page-builder",
+            "reason": "两者都围绕模块化排版区块快速组装对外展示内容",
+            "focus": "幻灯片编排器面向固定 16:9 画幅的线性演讲汇报；可视化网页搭建器面向可滚动、适配桌面/平板/手机三端断点且带交互表单与 SEO 的公开网页。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-block-editor",
+          "dpf-ai-chat-artifact",
+          "dpf-ana-exec-dashboard"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-slide-deck-maker"
+    },
+    {
+      "id": "dpf-cre-form-builder",
+      "name": "可视化表单与问卷构建器",
+      "aliases": [
+        "Visual Form & Logic Builder",
+        "Typeform / Tally / Tally-Style"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "asset-studio",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "媒体与表单工坊"
+      ],
+      "summary": "通过拖放字段组件、配置条件跳转逻辑（If A → Jump to Q5）与实时切换“构建态/填写预览态”，零代码生成调研问卷、报名表与业务收集入口。",
+      "distinguishing_features": [
+        "左侧题型库（单选、评分、日期、文件上传）+ 中间所见即所得表单画布 + 右侧字段校验与分支逻辑配置",
+        "支持“整页经典表单”与“一屏一题对话式填写（Typeform 模式）”两种填写体验切换",
+        "自带提交数据收集表与基础汇总统计面板，形成“创建 → 分发 → 回收”完整闭环"
+      ],
+      "production_use_cases": [
+        "客户调研问卷、活动报名表与用户反馈收集器（Typeform / Tally）",
+        "企业内部 IT 申请、报销与线索留资表单",
+        "带条件分支的入职引导与需求评估表"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Visual Form & Logic Builder: left field-type palette (Short Text, Multi-Choice, Rating, Date), central reorderable form canvas, right field settings & conditional jump logic ('If answer = X, skip to Y'), live Preview toggle (Classic vs One-Question-at-a-Time), and JSON schema export.",
+        "negative_guardrails": "禁止遗漏必填校验、条件逻辑预览与移动端响应式适配；表单定义必须序列化为干净的 JSON Schema。",
+        "parameters": {
+          "core_loop": "Assemble Fields & Branch Rules → Preview → Collect Responses",
+          "modes": "Build | Preview | Responses"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-diagnostic-quiz",
+            "reason": "两者都以一系列结构化问题收集用户输入并支持条件分支",
+            "focus": "表单构建器聚焦高效数据采集入库与业务申请流转；自适应诊断测评器聚焦通过加权模型在终点输出多维画像报告与个性化行动建议。"
+          },
+          {
+            "target_id": "dpf-cre-spreadsheet-app",
+            "reason": "两者常配套承担业务数据的录入与结构化管理",
+            "focus": "表单构建器面向外部或一次性填报人提供友好引导的采集入口；多维表引擎面向内部管理者提供批量编辑、公式重算与多视图管理台账。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-diagnostic-quiz",
+          "dpf-cre-spreadsheet-app",
+          "dpf-wfl-automation-rules"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-form-builder"
+    },
+    {
+      "id": "dpf-cre-spreadsheet-app",
+      "name": "多维表与电子表格引擎",
+      "aliases": [
+        "Spreadsheet & Relational Grid App",
+        "Airtable / Excel Web Grid"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "asset-studio",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "媒体与表单工坊"
+      ],
+      "summary": "以强类型列（数字、公式、单选标签、关联外键、附件）和键盘高速单元格编辑为核心，同一份底层数据可无缝切换表格、看板、日历与画廊视图。",
+      "distinguishing_features": [
+        "核心威力在于“一数多视图”：底层是规整关系表，上层按角色需求一键切为 Grid / Kanban / Calendar / Gallery",
+        "支持单元格公式自动重算（`=SUM` / `Rollup`）、条件高亮着色、多列分组汇总与即席筛选排序",
+        "全键盘方向键巡航、Tab 横移与批量粘贴 CSV/TSV，效率远超逐条弹窗填写的传统后台"
+      ],
+      "production_use_cases": [
+        "轻量 ERP、内容排期库、竞品追踪库与个人财务账本（Airtable / 飞书多维表格）",
+        "支持公式联动的财务模型与报价单计算表",
+        "CRM 客户库与运营活动物料总台账"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Relational Multi-View Spreadsheet App: typed columns (Text, Number, Formula, Status Pill, Date), inline keyboard-navigable cell editing, live bottom column aggregations (Sum/Avg/Count), filter/sort/group bar, and instant view switcher (Grid / Kanban / Gallery) backed by one shared state.",
+        "negative_guardrails": "禁止把所有列做成无类型纯文本框；公式与底部汇总必须在编辑单元格后即时重算，无须手工刷新。",
+        "parameters": {
+          "core_loop": "Edit Typed Cells → Formula/Rollup Recalc → Switch Views",
+          "views": "Grid | Kanban | Calendar | Gallery"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-form-builder",
+            "reason": "两者常配套承担业务数据的录入与结构化管理",
+            "focus": "表单构建器面向外部或一次性填报人提供友好引导的采集入口；多维表引擎面向内部管理者提供批量编辑、公式重算与多视图管理台账。"
+          },
+          {
+            "target_id": "dpf-wfl-project-tracker",
+            "reason": "两者都支持在同一份记录上切换表格与看板（Kanban）视图",
+            "focus": "多维表引擎高度通用、强在自定义列类型与公式汇总；项目议题追踪器内置研发/交付专属状态机、优先级、周期燃尽与阻塞依赖工作流。"
+          },
+          {
+            "target_id": "dpf-sim-scenario-planner",
+            "reason": "两者都广泛用于企业财务模型、预算与跑道预测",
+            "focus": "电子表格自由度极高但做多情景对比极易复制出脆弱的公式错误；多情景规划沙盒原生内置基准继承与情景覆写机制，把多曲线对比与假设差异一等公民化。"
+          },
+          {
+            "target_id": "dpf-wfl-config-vault",
+            "reason": "两者都采用规整的行列网格管理键值或结构化数据",
+            "focus": "电子表格面向通用数值计算与业务台账，绝不适合存放明文密钥；配置保险库专为环境变量与凭据设计，强制默认密文遮罩、环境列缺失预警与密钥轮换审计。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-form-builder",
+          "dpf-wfl-crm-pipeline",
+          "dpf-ana-exec-dashboard",
+          "dpf-sim-scenario-planner"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-spreadsheet-app"
+    },
+    {
+      "id": "dpf-cre-code-ide",
+      "name": "集成代码开发环境",
+      "aliases": [
+        "Web IDE & Diff Workbench",
+        "VS Code / Cursor Paradigm"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "asset-studio",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "媒体与表单工坊"
+      ],
+      "summary": "融合文件树浏览器、多标签语法高亮编辑器、底部终端/日志控制台与集成 Git Diff/AI 补全的工程级开发工作台。",
+      "distinguishing_features": [
+        "四区高密工程布局：左活动栏+文件树、中多标签代码区（支持分屏对比）、下折叠终端/问题面板、右可选 AI 对话栏",
+        "以键盘命令面板（`Cmd+P` 快速跳文件、`Cmd+Shift+P` 执行命令）与即时报错波浪线为核心提效引擎",
+        "支持只读沙盒代码浏览、在线编译运行预览（WebContainer）与逐行代码审查"
+      ],
+      "production_use_cases": [
+        "云端在线 IDE、代码沙盒与编程教学环境（StackBlitz / CodeSandbox）",
+        "AI 辅助编程工作台（Cursor / Windsurf 界面范式）",
+        "配置文件、SQL/Python 脚本在线编辑与执行器"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "human_ai",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Web IDE Workbench: collapsible left file explorer tree, tabbed monospace code editor with line numbers and syntax highlighting, toggleable bottom output/console terminal, command palette (`Cmd+K`), and inline diagnostic error indicators.",
+        "negative_guardrails": "禁止用普通无等宽字体 `<textarea>` 充当 IDE；必须保留清晰的当前文件路径面包屑、未保存圆点状态与输出控制台。",
+        "parameters": {
+          "core_loop": "Navigate Files → Edit/Run Code → Inspect Console/Diagnostics",
+          "chrome": "Tree + Tabs + Terminal + Status bar"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-markdown-split",
+            "reason": "两者都提供等宽字体源码编辑与即时反馈能力",
+            "focus": "双栏源码预览器专注单文档/单片段的“左写右看”极简体验；集成 IDE 面向多文件大型工程，配备文件树、多标签、终端控制台与复杂调试诊断。"
+          },
+          {
+            "target_id": "dpf-wfl-diff-reviewer",
+            "reason": "两者都以高密等宽代码视图为核心服务软件工程协作",
+            "focus": "集成 IDE 面向编写、运行与调试全项目源码；版本差异审阅台聚焦新旧两版变更块的红绿对比、逐行批注与签核把关。"
+          },
+          {
+            "target_id": "dpf-sim-api-playground",
+            "reason": "两者都是开发者日常高频使用的编码与调试工作台",
+            "focus": "集成 IDE 用于长期开发维护完整代码仓库；API 演练场聚焦单个接口/Prompt 的结构化参数试跑、遥测查看与一键生成调用片段。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-inline-copilot",
+          "dpf-wfl-diff-reviewer",
+          "dpf-ana-log-trace-viewer"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-code-ide"
+    },
+    {
+      "id": "dpf-sim-whatif-calculator",
+      "name": "多变量试算与敏感度模拟器",
+      "aliases": [
+        "What-If Parameter Simulator",
+        "Interactive Financial / ROI Modeler"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "calc-sandbox",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "参数模拟与实时沙盒"
+      ],
+      "summary": "左侧为滑块与数字输入的参数控制台，右侧为毫秒级联动更新的核心 KPI 卡片与趋势/敏感度图表，让用户亲手拉动假设变量看清盈亏临界点。",
+      "distinguishing_features": [
+        "零提交按钮：拖动任意滑块（如客单价、转化率、复利利率、首付比例）时右侧结果与曲线 60fps 实时重绘",
+        "支持一键切换“保守 / 基准 / 乐观”预设情景，并自动高亮盈亏平衡点（Break-Even）与最大敏感因子",
+        "既是高转化 B2B 获客神器（ROI 计算器），也是个人理财、定价测算与业务决策沙盘"
+      ],
+      "production_use_cases": [
+        "房贷提前还款、退休复利与个人财务自由（FIRE）测算器",
+        "SaaS 定价、云成本估算与 B2B 投资回报率（ROI）交互试算页",
+        "经营毛利、产能排班与广告投放敏感度分析沙盘"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Interactive What-If Parameter Simulator: left control panel with synchronized range sliders + exact numeric inputs and 3 scenario presets (Conservative / Base / Optimistic), right real-time KPI summary cards and live reactive chart highlighting the break-even threshold with zero submit button.",
+        "negative_guardrails": "禁止要求用户每次改完数字后点击“计算”按钮才更新图表；每个滑块必须带单位、合理上下界与一键恢复默认值。",
+        "parameters": {
+          "core_loop": "Drag Assumption Sliders → Instant Formula Engine → Live KPI + Chart",
+          "latency": "<16ms live reactivity"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-physics-sandbox",
+            "reason": "两者都允许用户通过滑块实时调节参数并观察结果变化",
+            "focus": "多变量试算模拟器基于瞬时静态代数公式（财务/ROI/定价）实时出图；物理与系统动力学沙盒基于连续时间步循环演化，用于观察动态涌现过程。"
+          },
+          {
+            "target_id": "dpf-sim-ab-configurator",
+            "reason": "两者都提供实时滑块/选配控制并即时汇总数字或价格变化",
+            "focus": "多变量试算器侧重抽象假设推演与敏感度图表（决策分析）；产品定制配置器侧重具象 2D/3D 商品外观实时变装、配件互斥校验与下单报价。"
+          },
+          {
+            "target_id": "dpf-sim-scenario-planner",
+            "reason": "两者都通过调节关键假设变量预测未来财务或业务结果",
+            "focus": "What-If 计算器主打单组滑块瞬时交互与单人快速试算；多情景规划沙盒主打“保守 / 基准 / 激进”多分支覆写并列叠加对比，面向管理层严肃财务与排期决策。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-explorable-explanation",
+          "dpf-ana-exec-dashboard",
+          "dpf-cre-spreadsheet-app"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-whatif-calculator"
+    },
+    {
+      "id": "dpf-sim-physics-sandbox",
+      "name": "实时物理与系统动力学沙盒",
+      "aliases": [
+        "Interactive Physics / System Sandbox",
+        "2D/3D Simulation Toy"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "calc-sandbox",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "参数模拟与实时沙盒"
+      ],
+      "summary": "基于连续时间步（`requestAnimationFrame`）运行真实物理规律、生态演化或传染/队列系统模型的交互画布，用户可实时投放对象、调节重力/阻力/速率并观察涌现现象。",
+      "distinguishing_features": [
+        "核心是“连续演化的规则引擎 + 直接操纵画布”：支持播放/暂停、倍速调节、单步推进与一键重置初始态",
+        "画布旁附带极简实时状态仪表（如粒子数、能量守恒曲线或群体占比折线），把抽象微分方程变成肉眼可见的直觉",
+        "极佳适配科学教育、博弈论演示（如谢林隔离模型）、物理实验与创意交互玩具"
+      ],
+      "production_use_cases": [
+        "物理光学/力学/弹簧阻尼交互实验室（PhET 范式）",
+        "系统动力学、排队论、传染病 SIR 与生态捕食者模拟",
+        "流体、粒子群（Boids）与细胞自动机（Conway's Game of Life）沙盒"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Real-Time Interactive Physics/System Dynamics Sandbox: central HTML5 Canvas/SVG simulation running a deterministic requestAnimationFrame loop, direct click-to-spawn/drag interaction, Play/Pause/Step/Reset transport controls, 3–5 rule sliders, and a live mini time-series telemetry plot.",
+        "negative_guardrails": "禁止使用不稳定帧率步长导致不同刷新率屏幕物理爆炸（应采用固定时间步 `dt` 钳制）；必须提供随时暂停与重置。",
+        "parameters": {
+          "core_loop": "Tweak Rules / Direct Manipulation → Fixed-Step Engine → Emergent Visuals",
+          "controls": "Play/Pause/Step/Speed/Reset"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-whatif-calculator",
+            "reason": "两者都允许用户通过滑块实时调节参数并观察结果变化",
+            "focus": "多变量试算模拟器基于瞬时静态代数公式（财务/ROI/定价）实时出图；物理与系统动力学沙盒基于连续时间步循环演化，用于观察动态涌现过程。"
+          },
+          {
+            "target_id": "dpf-sim-algorithm-visualizer",
+            "reason": "两者都在画布上动态演绎抽象规则或原理的运行过程",
+            "focus": "物理/系统沙盒运行连续时间物理或群体规则，强调自由投放与涌现；算法步进可视化器基于离散状态快照，强绑定伪代码行同步高亮与前后单步回退。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-explorable-explanation",
+          "dpf-sim-algorithm-visualizer",
+          "dpf-sim-whatif-calculator"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-physics-sandbox"
+    },
+    {
+      "id": "dpf-sim-api-playground",
+      "name": "API 与提示词调试演练场",
+      "aliases": [
+        "API / Prompt Playground",
+        "Postman / LLM Workbench"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "calc-sandbox",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "参数模拟与实时沙盒"
+      ],
+      "summary": "面向开发者与 AI 工程师的请求-响应实验室：左侧配置端点/模型/系统提示词与温度等超参，右侧实时展示流式响应、HTTP 状态码、耗时、Token 成本与一键导出代码片段。",
+      "distinguishing_features": [
+        "结构化参数区（Method/URL/Headers/JSON Body 或 Model/Temperature/System Prompt）+ 醒目 `Run` 执行按钮",
+        "响应区清晰展示状态徽章（`200 OK`）、延迟（`412ms`）、Token 用量，并支持 Pretty JSON / Raw / Diff 视图切换",
+        "内置一键复制 `cURL / Python / JS` 集成代码与历史运行快照对比，打通“调试 → 落地代码”最后一公里"
+      ],
+      "production_use_cases": [
+        "大模型提示词与多模型参数调优台（OpenAI / Google AI Studio Playground）",
+        "REST / GraphQL API 交互式文档与在线调试器（Postman / Swagger）",
+        "正则表达式、SQL 查询与 Webhook 负载在线演练场"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build an API / LLM Prompt Playground: left request & parameter panel (Endpoint/Model selector, System/User prompt or JSON payload editor, Temperature/Max Tokens sliders, Run button), right live response viewer with status badge, latency/token metrics, Pretty/Raw toggle, and 'Copy as cURL/Python' snippet exporter.",
+        "negative_guardrails": "禁止在前端明文持久化用户 API Key 到公共仓库；参数校验错误须在发送前高亮具体 JSON 行号。",
+        "parameters": {
+          "core_loop": "Configure Request/Params → Execute → Inspect Telemetry & Export Code",
+          "metrics": "Status + Latency + Tokens"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-eval-harness",
+            "reason": "两者都用于调试和验证大模型 Prompt 或接口输出质量",
+            "focus": "API/提示词演练场聚焦单条请求的即席交互试跑与参数探索；批量评测台面向 20–200 条黄金用例矩阵批量跑分，用通过率与回归 Diff 把关上线。"
+          },
+          {
+            "target_id": "dpf-cre-code-ide",
+            "reason": "两者都是开发者日常高频使用的编码与调试工作台",
+            "focus": "集成 IDE 用于长期开发维护完整代码仓库；API 演练场聚焦单个接口/Prompt 的结构化参数试跑、遥测查看与一键生成调用片段。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-eval-harness",
+          "dpf-cre-code-ide",
+          "dpf-ana-log-trace-viewer",
+          "dpf-wfl-config-vault"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-api-playground"
+    },
+    {
+      "id": "dpf-sim-ab-configurator",
+      "name": "实时产品定制配置器",
+      "aliases": [
+        "Live Product Configurator",
+        "Visual Customizer & Pricing"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "calc-sandbox",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "参数模拟与实时沙盒"
+      ],
+      "summary": "左侧为大面积实时变装的 2D/3D 产品展示舞台，右侧为材质、配色、规格与配件选配清单，底部实时汇总总价与交期并自动拦截不兼容配件组合。",
+      "distinguishing_features": [
+        "所选即所见：切换颜色、材质、尺寸或刻字时，左侧产品模型/分层图毫秒级同步刷新并支持多视角切换",
+        "内置依赖与互斥规则引擎（如选配某款轮毂/芯片时自动提示升级电源或隐藏冲突选项），杜绝无效下单",
+        "吸底实时报价栏清晰拆分基础价 + 选配增量价，大幅提升高客单价定制商品的转化率"
+      ],
+      "production_use_cases": [
+        "汽车选配、客制化机械键盘、潮鞋与定制家具在线配置器",
+        "企业级硬件服务器/云主机配置与实时月费报价器",
+        "定制名片、包装盒与品牌周边实时预览下单工具"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Live Visual Product Configurator: large left interactive product preview stage reacting instantly to color, finish, and accessory choices (with view-angle tabs), right grouped option swatches with compatibility constraint handling, and a sticky bottom live price breakdown + summary export.",
+        "negative_guardrails": "禁止在切换选项后整页白屏重载；必须对互斥配件给出清晰原因说明而非静默无反应。",
+        "parameters": {
+          "core_loop": "Pick Variant Swatches → Live Visual + Constraint Check → Sticky Price Quote",
+          "ux": "Visual stage + Option panel"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-whatif-calculator",
+            "reason": "两者都提供实时滑块/选配控制并即时汇总数字或价格变化",
+            "focus": "多变量试算器侧重抽象假设推演与敏感度图表（决策分析）；产品定制配置器侧重具象 2D/3D 商品外观实时变装、配件互斥校验与下单报价。"
+          },
+          {
+            "target_id": "dpf-ana-comparison-matrix",
+            "reason": "两者都服务于高客单价商品的选型与下单前决策",
+            "focus": "产品定制配置器围绕同一款可定制商品自由组合材质/配件并实时看图报价；规格对比决策器横向并列 2–4 款不同候选方案高亮差异。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-whatif-calculator",
+          "dpf-ana-comparison-matrix",
+          "dpf-cre-vector-canvas"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-ab-configurator"
+    },
+    {
+      "id": "dpf-sim-algorithm-visualizer",
+      "name": "算法与状态步进可视化器",
+      "aliases": [
+        "Step-by-Step Algorithm Visualizer",
+        "Execution Trace Animator"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "calc-sandbox",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "参数模拟与实时沙盒"
+      ],
+      "summary": "将抽象代码执行过程拆解为可逐帧前进、后退、变速回放的离散状态快照，同步高亮左侧伪代码当前执行行与右侧数据结构（树/图/数组/指针）的动态变化。",
+      "distinguishing_features": [
+        "核心教学魔法是“代码行 ↔ 数据结构视图 ↔ 变量监视表”三方严格逐帧同步（支持上一步回退！）",
+        "与连续物理沙盒不同，它基于离散状态快照数组（Trace Steps），允许用户反复来回拖动进度条品味关键转折点",
+        "允许用户自定义输入数据集（如手填数组或点击画布设置迷宫障碍）验证边界用例"
+      ],
+      "production_use_cases": [
+        "排序、Dijkstra 最短路径、红黑树与动态规划教学可视化（VisuAlgo）",
+        "CPU 流水线、内存垃圾回收与网络 TCP 握手状态步进演示",
+        "大模型 Attention 权重、Token 采样与状态机执行轨迹可视化"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Step-by-Step Algorithm Visualizer: pre-compute a deterministic array of execution snapshots, sync a live animated data-structure stage (array bars / graph nodes with active pointer highlights) with a synchronized pseudocode line highlighter, variable watch table, and Prev/Play/Next/Speed scrubber controls.",
+        "negative_guardrails": "禁止用不可回退的 `setTimeout` 嵌套地狱写动画（必须生成可双向步进的快照数组）；每步须附一句通俗解说当前发生了什么。",
+        "parameters": {
+          "core_loop": "Custom Input → Generate Step Snapshots → Scrub Forward/Backward",
+          "sync": "Code line ↔ Visual state ↔ Variables"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-physics-sandbox",
+            "reason": "两者都在画布上动态演绎抽象规则或原理的运行过程",
+            "focus": "物理/系统沙盒运行连续时间物理或群体规则，强调自由投放与涌现；算法步进可视化器基于离散状态快照，强绑定伪代码行同步高亮与前后单步回退。"
+          },
+          {
+            "target_id": "dpf-sim-interactive-tutorial",
+            "reason": "两者都是极佳的技术与逻辑交互式学习产品形态",
+            "focus": "算法可视化器侧重“观看与步进控制”以建立直觉；边学边练教程要求学习者亲手在沙盒编写/修改并通过自动化断言测试闯关。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-physics-sandbox",
+          "dpf-sim-interactive-tutorial",
+          "dpf-sim-explorable-explanation"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-algorithm-visualizer"
+    },
+    {
+      "id": "dpf-sim-explorable-explanation",
+      "name": "可探索交互式科普文章",
+      "aliases": [
+        "Explorable Explanation",
+        "Interactive Essay & Scrollytelling"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "learn-story",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "交互教程与认知玩具"
+      ],
+      "summary": "Bret Victor 与 Nicky Case 开创的认知媒介：将深度科普叙事正文与内嵌可拖拽微模拟组件融为一体，读者在阅读段落间直接动手改变行内数字或微画布，用亲手实验代替死记硬背。",
+      "distinguishing_features": [
+        "打破“左边文章、右边死图”的割裂：文章句子里的关键参数本身就是可拖拽滑词（Tangle Scrubber），一拉整段结论与下方微图同步变化",
+        "叙事按“直觉现象 → 动手打破假设 → 揭示底层规律”阶梯递进，每个交互块极度克制，只暴露 1–3 个核心变量",
+        "天然具备极高传播力与阅读留存，是硬核科普、数据新闻与产品原理解说的天花板形态"
+      ],
+      "production_use_cases": [
+        "数学、概率、密码学、机器学习原理交互式科普（Distill / 3Blue1Brown Web / Nicky Case）",
+        "深度数据新闻滚动画报（NYT / The Pudding 范式）",
+        "复杂技术产品架构与算法优势的对外交互式白皮书"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Explorable Explanation interactive article: clean editorial reading column (~68ch) weaving concise narrative prose with 2–3 embedded reactive mini-simulations and draggable inline numeric scrubbers, where tweaking a parameter inside a sentence live-updates both the text conclusions and inline SVG charts.",
+        "negative_guardrails": "禁止把整页做成脱离文字叙事的冷冰冰参数后台；每个内嵌交互块必须服务于当前段落要证明的单一核心洞察。",
+        "parameters": {
+          "core_loop": "Read Claim → Tweak Inline Scrubber/Widget → Verify Insight",
+          "inspiration": "Bret Victor / Nicky Case / The Pudding"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-interactive-tutorial",
+            "reason": "两者都把知识讲解与动手交互结合以提升理解深度",
+            "focus": "可探索科普文章以流畅叙事为主轴、嵌入轻量微实验验证直觉（无对错考试压力）；交互式教程以明确闯关任务、自动判题与进度解锁驱动技能习得。"
+          },
+          {
+            "target_id": "dpf-ana-notebook-lab",
+            "reason": "两者都将文字叙述与可运行的动态图表/计算结果混排于同一页面",
+            "focus": "计算笔记本面向数据分析师暴露完整代码/SQL 单元格追求可复现审计；可探索科普文章面向大众读者彻底隐藏代码，只暴露极简行内滑词与直觉交互。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-physics-sandbox",
+          "dpf-sim-whatif-calculator",
+          "dpf-sim-interactive-tutorial"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-explorable-explanation"
+    },
+    {
+      "id": "dpf-sim-interactive-tutorial",
+      "name": "边学边练分步操作教程",
+      "aliases": [
+        "Interactive Guided Tutorial",
+        "Learn-by-Doing Sandbox"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "learn-story",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "交互教程与认知玩具"
+      ],
+      "summary": "左栏为分步闯关任务指引与提示卡，右栏为真实可运行的练习沙盒，系统自动运行测试用例即时判题并通过进度条与徽章解锁下一关。",
+      "distinguishing_features": [
+        "极短正反馈闭环：读 3 句话概念 → 在右侧沙盒动手改代码/做操作 → 点击验证即时看到每条断言绿勾通过",
+        "提供分级提示（Hint 1 → Hint 2 → 查看参考答案）与一键重置沙盒，兼顾新手防卡死与高阶自主挑战",
+        "显著优于被动看视频教程，适合编程语法、SQL、正则表达式、Git 命令与复杂软件上手引导"
+      ],
+      "production_use_cases": [
+        "SQL / Python / 正则 / Git 交互式闯关学习站（SQLBolt / Learn Git Branching）",
+        "SaaS 产品新手首次进入的交互式引导沙盒",
+        "语言句型改写与 Prompt Engineering 实战闯关课"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Interactive Guided Tutorial Sandbox: top lesson progress stepper, left concise concept + checklist task card with progressive Hints and Reset button, right live interactive workspace with automated assertion checks displaying instant pass/fail feedback and unlocking the next step.",
+        "negative_guardrails": "禁止把左栏写成 2000 字长教材淹没练习任务；判题失败时必须给出具体哪一条期望未满足的友好提示。",
+        "parameters": {
+          "core_loop": "Read Micro-Task → Act in Sandbox → Instant Auto-Check → Unlock Next",
+          "guard": "Progressive hints + instant reset"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-algorithm-visualizer",
+            "reason": "两者都是极佳的技术与逻辑交互式学习产品形态",
+            "focus": "算法可视化器侧重“观看与步进控制”以建立直觉；边学边练教程要求学习者亲手在沙盒编写/修改并通过自动化断言测试闯关。"
+          },
+          {
+            "target_id": "dpf-sim-explorable-explanation",
+            "reason": "两者都把知识讲解与动手交互结合以提升理解深度",
+            "focus": "可探索科普文章以流畅叙事为主轴、嵌入轻量微实验验证直觉（无对错考试压力）；交互式教程以明确闯关任务、自动判题与进度解锁驱动技能习得。"
+          },
+          {
+            "target_id": "dpf-sim-spaced-flashcard",
+            "reason": "两者都致力于通过主动参与而非被动阅读提升学习效果",
+            "focus": "交互式教程适合初次理解新概念与动手实操技能；间隔重复闪卡适合通过遗忘曲线算法对离散知识点、词汇与概念做长期抗遗忘巩固。"
+          },
+          {
+            "target_id": "dpf-sim-practice-drill",
+            "reason": "两者都通过动手作答与自动校验来强化学习效果",
+            "focus": "分步交互教程侧重“零基础新概念引导教学（左讲右练逐步解锁）”；刷题训练场侧重“高密度反复刻意练习、毫秒级自动判题与错题回流巩固”。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-algorithm-visualizer",
+          "dpf-sim-spaced-flashcard",
+          "dpf-cre-markdown-split",
+          "dpf-sim-practice-drill"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-interactive-tutorial"
+    },
+    {
+      "id": "dpf-sim-spaced-flashcard",
+      "name": "间隔重复记忆卡片系统",
+      "aliases": [
+        "Spaced-Repetition Flashcard Engine",
+        "Anki / Active Recall Deck"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "learn-story",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "交互教程与认知玩具"
+      ],
+      "summary": "以主动回忆（Active Recall）与遗忘曲线调度算法（SM-2 / FSRS）为核心：先只亮正面题干，翻转核对背面详解后由用户自评掌握度（生疏/困难/良好/极易），动态安排下次复习时间。",
+      "distinguishing_features": [
+        "单卡沉浸式聚焦舞台：一次只呈现 1 张卡片，支持空格翻面、`1/2/3/4` 数字键秒级打分，全程零鼠标流式刷完今日队列",
+        "顶部清晰展示今日待复习 / 新学 / 已掌握三色计数条，每次打分直接显示下次复习间隔（如 `10m / 1d / 4d / 12d`）",
+        "支持例句语境填空（Cloze Deletion）、发音朗读与卡片牌组掌握热力图"
+      ],
+      "production_use_cases": [
+        "外语词汇、地道表达与专业术语长期记忆系统（Anki / Quizlet）",
+        "医学、法律、面试八股与认证考试高频考点主动回忆",
+        "个人读书笔记与核心思维模型定期重温引擎"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Spaced-Repetition Flashcard Engine (FSRS/SM-2 style): distraction-free centered flip card (Front prompt → Spacebar flip → Back answer + context), 4 keyboard-bound recall rating buttons (Again/Hard/Good/Easy) displaying computed next-review intervals, and a top daily queue progress bar.",
+        "negative_guardrails": "禁止翻面前直接剧透答案；必须支持键盘快捷键（Space + 1–4）保证高频复习时的肌肉记忆流畅度。",
+        "parameters": {
+          "core_loop": "Prompt → Active Recall → Flip → Self-Rate (1–4) → Reschedule",
+          "shortcuts": "Space + 1/2/3/4"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-interactive-tutorial",
+            "reason": "两者都致力于通过主动参与而非被动阅读提升学习效果",
+            "focus": "交互式教程适合初次理解新概念与动手实操技能；间隔重复闪卡适合通过遗忘曲线算法对离散知识点、词汇与概念做长期抗遗忘巩固。"
+          },
+          {
+            "target_id": "dpf-wfl-habit-tracker",
+            "reason": "两者都依赖每日轻量打卡与长期坚持形成个人复利",
+            "focus": "习惯打卡器记录行为本身是否完成（运动/早睡）并用热力图强化连续性；间隔重复闪卡内置认知回忆调度算法，动态决定今天该复习哪张具体知识卡片。"
+          },
+          {
+            "target_id": "dpf-sim-practice-drill",
+            "reason": "两者都是语言学习与备考中最高频的每日练习形态",
+            "focus": "间隔重复闪卡侧重离散记忆点的主动回忆与遗忘曲线排期；交互式训练场侧重真实解题、写代码、造句拼装等带自动判题与错因解析的实操输出。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-interactive-tutorial",
+          "dpf-wfl-habit-tracker",
+          "dpf-wfl-bookmark-vault",
+          "dpf-sim-practice-drill"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-spaced-flashcard"
+    },
+    {
+      "id": "dpf-sim-branching-scenario",
+      "name": "分支决策剧场与情景推演",
+      "aliases": [
+        "Branching Decision Simulator",
+        "Interactive Case & Roleplay"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "learn-story",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "交互教程与认知玩具"
+      ],
+      "summary": "以多回合关键情景卡片呈现真实两难抉择，用户做出选择后立即触发多维资源/状态指标变动（如资金、士气、信任度）并演化出截然不同的后续剧情分支与复盘结局。",
+      "distinguishing_features": [
+        "顶部常驻 3–4 个核心状态计量条（如预算 / 团队信任 / 进度），每次决策不仅推进文本，更产生可量化的权衡代价",
+        "结尾生成“决策路径复盘树”，对比玩家的选择与关键分岔口错过的另一种可能，实现安全环境下的高阶决策训练",
+        "极佳适配管理面试演练、危机公关模拟、商业案例教学与互动叙事游戏"
+      ],
+      "production_use_cases": [
+        "产品经理/管理者高难决策与危机公关情景演练",
+        "外语真实对话场景、销售异议处理与面试博弈模拟",
+        "交互式商业案例教学与科普道德两难剧场"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Branching Decision Scenario Simulator: top HUD showing 3–4 live consequence meters (e.g. Budget, Trust, Velocity), central narrative dilemma card with 2–4 meaningful tradeoff choices, immediate feedback delta animations on meters, and an end-of-run decision-tree debrief summarizing outcomes.",
+        "negative_guardrails": "禁止设计“明显唯一正确 vs 明显愚蠢”的假选项（每个选项都应有真实利弊权衡）；必须允许回溯重玩探索其他分支。",
+        "parameters": {
+          "core_loop": "Read Dilemma → Pick Tradeoff → Mutate Meters & Branch → Debrief",
+          "depth": "Multi-turn state + outcome summary"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-diagnostic-quiz",
+            "reason": "两者都通过多轮选择题交互收集用户倾向并输出总结报告",
+            "focus": "自适应诊断测评器通过静态加权题目在终点一次性输出能力/性格画像；分支决策剧场强调多回合连续剧情演化，每一步选择都会实时改变资源指标与后续局面。"
+          },
+          {
+            "target_id": "dpf-ai-multi-agent-room",
+            "reason": "两者都常用于模拟真实多方博弈、谈判或危机决策场景",
+            "focus": "分支决策剧场由预设结构化状态树驱动，侧重单人体验确定性的权衡后果；多智能体会议室由多个 AI 专家实时开放式辩论，由人类主持人引导收敛共识。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-diagnostic-quiz",
+          "dpf-sim-explorable-explanation",
+          "dpf-ai-multi-agent-room"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-branching-scenario"
+    },
+    {
+      "id": "dpf-sim-diagnostic-quiz",
+      "name": "自适应诊断测评与画像器",
+      "aliases": [
+        "Adaptive Diagnostic Quiz & Profiler",
+        "Assessment & Recommendation Engine"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "learn-story",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "交互教程与认知玩具"
+      ],
+      "summary": "通过 5–12 道精心设计的加权测评题（支持按前题作答动态跳题），在终点自动计算出用户的多维能力雷达/性格象限画像与定制化行动建议清单。",
+      "distinguishing_features": [
+        "区别于简单打分考卷：终点输出的是结构化“诊断报告卡片”（分维度得分 + 所属原型标签 + 3 条可执行下一步建议）",
+        "轻快的一屏一题节奏配平滑进度条，大幅降低中途流失率，且报告页天然适合截图分享或导流至核心工具",
+        "广泛用于能力定级、选型向导（帮用户挑方案/套餐）、健康/学习风格自测与 B2B 成熟度评估"
+      ],
+      "production_use_cases": [
+        "个人技能/英语水平/AI 应用成熟度快速诊断定级器",
+        "电商/SaaS 选型向导（回答 6 题精准推荐最适合的产品方案）",
+        "团队工程效能、合规风险与组织健康度自评报告器"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Adaptive Diagnostic Quiz & Profiler: sleek one-question-per-screen flow with animated progress bar and back navigation, weighted multi-dimension scoring engine, and a rich final Diagnostic Result Card featuring archetype badge, dimension score bars/radar, and tailored action recommendations.",
+        "negative_guardrails": "禁止在最后只冷冰冰甩出一个“72 分”毫无解释；诊断维度评分权重必须透明且每个结论配具体改进动作。",
+        "parameters": {
+          "core_loop": "Answer Weighted Questions → Compute Profile Vector → Tailored Action Report",
+          "output": "Archetype + Dimension bars + Next steps"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-form-builder",
+            "reason": "两者都以一系列结构化问题收集用户输入并支持条件分支",
+            "focus": "表单构建器聚焦高效数据采集入库与业务申请流转；自适应诊断测评器聚焦通过加权模型在终点输出多维画像报告与个性化行动建议。"
+          },
+          {
+            "target_id": "dpf-sim-branching-scenario",
+            "reason": "两者都通过多轮选择题交互收集用户倾向并输出总结报告",
+            "focus": "自适应诊断测评器通过静态加权题目在终点一次性输出能力/性格画像；分支决策剧场强调多回合连续剧情演化，每一步选择都会实时改变资源指标与后续局面。"
+          },
+          {
+            "target_id": "dpf-ana-faceted-directory",
+            "reason": "两者都能帮助用户在海量选项中快速找到最适合自己的方案",
+            "focus": "多维切面图鉴库适合知道自己要什么属性、喜欢主动浏览比对的用户；自适应诊断器适合还不清楚自身需求的新手，通过 6 题问答直接给出定制推荐。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-form-builder",
+          "dpf-sim-branching-scenario",
+          "dpf-ana-comparison-matrix"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-diagnostic-quiz"
+    },
+    {
+      "id": "dpf-ana-exec-dashboard",
+      "name": "高管经营总览驾驶舱",
+      "aliases": [
+        "Executive KPI Overview Dashboard",
+        "Business Health Cockpit"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "monitor-bi",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "指标监控与指挥大屏"
+      ],
+      "summary": "遵循“顶部 4 张核心 KPI 大数卡（含同比环比微趋势）+ 中部 2 张核心主图 + 底部 Top 异常/明细榜”的黄金视觉金字塔，让决策者在 15 秒内掌舵全局经营健康度。",
+      "distinguishing_features": [
+        "全局时间范围与业务线筛选器置顶，一键切换本周/本月/本季时整页指标与图表联动重算",
+        "严格控制单屏信息熵（4–6 张核心卡片封顶），绝不把 20 张微小折线图塞成密密麻麻的监控墙",
+        "每个大数自带比较基准（YoY/MoM 涨跌箭头与目标达成率），避免孤立数字无从判断好坏"
+      ],
+      "production_use_cases": [
+        "SaaS ARR/留存/获客成本月度经营驾驶舱",
+        "电商 GMV、毛利、渠道转化与履约总览后台",
+        "个人年度财务资产、现金流与收支健康看板"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Executive KPI Overview Dashboard: top global date-range & segment filter bar, 4 hero KPI stat cards with delta badges and mini sparklines, 2 primary interactive charts (Trend + Breakdown), and a bottom actionable top-movers/exceptions table with crisp visual hierarchy.",
+        "negative_guardrails": "禁止一屏堆砌超过 8 张复杂图表导致决策者不知先看哪里；每个核心指标必须标明统计口径与对比基准期。",
+        "parameters": {
+          "core_loop": "Pick Timeframe/Segment → Scan 4 KPIs → Drill Into 2 Primary Charts",
+          "hierarchy": "KPI Row → Charts → Exceptions"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-realtime-ops",
+            "reason": "两者都以多卡片指标和图表聚合展示系统或业务运行状态",
+            "focus": "高管经营驾驶舱低频高抽象（日/周/月经营 KPI + 同比），严格控量防信息过载；实时运维监控台秒级高密刷新、强实时心跳与仅异常亮红，专攻值班故障秒级响应。"
+          },
+          {
+            "target_id": "dpf-ana-bi-explorer",
+            "reason": "两者都是企业数据分析体系的核心可视化前端",
+            "focus": "高管驾驶舱呈现预先固化的核心经营结论，适合 15 秒高频例行扫视；自助式 BI 探索台暴露字段货架与动态聚合切片，适合分析师即席下钻追问“为什么”。"
+          },
+          {
+            "target_id": "dpf-ana-product-analytics",
+            "reason": "两者都通过核心指标图表呈现业务健康度",
+            "focus": "高管经营驾驶舱聚焦宏观收入/毛利/营收结果指标；产品事件漏斗与回放台聚焦微观用户点击路径、步骤流失率与真实操作会话录像，直指产品体验优化。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-bi-explorer",
+          "dpf-ana-realtime-ops",
+          "dpf-cre-spreadsheet-app",
+          "dpf-sim-scenario-planner"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-exec-dashboard"
+    },
+    {
+      "id": "dpf-ana-realtime-ops",
+      "name": "实时运维与告警监控台",
+      "aliases": [
+        "Real-Time Ops & Telemetry Console",
+        "Grafana / Datadog Monitor"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "monitor-bi",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "指标监控与指挥大屏"
+      ],
+      "summary": "面向值班工程师与调度中心的高密度暗色/低眩光实时监控台：以毫秒/秒级刷新心跳、系统健康状态灯（Healthy/Degraded/Down）、延迟热图与置顶活跃告警队列为核心。",
+      "distinguishing_features": [
+        "区别于经营驾驶舱：强实时性（Live 脉冲指示灯 + 自动轮询开关），优先暴露“现在哪里挂了、P99 延迟何时飙升”",
+        "采用高对比语义告警色（仅异常项亮红/琥珀，正常服务保持沉静深灰/暗绿），杜绝告警疲劳",
+        "支持鼠标刷选任意尖峰时间窗（Brush Zoom）一键下钻到对应时刻的日志与调用链路"
+      ],
+      "production_use_cases": [
+        "云服务 API QPS、错误率与 P99 延迟实时监控（Grafana / Datadog）",
+        "AI 模型推理集群 GPU 利用率、Token 吞吐与队列积压监视",
+        "物流调度、产线 IoT 设备状态与交易风控实时大屏"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Real-Time Ops & Telemetry Console: dark low-glare interface, top live-streaming pulse indicator with refresh-rate picker (5s/30s/Paused), service health status strip, high-density time-series metric panels (QPS, P99 Latency, Error %), and a pinned active-incidents alert feed with severity badges.",
+        "negative_guardrails": "禁止给正常状态刷满刺眼亮绿色分散对红色故障的注意力；必须明确显示数据最后刷新时间戳与断流状态。",
+        "parameters": {
+          "core_loop": "Stream Live Metrics → Spot Anomaly Spike → Triage Active Alert",
+          "theme": "Low-glare dark + exception-only color"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-exec-dashboard",
+            "reason": "两者都以多卡片指标和图表聚合展示系统或业务运行状态",
+            "focus": "高管经营驾驶舱低频高抽象（日/周/月经营 KPI + 同比），严格控量防信息过载；实时运维监控台秒级高密刷新、强实时心跳与仅异常亮红，专攻值班故障秒级响应。"
+          },
+          {
+            "target_id": "dpf-ana-log-trace-viewer",
+            "reason": "两者是工程可观测性体系中紧密配合的排障双剑客",
+            "focus": "实时监控台负责宏观发现异常（哪个服务 QPS 跌了、P99 延迟飙了）；日志与链路追踪器负责微观定位根因（具体哪一条请求在哪一行 SQL/工具调用报错）。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-log-trace-viewer",
+          "dpf-ana-exec-dashboard",
+          "dpf-wfl-inbox-triage"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-realtime-ops"
+    },
+    {
+      "id": "dpf-ana-bi-explorer",
+      "name": "自助式多维下钻分析工作台",
+      "aliases": [
+        "Self-Service BI & Slice-Dice Explorer",
+        "Tableau / Metabase Builder"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "monitor-bi",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "指标监控与指挥大屏"
+      ],
+      "summary": "把“固定死报表”解放为“自由切片器”：左侧列出数据表维度与指标字段，用户通过拖拽或点选组合 `指标 × 分组维度 × 过滤条件`，即时切换柱/折/透视表并保存为看板卡片。",
+      "distinguishing_features": [
+        "核心引擎是动态聚合查询构建器（Metric + Group By + Filter + Chart Type Switcher），无需每次找数据工程师写 SQL",
+        "支持点击图表任意柱体/扇区触发“向下钻取（Drill-Down：国家 → 城市 → 门店）”与底层明细行穿透",
+        "内置一键切换底层透视数据表与导出 CSV，兼顾探索自由度与数据可核验性"
+      ],
+      "production_use_cases": [
+        "业务分析师与产品经理自助取数与多维归因（Metabase / Superset / Tableau）",
+        "广告投放、销售业绩多维度自由切分与透视表分析",
+        "AI 自然语言转查询（Text-to-SQL / Text-to-Chart）后的可视化精调台"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Self-Service BI & Slice-Dice Explorer: left schema field list (Dimensions vs Metrics), top query shelf (Measure, Group By, Filters) with instant aggregation, central chart-type switcher (Bar / Line / Area / Pivot Table), click-to-drill-down breadcrumb, and CSV export.",
+        "negative_guardrails": "禁止把未聚合的原始百万行明细直接塞给浏览器渲染；图表类型切换必须自动校验当前维度/指标个数是否合法。",
+        "parameters": {
+          "core_loop": "Pick Measure × Dimension × Filter → Dynamic Aggregate → Drill Down",
+          "output": "Chart + Pivot Table + CSV"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-exec-dashboard",
+            "reason": "两者都是企业数据分析体系的核心可视化前端",
+            "focus": "高管驾驶舱呈现预先固化的核心经营结论，适合 15 秒高频例行扫视；自助式 BI 探索台暴露字段货架与动态聚合切片，适合分析师即席下钻追问“为什么”。"
+          },
+          {
+            "target_id": "dpf-ana-notebook-lab",
+            "reason": "两者都支持分析师对底层数据进行深度自由探索与归因",
+            "focus": "自助式 BI 通过无代码拖拽字段和点选切片完成常规多维聚合；计算笔记本通过 Python/SQL 代码单元格胜任复杂清洗、统计建模与可复现叙事分析。"
+          },
+          {
+            "target_id": "dpf-ana-product-analytics",
+            "reason": "两者都用于产品与数据团队下钻追问业务变化原因",
+            "focus": "自助式 BI 擅长通用关系表的多维交叉聚合（按地区/品类汇总金额）；产品分析台原生针对“时序行为事件流”优化，擅长步骤漏斗、留存队列与会话回放。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-exec-dashboard",
+          "dpf-ana-notebook-lab",
+          "dpf-cre-spreadsheet-app"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-bi-explorer"
+    },
+    {
+      "id": "dpf-ana-notebook-lab",
+      "name": "计算笔记本与数据实验台",
+      "aliases": [
+        "Computational Notebook",
+        "Jupyter / Observable / Hex Lab"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "monitor-bi",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "指标监控与指挥大屏"
+      ],
+      "summary": "将“Markdown 分析叙述单元格 + 可独立运行的代码/SQL 单元格 + 紧贴其下的实时表格/图表输出”纵向串联，实现可复现、可审计的探索性数据科学实验。",
+      "distinguishing_features": [
+        "单元格（Cell）级执行粒度：改完某一段清洗逻辑即可单独重跑（或像 Observable 一样按依赖 DAG 自动反应式重算下游单元）",
+        "把“分析思路、真实计算代码、中间数据校验与最终结论图表”合为单一可复现文档，彻底消灭“PPT 数字不知怎么算出来的”黑盒",
+        "支持一键隐藏代码单元格、直接发布为清爽交互式数据报告（Hex / Observable 范式）"
+      ],
+      "production_use_cases": [
+        "数据科学建模、Python/SQL 探索性分析与机器学习实验（Jupyter / Colab）",
+        "前端交互式数据探索与反应式可视化文档（Observable）",
+        "可复现的财务审计、量化回测与科研论文补充材料"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Computational Notebook workspace: vertical stream of reorderable Markdown and Code/SQL cells with individual Run buttons, execution count badges (`[1]`), inline rich outputs (tables, SVG charts, console logs) directly beneath each cell, and a 'Report Mode' toggle hiding code cells.",
+        "negative_guardrails": "禁止丢失单元格执行顺序标记导致隐藏状态困惑；长表格输出须默认分页/折叠截断防止撑爆页面。",
+        "parameters": {
+          "core_loop": "Write Narrative + Code Cell → Execute → Inspect Inline Output",
+          "modes": "Notebook Edit | Clean Report View"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-explorable-explanation",
+            "reason": "两者都将文字叙述与可运行的动态图表/计算结果混排于同一页面",
+            "focus": "计算笔记本面向数据分析师暴露完整代码/SQL 单元格追求可复现审计；可探索科普文章面向大众读者彻底隐藏代码，只暴露极简行内滑词与直觉交互。"
+          },
+          {
+            "target_id": "dpf-ana-bi-explorer",
+            "reason": "两者都支持分析师对底层数据进行深度自由探索与归因",
+            "focus": "自助式 BI 通过无代码拖拽字段和点选切片完成常规多维聚合；计算笔记本通过 Python/SQL 代码单元格胜任复杂清洗、统计建模与可复现叙事分析。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-bi-explorer",
+          "dpf-cre-markdown-split",
+          "dpf-ai-source-notebook"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-notebook-lab"
+    },
+    {
+      "id": "dpf-ana-log-trace-viewer",
+      "name": "日志检索与分布式链路追踪器",
+      "aliases": [
+        "Log & Distributed Trace Inspector",
+        "Kibana / Jaeger / LangSmith"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "monitor-bi",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "指标监控与指挥大屏"
+      ],
+      "summary": "专为排查高并发系统与 AI Agent 多步执行故障打造：顶部为语法查询栏与时间频次直方图，下方为可展开 JSON 详情的高密日志流或按时间瀑布排列的 Span 调用树。",
+      "distinguishing_features": [
+        "顶部微型时间直方图即时标出日志/报错暴增时段，配合级别过滤胶囊（`INFO / WARN / ERROR`）秒级缩小排查范围",
+        "点击单条请求即可展开“分布式 Trace 瀑布树（Span Waterfall）”，看清哪次数据库查询或 LLM 工具调用卡死了整条链路",
+        "每条 Span 右侧展开完整结构化 Input/Output Payload 与精确毫秒耗时，是排查 AI Agent 幻觉与延迟的必备显微镜"
+      ],
+      "production_use_cases": [
+        "AI Agent 多轮工具调用与 LLM 链路追踪观测（LangSmith / Langfuse）",
+        "后端微服务全链路性能排查与线上报错日志检索（Jaeger / Kibana）",
+        "前端埋点事件流与网络请求瀑布调试器"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Log & Distributed Trace Inspector: top query filter bar + mini event-frequency histogram, severity level pills (INFO/WARN/ERROR), central dense log/trace table, and an expandable Span Waterfall drawer showing nested child calls, exact ms durations, and formatted JSON input/output payloads.",
+        "negative_guardrails": "禁止把嵌套 JSON 压成单行无换行长字符串导致无法阅读；必须清晰标出报错 Span 的红色锚点与总耗时占比。",
+        "parameters": {
+          "core_loop": "Filter Query/Time → Pick Trace → Inspect Span Waterfall & JSON",
+          "paradigm": "Jaeger / LangSmith / Datadog APM"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-realtime-ops",
+            "reason": "两者是工程可观测性体系中紧密配合的排障双剑客",
+            "focus": "实时监控台负责宏观发现异常（哪个服务 QPS 跌了、P99 延迟飙了）；日志与链路追踪器负责微观定位根因（具体哪一条请求在哪一行 SQL/工具调用报错）。"
+          },
+          {
+            "target_id": "dpf-ai-autonomous-runner",
+            "reason": "两者都展示了复杂任务或请求的多步骤执行过程",
+            "focus": "自主执行监视器面向前台用户，以通俗计划清单与电脑视窗直播实时推进；日志与链路追踪器面向后台排障工程师，以精确毫秒瀑布树与原始 JSON 载荷做微观审计。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-realtime-ops",
+          "dpf-ai-autonomous-runner",
+          "dpf-sim-api-playground"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-log-trace-viewer"
+    },
+    {
+      "id": "dpf-ana-faceted-directory",
+      "name": "多维切面筛选图鉴库",
+      "aliases": [
+        "Faceted Catalog & Instance Gallery",
+        "Structured Directory & Library"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "compare-curate",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "检索、比对与图鉴库"
+      ],
+      "summary": "左栏为可叠加的分类树与受控切面胶囊（带实时命中计数），主区为高辨识度卡片网格，点击进入详情页或一键加入对比与组合，专攻大规模实例的发现、辨别与挑选。",
+      "distinguishing_features": [
+        "核心认知价值是“多维正交收敛”：每次点选切面都实时更新剩余匹配数与顶部可关闭的已选筛选标签，杜绝死胡同零结果",
+        "卡片直接承载可感知样本（视觉图/代码/原型）+ 关键属性标签，无需逐个点进详情就能快速初筛",
+        "正是本图鉴项目、Mobbin 设计灵感库、开源组件目录与现代电商选品站的底层黄金产品形态"
+      ],
+      "production_use_cases": [
+        "领域知识图鉴、UI 灵感库、字体库与开源工具目录（Mobbin / Raycast Store）",
+        "多属性电商选品、课程目录与模板市场",
+        "企业内部组件库、数据资产目录与供应商名录"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Faceted Catalog & Instance Gallery web app: left taxonomy tree + multi-select controlled facet pills with live match counts, top instant search & active filter chips, central visual specimen card grid, detail modal, and floating multi-item compare dock.",
+        "negative_guardrails": "禁止筛选条件叠加后不显示当前已选条件标签或缺少一键重置；无结果时须提供清晰的放宽筛选建议。",
+        "parameters": {
+          "core_loop": "Filter Facets / Search → Scan Visual Cards → Inspect & Compare",
+          "key_ux": "Live counts + removable chips"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-diagnostic-quiz",
+            "reason": "两者都能帮助用户在海量选项中快速找到最适合自己的方案",
+            "focus": "多维切面图鉴库适合知道自己要什么属性、喜欢主动浏览比对的用户；自适应诊断器适合还不清楚自身需求的新手，通过 6 题问答直接给出定制推荐。"
+          },
+          {
+            "target_id": "dpf-ana-map-explorer",
+            "reason": "两者都提供多维筛选条件与卡片列表帮助用户探索候选对象",
+            "focus": "多维切面图鉴库聚焦抽象属性、视觉样本与跨维度筛选；地图联动探索器以地理空间视野为核心，强依赖列表卡片与地图图钉的双向悬停和视野重查。"
+          },
+          {
+            "target_id": "dpf-ana-comparison-matrix",
+            "reason": "两者共同构成选型产品中“广度初筛 → 深度决断”的两段闭环",
+            "focus": "切面图鉴库擅长从 50–5000 条海量库中按条件快速收敛出 3 个候选；规格对比矩阵将这 3 个候选吸顶并列并一键高亮差异，完成最终拍板。"
+          },
+          {
+            "target_id": "dpf-ana-semantic-search",
+            "reason": "两者都是从大规模知识或信息库中定位目标的核心入口",
+            "focus": "切面图鉴库提供显性结构化目录与属性过滤，适合用户“逛”与发现未知可能性；AI 语义检索台接受模糊自然语言直问直答，适合带着明确问题快速拿综合结论。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-comparison-matrix",
+          "dpf-ana-semantic-search",
+          "dpf-wfl-bookmark-vault"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-faceted-directory"
+    },
+    {
+      "id": "dpf-ana-comparison-matrix",
+      "name": "规格并列对比决策器",
+      "aliases": [
+        "Side-by-Side Comparison Matrix",
+        "Decision & Spec Diff Table"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "compare-curate",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "检索、比对与图鉴库"
+      ],
+      "summary": "将 2–4 个候选方案（产品、套餐、模型、架构）的头部吸顶锁定并列，纵向按统一属性行逐项对照，提供“仅看差异项（Highlight Diff）”开关，彻底消除多标签页来回切换的决策疲劳。",
+      "distinguishing_features": [
+        "核心提效开关是「高亮差异 / 隐藏相同项」，瞬间把 30 行规格表压缩为真正决定胜负的 5 个分水岭",
+        "顶部候选对象吸顶固定，支持随时增删候选列、标星推荐项以及按个人权重计算综合推荐分",
+        "比纯散文对比清晰十倍，是复杂高客单价决策前的最后一公里收口工具"
+      ],
+      "production_use_cases": [
+        "电子产品机型对比（Apple Compare）、SaaS 订阅套餐对比与云主机选型",
+        "多款大模型 API 能力/价格/上下文窗口并列决策器",
+        "买房/租房、学校申请与求职 Offer 多维加权比对表"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Side-by-Side Comparison Matrix app: sticky top header cards for 2–4 selectable candidates (swap/remove anytime), aligned attribute rows grouped by category, a prominent 'Show Differences Only' toggle with highlighted diff cells, and optional user-adjustable priority weights.",
+        "negative_guardrails": "禁止超过 5 列横向挤爆屏幕；每一行对比维度必须在所有候选对象间保持统一口径，缺失项显式标“—”。",
+        "parameters": {
+          "core_loop": "Pick 2–4 Candidates → Toggle Diff-Only → Decide Winner",
+          "key_toggle": "Highlight differences / Hide identical"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-ab-configurator",
+            "reason": "两者都服务于高客单价商品的选型与下单前决策",
+            "focus": "产品定制配置器围绕同一款可定制商品自由组合材质/配件并实时看图报价；规格对比决策器横向并列 2–4 款不同候选方案高亮差异。"
+          },
+          {
+            "target_id": "dpf-ana-faceted-directory",
+            "reason": "两者共同构成选型产品中“广度初筛 → 深度决断”的两段闭环",
+            "focus": "切面图鉴库擅长从 50–5000 条海量库中按条件快速收敛出 3 个候选；规格对比矩阵将这 3 个候选吸顶并列并一键高亮差异，完成最终拍板。"
+          },
+          {
+            "target_id": "dpf-ana-map-explorer",
+            "reason": "两者常服务于租房、酒店或选址等复杂多维决策场景",
+            "focus": "地图探索器回答“在目标商圈周边有哪些位置合适的选择”；规格对比矩阵回答“挑出来的这 3 套备选在价格、面积与设施上具体差在哪”。"
+          },
+          {
+            "target_id": "dpf-ana-benchmark-leaderboard",
+            "reason": "两者都以规整数据表格呈现多个对象的核心能力指标对比",
+            "focus": "动态评测榜单面向全行业 20–100 个玩家按得分排座次看宏观梯队；规格对比矩阵聚焦用户挑出的 2–4 个入围对象做全维度细节差异核对。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-faceted-directory",
+          "dpf-ana-benchmark-leaderboard",
+          "dpf-sim-whatif-calculator"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-comparison-matrix"
+    },
+    {
+      "id": "dpf-ana-map-explorer",
+      "name": "地图联动空间探索器",
+      "aliases": [
+        "Split Map-List Spatial Explorer",
+        "Geo Discovery Workbench"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "compare-curate",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "检索、比对与图鉴库"
+      ],
+      "summary": "左侧为带筛选条件的结果卡片列表，右侧为实时联动的交互地图（带价格/状态图钉）：悬停列表高亮地图坐标，拖拽缩放地图自动重查视野内（Search as I move）的匹配对象。",
+      "distinguishing_features": [
+        "双向空间联动是灵魂：列表悬停 ↔ 地图标记放大变色，点击地图图钉弹出微型预览卡并同步定位列表",
+        "支持按地理视野边界（Bounding Box）实时刷新、多边形手绘圈选与点位聚合气泡（Marker Clustering）",
+        "天然解决所有“既要看空间位置距离、又要比图片与评价参数”的本地生活与空间决策需求"
+      ],
+      "production_use_cases": [
+        "酒店/民宿预订、租房买房与门店选址探索器（Airbnb / Zillow 范式）",
+        "本地美食探店、充电桩、公园与城市设施空间检索",
+        "物流网点覆盖、户外徒步路线与旅行行程地图规划"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Split Map-List Spatial Explorer: top filter bar (category, price, rating), left scrollable result cards, right interactive spatial map with price/status pins synced bi-directionally on hover/click, plus a 'Search this area' viewport trigger and mobile list/map toggle.",
+        "negative_guardrails": "禁止列表项与地图图钉互不联动各自为政；移动端小屏必须提供悬浮“列表 / 地图”一键切换按钮。",
+        "parameters": {
+          "core_loop": "Pan/Filter Map Area → Hover Sync List ↔ Pin → Inspect Place",
+          "sync": "Bi-directional list-pin highlight"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-faceted-directory",
+            "reason": "两者都提供多维筛选条件与卡片列表帮助用户探索候选对象",
+            "focus": "多维切面图鉴库聚焦抽象属性、视觉样本与跨维度筛选；地图联动探索器以地理空间视野为核心，强依赖列表卡片与地图图钉的双向悬停和视野重查。"
+          },
+          {
+            "target_id": "dpf-ana-comparison-matrix",
+            "reason": "两者常服务于租房、酒店或选址等复杂多维决策场景",
+            "focus": "地图探索器回答“在目标商圈周边有哪些位置合适的选择”；规格对比矩阵回答“挑出来的这 3 套备选在价格、面积与设施上具体差在哪”。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-faceted-directory",
+          "dpf-ana-comparison-matrix",
+          "dpf-wfl-calendar-scheduler"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-map-explorer"
+    },
+    {
+      "id": "dpf-ana-semantic-search",
+      "name": "AI 语义检索与引文问答台",
+      "aliases": [
+        "RAG & Citation Answer Engine",
+        "Perplexity-Style Search App"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "compare-curate",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "检索、比对与图鉴库"
+      ],
+      "summary": "打破传统“十条蓝色链接”范式：输入自然语言问题后，先展示检索到的权威来源卡片，再流式合成带可点击内联编号引用 `[1][2]` 的直接答案，并附带追问建议与溯源侧栏。",
+      "distinguishing_features": [
+        "信任基石是“句级可溯源引用”：正文每一处关键事实紧跟可点击数字角标，点击或悬停即时定位到原始文档/网页摘录片段",
+        "清晰呈现“检索步骤 → 来源集合 → 结构化合成答案 → 深度追问”四段式研究节奏",
+        "既可面向全网实时搜索（Perplexity），也可严格限定在企业/个人私有知识库（RAG 问答台）"
+      ],
+      "production_use_cases": [
+        "全网深度研究与事实核查引擎（Perplexity 范式）",
+        "企业内部制度、技术文档与法务合同私域 RAG 问答台",
+        "学术文献综述与多研报交叉求证助手"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a RAG & Citation Answer Engine UI: centered natural-language search bar with scope selector (Web / Docs / Code), collapsible retrieval-steps indicator, horizontal source cards strip, streaming synthesized answer with clickable inline `[1]` citation pills opening the exact source excerpt, and follow-up question chips.",
+        "negative_guardrails": "严禁生成无引用出处的裸断言或伪造不可点击的假编号；来源摘录必须与正文论点一一对应。",
+        "parameters": {
+          "core_loop": "Ask Natural Query → Retrieve Sources → Grounded Cited Synthesis → Follow-Up",
+          "trust": "Inline `[n]` source grounding"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-source-notebook",
+            "reason": "两者都基于 RAG 检索增强生成带 `[1][2]` 可点击溯源的精准答案",
+            "focus": "AI 语义检索台面向开放海量库或全网做单次/多轮快速问答；多源研究空间强调用左侧复选框封闭锁定特定一手文档集合，并在右侧持续沉淀笔记与多形态输出。"
+          },
+          {
+            "target_id": "dpf-ana-faceted-directory",
+            "reason": "两者都是从大规模知识或信息库中定位目标的核心入口",
+            "focus": "切面图鉴库提供显性结构化目录与属性过滤，适合用户“逛”与发现未知可能性；AI 语义检索台接受模糊自然语言直问直答，适合带着明确问题快速拿综合结论。"
+          },
+          {
+            "target_id": "dpf-ana-curated-feed",
+            "reason": "两者都能帮助知识工作者高效获取行业与领域高价值信息",
+            "focus": "AI 语义检索是“拉取式（Pull）”——带着明确问题主动搜索直答；智能简报聚合器是“推送/订阅式（Push）”——持续跟踪选定信源并自动聚类去重生成每日增量简报。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-source-notebook",
+          "dpf-ana-faceted-directory",
+          "dpf-ai-chat-artifact"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-semantic-search"
+    },
+    {
+      "id": "dpf-ana-benchmark-leaderboard",
+      "name": "动态评测榜单与竞技场",
+      "aliases": [
+        "Benchmark Leaderboard & Arena",
+        "Ranked Eval & Elo Matrix"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "compare-curate",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "检索、比对与图鉴库"
+      ],
+      "summary": "以可按多维指标动态排序的排行榜为主体，配合类别筛选（开源/闭源、价格区间）、分数视觉进度条以及可选的“双盲 A/B 投票竞技场”，持续追踪生态头部玩家格局。",
+      "distinguishing_features": [
+        "表格每一列指标（综合 Elo、推理、代码、速度、成本）支持一键升降序重排与 Pareto 性价比散点视角切换",
+        "显式标注评测集版本、更新时间戳、置信区间（±误差）与许可协议徽章，保障榜单公信力",
+        "竞技场变体允许用户匿名盲测两个输出并投票，直接驱动真实人类偏好排名更新"
+      ],
+      "production_use_cases": [
+        "AI 大模型能力与速度/成本综合天梯榜（LMSYS Arena / Artificial Analysis）",
+        "开源框架性能基准测试与硬件跑分排行榜",
+        "社区众包盲测投票与作品打榜平台"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "team_sync",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Dynamic Benchmark Leaderboard web app: top category/license filter pills and search box, sortable ranked table with medal badges, inline horizontal score bars, confidence-interval tags (`±4`), cost-vs-quality toggle, and transparent benchmark version/methodology footer.",
+        "negative_guardrails": "禁止隐藏评测日期与口径说明；排序字段必须支持直观的数值条对齐比较而非纯枯燥文本数字。",
+        "parameters": {
+          "core_loop": "Filter Tier → Sort by Metric → Compare Top Contenders",
+          "transparency": "Version + Date + CI margin"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-comparison-matrix",
+            "reason": "两者都以规整数据表格呈现多个对象的核心能力指标对比",
+            "focus": "动态评测榜单面向全行业 20–100 个玩家按得分排座次看宏观梯队；规格对比矩阵聚焦用户挑出的 2–4 个入围对象做全维度细节差异核对。"
+          },
+          {
+            "target_id": "dpf-ai-eval-harness",
+            "reason": "两者都依赖结构化基准数据集对模型或方案输出量化评分",
+            "focus": "公开评测榜单展示各模型在固定公共基准上的最终排名；批量评测台面向自家私有业务测试集，逐条排查提示词改动后的回归失败用例。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-comparison-matrix",
+          "dpf-ai-eval-harness",
+          "dpf-ana-faceted-directory"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-benchmark-leaderboard"
+    },
+    {
+      "id": "dpf-wfl-project-tracker",
+      "name": "多视图项目与议题追踪器",
+      "aliases": [
+        "Multi-View Issue & Project Tracker",
+        "Linear / Jira Workspace"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "task-ops",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "任务调度与记录管理"
+      ],
+      "summary": "以结构化任务/议题（ID、优先级、状态、负责人、周期）为原子，提供列表、看板（Kanban）与路线图三视图无缝切换和极速键盘流转，驱动研发与跨部门交付。",
+      "distinguishing_features": [
+        "极速任务录入与状态流转：支持 `C` 创建、`L` 贴标签、看板列拖拽变更状态与右侧抽屉详情不跳页",
+        "内置周期（Cycle/Sprint）燃尽进度与阻塞依赖标记，一眼识别本周交付风险",
+        "相比通用多维表，内置强业务语义的状态机（Backlog → Todo → In Progress → In Review → Done）"
+      ],
+      "production_use_cases": [
+        "软件研发缺陷追踪与敏捷迭代管理（Linear / Jira）",
+        "内容生产、设计排期与市场活动跨部门交付看板",
+        "个人复杂项目里程碑与子任务拆解管理"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Linear-style Project & Issue Tracker: left workspace/project sidebar, top view switcher (List / Kanban Board / Cycle Progress) and quick filters, draggable status columns with priority icons and assignee avatars, quick-create modal, and slide-over issue detail drawer.",
+        "negative_guardrails": "禁止把每个任务卡片塞满 10 个杂乱字段（卡片仅露 ID、标题、优先级、状态与负责人即可）；拖拽状态须即时乐观更新。",
+        "parameters": {
+          "core_loop": "Capture Issue → Triage Priority → Move Across Statuses → Ship Cycle",
+          "views": "List | Kanban | Roadmap"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-spreadsheet-app",
+            "reason": "两者都支持在同一份记录上切换表格与看板（Kanban）视图",
+            "focus": "多维表引擎高度通用、强在自定义列类型与公式汇总；项目议题追踪器内置研发/交付专属状态机、优先级、周期燃尽与阻塞依赖工作流。"
+          },
+          {
+            "target_id": "dpf-wfl-crm-pipeline",
+            "reason": "两者都高度依赖多列状态看板拖拽推进业务对象",
+            "focus": "项目议题追踪器管理交付任务，核心关注优先级、阻塞依赖与周期燃尽；CRM 销售管线管理商业机会，核心关注每列金额汇总、赢单加权预测与客户沟通时间轴。"
+          },
+          {
+            "target_id": "dpf-wfl-checklist-runner",
+            "reason": "两者都把复杂工作拆解为可逐项勾选完成的步骤清单",
+            "focus": "项目追踪器处理非标、动态变化的一次性需求与研发议题；SOP 检核表执行器处理高度重复的标准高风险流程，强调模板实例化、强制阻断门禁与合规审计留痕。"
+          },
+          {
+            "target_id": "dpf-wfl-service-desk",
+            "reason": "两者都以编号工单/议题流转状态驱动团队解决事项",
+            "focus": "项目追踪器面向内部研发与交付迭代，所有成员共享同一视野；客户工单服务台面向外部客户请求，核心在于 SLA 倒计时与“对外公开回复 vs 对内私密备注”的严格隔离。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-inbox-triage",
+          "dpf-wfl-diff-reviewer",
+          "dpf-cre-block-editor"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-project-tracker"
+    },
+    {
+      "id": "dpf-wfl-crm-pipeline",
+      "name": "销售管线与客户关系工作台",
+      "aliases": [
+        "CRM Pipeline & Deal Desk",
+        "HubSpot / Attio Workspace"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "task-ops",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "任务调度与记录管理"
+      ],
+      "summary": "以金额加权的漏斗阶段看板（线索 → 需求确认 → 方案报价 → 商务谈判 → 赢单）为核心，联动客户 360° 沟通时间轴与加权营收预测，让每一笔商机推进透明可控。",
+      "distinguishing_features": [
+        "看板每列顶部自动汇总该阶段商机数量、总金额与按赢单概率折算的加权预测额（Weighted Pipeline）",
+        "点开任意商机进入客户 360° 档案：邮件往来、会议记录、关联联系人与下一步跟进提醒自动聚合于时间轴",
+        "高亮超期未跟进的“停滞商机（Rotting Deals）”警示标，主动催促销售及时挽救"
+      ],
+      "production_use_cases": [
+        "B2B 销售商机管线与季度业绩预测（HubSpot / Attio）",
+        "投资机构项目 Sourcing 漏斗与招聘候选人 ATS 推进台",
+        "自由职业者与小型工作室客户线索/报价/回款管理"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a CRM Deal Pipeline Workbench: stage columns (Lead, Qualified, Proposal, Negotiation, Won) displaying live total & weighted forecast dollar sums per stage, draggable deal cards with value/close-date/stale warnings, and a 360° deal detail drawer with activity timeline.",
+        "negative_guardrails": "禁止把 CRM 做成没有金额汇总与赢单概率的普通任务看板；必须清晰提示超期停滞商机与下一步行动日期。",
+        "parameters": {
+          "core_loop": "Capture Lead → Advance Stage → Log Touchpoints → Close Forecast",
+          "rollups": "Count + Raw $ + Weighted $"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-wfl-project-tracker",
+            "reason": "两者都高度依赖多列状态看板拖拽推进业务对象",
+            "focus": "项目议题追踪器管理交付任务，核心关注优先级、阻塞依赖与周期燃尽；CRM 销售管线管理商业机会，核心关注每列金额汇总、赢单加权预测与客户沟通时间轴。"
+          },
+          {
+            "target_id": "dpf-wfl-inbox-triage",
+            "reason": "两者都是面向外部客户沟通的业务推进高频工作台",
+            "focus": "收件箱分拣台按时间流处理高频零散消息与工单，追求快速清零响应；CRM 管线以长期客户/商机实体为中心聚合历史往来与营收预测。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-calendar-scheduler",
+          "dpf-wfl-inbox-triage",
+          "dpf-ana-exec-dashboard",
+          "dpf-wfl-service-desk"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-crm-pipeline"
+    },
+    {
+      "id": "dpf-wfl-calendar-scheduler",
+      "name": "日程排班与预约协调器",
+      "aliases": [
+        "Calendar & Booking Scheduler",
+        "Cal.com / Calendly Paradigm"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "task-ops",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "任务调度与记录管理"
+      ],
+      "summary": "将个人/团队忙闲规则与跨时区可用时段转化为极简双栏预约页：左侧选日期、右侧点选可用时段槽并一键确认，彻底消灭“你周三下午有空吗”的来回拉扯。",
+      "distinguishing_features": [
+        "核心逻辑是“可用性规则引擎（工作时段 + 缓冲时间 + 自动扣减已有日历冲突 + 访客本地时区自动换算）”",
+        "双态合一：对外是极简 3 步预约落地页（选日期 → 选时段 → 填信息确认），对内是周/月排班视图与会议类型管理",
+        "预约成功瞬间自动生成日程邀请、视频会议链接与改期/取消自助入口"
+      ],
+      "production_use_cases": [
+        "顾问咨询、客户演示、面试约面与医生/服务预约（Cal.com / Calendly）",
+        "团队多成员轮询分配（Round-Robin）会议调度器",
+        "教室、会议室与共享设备分时段预订系统"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Calendar & Booking Scheduler app: clean 3-column booking card (Host & meeting duration info on left, interactive monthly date picker in center, available time-slot pills with timezone selector on right), transitioning cleanly to a confirmation form and instant booking receipt.",
+        "negative_guardrails": "严禁省略时区显示与切换器；不可预约日期和已被占用的时段必须明确置灰不可点击。",
+        "parameters": {
+          "core_loop": "Compute Free Slots → Pick Date/Time (TZ-Aware) → Confirm & Invite",
+          "steps": "Date → Slot → Details → Confirmed"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-wfl-automation-rules",
+            "reason": "两者都在后台依赖自动规则减少人工反复协调沟通",
+            "focus": "日程预约协调器专精于时间可用性计算、跨时区转换与双方日历写入；通用规则自动化器面向任意业务事件与跨应用触发动作编排。"
+          },
+          {
+            "target_id": "dpf-wfl-habit-tracker",
+            "reason": "两者都围绕日历与时间周期管理个人或团队安排",
+            "focus": "日程预约协调器解决外部协同与未来具体时段占位；习惯打卡器解决个人日常高频行为的极简勾选与历史连续性复盘。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-crm-pipeline",
+          "dpf-wfl-automation-rules",
+          "dpf-wfl-inbox-triage"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-calendar-scheduler"
+    },
+    {
+      "id": "dpf-wfl-inbox-triage",
+      "name": "高频收件箱与工单分拣台",
+      "aliases": [
+        "Keyboard-First Inbox & Triage Desk",
+        "Superhuman / Helpdesk Queue"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "task-ops",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "任务调度与记录管理"
+      ],
+      "summary": "面向每日数百条消息、邮件或客服工单的“清零（Inbox Zero）”流水线：左列高密未读队列 + 右列完整上下文与快捷回复，通过单键快捷键（`E` 归档 / `H` 延后 / `R` 回复）实现行云流水般分拣。",
+      "distinguishing_features": [
+        "极致键盘流设计：`J/K` 上下切换、`E` 归档、`H` 稍后提醒、`#` 删除，处理完当前一条自动无缝跳入下一条",
+        "智能分类标签（重要 / 待审批 / 通知）与 SLA 倒计时提醒，确保高优工单绝不沉底",
+        "常配 AI 自动起草回复建议与一键归类宏（Macros），将单条处理时间压低 70%"
+      ],
+      "production_use_cases": [
+        "高效率个人邮件客户端与统一消息聚合收件箱（Superhuman / Spark）",
+        "SaaS 客服工单队列、售后申诉与社区审核分拣台（Intercom / Zendesk）",
+        "团队审批流与告警通知集中处理中心"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Keyboard-First Inbox & Triage Desk: split master-detail queue with unread/priority indicators, single-key triage shortcuts (`J/K` navigate, `E` archive, `H` snooze, `R` reply) that auto-advance to the next item, inline quick-reply composer, and an Inbox-Zero completion state.",
+        "negative_guardrails": "禁止每次归档或删除后需要用户手工重新点击下一条；必须提供撤销（Undo Toast）防止手滑误删重要消息。",
+        "parameters": {
+          "core_loop": "Scan Queue → Single-Key Triage (Archive/Snooze/Reply) → Auto-Advance → Inbox Zero",
+          "ux": "Keyboard-first + Undo"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-wfl-crm-pipeline",
+            "reason": "两者都是面向外部客户沟通的业务推进高频工作台",
+            "focus": "收件箱分拣台按时间流处理高频零散消息与工单，追求快速清零响应；CRM 管线以长期客户/商机实体为中心聚合历史往来与营收预测。"
+          },
+          {
+            "target_id": "dpf-ai-human-in-loop",
+            "reason": "两者都呈现左队列右详情的高效批处理审阅流水线",
+            "focus": "高频收件箱分拣台处理人类或系统发来的日常消息/工单；人机协同审批台专门拦截 AI 智能体拟执行的外部高风险动作，侧重副作用预览与改参放行。"
+          },
+          {
+            "target_id": "dpf-wfl-service-desk",
+            "reason": "两者都呈现左队列右会话的高频消息响应处理台",
+            "focus": "高频收件箱分拣台侧重个人极速清零（归档/延后/简短回复）；客户工单服务台面向团队协同售后，内置客户自助进度门户、SLA 升级与内部私密协同备注。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-human-in-loop",
+          "dpf-wfl-project-tracker",
+          "dpf-wfl-crm-pipeline"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-inbox-triage"
+    },
+    {
+      "id": "dpf-wfl-habit-tracker",
+      "name": "习惯打卡与个人目标复盘器",
+      "aliases": [
+        "Habit, Goal & Daily Check-In Tracker",
+        "Streak & Rhythm App"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "task-ops",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "任务调度与记录管理"
+      ],
+      "summary": "围绕每日微小打卡动作（一键勾选/填数值）、连续天火苗（Streak）、周/年日历热力图与阶段性复盘，以低摩擦正反馈帮助个人长期坚持复利习惯。",
+      "distinguishing_features": [
+        "首屏即今日清单（3–7 项核心习惯），单次点击即完成打卡并触发轻量动效与连续天数 +1 反馈",
+        "底部/侧栏用日历热力图或周完成率环形图沉淀历史坚持轨迹，利用“不愿断签”心理强化长期习惯",
+        "支持“宽容跳过/休息日（Freeze）”与极简一句复盘笔记，避免偶尔漏一天导致彻底放弃"
+      ],
+      "production_use_cases": [
+        "个人运动、阅读、写作、早睡与语言学习每日打卡（Streaks / Habitica）",
+        "OKR 周度信心指数更新与个人季度复盘仪",
+        "团队每日站会异步 Check-In 与健康习惯挑战"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Habit & Daily Check-In Tracker: today's clean habit checklist with one-tap check/increment toggles, live streak counters, a 12-week contribution heatmap grid showing consistency, weekly completion ring, and local-storage persistence with quick add/edit.",
+        "negative_guardrails": "禁止把每日打卡流程设计成需要填 5 个表单项的繁琐日报；必须支持补签昨天和轻量跳过休息日。",
+        "parameters": {
+          "core_loop": "One-Tap Daily Check-In → Streak + Heatmap Feedback → Weekly Review",
+          "persistence": "LocalStorage / Cloud sync"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-spaced-flashcard",
+            "reason": "两者都依赖每日轻量打卡与长期坚持形成个人复利",
+            "focus": "习惯打卡器记录行为本身是否完成（运动/早睡）并用热力图强化连续性；间隔重复闪卡内置认知回忆调度算法，动态决定今天该复习哪张具体知识卡片。"
+          },
+          {
+            "target_id": "dpf-wfl-calendar-scheduler",
+            "reason": "两者都围绕日历与时间周期管理个人或团队安排",
+            "focus": "日程预约协调器解决外部协同与未来具体时段占位；习惯打卡器解决个人日常高频行为的极简勾选与历史连续性复盘。"
+          },
+          {
+            "target_id": "dpf-wfl-checklist-runner",
+            "reason": "两者都通过直观勾选框驱动用户按部就班完成事项",
+            "focus": "习惯打卡器面向个人长期日常行为，追求零压力一键勾选与连续天数激励；SOP 检核表执行器面向严谨合规或发版流程，带强制门禁与审计签字导出。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-spaced-flashcard",
+          "dpf-wfl-checklist-runner",
+          "dpf-ana-exec-dashboard"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-habit-tracker"
+    },
+    {
+      "id": "dpf-wfl-converter-utility",
+      "name": "单任务极速转换/处理小工具",
+      "aliases": [
+        "Single-Purpose File/Format Utility",
+        "Squoosh / Transform.tools"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "micro-utility",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "垂直轻量工具与自动化"
+      ],
+      "summary": "零注册、零导航废话、打开即用的单任务极速处理工具：拖入文件或粘贴文本 → 调 2–3 个核心参数即时预览体积/效果对比 → 一键复制或下载（Squoosh / JSON Formatter 范式）。",
+      "distinguishing_features": [
+        "极致“打开→处理→拿走”体验：首屏就是超大虚线拖放区或粘贴框，处理全程优先在浏览器本地完成（隐私安全、零等待）",
+        "图像处理类常配左右分屏拉杆（Before / After Split Slider）+ 压缩前后体积对比徽章（如 `2.4MB → 310KB, -87%`）",
+        "非常适合作为个人开发者高频刚需小工具集或高自然搜索流量的 SEO 获客矩阵"
+      ],
+      "production_use_cases": [
+        "图片压缩/格式转换/去背景（Squoosh / TinyPNG）与 PDF 合并拆分",
+        "JSON 格式化、CSV↔JSON 互转、正则测试、Cron 表达式解析（Transform.tools）",
+        "音频剪辑转码、二维码生成与配色对比度检测工具"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Single-Purpose Instant Utility Tool: zero-clutter layout with prominent drag-and-drop/paste input zone, 2–3 essential parameter controls, instant client-side processing with before/after preview & size-savings badge, and one-click Copy or Download output.",
+        "negative_guardrails": "禁止强迫登录注册或堆砌无关侧边栏菜单；错误格式输入须即时给出清晰报错提示与一键示例数据按钮。",
+        "parameters": {
+          "core_loop": "Drop/Paste Input → Instant Local Transform → Preview & Download",
+          "friction": "Zero login, single-screen"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-markdown-split",
+            "reason": "两者都是极轻量、单页即可运行的个人高频效率小工具",
+            "focus": "双栏源码预览器面向持续创作与编辑结构化文本；单任务转换工具面向“拖入文件/粘贴数据 → 瞬时转换压缩 → 立即下载拿走”的一次性处理。"
+          },
+          {
+            "target_id": "dpf-wfl-automation-rules",
+            "reason": "两者都用于消除枯燥重复的手工格式或数据处理劳动",
+            "focus": "单任务小工具适合偶发即席手工处理（压缩一张图、转一段 JSON）；规则自动化器适合把固定重复流程托管给后台事件自动触发，彻底解放人力。"
+          },
+          {
+            "target_id": "dpf-wfl-config-vault",
+            "reason": "两者都是开发者高频使用的轻量工程效率工具",
+            "focus": "单任务转换工具零登录、无状态、用完即走；多环境配置保险库是有状态的安全协同矩阵，核心在于跨环境差异对齐、默认脱敏遮罩与变更审计留痕。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-markdown-split",
+          "dpf-wfl-diff-reviewer",
+          "dpf-sim-api-playground"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-converter-utility"
+    },
+    {
+      "id": "dpf-wfl-diff-reviewer",
+      "name": "版本差异审阅与批注台",
+      "aliases": [
+        "Side-by-Side Diff & Review Workbench",
+        "GitHub PR / Contract Redline"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "micro-utility",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "垂直轻量工具与自动化"
+      ],
+      "summary": "以红删绿增的行级/词级高亮对比新旧两个版本（代码、文档、合同、提示词或配置），支持逐处挂载行内批注、接受/拒绝单处修改并最终一键签核通过。",
+      "distinguishing_features": [
+        "支持「左右分栏对比（Split Diff）」与「单栏合并对比（Unified Diff）」一键切换，并自动折叠无变更上下文行",
+        "审阅者可直接在任意变更行右侧发起评论线程、提出修改建议（Suggestion）或勾选“已阅”标记进度",
+        "在 AI 时代愈发关键：是人类审阅 AI 自动改代码、改合同、改文案时最不可或缺的信任把关界面"
+      ],
+      "production_use_cases": [
+        "代码 Pull Request 审查与配置文件变更对比（GitHub / GitLab）",
+        "法务合同修订红线（Redline）与编辑校对稿件审阅",
+        "Prompt 版本迭代、AI 改写前后差异核对与逐项采纳"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "human_ai",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Side-by-Side Diff & Review Workbench: top summary bar showing `+additions / -deletions` counts and Split/Unified view toggle, synchronized left (Original) and right (Revised) panes highlighting word/line removals in soft red and additions in soft green, inline comment/accept/reject actions per hunk, and an Approve action.",
+        "negative_guardrails": "禁止在 1000 行文件中仅改了 3 行却不提供“仅看变更块 / 跳转到下一处差异”快捷键；纯颜色标示须配 `+`/`-` 符号兼容色盲。",
+        "parameters": {
+          "core_loop": "Inspect Red/Green Hunks → Comment or Accept/Reject → Approve Revision",
+          "modes": "Split | Unified"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-code-ide",
+            "reason": "两者都以高密等宽代码视图为核心服务软件工程协作",
+            "focus": "集成 IDE 面向编写、运行与调试全项目源码；版本差异审阅台聚焦新旧两版变更块的红绿对比、逐行批注与签核把关。"
+          },
+          {
+            "target_id": "dpf-ai-human-in-loop",
+            "reason": "两者都是人类为 AI 产出或工程变更把关的信任审批界面",
+            "focus": "版本差异审阅台聚焦长文本/代码/合同的逐行红绿内容比对与采纳；人机协同审批台聚焦智能体调用外部工具（发邮件/付款/删库）前的副作用确认与放行。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-code-ide",
+          "dpf-ai-human-in-loop",
+          "dpf-cre-markdown-split"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-diff-reviewer"
+    },
+    {
+      "id": "dpf-wfl-automation-rules",
+      "name": "触发器-动作规则自动化器",
+      "aliases": [
+        "Trigger-Action Rule Builder",
+        "Zapier / IFTTT / Linear Rules"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "micro-utility",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "垂直轻量工具与自动化"
+      ],
+      "summary": "以极简线性卡片链条定义“当 [触发事件 When] 发生，且满足 [条件 Filter]，则自动执行 [动作 Do]”，让非技术用户零代码打通跨应用自动化流水线。",
+      "distinguishing_features": [
+        "相比复杂自由的二维节点画布，采用自上而下的垂直步骤卡片（Step 1 Trigger → Step 2 Condition → Step 3 Action），认知门槛低 80%",
+        "支持在字段输入框中通过变量胶囊（`{{order.email}}`）动态引用上游触发器产出的数据字段",
+        "每个步骤配独立“测试此步（Test Step）”按钮与运行历史日志开关，确保自动化规则上线前可验证"
+      ],
+      "production_use_cases": [
+        "跨应用业务自动化（新表单提交 → 写入多维表 → 发送通知，Zapier / Make）",
+        "邮箱自动归类、智能家居场景联动与记账自动分类规则",
+        "客服工单自动路由与 CRM 商机阶段触发提醒"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Vertical Trigger-Action Automation Rule Builder: top rule toggle (Active/Paused) and Run History tab, central vertical chain of step cards (1. Trigger Event → 2. Optional Condition Filter → 3. Action(s)) with dynamic `{{variable}}` token pills, per-step 'Test Step' dry-run preview, and `+ Add Step` inserter.",
+        "negative_guardrails": "禁止缺少“试运行（Dry Run）”与总开关就让自动化直接对真实生产数据生效；条件逻辑须清晰区分 AND / OR。",
+        "parameters": {
+          "core_loop": "Pick Trigger → Map `{{variables}}` → Test Step → Activate Rule",
+          "layout": "Linear vertical card chain"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-node-flow-editor",
+            "reason": "两者都用于零代码/低代码可视化编排自动化执行流程",
+            "focus": "节点流编排器采用自由二维 DAG 画布，胜任多分支合并与复杂 AI/数据管线；触发器-动作规则器采用线性垂直卡片链（When→If→Do），上手门槛低 80%。"
+          },
+          {
+            "target_id": "dpf-wfl-calendar-scheduler",
+            "reason": "两者都在后台依赖自动规则减少人工反复协调沟通",
+            "focus": "日程预约协调器专精于时间可用性计算、跨时区转换与双方日历写入；通用规则自动化器面向任意业务事件与跨应用触发动作编排。"
+          },
+          {
+            "target_id": "dpf-wfl-converter-utility",
+            "reason": "两者都用于消除枯燥重复的手工格式或数据处理劳动",
+            "focus": "单任务小工具适合偶发即席手工处理（压缩一张图、转一段 JSON）；规则自动化器适合把固定重复流程托管给后台事件自动触发，彻底解放人力。"
+          },
+          {
+            "target_id": "dpf-ai-scheduled-agent",
+            "reason": "两者都在后台按定时或外部事件自动触发执行后续动作",
+            "focus": "传统规则自动化器（Zapier）执行确定性字段搬运与固定条件分支；后台智能体中心能自主阅读网页/邮件做语义研判，仅在满足复杂判断条件时才整理摘要通知人类。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-node-flow-editor",
+          "dpf-cre-form-builder",
+          "dpf-wfl-calendar-scheduler",
+          "dpf-wfl-config-vault"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-automation-rules"
+    },
+    {
+      "id": "dpf-wfl-checklist-runner",
+      "name": "SOP 检核表与合规执行器",
+      "aliases": [
+        "Interactive SOP & Audit Checklist Runner",
+        "Preflight Runbook"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "micro-utility",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "垂直轻量工具与自动化"
+      ],
+      "summary": "将容易漏步的高风险作业（上线发版、飞行前检查、财务关账、入职流程）固化为带分段进度、强制门禁校验、证据附件上传与时间戳签字的交互式执行清单。",
+      "distinguishing_features": [
+        "区别于普通个人待办：支持“模板库 → 实例化发起一次执行 Run”，保留每次执行的完整审计轨迹（谁在几点勾选了哪步）",
+        "关键步骤可设为“硬阻断门禁（Blocker）”，未通过或未附截图/说明前禁止进入下一阶段或点击最终发布",
+        "自动生成可导出的合规验收报告，极大降低人为疏漏引发的线上故障或合规事故"
+      ],
+      "production_use_cases": [
+        "软件版本发布前核查（Release Preflight）与安全上线审计",
+        "医疗/航空/制造现场标准作业程序（SOP）与巡检打卡",
+        "新员工入职、活动执行与视频/文章发布前质检清单"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "team_sync",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Interactive SOP & Audit Checklist Runner: top run title + overall completion progress bar, grouped phases with checkable steps, mandatory 'Gate/Blocker' items requiring a note or pass/fail status before advancing, timestamped completion stamps, and one-click Export Audit Summary.",
+        "negative_guardrails": "禁止把 SOP 模板修改态与实际执行态混在一起导致误改标准流程；关键阻断项须显式标红不可跳过。",
+        "parameters": {
+          "core_loop": "Instantiate Run from SOP → Verify Steps & Gates → Export Audit Log",
+          "value": "Zero-miss repeatable execution"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-wfl-project-tracker",
+            "reason": "两者都把复杂工作拆解为可逐项勾选完成的步骤清单",
+            "focus": "项目追踪器处理非标、动态变化的一次性需求与研发议题；SOP 检核表执行器处理高度重复的标准高风险流程，强调模板实例化、强制阻断门禁与合规审计留痕。"
+          },
+          {
+            "target_id": "dpf-wfl-habit-tracker",
+            "reason": "两者都通过直观勾选框驱动用户按部就班完成事项",
+            "focus": "习惯打卡器面向个人长期日常行为，追求零压力一键勾选与连续天数激励；SOP 检核表执行器面向严谨合规或发版流程，带强制门禁与审计签字导出。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-habit-tracker",
+          "dpf-wfl-project-tracker",
+          "dpf-ai-human-in-loop"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-checklist-runner"
+    },
+    {
+      "id": "dpf-wfl-bookmark-vault",
+      "name": "稍后阅读与个人知识剪藏库",
+      "aliases": [
+        "Read-It-Later & Knowledge Vault",
+        "Raindrop / Readwise Reader"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "micro-utility",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "垂直轻量工具与自动化"
+      ],
+      "summary": "统一收纳网页文章、PDF、论文与摘录的个人知识中转站：自动净化正文排版、支持多色荧光划线批注、双链标签归档与全文检索，将碎片浏览沉淀为可复用素材库。",
+      "distinguishing_features": [
+        "三段式工作流：收件箱（Inbox 稍后读）→ 沉浸阅读器（去广告纯净排版 + 划线记笔记）→ 归档知识库（按标签/主题检索）",
+        "所有荧光高亮摘录自动汇总在右侧笔记栏，支持一键导出 Markdown 喂给写作编辑器或 AI 知识库",
+        "支持卡片封面墙与紧凑列表双视图，兼顾视觉灵感收藏（设计/图片）与深度长文阅读"
+      ],
+      "production_use_cases": [
+        "个人稍后阅读、网页划线与深度素材库（Readwise Reader / Raindrop）",
+        "设计师灵感收藏夹、竞品截图库与研究剪藏",
+        "为 AI 知识库（NotebookLM / RAG）持续喂养高质量精选一手资料"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Read-It-Later & Knowledge Vault app: left folders/tags sidebar (Inbox / Highlights / Archive), center item feed with Grid/List toggle, clean distraction-free article reader with click-to-highlight text and marginalia notes panel, and instant full-text search.",
+        "negative_guardrails": "禁止沦为只存裸 URL 链接的浏览器书签夹（必须支持正文净化预览、摘录高亮与多标签检索）。",
+        "parameters": {
+          "core_loop": "Clip/Save → Clean Read & Highlight → Tag/Search & Reuse",
+          "views": "Inbox | Reader + Highlights | Vault"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-source-notebook",
+            "reason": "两者都用于收集、整理和复用个人精选的高价值参考资料",
+            "focus": "知识剪藏库侧重日常零碎稍后读、净化阅读排版与长期划线归档；多源研究空间侧重针对特定课题挂载一组资料，通过 AI 跨源问答与多形态内容再加工。"
+          },
+          {
+            "target_id": "dpf-cre-block-editor",
+            "reason": "两者共同构成现代个人知识管理（PKM）的“输入 → 输出”闭环",
+            "focus": "剪藏库负责“输入端”的网页收纳、阅读与高亮摘录；块级编辑器负责“输出端”的原创写作、结构重组与观点成文。"
+          },
+          {
+            "target_id": "dpf-cre-outliner-graph",
+            "reason": "两者都是个人知识管理（PKM）体系中的核心底座",
+            "focus": "稍后读剪藏库偏“外部资料输入与阅读划线收纳”；大纲双链图谱偏“内化消化、自主重构观点与建立自有知识网络”。"
+          },
+          {
+            "target_id": "dpf-ana-curated-feed",
+            "reason": "两者都常见于个人日常信息摄取与阅读工作流",
+            "focus": "智能简报聚合器负责上游“从几十个信源实时扫描、降噪筛选值得看的内容”；知识剪藏库负责下游“把精选好文永久保存、精读划线并归档复用”。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-source-notebook",
+          "dpf-cre-block-editor",
+          "dpf-ana-faceted-directory",
+          "dpf-cre-outliner-graph"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-bookmark-vault"
+    },
+    {
+      "id": "dpf-ai-chat-artifact",
+      "name": "对话 + 实时交付物双栏工作台",
+      "aliases": [
+        "Chat + Live Artifact Split Workspace",
+        "Claude Artifacts / Gemini Canvas"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "copilot-canvas",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "对话协同与副驾驶"
+      ],
+      "summary": "AI 时代最具突破性的共创形态：左侧保持自然语言多轮对话迭代，右侧自动弹出独立可编辑、可预览、带版本切换的实体交付物画布（文档、代码、网页原型、图表或幻灯片）。",
+      "distinguishing_features": [
+        "彻底打破“长代码/长文章滚死在狭小聊天气泡里”的困局，把“沟通过程（左）”与“沉淀成品（右）”优雅分离",
+        "右侧交付物支持 `v1 / v2 / v3` 版本回退、源码/实时渲染预览切换、局部选中精准改写与一键下载分享",
+        "适合从 0 到 1 反复打磨结构化产物（写报告、做互动网页、改方案），成为现代 AI 生产力应用的黄金标准"
+      ],
+      "production_use_cases": [
+        "AI 协作写作、前端原型生成与交互式报告共创（Gemini Canvas / Claude Artifacts / v0）",
+        "代码生成与右侧实时沙盒运行调试一体化工作台",
+        "合同起草、教案编写与商业计划书多轮迭代精修"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Chat + Live Artifact Split Workspace: left conversational thread with streaming assistant responses and concise artifact reference cards, right dedicated Artifact Canvas featuring version switcher (`v1/v2`), Preview/Code tabs, direct inline editing, and one-click copy/export.",
+        "negative_guardrails": "禁止把完整长文或大段代码重复倾倒在左侧聊天气泡里（左侧只留简短改动说明与交付物引用卡，成品严格落于右侧画布）。",
+        "parameters": {
+          "core_loop": "Prompt/Iterate (Left) → Live-Render & Version Artifact (Right) → Export",
+          "paradigm": "Canvas / Artifacts split"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-inline-copilot",
+            "reason": "两者都是人机高频共创文档与代码的现代 AI 交互范式",
+            "focus": "对话+交付物双栏工作台适合从 0 到 1 生成完整独立产物并多轮大改；行内幽灵副驾驶嵌入用户已有编辑器，适合“自己主导写作、AI 光标处无感加速与局部改写”。"
+          },
+          {
+            "target_id": "dpf-ai-generative-ui",
+            "reason": "两者都突破了纯文本聊天气泡的限制，在界面中直接产出富交互内容",
+            "focus": "双栏交付物工作台将持久化成品固定在右侧独立画布供反复编辑导出；意图驱动生成 UI 在对话流中按需内联生长一次性交互微组件（如试算卡、选择器）辅助即时决策。"
+          },
+          {
+            "target_id": "dpf-ai-autonomous-runner",
+            "reason": "两者都采用“左对话/规划 + 右主视窗”的双栏 AI 工作台结构",
+            "focus": "对话交付物工作台偏同步即时共创单份文档/网页；长程执行监视器面向耗时数分钟的多工具自主任务，左侧展示动态计划清单、右侧直播终端/浏览器执行过程。"
+          },
+          {
+            "target_id": "dpf-ai-source-notebook",
+            "reason": "两者都支持围绕特定项目与 AI 进行深度多轮知识协同",
+            "focus": "对话交付物工作台侧重“从无到有创造与迭代一份成品”；多源研究空间侧重“严格锚定左侧多份一手资料做零幻觉交叉综合与提炼”。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-markdown-split",
+          "dpf-ai-inline-copilot",
+          "dpf-wfl-diff-reviewer"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-chat-artifact"
+    },
+    {
+      "id": "dpf-ai-inline-copilot",
+      "name": "文档/代码行内幽灵副驾驶",
+      "aliases": [
+        "Inline Contextual Copilot",
+        "Cursor Tab / Notion AI Inline"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "copilot-canvas",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "对话协同与副驾驶"
+      ],
+      "summary": "不打断用户当前心流的嵌入式 AI 形态：在光标处以浅灰幽灵文字（Ghost Text）实时预测补全，或选中文本按 `Cmd+K` 原地浮出微型改写指令条并展示红绿行内 Diff。",
+      "distinguishing_features": [
+        "零窗口切换成本：用户始终停留在文档、表格或代码主画布中，AI 以极轻的 `Tab 采纳 / Esc 忽略` 融入肌肉记忆",
+        "局部 `Cmd+K` 原地改写自动读取前后文语境，给出紧凑行内 Diff 预览（Accept / Reject / Retry），人类掌控每一处落笔",
+        "与独立聊天栏的本质区别：适用于“80% 自己写、20% AI 加速/润色/补全”的高频精修工作"
+      ],
+      "production_use_cases": [
+        "AI 代码编辑器预测补全与局部重构（Cursor Tab / GitHub Copilot）",
+        "文档写作、邮件润色、翻译与表格公式原地生成（Notion AI / Docs）",
+        "SQL 查询自动补全与设计稿文案即时填充"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Inline Contextual Copilot experience inside an editor: muted gray ghost-text autocomplete ahead of the caret (`Tab` to accept, `Esc` to dismiss), plus a `Cmd+K` floating inline prompt bar over selected text that renders an in-place red/green diff with Accept/Reject controls.",
+        "negative_guardrails": "禁止未经用户按 Tab 或 Accept 就粗暴覆盖替换原有正文；行内指令条必须紧贴选区，不遮挡被修改的文本。",
+        "parameters": {
+          "core_loop": "Type/Select → Ghost Preview or `Cmd+K` Inline Diff → Tab/Accept",
+          "friction": "Zero sidebar context switch"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-chat-artifact",
+            "reason": "两者都是人机高频共创文档与代码的现代 AI 交互范式",
+            "focus": "对话+交付物双栏工作台适合从 0 到 1 生成完整独立产物并多轮大改；行内幽灵副驾驶嵌入用户已有编辑器，适合“自己主导写作、AI 光标处无感加速与局部改写”。"
+          },
+          {
+            "target_id": "dpf-ai-voice-multimodal",
+            "reason": "两者都追求极大降低人与 AI 交互的操作摩擦",
+            "focus": "行内副驾驶面向桌面键盘深度创作场景，以光标幽灵字和 `Cmd+K` 静默提效；实时语音多模态伴随体面向免手/移动/实物场景，以全双工自然语音与共享画面实时互动。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-block-editor",
+          "dpf-cre-code-ide",
+          "dpf-wfl-diff-reviewer"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-inline-copilot"
+    },
+    {
+      "id": "dpf-ai-voice-multimodal",
+      "name": "实时语音与多模态伴随体",
+      "aliases": [
+        "Real-Time Voice & Multimodal Live Agent",
+        "Gemini Live / Voice Orb"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "copilot-canvas",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "对话协同与副驾驶"
+      ],
+      "summary": "打破键盘打字局限的全双工实时语音/视觉伴随形态：以呼吸态声波球（Orb）清晰表达“聆听 / 思考 / 说话”状态，支持随时打断插话、摄像头/屏幕画面共享与极简实时字幕流。",
+      "distinguishing_features": [
+        "核心交互是“低延迟全双工 + 随时可打断（Barge-In）”：用户开口瞬间模型停止播报并切换为聆听波形",
+        "极简无压界面：中央动态声波指示器 + 可选实时摄像头/共享屏幕画中画 + 底部静音/切画面/挂断三枚大热区按钮",
+        "极佳适配口语陪练、开车/做饭免手操作、实物故障排查指导与情感陪伴对话"
+      ],
+      "production_use_cases": [
+        "全双工语音助手与实时摄像头识物指导（Gemini Live / ChatGPT Voice）",
+        "一对一外语口语实战陪练与模拟面试官",
+        "移动端免手操作会议纪要、灵感语音捕捉与客服热线"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Real-Time Voice & Multimodal Live Agent interface: centered reactive animated audio orb clearly distinguishing Listening / Thinking / Speaking states, optional compact camera/screen preview tile, subtle live transcript caption strip, and large bottom Mute, Share View, and End Call controls.",
+        "negative_guardrails": "禁止把实时语音界面塞满密集文字菜单与小按钮；必须清晰区分麦克风静音态与正在拾音态以保护用户隐私。",
+        "parameters": {
+          "core_loop": "Speak/Show Camera → Low-Latency Live Reply (Interruptible) → Visual/Audio Cue",
+          "states": "Listening | Thinking | Speaking"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-inline-copilot",
+            "reason": "两者都追求极大降低人与 AI 交互的操作摩擦",
+            "focus": "行内副驾驶面向桌面键盘深度创作场景，以光标幽灵字和 `Cmd+K` 静默提效；实时语音多模态伴随体面向免手/移动/实物场景，以全双工自然语音与共享画面实时互动。"
+          },
+          {
+            "target_id": "dpf-ai-generative-ui",
+            "reason": "两者都在探索超越传统打字聊天框的下一代 AI 原生形态",
+            "focus": "实时语音伴随体弱化屏幕操作、主打全双工听觉与视觉陪伴；动态生成 UI 强化屏幕高信息带宽、按用户意图即时渲染专属可点选图形控件。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-generative-ui",
+          "dpf-sim-branching-scenario",
+          "dpf-ai-chat-artifact"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-voice-multimodal"
+    },
+    {
+      "id": "dpf-ai-generative-ui",
+      "name": "意图驱动动态生成界面",
+      "aliases": [
+        "Generative UI / Ephemeral App",
+        "Intent-to-Interactive-Widget"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "copilot-canvas",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "对话协同与副驾驶"
+      ],
+      "summary": "不再让用户去几十个固定菜单里找功能，而是输入一句自然语言意图后，AI 在回复流中即时拼装并渲染出专属的交互式微组件（如比价滑块、行程日历卡、筛选器或对比表）供用户直接操作。",
+      "distinguishing_features": [
+        "超越纯文字聊天：当用户问“帮我算 200 万房贷 20 年 vs 30 年”时，直接内联渲染一个可拖动利率滑块的交互卡片而非死数字",
+        "组件形态随意图动态按需生长（Ephemeral UI），操作结果可回传给下一轮对话继续收敛决策",
+        "将“自然语言的超高灵活性”与“图形界面的高操作带宽”合二为一，是下一代 AI 应用交互的前沿形态"
+      ],
+      "production_use_cases": [
+        "旅行规划、金融试算与购物导购中的对话内联交互卡片",
+        "企业内部按自然语言临时生成的审批卡、排班器与数据微视图",
+        "个人助手根据当前任务动态组装的一键操作面板"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Generative UI (Intent-to-Widget) prototype: natural-language prompt bar that dynamically renders purpose-built interactive UI components (e.g. a live slider calculator, interactive comparison card, or selectable itinerary schedule) inline within the response stream, feeding user widget state back into follow-up actions.",
+        "negative_guardrails": "禁止强行把简单一句话能答清的问题过度渲染成臃肿组件；动态生成的交互卡片必须遵守统一设计 Token 体系以防风格割裂。",
+        "parameters": {
+          "core_loop": "Express Intent → Render Tailored Interactive Widget → Manipulate & Refine",
+          "principle": "Right UI for the exact moment"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-chat-artifact",
+            "reason": "两者都突破了纯文本聊天气泡的限制，在界面中直接产出富交互内容",
+            "focus": "双栏交付物工作台将持久化成品固定在右侧独立画布供反复编辑导出；意图驱动生成 UI 在对话流中按需内联生长一次性交互微组件（如试算卡、选择器）辅助即时决策。"
+          },
+          {
+            "target_id": "dpf-ai-voice-multimodal",
+            "reason": "两者都在探索超越传统打字聊天框的下一代 AI 原生形态",
+            "focus": "实时语音伴随体弱化屏幕操作、主打全双工听觉与视觉陪伴；动态生成 UI 强化屏幕高信息带宽、按用户意图即时渲染专属可点选图形控件。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-chat-artifact",
+          "dpf-sim-whatif-calculator",
+          "dpf-ana-semantic-search"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-generative-ui"
+    },
+    {
+      "id": "dpf-ai-source-notebook",
+      "name": "多源资料综合研究空间",
+      "aliases": [
+        "Multi-Source Grounded Research Notebook",
+        "NotebookLM Paradigm"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "copilot-canvas",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "对话协同与副驾驶"
+      ],
+      "summary": "三栏闭环研究工作台：左栏勾选挂载的一手资料库（PDF / 网页 / 笔记 / 音视频），中栏严格基于所选来源进行带溯源问答，右栏一键将洞察转化为思维导图、简报、问答卡片或播客音频（NotebookLM 范式）。",
+      "distinguishing_features": [
+        "严格“封闭源锚定（Source Grounding）”：左侧复选框精准控制当前只读哪几份文件，极大压制大模型自由幻觉",
+        "右侧 Studio 面板提供多形态知识再加工（FAQ、学习指南、时间轴、音频概览），让静态资料瞬间活化",
+        "用户可把中栏任意高价值问答一键“钉选（Save to Note）”沉淀为持久化研究笔记"
+      ],
+      "production_use_cases": [
+        "学术论文精读、行业研报交叉综合与书籍研究（NotebookLM）",
+        "法律卷宗、项目文档与访谈录音的跨源事实核对",
+        "个人长期课题研究与多形态内容二次转化工作台"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "human_ai",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Multi-Source Research Notebook (NotebookLM style): left selectable sources panel (PDF/URL/Notes checkboxes + upload), central grounded Q&A chat displaying strict inline source citations, and right Studio panel to transform sources into pinned notes, study guides, timelines, or briefs.",
+        "negative_guardrails": "禁止回答越界引用未被勾选的外部臆测知识而不作声明；来源数量与当前选中数必须在顶部清晰可见。",
+        "parameters": {
+          "core_loop": "Select Sources (L) → Grounded Cited Q&A (C) → Pin & Transform Outputs (R)",
+          "paradigm": "3-Pane Source-Chat-Studio"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-semantic-search",
+            "reason": "两者都基于 RAG 检索增强生成带 `[1][2]` 可点击溯源的精准答案",
+            "focus": "AI 语义检索台面向开放海量库或全网做单次/多轮快速问答；多源研究空间强调用左侧复选框封闭锁定特定一手文档集合，并在右侧持续沉淀笔记与多形态输出。"
+          },
+          {
+            "target_id": "dpf-wfl-bookmark-vault",
+            "reason": "两者都用于收集、整理和复用个人精选的高价值参考资料",
+            "focus": "知识剪藏库侧重日常零碎稍后读、净化阅读排版与长期划线归档；多源研究空间侧重针对特定课题挂载一组资料，通过 AI 跨源问答与多形态内容再加工。"
+          },
+          {
+            "target_id": "dpf-ai-chat-artifact",
+            "reason": "两者都支持围绕特定项目与 AI 进行深度多轮知识协同",
+            "focus": "对话交付物工作台侧重“从无到有创造与迭代一份成品”；多源研究空间侧重“严格锚定左侧多份一手资料做零幻觉交叉综合与提炼”。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ana-semantic-search",
+          "dpf-wfl-bookmark-vault",
+          "dpf-ana-notebook-lab",
+          "dpf-cre-outliner-graph"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-source-notebook"
+    },
+    {
+      "id": "dpf-ai-autonomous-runner",
+      "name": "长程任务规划与执行监视器",
+      "aliases": [
+        "Autonomous Agent Plan & Execution Runner",
+        "Devin / Manus Workspace"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "agent-orchestration",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "智能体编排与自主执行"
+      ],
+      "summary": "面向需要数分钟至数十分钟、调用数十次工具的自主智能体：左侧展示动态更新的计划清单（Plan Checklist）与实时动作日志，右侧以“计算机视窗”实时直播终端、浏览器或文件产出过程。",
+      "distinguishing_features": [
+        "建立人类对长程异步任务信任的核心是“过程透明可干预”：清单逐项打勾、每步工具调用可折叠查看详情、随时支持暂停/纠偏插话",
+        "右侧虚拟工作区提供 `Terminal / Browser / Files / Preview` 四标签页，让用户亲眼看到 Agent 正在做什么",
+        "任务完成后自动汇总最终交付物文件包与关键核验结果，而非让用户翻阅 500 行原始日志"
+      ],
+      "production_use_cases": [
+        "自主软件工程修复、端到端功能开发与测试（Devin / Codex Agent）",
+        "深度全网调研报告生成与多步骤自动化办公（Manus / Deep Research）",
+        "复杂数据处理、批量文件整理与定时后台巡检任务"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Autonomous Agent Execution Runner workspace: left live task plan checklist (pending/running/done states) + collapsible tool-call timeline with Pause/Steer input, right tabbed live computer viewport (Terminal, Browser, Files, Final Deliverables) showing real-time agent progress.",
+        "negative_guardrails": "禁止在长达数分钟的自主执行过程中只展示一个转圈加载图标（黑盒焦虑）；必须提供随时中止与纠偏输入框。",
+        "parameters": {
+          "core_loop": "Submit Goal → Live Plan + Tool Stream → Inspect Live Workspace → Collect Deliverables",
+          "trust": "Glass-box execution"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-log-trace-viewer",
+            "reason": "两者都展示了复杂任务或请求的多步骤执行过程",
+            "focus": "自主执行监视器面向前台用户，以通俗计划清单与电脑视窗直播实时推进；日志与链路追踪器面向后台排障工程师，以精确毫秒瀑布树与原始 JSON 载荷做微观审计。"
+          },
+          {
+            "target_id": "dpf-ai-chat-artifact",
+            "reason": "两者都采用“左对话/规划 + 右主视窗”的双栏 AI 工作台结构",
+            "focus": "对话交付物工作台偏同步即时共创单份文档/网页；长程执行监视器面向耗时数分钟的多工具自主任务，左侧展示动态计划清单、右侧直播终端/浏览器执行过程。"
+          },
+          {
+            "target_id": "dpf-ai-human-in-loop",
+            "reason": "两者共同构成生产级自主智能体“放手干活 + 关键把关”的双面架构",
+            "focus": "自主执行监视器负责长程规划与透明执行常规安全步骤；人机协同审批台在触及高风险外部动作时挂起拦截，等待人类确认或修改参数后放行。"
+          },
+          {
+            "target_id": "dpf-ai-multi-agent-room",
+            "reason": "两者都运用智能体自动化完成超出单轮问答复杂度的任务",
+            "focus": "自主执行监视器强调单一或流水线执行体调用工具落地真实交付物；多智能体会议室强调多个具象角色之间的视角张力、交叉质询与共识收敛。"
+          },
+          {
+            "target_id": "dpf-ai-scheduled-agent",
+            "reason": "两者都由自主智能体在后台调用多种工具完成多步骤任务",
+            "focus": "长程执行监视器面向单次即时委派的复杂任务，强调前台过程直播与随时插话纠偏；定时/事件后台智能体面向 7×24 小时周期巡检，强调触发规则、无异常静默门禁与成本护栏。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-human-in-loop",
+          "dpf-ana-log-trace-viewer",
+          "dpf-ai-chat-artifact"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-autonomous-runner"
+    },
+    {
+      "id": "dpf-ai-human-in-loop",
+      "name": "人机协同审批与接管工作台",
+      "aliases": [
+        "Human-in-the-Loop Approval Queue",
+        "Agent Oversight & Escalation"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "agent-orchestration",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "智能体编排与自主执行"
+      ],
+      "summary": "当 AI 智能体遇到高风险动作（发外部邮件、扣款、改数据库、低置信度判断）时自动暂停挂起，推送至人类审核队列：清晰呈现“AI 拟执行动作 + 推理依据 + 影响范围”，支持一键批准、修改参数后放行或驳回。",
+      "distinguishing_features": [
+        "每张待审批卡片醒目标注风险等级（高/中/低）、置信度分数与具体副作用预览（如将发送给谁、将修改哪几行）",
+        "提供三种精准控制动作：「原样批准（Approve）」「微调后批准（Edit & Run）」「驳回并附指导（Reject）」，而非粗糙的二选一",
+        "是企业敢把 AI Agent 真正接入生产业务流（财务、法务、客服、运维）的必备安全阀"
+      ],
+      "production_use_cases": [
+        "AI 客服大额退款、发邮件与外部沟通前的人工把关审批台",
+        "内容风控、金融反欺诈与医疗辅助诊断低置信度人工复核队列",
+        "AI 运维自动变更数据库/基础设施前的安全门禁（Approval Gate）"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Human-in-the-Loop Agent Approval Queue: left pending-actions queue sorted by risk & SLA, right inspection card detailing Proposed Action, Side-Effects Preview, Agent Confidence & Reasoning, with inline editable parameters and crisp Approve / Edit & Approve / Reject actions.",
+        "negative_guardrails": "严禁隐藏拟执行动作的真实外部影响范围（如收件人、金额、删除对象）；所有审批决定必须写入不可篡改审计日志。",
+        "parameters": {
+          "core_loop": "Agent Pauses at Risk Gate → Human Reviews Side-Effects → Approve / Edit / Reject",
+          "role": "Production safety valve"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-wfl-inbox-triage",
+            "reason": "两者都呈现左队列右详情的高效批处理审阅流水线",
+            "focus": "高频收件箱分拣台处理人类或系统发来的日常消息/工单；人机协同审批台专门拦截 AI 智能体拟执行的外部高风险动作，侧重副作用预览与改参放行。"
+          },
+          {
+            "target_id": "dpf-wfl-diff-reviewer",
+            "reason": "两者都是人类为 AI 产出或工程变更把关的信任审批界面",
+            "focus": "版本差异审阅台聚焦长文本/代码/合同的逐行红绿内容比对与采纳；人机协同审批台聚焦智能体调用外部工具（发邮件/付款/删库）前的副作用确认与放行。"
+          },
+          {
+            "target_id": "dpf-ai-autonomous-runner",
+            "reason": "两者共同构成生产级自主智能体“放手干活 + 关键把关”的双面架构",
+            "focus": "自主执行监视器负责长程规划与透明执行常规安全步骤；人机协同审批台在触及高风险外部动作时挂起拦截，等待人类确认或修改参数后放行。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-autonomous-runner",
+          "dpf-wfl-inbox-triage",
+          "dpf-wfl-diff-reviewer",
+          "dpf-wfl-service-desk"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-human-in-loop"
+    },
+    {
+      "id": "dpf-ai-multi-agent-room",
+      "name": "多智能体分工协作会议室",
+      "aliases": [
+        "Multi-Agent Roleplay & Debate Workspace",
+        "Specialist Crew Room"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "agent-orchestration",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "智能体编排与自主执行"
+      ],
+      "summary": "在同一工作区内显式呈现多个不同专长角色（如产品经理、架构师、红队评审、用户代表）并行产出或轮流辩论，顶部展示角色编排拓扑，底部自动综合共识与分歧清单。",
+      "distinguishing_features": [
+        "每个智能体拥有独立头像、角色徽章与视角约束（如“安全红队专找漏洞”），发言流清晰标注 `@提及` 与相互反驳引用",
+        "人类随时作为“主持人（Moderator）”下场点名某角色深化、调整议题或锁定最终共识结论",
+        "特别适合方案红蓝军对抗评审、头脑风暴多视角碰撞与复杂研究并行分工"
+      ],
+      "production_use_cases": [
+        "产品/架构方案红蓝军评审与风险压力测试会议室",
+        "多角色创意策划、剧本讨论与营销文案多视角打磨",
+        "多专家并行调研汇总（市场 + 技术 + 财务三路综合）"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Multi-Agent Collaboration Room: top specialist roster bar (e.g. Architect, Critic, Designer) with active speaking states, central structured discussion/critique feed color-coded by role, human moderator `@mention` steering input, and a right live Consensus & Open-Risks summary board.",
+        "negative_guardrails": "禁止让所有角色说出车轱辘客套话互相吹捧（必须为不同角色设定张力目标与明确反对职责）；输出必须收敛到右侧结论板。",
+        "parameters": {
+          "core_loop": "Assign Specialist Roles → Parallel/Debate Rounds → Human Steers → Synthesize Consensus",
+          "ux": "Role badges + Consensus board"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-branching-scenario",
+            "reason": "两者都常用于模拟真实多方博弈、谈判或危机决策场景",
+            "focus": "分支决策剧场由预设结构化状态树驱动，侧重单人体验确定性的权衡后果；多智能体会议室由多个 AI 专家实时开放式辩论，由人类主持人引导收敛共识。"
+          },
+          {
+            "target_id": "dpf-ai-autonomous-runner",
+            "reason": "两者都运用智能体自动化完成超出单轮问答复杂度的任务",
+            "focus": "自主执行监视器强调单一或流水线执行体调用工具落地真实交付物；多智能体会议室强调多个具象角色之间的视角张力、交叉质询与共识收敛。"
+          },
+          {
+            "target_id": "dpf-ai-batch-studio",
+            "reason": "两者都能一次性并行调用多次大模型以拓展输出广度",
+            "focus": "多智能体会议室让不同角色围绕同一议题互相辩论、收敛出一份深思熟虑的方案；批量矩阵工坊用“批量输入 × 风格变量”并行产出几十个独立候选变体供人类挑选打包。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-ai-autonomous-runner",
+          "dpf-sim-branching-scenario",
+          "dpf-cre-infinite-whiteboard"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-multi-agent-room"
+    },
+    {
+      "id": "dpf-ai-eval-harness",
+      "name": "提示词与 Agent 批量评测台",
+      "aliases": [
+        "LLM Eval & Regression Test Harness",
+        "Promptfoo / Braintrust Matrix"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "agent-orchestration",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "智能体编排与自主执行"
+      ],
+      "summary": "告别“肉眼试两条就觉得改好了”的玄学调优：以“测试用例行 × 不同 Prompt/模型版本列”的评测矩阵，批量运行自动断言与 LLM-as-a-Judge 打分，用精确通过率与回归 Diff 决定上线。",
+      "distinguishing_features": [
+        "核心视图是横向对比矩阵：同一批 20–200 条黄金测试集（Golden Dataset），并排展示 `v1 基线` vs `v2 新提示词` 的输出、通过率、延迟与单次成本",
+        "顶部汇总红绿回归卡片（`通过率 78% → 92% (+14%) · 退化用例 2 条`），一键过滤仅看“新失败（Regressions）”样本",
+        "是所有严肃 AI 产品从 Demo 迈向可靠生产系统的工程分水岭"
+      ],
+      "production_use_cases": [
+        "大模型提示词迭代、模型选型切换与 RAG 检索质量回归测试（Promptfoo / Braintrust）",
+        "AI Agent 工具调用准确率、格式合规与安全红队自动化批量评测",
+        "机器翻译、摘要与客服话术多版本盲测打分台"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build an LLM Eval & Regression Test Harness: top summary delta cards (Pass Rate %, Avg Latency, Est Cost, Regressions count), filter toggle for 'Failures & Regressions Only', and a matrix table comparing Test Case rows across Model/Prompt Variant columns with Pass/Fail badges, rubric scores, and expandable diff outputs.",
+        "negative_guardrails": "禁止只给一个笼统总平均分而不允许点击下钻到具体退化失败用例；必须清晰区分确定性规则断言与主观 LLM 打分。",
+        "parameters": {
+          "core_loop": "Run Golden Dataset × Variants → Score Assertions → Inspect Regressions → Ship Winner",
+          "paradigm": "Promptfoo / Braintrust"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-api-playground",
+            "reason": "两者都用于调试和验证大模型 Prompt 或接口输出质量",
+            "focus": "API/提示词演练场聚焦单条请求的即席交互试跑与参数探索；批量评测台面向 20–200 条黄金用例矩阵批量跑分，用通过率与回归 Diff 把关上线。"
+          },
+          {
+            "target_id": "dpf-ana-benchmark-leaderboard",
+            "reason": "两者都依赖结构化基准数据集对模型或方案输出量化评分",
+            "focus": "公开评测榜单展示各模型在固定公共基准上的最终排名；批量评测台面向自家私有业务测试集，逐条排查提示词改动后的回归失败用例。"
+          },
+          {
+            "target_id": "dpf-ai-batch-studio",
+            "reason": "两者都采用“批量输入 × 多变体矩阵”的网格界面并行调用模型",
+            "focus": "批量生成工坊服务于创意与运营量产，终点是人工标星挑选满意成品导出；批量评测台服务于质量工程，终点是通过自动化断言与回归打分锁定最优模型/提示词版本。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-api-playground",
+          "dpf-ana-benchmark-leaderboard",
+          "dpf-wfl-diff-reviewer"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-eval-harness"
+    },
+    {
+      "id": "dpf-ai-batch-studio",
+      "name": "AI 批量生成与矩阵变体工坊",
+      "aliases": [
+        "Batch Media/Copy Generation Studio",
+        "Variant Matrix & Curation Grid"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "agent-orchestration",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "智能体编排与自主执行"
+      ],
+      "summary": "告别聊天框里“一次只生成一条、翻屏找半天”的低效模式：以“输入批量素材/变量表 × 生成风格/参数变体”并行生成网格矩阵，支持一键加星挑选、单格重摇（Reroll）与批量打包导出。",
+      "distinguishing_features": [
+        "高吞吐量批量生产范式：一次提交 10 条商品/脚本 × 4 种风格，网格瀑布流并行呈现 40 个候选变体",
+        "每个候选格自带微操作浮层（标星入选 / 同风格微调变体 / 单格重生成 / 复制参数），快速完成“广撒网 → 精挑选”",
+        "底栏汇集已选入选集，一键打包下载 ZIP 或同步推送至发布渠道"
+      ],
+      "production_use_cases": [
+        "电商商品多场景主图、社媒封面与广告创意批量出图工坊",
+        "多语言营销文案、标题 A/B 变体与个性化外发邮件批量生成",
+        "AI 音频/短视频多音色、多钩子开头并行试产与筛选台"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build an AI Batch Generation & Variant Curation Studio: left batch inputs & style-matrix parameters panel, central responsive variant grid showing parallel generation cards with Star/Pick, Reroll, and Refine-Variation hover actions, and a bottom selection tray for bulk export.",
+        "negative_guardrails": "禁止一次批量生成把整个界面卡死无进度反馈（须每张卡片独立展示生成中骨架与就绪状态）；必须支持单独重摇不满意的格位。",
+        "parameters": {
+          "core_loop": "Batch Inputs × Style Matrix → Parallel Grid → Star/Reroll → Bulk Export",
+          "value": "High-throughput exploration + curation"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-multi-agent-room",
+            "reason": "两者都能一次性并行调用多次大模型以拓展输出广度",
+            "focus": "多智能体会议室让不同角色围绕同一议题互相辩论、收敛出一份深思熟虑的方案；批量矩阵工坊用“批量输入 × 风格变量”并行产出几十个独立候选变体供人类挑选打包。"
+          },
+          {
+            "target_id": "dpf-ai-eval-harness",
+            "reason": "两者都采用“批量输入 × 多变体矩阵”的网格界面并行调用模型",
+            "focus": "批量生成工坊服务于创意与运营量产，终点是人工标星挑选满意成品导出；批量评测台服务于质量工程，终点是通过自动化断言与回归打分锁定最优模型/提示词版本。"
+          },
+          {
+            "target_id": "dpf-cre-vector-canvas",
+            "reason": "两者都在现代 AI 设计与内容生产流程中承担视觉产出环节",
+            "focus": "批量变体工坊擅长 1 秒铺出 20 张风格方向候选并快速筛选重摇；图层设计工坊擅长把选中的 1 张主视觉拿来做精确文字排版、对齐与像素级终稿精修。"
+          },
+          {
+            "target_id": "dpf-ai-media-canvas",
+            "reason": "两者都是 AI 时代高频的视觉与创意资产生成工作台",
+            "focus": "批量矩阵工坊强在“批量输入 × 风格网格”高吞吐广撒网挑选；AI 视觉重绘画布强在围绕单张重点画面用蒙版画笔做局部重绘、外扩与参考图精准控制。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-vector-canvas",
+          "dpf-cre-timeline-sequencer",
+          "dpf-ai-eval-harness"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-batch-studio"
+    },
+    {
+      "id": "dpf-cre-outliner-graph",
+      "name": "大纲与双向链接知识图谱",
+      "aliases": [
+        "Outliner & Bidirectional Graph",
+        "Obsidian / Logseq / Workflowy"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "doc-canvas",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "文档与画布创作"
+      ],
+      "summary": "以可无限缩进折叠的节点大纲（Bullet Outliner）和 `[[双向链接]]` 反链引用为原子，配合局部知识图谱视图，把碎片灵感编织为非线性可生长的个人第二大脑。",
+      "distinguishing_features": [
+        "任意层级条目可一键「聚焦下钻（Zoom In）」成为独立子文档，并用 `((块引用))` 在多处复用同一观点而不产生副本漂移",
+        "页面底部自动聚合「反向链接（Backlinks）」与未链接提及，持续暴露跨时间、跨主题的隐性知识连接",
+        "与线性块级文档（Notion）的根本差异在于“网状拓扑优先于树状文件夹”，更适配长期研究与复利写作"
+      ],
+      "production_use_cases": [
+        "个人长期知识库、卡片盒笔记法（Zettelkasten）与学术研究网络（Obsidian / Logseq）",
+        "复杂小说世界观、人物关系与设定资料库管理",
+        "个人每日日志（Daily Notes）驱动的轻量任务与灵感沉淀"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Outliner & Bidirectional Graph notes workspace: infinite collapsible bullet-tree editor supporting `[[wiki-link]]` autocomplete, click-to-zoom breadcrumb path on any bullet, bottom Backlinks reference panel, and a right mini local knowledge-graph preview.",
+        "negative_guardrails": "禁止把双向链接退化成单向超链接（必须自动生成双向反链计数与上下文摘录）；大纲快捷键 Tab/Shift+Tab 缩进必须零延迟响应。",
+        "parameters": {
+          "core_loop": "Indent Bullet → `[[Link]]` Entities → Surface Backlinks & Local Graph",
+          "atom": "Addressable bullet / note node"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-block-editor",
+            "reason": "两者都是高频个人与团队结构化文档知识库工具",
+            "focus": "块级富文档以树状页面和富媒体排版见长，适合对外交付与团队 Wiki；大纲双链图谱以可无限缩进节点与 `[[双向反链]]` 见长，适合网状长期研究与碎片灵感复利连接。"
+          },
+          {
+            "target_id": "dpf-cre-infinite-whiteboard",
+            "reason": "两者都用于打破线性文档束缚、建立非线性知识连接",
+            "focus": "无限画布通过二维空间位置和显式连线做即兴发散聚类；大纲双链图谱保持高密键盘文本输入效率，通过双向链接与局部图谱管理数千条长期沉淀的文字节点。"
+          },
+          {
+            "target_id": "dpf-wfl-bookmark-vault",
+            "reason": "两者都是个人知识管理（PKM）体系中的核心底座",
+            "focus": "稍后读剪藏库偏“外部资料输入与阅读划线收纳”；大纲双链图谱偏“内化消化、自主重构观点与建立自有知识网络”。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-bookmark-vault",
+          "dpf-ai-source-notebook",
+          "dpf-cre-markdown-split"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-outliner-graph"
+    },
+    {
+      "id": "dpf-cre-page-builder",
+      "name": "可视化网页与落地页搭建器",
+      "aliases": [
+        "Visual Web & Landing Page Builder",
+        "Framer / Webflow Paradigm"
+      ],
+      "entity_type": "creation_form",
+      "dimension": "creation",
+      "branch": "asset-studio",
+      "taxonomy_path": [
+        "创作与编辑形态",
+        "媒体与表单工坊"
+      ],
+      "summary": "面向营销落地页、官网与产品发布页的响应式可视搭建台：顶部一键切换桌面/平板/移动三端断点，左侧语义区块库拖放，右侧盒模型/Flex 属性微调并一键发布上线。",
+      "distinguishing_features": [
+        "核心差异于纯图形设计工具（Figma）：所有元素严格遵循真实 CSS 盒模型、响应式断点与语义化 HTML 标签，所见即所得可上线",
+        "内置 Hero / 定价表 / 客户证言 / FAQ 等高转化落地页区块模板与 SEO Meta 面板，非研发团队也能当天上线活动页",
+        "常配一键发布静态站点、自定义域名绑定与内置 A/B 转化埋点能力"
+      ],
+      "production_use_cases": [
+        "SaaS 产品官网、新品发布落地页与活动报名页（Framer / Webflow）",
+        "个人作品集、独立开发者产品主页与 Waitlist 收集页",
+        "营销团队快速复制多渠道广告投放着陆页"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Visual Landing Page Builder: top responsive breakpoint switcher (Desktop 1440 / Tablet 768 / Mobile 390) and Publish button, left semantic section library (Hero, Features, Pricing, FAQ), central live box-model canvas with hover insertion slots, and right style/SEO inspector.",
+        "negative_guardrails": "禁止允许绝对像素定位随意重叠导致移动端崩坏；必须遵循流式/Flex/Grid 响应式布局约束并实时预览窄屏折行。",
+        "parameters": {
+          "core_loop": "Drag Section → Edit Responsive Breakpoints → Publish Live URL",
+          "breakpoints": "Desktop | Tablet | Mobile"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-cre-vector-canvas",
+            "reason": "两者都提供可视化拖拽画布与右侧属性检查器排版界面",
+            "focus": "矢量设计工坊（Figma）产出静态视觉设计稿，自由度最高但需研发二次切图还原；可视化网页搭建器严格遵循 CSS 盒模型与响应式断点，编辑完直接一键发布线上网站。"
+          },
+          {
+            "target_id": "dpf-cre-slide-deck-maker",
+            "reason": "两者都围绕模块化排版区块快速组装对外展示内容",
+            "focus": "幻灯片编排器面向固定 16:9 画幅的线性演讲汇报；可视化网页搭建器面向可滚动、适配桌面/平板/手机三端断点且带交互表单与 SEO 的公开网页。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-ab-configurator",
+          "dpf-ana-product-analytics",
+          "dpf-cre-form-builder",
+          "dpf-ai-media-canvas"
+        ]
+      },
+      "asset_ref": "specimen-dpf-cre-page-builder"
+    },
+    {
+      "id": "dpf-sim-scenario-planner",
+      "name": "多情景分支财务与排期沙盒",
+      "aliases": [
+        "Multi-Scenario Forecast & Planning Sandbox",
+        "Causal / Runway Paradigm"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "calc-sandbox",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "参数模拟与实时沙盒"
+      ],
+      "summary": "超越单组滑块试算的战略推演工作台：在同一套模型上并行维护“保守 / 基准 / 激进”多条情景分支（Scenarios），支持覆写局部关键假设并叠加对比现金流跑道或交付日期曲线。",
+      "distinguishing_features": [
+        "核心结构是「基准模型 + 情景差异覆写层（Assumption Overrides）」：修改某一情景的招聘人数或转化率，不影响基准线",
+        "主图表同时叠加 3 条情景预测曲线与现金耗尽预警线（Runway Zero），高管一眼看懂最坏情况下的安全边际",
+        "支持把“假设变量表”与“情景对比折线/瀑布图”左右联动，比传统 Excel 多 Sheet 复制粘贴安全十倍"
+      ],
+      "production_use_cases": [
+        "创业公司现金流跑道（Runway）、招聘计划与融资情景推演（Runway / Causal）",
+        "供应链产能波动、定价策略调整与利润敏感度多情景对拍",
+        "大型项目里程碑排期在“正常 / 延期 / 加人”三情景下的完工预测"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Multi-Scenario Planning Sandbox: top scenario pill tabs (Base / Optimistic / Conservative + Compare All), left assumption-overrides table highlighting deltas from Base, and right synchronized multi-curve forecast chart showing cash runway / milestone divergence and break-even markers.",
+        "negative_guardrails": "禁止把多情景做成互不关联的独立孤立表（所有情景必须继承同一基准公式并显式高亮覆写项）；图例必须清晰区分三条情景线。",
+        "parameters": {
+          "core_loop": "Clone Base → Override Key Assumptions → Compare Multi-Scenario Curves",
+          "scenarios": "Conservative | Base | Upside"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-whatif-calculator",
+            "reason": "两者都通过调节关键假设变量预测未来财务或业务结果",
+            "focus": "What-If 计算器主打单组滑块瞬时交互与单人快速试算；多情景规划沙盒主打“保守 / 基准 / 激进”多分支覆写并列叠加对比，面向管理层严肃财务与排期决策。"
+          },
+          {
+            "target_id": "dpf-cre-spreadsheet-app",
+            "reason": "两者都广泛用于企业财务模型、预算与跑道预测",
+            "focus": "电子表格自由度极高但做多情景对比极易复制出脆弱的公式错误；多情景规划沙盒原生内置基准继承与情景覆写机制，把多曲线对比与假设差异一等公民化。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-spreadsheet-app",
+          "dpf-ana-exec-dashboard",
+          "dpf-sim-whatif-calculator"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-scenario-planner"
+    },
+    {
+      "id": "dpf-sim-practice-drill",
+      "name": "交互式刷题与实时判题训练场",
+      "aliases": [
+        "Interactive Practice & Auto-Graded Drill Lab",
+        "Duolingo / LeetCode Drill"
+      ],
+      "entity_type": "simulation_form",
+      "dimension": "simulation",
+      "branch": "learn-story",
+      "taxonomy_path": [
+        "模拟、沙盒与交互叙事",
+        "交互教程与认知玩具"
+      ],
+      "summary": "专为高频刻意练习设计的即时反馈闭环：顶部连击进度条 + 中央单题交互区（代码用例/填空/词序拼装/听力听写）+ 提交后毫秒级判题与错因解析，驱动肌肉记忆快速成型。",
+      "distinguishing_features": [
+        "极短单题反馈周期（10–90 秒）：提交即给出绿色通过 / 红色错因高亮、标准参考解与薄弱点标签归档",
+        "内置自适应难度与错题本自动回流机制，优先推送答错或耗时过长的题型，而非机械线性刷完题库",
+        "与「分步教学教程」不同，训练场弱化大段概念讲解，聚焦高密度输出与自动化判题校验"
+      ],
+      "production_use_cases": [
+        "编程语言/SQL/算法在线刷题与自动化测试用例判题（LeetCode / Exercism）",
+        "外语高频造句、听写、跟读与语法刻意练习（Duolingo）",
+        "职业资格考试、金融建模与逻辑推理限时模拟训练"
+      ],
+      "facets": {
+        "interaction_loop": "param_simulate",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Interactive Practice & Auto-Graded Drill Lab: top progress bar + combo streak badge, focused single-challenge prompt card with interactive input (code/fill-in/reorder), instant Check button revealing pass/fail test assertions and concise error explanation, plus a 'Retry Mistakes' queue.",
+        "negative_guardrails": "禁止判错后只显示“回答错误”却不展示期望输出与具体错因定位；错题必须自动收集供结束前集中复练。",
+        "parameters": {
+          "core_loop": "Solve Challenge → Instant Auto-Grade → Inspect Mistake → Mastery Queue",
+          "feedback": "Sub-second pass/fail + diff"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-sim-interactive-tutorial",
+            "reason": "两者都通过动手作答与自动校验来强化学习效果",
+            "focus": "分步交互教程侧重“零基础新概念引导教学（左讲右练逐步解锁）”；刷题训练场侧重“高密度反复刻意练习、毫秒级自动判题与错题回流巩固”。"
+          },
+          {
+            "target_id": "dpf-sim-spaced-flashcard",
+            "reason": "两者都是语言学习与备考中最高频的每日练习形态",
+            "focus": "间隔重复闪卡侧重离散记忆点的主动回忆与遗忘曲线排期；交互式训练场侧重真实解题、写代码、造句拼装等带自动判题与错因解析的实操输出。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-sim-spaced-flashcard",
+          "dpf-ai-voice-multimodal",
+          "dpf-wfl-habit-tracker"
+        ]
+      },
+      "asset_ref": "specimen-dpf-sim-practice-drill"
+    },
+    {
+      "id": "dpf-ana-product-analytics",
+      "name": "产品事件漏斗与会话回放台",
+      "aliases": [
+        "Product Analytics & Session Replay Studio",
+        "PostHog / Mixpanel Paradigm"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "monitor-bi",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "指标监控与指挥大屏"
+      ],
+      "summary": "专为产品与增长团队打造的用户行为分析台：上方用步骤转化漏斗与留存曲线量化流失比例，点击任意流失步骤可直接下钻查看真实用户的操作会话回放（Session Replay）定位 UX 卡点。",
+      "distinguishing_features": [
+        "打通“定量漏斗（哪里掉了 42% 用户）”与“定性回放（用户为什么在按钮前犹豫反复点击）”的黄金诊断闭环",
+        "支持按用户分群（新客/付费/设备端）快速切分对比漏斗转化率，并标注愤怒点击（Rage Click）或报错事件时间戳",
+        "与高管经营看板（看财务大盘）和运维监控（看服务器延迟）正交，直指产品体验与增长转化根因"
+      ],
+      "production_use_cases": [
+        "SaaS 注册引导、支付转化漏斗诊断与留存归因（PostHog / Mixpanel）",
+        "电商加购结账流失排查与表单卡点会话回放",
+        "新功能上线灰度期间的用户采用率与异常交互定位"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Product Analytics & Session Replay workbench: top funnel step builder (e.g. Visit → Signup → Activate → Pay) with step-by-step conversion percentages and drop-off bars, paired with a drill-down session timeline panel highlighting rage-clicks, console errors, and user replay scrub bar.",
+        "negative_guardrails": "禁止只展示冷冰冰的转化率百分比而不允许点击流失柱下钻具体样本；会话回放必须默认遮罩密码与隐私输入框。",
+        "parameters": {
+          "core_loop": "Define Event Funnel → Spot Drop-Off → Drill into Session Replay → Fix UX",
+          "privacy": "PII auto-masking on replay"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-exec-dashboard",
+            "reason": "两者都通过核心指标图表呈现业务健康度",
+            "focus": "高管经营驾驶舱聚焦宏观收入/毛利/营收结果指标；产品事件漏斗与回放台聚焦微观用户点击路径、步骤流失率与真实操作会话录像，直指产品体验优化。"
+          },
+          {
+            "target_id": "dpf-ana-bi-explorer",
+            "reason": "两者都用于产品与数据团队下钻追问业务变化原因",
+            "focus": "自助式 BI 擅长通用关系表的多维交叉聚合（按地区/品类汇总金额）；产品分析台原生针对“时序行为事件流”优化，擅长步骤漏斗、留存队列与会话回放。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-page-builder",
+          "dpf-ana-map-explorer",
+          "dpf-ana-bi-explorer"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-product-analytics"
+    },
+    {
+      "id": "dpf-ana-curated-feed",
+      "name": "多维信息流与智能简报聚合器",
+      "aliases": [
+        "Curated Signal Feed & Intelligence Digest",
+        "Feedly / Intelligence Radar"
+      ],
+      "entity_type": "analytics_form",
+      "dimension": "analytics",
+      "branch": "compare-curate",
+      "taxonomy_path": [
+        "数据看板与探索分析",
+        "检索、比对与图鉴库"
+      ],
+      "summary": "面向高信噪比情报追踪的定时聚合阅读台：左侧按行业主题与权威信源分组订阅，主区自动聚类去重同一事件的多源报道并附 AI 一句话要点摘要，支持一键归档或转存研究库。",
+      "distinguishing_features": [
+        "核心价值是“降噪与聚类”：把 100 条 RSS/新闻/论文/更新日志按事件簇合并，剔除重复转载与标题党",
+        "支持「高密速览流（Headline Scan）」与「每日/每周智能简报（Digest View）」双视角切换，10 分钟扫完行业全貌",
+        "与主动搜索（带问题去查）互补，专攻“持续跟踪未知变化（What changed since yesterday?）”"
+      ],
+      "production_use_cases": [
+        "行业竞品动态、政策法规更新与前沿论文追踪雷达（Feedly / Inoreader）",
+        "投研分析师每日早报聚合与舆情异动提醒",
+        "个人高信噪比 RSS 订阅、播客与 Newsletter 统一阅读中心"
+      ],
+      "facets": {
+        "interaction_loop": "query_insight",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "solo_tool",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "content_growth"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Curated Signal Feed & Intelligence Digest app: left topic & source folders with unread counters, top Today/Digest view switcher and noise-filter pills, main deduplicated story cards showing source cluster count, 1-line AI takeaway, and quick Save-to-Vault / Mark-Read actions.",
+        "negative_guardrails": "禁止做成无止境算法推荐刷屏的成瘾瀑布流（必须有清晰“已读完今日简报”终点线与来源溯源链接）。",
+        "parameters": {
+          "core_loop": "Ingest Multi-Sources → Cluster & Summarize → Scan Digest → Save Signal",
+          "ux": "Finite daily completion line"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ana-semantic-search",
+            "reason": "两者都能帮助知识工作者高效获取行业与领域高价值信息",
+            "focus": "AI 语义检索是“拉取式（Pull）”——带着明确问题主动搜索直答；智能简报聚合器是“推送/订阅式（Push）”——持续跟踪选定信源并自动聚类去重生成每日增量简报。"
+          },
+          {
+            "target_id": "dpf-wfl-bookmark-vault",
+            "reason": "两者都常见于个人日常信息摄取与阅读工作流",
+            "focus": "智能简报聚合器负责上游“从几十个信源实时扫描、降噪筛选值得看的内容”；知识剪藏库负责下游“把精选好文永久保存、精读划线并归档复用”。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-bookmark-vault",
+          "dpf-ai-scheduled-agent",
+          "dpf-ana-semantic-search"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ana-curated-feed"
+    },
+    {
+      "id": "dpf-wfl-service-desk",
+      "name": "客户自助门户与工单服务台",
+      "aliases": [
+        "Service Desk & External Client Portal",
+        "Zendesk / Linear Asks / Portal"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "task-ops",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "任务调度与记录管理"
+      ],
+      "summary": "打通外部客户与内部交付团队的双轨协作门户：外部客户通过自助表单提交请求并查看脱敏进度条，内部客服/工程师在同一工单下使用“内部私密备注”协同排查并受 SLA 倒计时约束。",
+      "distinguishing_features": [
+        "严格的「对外公开回复（Public Reply）」与「对内私密讨论（Internal Note，黄色高亮防误发）」视觉隔离机制",
+        "每张工单醒目挂载 SLA 首次响应与解决倒计时徽章，临近超时自动升级预警",
+        "与内部项目看板的本质差异在于“外部干系人可见性控制与服务承诺履约”"
+      ],
+      "production_use_cases": [
+        "B2B SaaS 技术支持工单系统与客户自助进度门户（Intercom / Zendesk）",
+        "设计/咨询/软件外包工作室的客户需求提交与交付验收门户",
+        "企业内部 IT 报修、法务审核与 HR 服务台（Service Desk）"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "team_sync",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Service Desk & Client Portal workbench: left ticket queue with live SLA countdown badges and priority tags, center conversation thread strictly separating Public Customer Replies from amber-tinted Internal Team Notes, and right customer context + status/macro sidebar.",
+        "negative_guardrails": "严禁将对外回复输入框与对内备注输入框做成相同底色（极易导致内部吐槽误发给外部客户）；必须明确显示 SLA 剩余时间。",
+        "parameters": {
+          "core_loop": "Client Submits Request → Track SLA → Internal Note / Public Reply → Resolve",
+          "safety": "Strict Public vs Internal lane"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-wfl-project-tracker",
+            "reason": "两者都以编号工单/议题流转状态驱动团队解决事项",
+            "focus": "项目追踪器面向内部研发与交付迭代，所有成员共享同一视野；客户工单服务台面向外部客户请求，核心在于 SLA 倒计时与“对外公开回复 vs 对内私密备注”的严格隔离。"
+          },
+          {
+            "target_id": "dpf-wfl-inbox-triage",
+            "reason": "两者都呈现左队列右会话的高频消息响应处理台",
+            "focus": "高频收件箱分拣台侧重个人极速清零（归档/延后/简短回复）；客户工单服务台面向团队协同售后，内置客户自助进度门户、SLA 升级与内部私密协同备注。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-inbox-triage",
+          "dpf-wfl-crm-pipeline",
+          "dpf-ai-human-in-loop"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-service-desk"
+    },
+    {
+      "id": "dpf-wfl-config-vault",
+      "name": "多环境凭据与配置保险库",
+      "aliases": [
+        "Secret, Env & Config Matrix Vault",
+        "Doppler / 1Password Env Manager"
+      ],
+      "entity_type": "workflow_form",
+      "dimension": "workflow",
+      "branch": "micro-utility",
+      "taxonomy_path": [
+        "效率工具与协作工作流",
+        "垂直轻量工具与自动化"
+      ],
+      "summary": "专为开发者与工程团队设计的环境变量与密钥安全矩阵：按 `Dev / Staging / Prod` 列对齐展示配置项，默认星号脱敏遮罩、点击按需显影或一键复制，并记录每次变更的差异审计日志。",
+      "distinguishing_features": [
+        "一眼横向对比同一 Key 在开发、预发与生产三套环境中的缺失或不一致（Diff Highlight），消灭上线漏配环境变量故障",
+        "默认全密文遮罩（`••••••••`）+ 按需显影超时自动重新遮罩 + 一键导出 `.env` / CLI 同步，兼顾安全与效率",
+        "所有读取、修改与轮换（Rotation）操作强制写入人员与时间戳审计日志"
+      ],
+      "production_use_cases": [
+        "多环境 API Key、数据库连接串与 Feature Flag 集中管理（Doppler / Infisical）",
+        "团队共享账号凭据、证书到期提醒与安全权限分发（1Password）",
+        "AI 应用多模型提供商 Key 轮换与预算配额配置面板"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "stateless_light",
+        "collaboration_mode": "team_sync",
+        "build_scope": "single_file_mvp",
+        "monetization_fit": "internal_dev"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Multi-Environment Secret & Config Vault matrix: rows of config keys across Dev / Staging / Prod columns highlighting missing overrides, masked secret values (`••••••••`) with click-to-reveal and one-click Copy, import/export `.env` modal, and a collapsible change-audit log.",
+        "negative_guardrails": "严禁在列表默认态明文暴露全部生产密钥或允许不经二次确认直接覆盖 Prod 环境配置；必须清晰标红缺失项。",
+        "parameters": {
+          "core_loop": "Inspect Env Matrix → Mask/Reveal & Sync → Audit Rotation",
+          "envs": "Dev | Staging | Prod"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-wfl-converter-utility",
+            "reason": "两者都是开发者高频使用的轻量工程效率工具",
+            "focus": "单任务转换工具零登录、无状态、用完即走；多环境配置保险库是有状态的安全协同矩阵，核心在于跨环境差异对齐、默认脱敏遮罩与变更审计留痕。"
+          },
+          {
+            "target_id": "dpf-cre-spreadsheet-app",
+            "reason": "两者都采用规整的行列网格管理键值或结构化数据",
+            "focus": "电子表格面向通用数值计算与业务台账，绝不适合存放明文密钥；配置保险库专为环境变量与凭据设计，强制默认密文遮罩、环境列缺失预警与密钥轮换审计。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-code-ide",
+          "dpf-wfl-checklist-runner",
+          "dpf-ana-realtime-ops"
+        ]
+      },
+      "asset_ref": "specimen-dpf-wfl-config-vault"
+    },
+    {
+      "id": "dpf-ai-media-canvas",
+      "name": "AI 视觉生成与局部重绘画布",
+      "aliases": [
+        "Generative Media & Inpainting Studio",
+        "Firefly / Midjourney Web / Krea"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "copilot-canvas",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "对话协同与副驾驶"
+      ],
+      "summary": "面向图像、视频与视觉资产的交互式生成画布：支持参考图/风格权重绑定、画笔涂抹蒙版局部重绘（Inpaint）与画幅外扩（Outpaint），底部保留生成历史胶片带随时对比回退。",
+      "distinguishing_features": [
+        "突破纯文生图盲盒抽奖：通过画笔选区蒙版（Mask）精确限定“只重画画面这一块，其余像素 100% 锁定不变”",
+        "左侧控制参考图（Style / Character Ref）、构图控制强度、画幅比例与种子（Seed），实现可控商业出图",
+        "底部缩略图历史条支持一键将任意候选升采样（Upscale）、抠图或拖入局部精修"
+      ],
+      "production_use_cases": [
+        "电商主图换背景、模特换装与局部瑕疵修复（Adobe Firefly / Krea）",
+        "品牌概念图、分镜草图与游戏美术资产可控风格化迭代",
+        "视频首尾帧控制生成与多比例封面自动外扩延展"
+      ],
+      "facets": {
+        "interaction_loop": "author_render",
+        "state_complexity": "rich_document",
+        "collaboration_mode": "human_ai",
+        "build_scope": "engine_heavy",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Generative Media & Inpainting Studio: central zoomable image canvas with brush-mask overlay for selective inpainting and outpaint frame handles, left controls for prompt, style/character reference image weights, aspect ratio and seed, and bottom generation history filmstrip.",
+        "negative_guardrails": "禁止覆盖原始底图而不保留非破坏性历史版本条；蒙版画笔必须提供清晰的羽化半径与擦除切换。",
+        "parameters": {
+          "core_loop": "Paint Mask / Set Refs → Generate Variations → Pick & Upscale",
+          "controls": "Inpaint Mask + Style Ref + Seed"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-batch-studio",
+            "reason": "两者都是 AI 时代高频的视觉与创意资产生成工作台",
+            "focus": "批量矩阵工坊强在“批量输入 × 风格网格”高吞吐广撒网挑选；AI 视觉重绘画布强在围绕单张重点画面用蒙版画笔做局部重绘、外扩与参考图精准控制。"
+          },
+          {
+            "target_id": "dpf-cre-vector-canvas",
+            "reason": "两者都在画布上直接创作和修改视觉设计作品",
+            "focus": "矢量设计工坊（Figma）基于确定性路径、图层与精确排版控制像素；AI 视觉重绘画布基于扩散模型、参考图权重与涂抹蒙版按自然语言生成与重绘图像区域。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-cre-vector-canvas",
+          "dpf-ai-batch-studio",
+          "dpf-cre-timeline-sequencer"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-media-canvas"
+    },
+    {
+      "id": "dpf-ai-scheduled-agent",
+      "name": "定时巡检与事件触发后台智能体",
+      "aliases": [
+        "Scheduled & Triggered Background Agent Hub",
+        "Heartbeat / Cron Agent Console"
+      ],
+      "entity_type": "ai_product_form",
+      "dimension": "ai-agent",
+      "branch": "agent-orchestration",
+      "taxonomy_path": [
+        "AI 原生与对话协同形态",
+        "智能体编排与自主执行"
+      ],
+      "summary": "面向“无人值守持续运转”的后台智能体控制中心：配置定时周期（每日早报/每小时巡检）或外部事件触发器（新邮件/价格异动），定义“无异常则静默（Condition Gate）”规则，并集中审计每次运行日志与 Token 成本。",
+      "distinguishing_features": [
+        "核心差异于前台单次自主执行体：它按 Cron/事件长期自动唤醒，内置「静默门禁（仅当满足条件才推送通知）」避免每日垃圾轰炸",
+        "每条巡检任务显式配置预算上限（Max Runs / Cost Cap）、暂停开关与最近 10 次运行结果状态灯（正常推送 / 条件未触发静默 / 失败）",
+        "是将 AI 从“你问一句它答一句的被动工具”升级为“7×24 小时主动值守数字员工”的关键产品形态"
+      ],
+      "production_use_cases": [
+        "每日行业情报早报、竞品价格变动监控与论文自动巡检推送",
+        "收件箱紧急邮件自动筛查、日程冲突预警与周报自动汇总",
+        "研发构建失败自动诊断与云账单异常波动后台哨兵"
+      ],
+      "facets": {
+        "interaction_loop": "delegate_verify",
+        "state_complexity": "realtime_async",
+        "collaboration_mode": "human_ai",
+        "build_scope": "fullstack_app",
+        "monetization_fit": "saas_workspace"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Scheduled & Triggered Background Agent Hub: list of recurring/event-driven agent jobs showing cadence/trigger pill, active/paused toggle, condition-gate rule ('Notify only when...'), recent run-status dots (Notified / Silent / Error), cost cap indicator, and expandable execution log drawer.",
+        "negative_guardrails": "禁止缺少一键暂停开关、执行频率上限与历史运行日志就启动后台循环智能体；无异常静默态须与报错态明确区分。",
+        "parameters": {
+          "core_loop": "Configure Schedule/Trigger + Condition Gate → Autonomous Run → Silent or Notify → Audit",
+          "guardrail": "Budget cap + Pause switch"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dpf-ai-autonomous-runner",
+            "reason": "两者都由自主智能体在后台调用多种工具完成多步骤任务",
+            "focus": "长程执行监视器面向单次即时委派的复杂任务，强调前台过程直播与随时插话纠偏；定时/事件后台智能体面向 7×24 小时周期巡检，强调触发规则、无异常静默门禁与成本护栏。"
+          },
+          {
+            "target_id": "dpf-wfl-automation-rules",
+            "reason": "两者都在后台按定时或外部事件自动触发执行后续动作",
+            "focus": "传统规则自动化器（Zapier）执行确定性字段搬运与固定条件分支；后台智能体中心能自主阅读网页/邮件做语义研判，仅在满足复杂判断条件时才整理摘要通知人类。"
+          }
+        ],
+        "pairs_with": [
+          "dpf-wfl-automation-rules",
+          "dpf-ana-curated-feed",
+          "dpf-ai-human-in-loop"
+        ]
+      },
+      "asset_ref": "specimen-dpf-ai-scheduled-agent"
+    }
+  ]
+}

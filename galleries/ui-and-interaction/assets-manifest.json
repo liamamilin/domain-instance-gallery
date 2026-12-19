@@ -1,0 +1,488 @@
+{
+  "gallery_id": "ui-and-interaction",
+  "version": "2.0.0",
+  "total_assets": 60,
+  "ready_count": 60,
+  "assets": [
+    {
+      "asset_ref": "specimen-ui-style-minimal-saas",
+      "item_id": "ui-style-minimal-saas",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "1px 细边层级 + 90% 中性画布 + 单强调色效率感"
+    },
+    {
+      "asset_ref": "specimen-ui-style-swiss-editorial",
+      "item_id": "ui-style-swiss-editorial",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "显性 1px 网格线 + 锐利直角 + 强烈出版物字阶"
+    },
+    {
+      "asset_ref": "specimen-ui-style-bento-modular",
+      "item_id": "ui-style-bento-modular",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "大圆角独立模块 + 统一间距 + 单卡单焦点"
+    },
+    {
+      "asset_ref": "specimen-ui-style-dense-pro",
+      "item_id": "ui-style-dense-pro",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "24–28px 紧凑控件 + 零浪费留白 + 高频专业效率"
+    },
+    {
+      "asset_ref": "specimen-ui-style-editorial-commerce",
+      "item_id": "ui-style-editorial-commerce",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "50%+ 大留白 + 衬线展示标题 + 幽灵克制控件"
+    },
+    {
+      "asset_ref": "specimen-ui-style-glassmorphism",
+      "item_id": "ui-style-glassmorphism",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "半透明背景 + 高斯模糊 + 1px 玻璃高光边"
+    },
+    {
+      "asset_ref": "specimen-ui-style-neobrutalism",
+      "item_id": "ui-style-neobrutalism",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "2–3px 纯黑粗边 + 零模糊硬投影 + 爽脆按压位移"
+    },
+    {
+      "asset_ref": "specimen-ui-style-soft-tactile",
+      "item_id": "ui-style-soft-tactile",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "同色系双侧微浮雕 + 凹陷按压态 + 实体硬件手感"
+    },
+    {
+      "asset_ref": "specimen-ui-style-dark-ambient",
+      "item_id": "ui-style-dark-ambient",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "深炭黑多级阶梯 + 1px 顶光边 + 克制氛围微光"
+    },
+    {
+      "asset_ref": "specimen-ui-style-warm-paper",
+      "item_id": "ui-style-warm-paper",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "低蓝光暖纸底 + 墨炭字色 + 隐身阅读工具栏"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-sidebar-main",
+      "item_id": "ui-layout-sidebar-main",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "240px 固定左导航 + 右侧独立弹性主工作区"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-three-pane",
+      "item_id": "ui-layout-three-pane",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "导航 + 列表 + 详情三列联动 + 零跳转连刷"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-split-pane",
+      "item_id": "ui-layout-split-pane",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "50/50 可拖拽分屏 + 左侧输入与右侧实时产物同步"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-canvas-inspector",
+      "item_id": "ui-layout-canvas-inspector",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "中心无限点阵画布 + 悬浮工具胶囊 + 右侧属性面板"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-holy-grail",
+      "item_id": "ui-layout-holy-grail",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "左章节树 + 居中 68ch 正文 + 右吸顶页内目录"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-bento-grid",
+      "item_id": "ui-layout-bento-grid",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "2×2 / 2×1 / 1×1 跨格拼合 + 外框严丝合缝"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-masonry-feed",
+      "item_id": "ui-layout-masonry-feed",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "等宽不等高紧密拼合 + 保留素材原始纵横比"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-sticky-scrollytelling",
+      "item_id": "ui-layout-sticky-scrollytelling",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "左文滚动分节 + 右侧吸顶舞台同步演变"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-centered-reading",
+      "item_id": "ui-layout-centered-reading",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "680px 单栏居中 + 零侧栏干扰 + 绝对心流"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-master-detail",
+      "item_id": "ui-layout-master-detail",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "默认全宽数据表 + 选中行即时展开右侧详情"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-command-palette",
+      "item_id": "ui-nav-command-palette",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "⌘K 一键呼出 + 模糊跳转与动作执行 + 全键盘闭环"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-collapsible-rail",
+      "item_id": "ui-nav-collapsible-rail",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "240px ↔ 58px 一键切换 + 折叠态悬停 Tooltip"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-top-mega-menu",
+      "item_id": "ui-nav-top-mega-menu",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "精简顶栏 + 多列结构化展开面板 + 告别级联滑偏"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-bottom-tab-bar",
+      "item_id": "ui-nav-bottom-tab-bar",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "底部拇指热区 + 3–5 项顶层切换 + 实心激活态"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-workspace-switcher",
+      "item_id": "ui-nav-workspace-switcher",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "左上角全局范围切换 + 明确环境标识防误操作"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-segmented-tabs",
+      "item_id": "ui-nav-segmented-tabs",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "2–5 项同级视图原地切换 + 滑动激活胶囊"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-breadcrumbs",
+      "item_id": "ui-nav-breadcrumbs",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "树状层级坐标 + 一键回溯上级 + 深层省略折叠"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-stepper-wizard",
+      "item_id": "ui-nav-stepper-wizard",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "3–5 步线性拆解 + 三态进度锚点 + 降低长表单焦虑"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-anchor-toc",
+      "item_id": "ui-nav-anchor-toc",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "吸顶轻目录 + 滚动高亮同步 + H2/H3 两级结构"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-filter-chips",
+      "item_id": "ui-nav-filter-chips",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "多维即时叠加 + 激活态反白可删 + 一键重置出口"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-modal-dialog",
+      "item_id": "ui-comp-modal-dialog",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "半透明遮罩强聚焦 + 明确动词按钮 + 严禁弹窗套弹窗"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-slide-drawer",
+      "item_id": "ui-comp-slide-drawer",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "100vh 纵向大容积 + 保留左侧上下文 + 吸顶操作栏"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-popover-menu",
+      "item_id": "ui-comp-popover-menu",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "紧贴触发点零遮罩 + 自动边缘防截断 + 危险项置底"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-combobox-search",
+      "item_id": "ui-comp-combobox-search",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "输入检索 + 下拉联动 + 超 8 项长列表终结者"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-bottom-sheet",
+      "item_id": "ui-comp-bottom-sheet",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "底部拖拽短横条 + 单手下滑关闭 + 拇指黄金区"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-data-table",
+      "item_id": "ui-comp-data-table",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "右对齐等宽数字 + 吸顶排序表头 + 勾选批量操作"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-kanban-board",
+      "item_id": "ui-comp-kanban-board",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "横向状态泳道 + 精简 4 字段卡片 + 跨列拖拽流转"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-inline-edit",
+      "item_id": "ui-comp-inline-edit",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "悬停微提示 + 原地零跳动变身输入框 + Enter 静默保存"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-split-button",
+      "item_id": "ui-comp-split-button",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "主动作一键直达 | 1px 分隔 | 衍生动作下拉收敛"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-kpi-stat-card",
+      "item_id": "ui-comp-kpi-stat-card",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "大号等宽数值 + 箭头语义环比 + 无轴迷你走势线"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-skeleton-shimmer",
+      "item_id": "ui-inter-skeleton-shimmer",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "1:1 几何骨架预告 + 柔和微光扫过 + 零布局偏移"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-toast-undo",
+      "item_id": "ui-inter-toast-undo",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "角落非阻塞反馈 + 内置撤销后悔药 + 悬停暂停计时"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-optimistic-ui",
+      "item_id": "ui-inter-optimistic-ui",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "0ms 瞬时响应成功态 + 后台静默同步 + 失败安全回滚"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-empty-state",
+      "item_id": "ui-inter-empty-state",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "解释空白原因 + 主行动破冰按钮 + 示例模板捷径"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-inline-validation",
+      "item_id": "ui-inter-inline-validation",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "失焦就地报具体原因 + 改对瞬间实时消红"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-drag-reorder",
+      "item_id": "ui-inter-drag-reorder",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "六点抓手 + 抬升幽灵态 + 虚线落点实时让位"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-progressive-disclosure",
+      "item_id": "ui-inter-progressive-disclosure",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "默认只露 80% 高频项 + 清晰标签按需展开高级层"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-streaming-response",
+      "item_id": "ui-inter-streaming-response",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "折叠思考进度 + 逐字流式光标 + 一键停止中断"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-keyboard-shortcuts",
+      "item_id": "ui-inter-keyboard-shortcuts",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "悬停透出键帽提示 + ? 速查浮层 + 输入态防误触"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-hover-micro-reveal",
+      "item_id": "ui-inter-hover-micro-reveal",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "静止态极致清爽 + 悬停/聚焦平滑浮现 + 零文字回流"
+    },
+    {
+      "asset_ref": "specimen-ui-style-terminal-mono",
+      "item_id": "ui-style-terminal-mono",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "纯黑石墨底 + 全等宽字体 + 1px 硬边与终端状态灯"
+    },
+    {
+      "asset_ref": "specimen-ui-style-mobile-native",
+      "item_id": "ui-style-mobile-native",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "大号标题 + 大圆角分组白卡 + ≥44px 拇指触控行"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-chat-composer",
+      "item_id": "ui-layout-chat-composer",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "居中限宽富消息流 + 底部悬浮多行输入胶囊"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-hero-funnel",
+      "item_id": "ui-layout-hero-funnel",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "首屏强价值主张 + 信任背书 + 纵向转化节拍"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-mobile-drawer",
+      "item_id": "ui-nav-mobile-drawer",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "80% 屏宽左侧滑出 + 收纳超 5 项深层导航 + 遮罩锁滚"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-pagination-bar",
+      "item_id": "ui-nav-pagination-bar",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "总条数区间读数 + 折叠页码跳转 + 每页条数切换"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-file-dropzone",
+      "item_id": "ui-comp-file-dropzone",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "虚线拖拽高亮 + 事前格式限制 + 实时上传进度队列"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-activity-timeline",
+      "item_id": "ui-comp-activity-timeline",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "垂直时序轨 + 语义状态脉冲节点 + 可折叠执行详情"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-swipe-actions",
+      "item_id": "ui-inter-swipe-actions",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "触屏左滑露出语义色块 + 阈值防误触 + 补齐无 Hover 短板"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-destructive-confirm",
+      "item_id": "ui-inter-destructive-confirm",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "定量列出不可逆后果 + 输入名称解锁红键 + 打破惯性误点"
+    }
+  ]
+}
