@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>商业模式、定价与增长飞轮图鉴 · Pricing, Monetization &amp; Growth Mechanics</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/gallery.css" />
+  <link rel="stylesheet" href="../assets/css/biz-gallery.css" />
+</head>
+<body>
+  <header class="va-topbar">
+    <div class="va-topbar-inner">
+      <div class="va-brand">
+        <a class="va-back" href="../index.html">← 全部模块</a>
+        <div class="va-title-group">
+          <h1>商业模式、定价与增长飞轮图鉴</h1>
+          <p>Pricing, Monetization &amp; Growth Mechanics · 五大正交商业增长本体 · 微缩定价表与飞轮 SVG → 杠杆倍率动态试算 → 暗黑诱导与死亡螺旋透视 → 五维商业配方</p>
+        </div>
+      </div>
+
+      <div class="va-search-wrap">
+        <input
+          id="search-input"
+          class="va-search-input"
+          type="search"
+          placeholder="搜索商业模式与机制（如 反向试用 / 混合额度包 / 程序化 SEO / 负营运资金 / 40 法则 / 漏水桶）..."
+          autocomplete="off"
+        />
+        <button id="search-clear" class="va-search-clear" type="button" aria-label="清空搜索">×</button>
+      </div>
+
+      <div class="va-top-actions">
+        <span class="badge badge-active" id="delivery-badge">完整交付 · 60 商业机制</span>
+        <button id="open-recipe-top" class="btn-primary" type="button">五维商业配方 (0/5)</button>
+        <button id="open-compare-top" class="btn-outline" type="button">并列对比 (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="va-layout">
+    <aside class="va-sidebar" aria-label="商业模式本体导航与切面筛选">
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>五大商业与增长本体</span>
+          <button id="reset-nav" class="sidebar-reset" type="button">全部</button>
+        </div>
+        <div id="nav-tree" class="nav-tree"></div>
+      </section>
+
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>受控商业切面（可叠加）</span>
+          <button id="reset-facets" class="sidebar-reset" type="button">重置</button>
+        </div>
+        <div id="facet-filters"></div>
+      </section>
+    </aside>
+
+    <main class="va-main">
+      <div class="va-v2-toolbar" aria-label="增长杠杆倍率、反模式透视与商业配方预设栏">
+        <div class="toolbar-group">
+          <span class="toolbar-label">增长杠杆试算</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg" data-leverage="0.7">保守 0.7x</button>
+            <button type="button" class="pill-seg is-active" data-leverage="1.0">基准 1.0x</button>
+            <button type="button" class="pill-seg" data-leverage="1.4">高杠杆 1.4x</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">风险透视层</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg is-active" data-risk-overlay="off">商业机制</button>
+            <button type="button" class="pill-seg" data-risk-overlay="on">暗黑诱导 / 死亡螺旋预警</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">商业配方预设</span>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-biz-preset="ai-plg-saas">AI PLG SaaS</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-biz-preset="indie-bootstrap">独立开发自举</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-biz-preset="dev-api-infra">开发者 API 水电煤</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-biz-preset="enterprise-compound">企业级复合套件</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-biz-preset="creator-knowledge">知识会员变现</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-biz-preset="productized-studio">产品化服务工坊</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-biz-preset="managed-marketplace">重履约垂直平台</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-biz-preset="open-core-cloud">开源核心商业化</button>
+        </div>
+      </div>
+
+      <div class="va-status-bar">
+        <div id="result-meta" class="va-result-meta">正在加载商业模式与增长飞轮实时样本...</div>
+        <div id="active-chips" class="active-chips"></div>
+      </div>
+      <div id="item-grid" class="va-grid"></div>
+    </main>
+  </div>
+
+  <footer class="va-footer-note">
+    <span id="footer-delivery"></span>
+    <span id="footer-boundary"></span>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="detail-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="商业模式实例详情">
+    <div id="detail-modal" class="detail-modal"></div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compare-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="实时并列对比">
+    <div id="compare-modal" class="compare-modal"></div>
+  </div>
+
+  <!-- 5-Slot Commercial & Growth Recipe Composer Modal -->
+  <div id="recipe-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="五维商业与增长配方组合器">
+    <div id="recipe-modal" class="composer-modal"></div>
+  </div>
+
+  <!-- Floating Compare Dock -->
+  <div id="compare-dock" class="compare-dock" aria-live="polite">
+    <span style="font-size:12px;font-weight:700;white-space:nowrap;">已选对比</span>
+    <div id="compare-dock-chips" class="compare-dock-chips"></div>
+    <button id="compare-launch" class="btn-accent" type="button">并列对比</button>
+    <button id="compare-clear" class="dock-chip" type="button">清空</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../galleries/business-and-growth/data-bundle.js"></script>
+  <script src="../assets/js/biz-specimens.js"></script>
+  <script src="../assets/js/biz-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,383 @@
+/* Business, Pricing & Growth Mechanics Gallery — Live Pricing Tables, Flywheels, Unit Economics & Risk Overlay */
+
+:root {
+  --biz-canvas: #F4F5F2;
+  --biz-paper: #FFFFFF;
+  --biz-surface: #F8F9FA;
+  --biz-ink: #111827;
+  --biz-muted: #64748B;
+  --biz-line: #D7DCE3;
+  --biz-line-soft: #E5E9F0;
+  --biz-accent: #1D4ED8;
+  --biz-accent-soft: #DBEAFE;
+  --biz-green: #047857;
+  --biz-green-soft: #D1FAE5;
+  --biz-amber: #B45309;
+  --biz-amber-soft: #FEF3C7;
+  --biz-crimson: #DC2626;
+  --biz-crimson-soft: #FEE2E2;
+  --biz-violet: #6D28D9;
+  --biz-violet-soft: #EDE9FE;
+}
+
+.biz-stage-override {
+  padding: 0 !important;
+  overflow: hidden;
+  position: relative;
+  background: var(--biz-canvas) !important;
+}
+
+.biz-stage {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.biz-frame {
+  width: 100%;
+  height: 164px;
+  background: var(--biz-paper);
+  border: 1px solid var(--biz-line);
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(17, 24, 39, 0.05);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif;
+  color: var(--biz-ink);
+  font-size: 9px;
+  line-height: 1.3;
+  text-align: left;
+}
+
+.biz-frame.is-trap {
+  border-color: #FCA5A5;
+  background: linear-gradient(180deg, #FFFBFB 0%, #FFF5F5 100%);
+}
+
+.biz-detail-frame .biz-frame {
+  height: 224px;
+  font-size: 10px;
+}
+
+.biz-compare-stage .biz-frame {
+  height: 176px;
+}
+
+.biz-head {
+  height: 21px;
+  flex-shrink: 0;
+  background: var(--biz-surface);
+  border-bottom: 1px solid var(--biz-line-soft);
+  padding: 0 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.biz-frame.is-trap .biz-head {
+  background: #FEF2F2;
+  border-bottom-color: #FECACA;
+}
+
+.biz-head-title {
+  font-weight: 700;
+  font-size: 8.5px;
+  letter-spacing: 0.02em;
+  color: var(--biz-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.biz-frame.is-trap .biz-head-title {
+  color: #991B1B;
+}
+
+.biz-lev-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 7.5px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 99px;
+  background: var(--biz-accent-soft);
+  color: var(--biz-accent);
+  white-space: nowrap;
+}
+
+.biz-lev-tag.is-green { background: var(--biz-green-soft); color: var(--biz-green); }
+.biz-lev-tag.is-amber { background: var(--biz-amber-soft); color: var(--biz-amber); }
+.biz-lev-tag.is-crimson { background: var(--biz-crimson-soft); color: var(--biz-crimson); }
+.biz-lev-tag.is-violet { background: var(--biz-violet-soft); color: var(--biz-violet); }
+
+.biz-body {
+  flex: 1;
+  min-height: 0;
+  padding: 6px 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.biz-body.is-svg {
+  padding: 2px 4px;
+}
+
+.biz-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Mini Pricing Tables & Metric Cards */
+.biz-tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  height: 100%;
+  align-items: stretch;
+}
+
+.biz-tiers.is-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.biz-tier {
+  border: 1px solid var(--biz-line-soft);
+  border-radius: 4px;
+  padding: 5px 5px 4px;
+  background: var(--biz-surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+.biz-tier.is-hero {
+  border: 1.5px solid var(--biz-accent);
+  background: #EFF6FF;
+  box-shadow: 0 2px 6px rgba(29, 78, 216, 0.12);
+}
+
+.biz-tier.is-decoy {
+  border: 1px dashed #F59E0B;
+  background: #FFFBEB;
+}
+
+.biz-tier-badge {
+  position: absolute;
+  top: -6px;
+  right: 4px;
+  font-size: 6.5px;
+  font-weight: 800;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: var(--biz-accent);
+  color: #FFFFFF;
+}
+
+.biz-tier-badge.is-amber { background: #D97706; }
+.biz-tier-badge.is-green { background: #047857; }
+.biz-tier-badge.is-crimson { background: #DC2626; }
+
+.biz-tier-name {
+  font-weight: 700;
+  font-size: 8px;
+  color: var(--biz-muted);
+}
+
+.biz-tier-price {
+  font-weight: 800;
+  font-size: 13px;
+  color: var(--biz-ink);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.biz-tier-price small {
+  font-size: 7.5px;
+  font-weight: 500;
+  color: var(--biz-muted);
+}
+
+.biz-tier-list {
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 7.3px;
+  color: #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5px;
+}
+
+.biz-tier-foot {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 7.2px;
+  font-weight: 700;
+  color: var(--biz-accent);
+  margin-top: 2px;
+}
+
+.biz-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.biz-kpi-row.is-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.biz-kpi-box {
+  background: var(--biz-surface);
+  border: 1px solid var(--biz-line-soft);
+  border-radius: 4px;
+  padding: 4px 6px;
+}
+
+.biz-kpi-box.is-good { background: #ECFDF5; border-color: #A7F3D0; }
+.biz-kpi-box.is-warn { background: #FFFBEB; border-color: #FDE68A; }
+.biz-kpi-box.is-bad { background: #FEF2F2; border-color: #FECACA; }
+
+.biz-kpi-lbl {
+  font-size: 7px;
+  color: var(--biz-muted);
+  font-weight: 600;
+}
+
+.biz-kpi-val {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--biz-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.biz-bar-track {
+  height: 6px;
+  background: #E2E8F0;
+  border-radius: 99px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.biz-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: var(--biz-accent);
+}
+
+.biz-bar-fill.is-green { background: var(--biz-green); }
+.biz-bar-fill.is-amber { background: #D97706; }
+.biz-bar-fill.is-crimson { background: var(--biz-crimson); }
+
+.biz-foot-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 7.5px;
+  color: var(--biz-muted);
+  border-top: 1px dashed var(--biz-line-soft);
+  padding-top: 3px;
+  margin-top: auto;
+}
+
+.biz-foot-strip strong {
+  color: var(--biz-ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Anti-pattern / Death Spiral Risk Overlay */
+.biz-risk-note {
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: 5px;
+  background: rgba(127, 29, 29, 0.94);
+  color: #FEF2F2;
+  font-size: 7.8px;
+  line-height: 1.35;
+  padding: 4px 7px;
+  border-radius: 4px;
+  border: 1px solid #F87171;
+  box-shadow: 0 3px 10px rgba(127, 29, 29, 0.25);
+  opacity: 0;
+  transform: translateY(5px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  pointer-events: none;
+  z-index: 14;
+}
+
+.show-biz-risk .biz-risk-note {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 5-Slot Commercial & Growth Recipe Composer */
+.biz-slot-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.biz-slot-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.biz-slot-card.is-filled {
+  border-color: var(--ink);
+}
+
+.biz-slot-card.is-trap-slot {
+  border-color: #DC2626;
+  background: #FEF2F2;
+}
+
+.biz-slot-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.biz-slot-dim {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.biz-slot-empty {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.biz-slot-name {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.biz-slot-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-muted);
+}

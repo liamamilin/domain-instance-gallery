@@ -313,8 +313,16 @@ def main():
         allow_lineage_for_types=set(),
         catalog=catalog,
     )
+    biz_res = validate_module(
+        "business-and-growth",
+        expected_dims=5,
+        renderer_files=[ROOT / "assets" / "js" / "biz-specimens.js"],
+        allow_pending=False,
+        allow_lineage_for_types=set(),
+        catalog=catalog,
+    )
 
-    all_results = (va_res, dp_res, ls_res, vid_res, ui_res, viz_res, dpf_res)
+    all_results = (va_res, dp_res, ls_res, vid_res, ui_res, viz_res, dpf_res, biz_res)
     for res in all_results:
         all_errors.extend(res[0])
         all_warnings.extend(res[1])
@@ -377,7 +385,13 @@ def main():
             {"contract": dpf_res[3], "items": dpf_res[4], "manifest": dpf_res[5]},
             "Auto-generated from galleries/digital-product-forms/*.json for file:// fallback",
         )
-        print("[SYNC] Updated catalog-bundle.js and 7 active module data-bundle.js files")
+        write_bundle(
+            ROOT / "galleries" / "business-and-growth" / "data-bundle.js",
+            "__BIZ_GALLERY_DATA__",
+            {"contract": biz_res[3], "items": biz_res[4], "manifest": biz_res[5]},
+            "Auto-generated from galleries/business-and-growth/*.json for file:// fallback",
+        )
+        print("[SYNC] Updated catalog-bundle.js and 8 active module data-bundle.js files")
 
     for res in all_results:
         st = res[2]
@@ -387,7 +401,7 @@ def main():
             f"{st['total']} items ({st['ready']} ready = {pct:.1f}%, {st['pending_raster']} pending_raster), "
             f"0 dangling refs, 100% symmetric relations."
         )
-    print(f"[NOTE] {dpf_res[3]['validation_boundary']}")
+    print(f"[NOTE] {biz_res[3]['validation_boundary']}")
 
 
 if __name__ == "__main__":

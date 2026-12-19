@@ -12,6 +12,7 @@
     { id: 'ui-and-interaction', globalKey: '__UI_GALLERY_DATA__', entry: '../ui-and-interaction/index.html' },
     { id: 'information-visualization', globalKey: '__VIZ_GALLERY_DATA__', entry: '../information-visualization/index.html' },
     { id: 'digital-product-forms', globalKey: '__DPF_GALLERY_DATA__', entry: '../digital-product-forms/index.html' },
+    { id: 'business-and-growth', globalKey: '__BIZ_GALLERY_DATA__', entry: '../business-and-growth/index.html' },
   ];
 
   const STUDIO_PRESETS = {

@@ -1,0 +1,213 @@
+{
+  "gallery_id": "business-and-growth",
+  "name": "商业模式、定价与增长飞轮图鉴",
+  "version": "3.0.0",
+  "delivery_status": "complete",
+  "delivery_note": "完整交付（v3.0）：覆盖 5 大正交商业与增长本体、10 个子分支、60 条规范实例（每维度均衡 12 条；100% 原生 SVG/HTML 商业机制与飞轮图解 + 杠杆情景实时联动 + 暗黑诱导/死亡螺旋反模式透视 + 8 条商业冲突规则 + 8 套零冲突五维商业增长配方）。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体企业在真实市场中的定价合规性、财务模型假设或商业盈利预测已通过审计复核。",
+  "scope": {
+    "core_object": "面向独立开发者、产品经理与商业策略制定者的可直接感知、可调节增长杠杆、可辨反模式陷阱、可对照、可组合、可调用的 60 种核心商业模式、定价结构、增长飞轮与单位经济原型。",
+    "production_scenarios": [
+      "为新产品/SaaS/内容业务设计定价阶梯、计费度量与试用转化策略，避免拍脑袋定价",
+      "快速辨别易混商业与增长机制（如免费增值 vs 反向试用、按席位 vs 按用量、程序化 SEO vs 双边裂变、负营运资金 vs 补贴死亡螺旋）",
+      "通过五维商业增长配方器组合定价×获客×留存×原型×单位经济，自动拦截暗黑诱导与毛利崩塌风险"
+    ],
+    "explicit_exclusions": [
+      "各国具体税法、公司注册流程与会计做账分录教程",
+      "单纯的 UI 定价页面视觉组件样式（已归入模块 02 与模块 05）"
+    ]
+  },
+  "entity_types": {
+    "pricing_model": "定价与锚点",
+    "acquisition_loop": "获客与冷启动",
+    "activation_mechanic": "激活与留存",
+    "business_archetype": "商业原型",
+    "economics_lever": "经济与反模式"
+  },
+  "dimensions": [
+    {
+      "id": "pricing",
+      "order": 1,
+      "name": "定价结构与心理锚点",
+      "entity_type": "pricing_model",
+      "branches": [
+        {
+          "id": "tier-packaging",
+          "name": "阶梯包装与试用设计"
+        },
+        {
+          "id": "value-metric",
+          "name": "计费度量与收费机制"
+        }
+      ]
+    },
+    {
+      "id": "acquisition",
+      "order": 2,
+      "name": "获客循环与冷启动",
+      "entity_type": "acquisition_loop",
+      "branches": [
+        {
+          "id": "organic-loops",
+          "name": "内容与产品内生循环"
+        },
+        {
+          "id": "network-outbound",
+          "name": "裂变、双边冷启与渠道"
+        }
+      ]
+    },
+    {
+      "id": "activation",
+      "order": 3,
+      "name": "激活转化与留存护城河",
+      "entity_type": "activation_mechanic",
+      "branches": [
+        {
+          "id": "onboarding-aha",
+          "name": "冷启引导与顿悟时刻"
+        },
+        {
+          "id": "retention-moat",
+          "name": "留存锁存与扩增护城河"
+        }
+      ]
+    },
+    {
+      "id": "business-model",
+      "order": 4,
+      "name": "商业原型与双边结构",
+      "entity_type": "business_archetype",
+      "branches": [
+        {
+          "id": "platform-ecosystem",
+          "name": "平台、双边与基础设施"
+        },
+        {
+          "id": "creator-service",
+          "name": "耗材、服务与知识商业"
+        }
+      ]
+    },
+    {
+      "id": "unit-economics",
+      "order": 5,
+      "name": "单位经济、现金流与反模式",
+      "entity_type": "economics_lever",
+      "branches": [
+        {
+          "id": "cashflow-levers",
+          "name": "核心财务与增长杠杆"
+        },
+        {
+          "id": "anti-patterns",
+          "name": "商业陷阱与反模式"
+        }
+      ]
+    }
+  ],
+  "facets": {
+    "stage_fit": {
+      "label": "适用阶段",
+      "values": {
+        "cold_start": "0→1 冷启动",
+        "pmf_scale": "PMF 扩张期",
+        "mature_optimize": "成熟期提效"
+      }
+    },
+    "cashflow_profile": {
+      "label": "现金流特征",
+      "values": {
+        "upfront_cash": "前置现金/负账期",
+        "recurring_mrr": "持续订阅复利",
+        "variable_tx": "随交易/用量波动"
+      }
+    },
+    "gtm_motion": {
+      "label": "增长驱动方式",
+      "values": {
+        "plg_self_serve": "PLG 产品自助",
+        "slg_sales": "SLG 销售/大客",
+        "community_content": "内容/社区驱动"
+      }
+    },
+    "moat_type": {
+      "label": "核心壁垒类型",
+      "values": {
+        "network_effect": "网络与双边效应",
+        "switching_cost": "数据与流程锁定",
+        "brand_habit": "心智与习惯壁垒"
+      }
+    },
+    "risk_level": {
+      "label": "执行与反模式风险",
+      "values": {
+        "low_clean": "稳健正向",
+        "medium_balance": "需精算平衡",
+        "high_trap": "高危/反模式预警"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "biz-prc-three-tier-anchor",
+    "biz-prc-decoy-pricing",
+    "biz-prc-freemium",
+    "biz-prc-reverse-trial",
+    "biz-prc-paywall-metered",
+    "biz-prc-lifetime-ltd",
+    "biz-prc-per-seat",
+    "biz-prc-usage-based",
+    "biz-prc-hybrid-credit",
+    "biz-prc-outcome-based",
+    "biz-prc-take-rate",
+    "biz-prc-open-core",
+    "biz-acq-pseo-loop",
+    "biz-acq-ugc-content",
+    "biz-acq-sidecar-tool",
+    "biz-acq-build-in-public",
+    "biz-acq-template-gallery",
+    "biz-acq-plg-watermark",
+    "biz-acq-double-sided-referral",
+    "biz-acq-collab-invite",
+    "biz-acq-cold-start-supply",
+    "biz-acq-abm-enterprise",
+    "biz-acq-partner-channel",
+    "biz-acq-waitlist-scarcity",
+    "biz-act-aha-moment",
+    "biz-act-progressive-onboarding",
+    "biz-act-empty-state-seed",
+    "biz-act-interactive-sandbox",
+    "biz-act-checklist-milestone",
+    "biz-act-concierge-setup",
+    "biz-act-data-lockin",
+    "biz-act-workflow-habit",
+    "biz-act-team-embedding",
+    "biz-act-annual-lock",
+    "biz-act-churn-save-flow",
+    "biz-act-nrr-expansion",
+    "biz-mod-saas-compound",
+    "biz-mod-two-sided-market",
+    "biz-mod-managed-market",
+    "biz-mod-aggregator",
+    "biz-mod-api-infra",
+    "biz-mod-app-store-ecosystem",
+    "biz-mod-razor-blade",
+    "biz-mod-productized-service",
+    "biz-mod-media-membership",
+    "biz-mod-cohort-course",
+    "biz-mod-data-network",
+    "biz-mod-franchise-micro",
+    "biz-eco-ltv-cac",
+    "biz-eco-negative-wc",
+    "biz-eco-gross-margin-ai",
+    "biz-eco-magic-number",
+    "biz-eco-cohort-smile",
+    "biz-eco-rule-of-40",
+    "biz-eco-leaky-bucket",
+    "biz-eco-subsidy-death",
+    "biz-eco-dark-roach-motel",
+    "biz-eco-discount-addiction",
+    "biz-eco-vanity-metrics",
+    "biz-eco-feature-bloat-tax"
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "gallery_id": "business-and-growth",
+  "version": "3.0.0",
+  "asset_count": 60,
+  "assets": [
+    {
+      "asset_ref": "specimen-biz-prc-three-tier-anchor",
+      "item_id": "biz-prc-three-tier-anchor",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "高价锚点抬升估值 + 折中效应锁定中档主力"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-decoy-pricing",
+      "item_id": "biz-prc-decoy-pricing",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "非对称支配项让高毛利目标档显得毫无悬念"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-freemium",
+      "item_id": "biz-prc-freemium",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "零摩擦永久免费获客 + 价值膨胀拐点触发付费"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-reverse-trial",
+      "item_id": "biz-prc-reverse-trial",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "先享全功能 Pro 再平滑降级，用损失厌恶拉高转化"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-paywall-metered",
+      "item_id": "biz-prc-paywall-metered",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "轻度过客贡献流量，重度高频用户撞墙精准转化"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-lifetime-ltd",
+      "item_id": "biz-prc-lifetime-ltd",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "限额早鸟换启动现金与种子用户，严禁承诺无限变动成本"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-per-seat",
+      "item_id": "biz-prc-per-seat",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "收入随团队规模线性增长，但需用免费观察者化解分享阻力"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-usage-based",
+      "item_id": "biz-prc-usage-based",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "用多少付多少自带扩张弹性，须配预算封顶消除账单焦虑"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-hybrid-credit",
+      "item_id": "biz-prc-hybrid-credit",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "固定平台费稳现金流 + 额度包兜底 AI 算力毛利"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-outcome-based",
+      "item_id": "biz-prc-outcome-based",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "直接为确定性业务结果付费，归因清晰是生死线"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-take-rate",
+      "item_id": "biz-prc-take-rate",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "从撮合 GMV 抽佣，抽佣率不能高于用户的跳单成本"
+    },
+    {
+      "asset_ref": "specimen-biz-prc-open-core",
+      "item_id": "biz-prc-open-core",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "个人引擎开源换标准与口碑，企业治理与托管云收高毛利"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-pseo-loop",
+      "item_id": "biz-acq-pseo-loop",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "结构化数据批量承接长尾精准意图，低边际成本复利获客"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-ugc-content",
+      "item_id": "biz-acq-ugc-content",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "用户创作即获客燃料，1% 创作者撬动 90% 自然流量"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-sidecar-tool",
+      "item_id": "biz-acq-sidecar-tool",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "用零登录实用微工具代替硬广告，自然截流精准客群"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-build-in-public",
+      "item_id": "biz-acq-build-in-public",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "连载真实迭代与决策过程，用创始人信任感低成本冷启"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-template-gallery",
+      "item_id": "biz-acq-template-gallery",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "用“一键克隆的场景成品”同时打通长尾获客与零空白激活"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-plg-watermark",
+      "item_id": "biz-acq-plg-watermark",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "对外交付物自带克制品牌入口，兼具自然裂变与付费去水印钩子"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-double-sided-referral",
+      "item_id": "biz-acq-double-sided-referral",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "双方同享低成本高感知产品权益，化解社交推荐尴尬"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-collab-invite",
+      "item_id": "biz-acq-collab-invite",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "把邀请同事融入业务动作本身，零补贴实现组织内自扩散"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-cold-start-supply",
+      "item_id": "biz-acq-cold-start-supply",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "极度收窄原子网络 + 先用工具/自营锁死供给流动性"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-abm-enterprise",
+      "item_id": "biz-acq-abm-enterprise",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "先定大鱼名单再定制穿透，须匹配高 ACV 覆盖售前成本"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-partner-channel",
+      "item_id": "biz-acq-partner-channel",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "借力垂类信任渠道与生态商店，持续分佣绑定留存质量"
+    },
+    {
+      "asset_ref": "specimen-biz-acq-waitlist-scarcity",
+      "item_id": "biz-acq-waitlist-scarcity",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "控节奏筛选精准种子客群，切忌高期待换平庸半成品"
+    },
+    {
+      "asset_ref": "specimen-biz-act-aha-moment",
+      "item_id": "biz-act-aha-moment",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "砍掉前置阻力，把首次核心价值体验压缩至 60 秒内"
+    },
+    {
+      "asset_ref": "specimen-biz-act-progressive-onboarding",
+      "item_id": "biz-act-progressive-onboarding",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "先给价值再按需采集，把复杂配置拆散到真实使用瞬间"
+    },
+    {
+      "asset_ref": "specimen-biz-act-empty-state-seed",
+      "item_id": "biz-act-empty-state-seed",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "预置真实可操作示例消灭空白恐惧，配一键清空切回真数据"
+    },
+    {
+      "asset_ref": "specimen-biz-act-interactive-sandbox",
+      "item_id": "biz-act-interactive-sandbox",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "免注册先体验真核心，点击保存/导出时无缝承接注册转化"
+    },
+    {
+      "asset_ref": "specimen-biz-act-checklist-milestone",
+      "item_id": "biz-act-checklist-milestone",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "首项预勾 + 4–5 步强留存动作，用未完成张力牵引激活"
+    },
+    {
+      "asset_ref": "specimen-biz-act-concierge-setup",
+      "item_id": "biz-act-concierge-setup",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "官方代劳清洗迁移消灭切换阻力，兼顾高客单成交与早期洞察"
+    },
+    {
+      "asset_ref": "specimen-biz-act-data-lockin",
+      "item_id": "biz-act-data-lockin",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "历史数据越用越反哺当下，用复利价值而非恶意锁死留住用户"
+    },
+    {
+      "asset_ref": "specimen-biz-act-workflow-habit",
+      "item_id": "biz-act-workflow-habit",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "贴合自然使用频率建立触发-行动-投入闭环，把提醒变习惯"
+    },
+    {
+      "asset_ref": "specimen-biz-act-team-embedding",
+      "item_id": "biz-act-team-embedding",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "接入上下游核心集成成为唯一事实源，把年流失压至极低"
+    },
+    {
+      "asset_ref": "specimen-biz-act-annual-lock",
+      "item_id": "biz-act-annual-lock",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "2 个月折扣换全年现金前置回笼，把流失节点从 12 次减为 1 次"
+    },
+    {
+      "asset_ref": "specimen-biz-act-churn-save-flow",
+      "item_id": "biz-act-churn-save-flow",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "2 步体面退订 + 对症提供“暂停/降级”缓冲，挽回非永久流失"
+    },
+    {
+      "asset_ref": "specimen-biz-act-nrr-expansion",
+      "item_id": "biz-act-nrr-expansion",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "小步切入 + 席位/用量/模块自然扩增，驱动 NRR 破 110%+"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-saas-compound",
+      "item_id": "biz-mod-saas-compound",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "单点楔子锁死主数据底座，相邻模块零获客交叉增购"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-two-sided-market",
+      "item_id": "biz-mod-two-sided-market",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "不碰库存靠交叉网络效应与信任撮合，成败全看流动性与防跳单"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-managed-market",
+      "item_id": "biz-mod-managed-market",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "介入质检定价与履约兜底，以重运营换高抽佣与零跳单"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-aggregator",
+      "item_id": "biz-mod-aggregator",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "极致体验垄断终端需求入口，将分散供给标准化并算法分发"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-api-infra",
+      "item_id": "biz-mod-api-infra",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "把复杂能力封装成 5 行代码水电煤，嵌入生产代码获极高粘性"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-app-store-ecosystem",
+      "item_id": "biz-mod-app-store-ecosystem",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "开放 SDK 把长尾需求交给生态，保持核心极简并加深护城河"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-razor-blade",
+      "item_id": "biz-mod-razor-blade",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "低门槛入口锁定装机量，靠高毛利高频耗材或云订阅赚复利"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-productized-service",
+      "item_id": "biz-mod-productized-service",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "非标服务明码标价+单任务异步排队，兼得高现金流与可控工时"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-media-membership",
+      "item_id": "biz-mod-media-membership",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "免费旗帜内容建信任，年费会员沉淀高毛利稀缺洞察与筛选力"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-cohort-course",
+      "item_id": "biz-mod-cohort-course",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "卖截止日期、实战产出与精准点评，把完课率拉高至 75%+"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-data-network",
+      "item_id": "biz-mod-data-network",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "使用行为自动闭环提升产品准确率，须验证收益不早衰且合规"
+    },
+    {
+      "asset_ref": "specimen-biz-mod-franchise-micro",
+      "item_id": "biz-mod-franchise-micro",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "挂伙伴品牌借 B 端存量客群杠杆分发，严防定制绑架与反馈失明"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-ltv-cac",
+      "item_id": "biz-eco-ltv-cac",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "必须用毛利口径算 LTV，同时盯死 3x 黄金比与 12 月内回本线"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-negative-wc",
+      "item_id": "biz-eco-negative-wc",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "首日预收全年现金覆盖 CAC 实现自造血，严守递延收入纪律"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-gross-margin-ai",
+      "item_id": "biz-eco-gross-margin-ai",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "严控 P95 重度用户推理成本，用模型路由+缓存+额度守住 70% 毛利"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-magic-number",
+      "item_id": "biz-eco-magic-number",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "新增 ARR ÷ 上季营销总投入，>=0.75 踩油门，<0.5 立刻停投修漏斗"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-cohort-smile",
+      "item_id": "biz-eco-cohort-smile",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "曲线走平才算真 PMF，后期上扬形成微笑曲线代表复利扩增"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-rule-of-40",
+      "item_id": "biz-eco-rule-of-40",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "营收增速 % + 自由现金流利润率 % >= 40%，动态权衡扩张与造血"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-leaky-bucket",
+      "item_id": "biz-eco-leaky-bucket",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "反模式：留存未企稳就狂买量，停投即归零且透支市场口碑"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-subsidy-death",
+      "item_id": "biz-eco-subsidy-death",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "反模式：靠亏本补贴吸来羊毛党，一停补即雪崩陷入死循环"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-dark-roach-motel",
+      "item_id": "biz-eco-dark-roach-motel",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "反模式：一键绑卡却设重重障碍阻拦退订，招致拒付罚款与口碑崩盘"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-discount-addiction",
+      "item_id": "biz-eco-discount-addiction",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "反模式：频繁腰斩大促摧毁正价锚点，把客户训练成只等打折"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-vanity-metrics",
+      "item_id": "biz-eco-vanity-metrics",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "反模式：用永远上涨的累计虚荣指标自我麻醉，掩盖留存与现金流停滞"
+    },
+    {
+      "asset_ref": "specimen-biz-eco-feature-bloat-tax",
+      "item_id": "biz-eco-feature-bloat-tax",
+      "media_type": "svg_html_mechanic",
+      "status": "ready",
+      "renderer": "BizSpecimens.render",
+      "focus_note": "反模式：为眼钱接私有定制怪功能，换来永久维护债与产品腐化"
+    }
+  ]
+}
