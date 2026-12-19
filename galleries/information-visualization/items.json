@@ -1,7 +1,7 @@
 {
   "gallery_id": "information-visualization",
-  "version": "2.0.0",
-  "total_items": 60,
+  "version": "3.0.0",
+  "total_items": 65,
   "items": [
     {
       "id": "viz-cmp-grouped-bar",
@@ -348,6 +348,67 @@
       }
     },
     {
+      "id": "viz-cmp-dumbbell",
+      "name": "哑铃差值图",
+      "aliases": [
+        "Dumbbell Gap Chart",
+        "Range & Before-After Dot Plot"
+      ],
+      "entity_type": "comparison_chart",
+      "dimension": "comparison",
+      "branch": "categorical-compare",
+      "taxonomy_path": [
+        "对比与趋势图表",
+        "分类数值对比"
+      ],
+      "summary": "在同一水平轴上用连线连接每个类别的两个关键圆点（如 改造前 vs 改造后、目标 vs 实际、群体 A vs 群体 B），以极高数据墨水比凸显横向差距（Gap）。",
+      "distinguishing_features": [
+        "相比分组柱状图，省去大量冗余粗矩形色块，一眼锁定哪一项的差距最大、哪一项出现反超",
+        "连线颜色可按方向语义着色（正向提升用主色/青色，逆向退步用警示红），并在连线中点直接标出 Δ 差值",
+        "按差距大小或终值降序排列，最适合 5–15 个并列类别的两态对比"
+      ],
+      "production_use_cases": [
+        "产品改版前后各功能模块转化率提升差距对比",
+        "不同地区/性别/人群在两项基准指标上的横向鸿沟",
+        "预算目标 vs 实际支出、模型微调前 vs 微调后得分跃升"
+      ],
+      "facets": {
+        "data_role": "compare_trend",
+        "variable_count": "uni_bi",
+        "audience_level": "executive",
+        "visual_encoding": "position_length",
+        "tool_fit": "chart_lib"
+      },
+      "asset_ref": "specimen-viz-cmp-dumbbell",
+      "ai_invocation": {
+        "prompt": "Generate a crisp Horizontal Dumbbell Gap Chart comparing Before vs After across 6–8 categories sorted by gap magnitude: thin connecting gap bars with distinct start (muted) and end (bold accent) dots, direct Δ value callouts, clean horizontal labels, and minimal vertical gridlines.",
+        "negative_guardrails": "禁止在同一条线上塞入 4 个以上纠缠重叠的圆点（3 个以上状态应改用小多图或分组条形图）；须清晰区分起点与终点圆点视觉样式。",
+        "parameters": {
+          "points_per_row": "Exactly 2 (Start vs End / Group A vs B)",
+          "sort": "By end value or gap size"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-cmp-slope",
+            "reason": "两者都聚焦于多个实体在两个状态/时点之间的前后变化",
+            "focus": "斜率图适合 4–6 个实体看排名交叉与升降陡峭度；哑铃差值图水平排开，支持多达 15 个长标签类别精确对比横向绝对差值 Δ。"
+          },
+          {
+            "target_id": "viz-cmp-grouped-bar",
+            "reason": "两者都用于并排比较每个分类下的两组数值",
+            "focus": "分组柱状图用粗柱体强调绝对体量感；哑铃差值图用细连线+双点极大降低墨水密度，让读者一眼聚焦于“两点之间的差距（Gap）”。"
+          }
+        ],
+        "pairs_with": [
+          "viz-cmp-slope",
+          "viz-cmp-horizontal-bar",
+          "viz-spa-annotated-story"
+        ]
+      }
+    },
+    {
       "id": "viz-cmp-multi-line",
       "name": "多系列折线图",
       "aliases": [
@@ -415,6 +476,11 @@
             "target_id": "viz-cmp-forecast-band",
             "reason": "两者都以连续时间横轴呈现折线演变趋势",
             "focus": "多系列折线图呈现已发生的历史对比曲线；置信带预测折线图用实虚线切分历史与未来，并以渐变扇形带诚实传达预测不确定性范围。"
+          },
+          {
+            "target_id": "viz-cmp-bump-chart",
+            "reason": "两者都在连续时间横轴上绘制多条趋势曲线。",
+            "focus": "多系列折线图纵轴是连续绝对指标（看增速与差距幅度）；凹凸排名图纵轴强制归一化为 #1, #2, #3 离散排位（专看谁反超了谁）。"
           }
         ],
         "pairs_with": [
@@ -549,6 +615,11 @@
             "target_id": "viz-cmp-dumbbell",
             "reason": "两者都聚焦于多个实体在两个状态/时点之间的前后变化",
             "focus": "斜率图适合 4–6 个实体看排名交叉与升降陡峭度；哑铃差值图水平排开，支持多达 15 个长标签类别精确对比横向绝对差值 Δ。"
+          },
+          {
+            "target_id": "viz-cmp-bump-chart",
+            "reason": "两者都用连线交叉表现排名变化，常在多期榜单对比时混用。",
+            "focus": "斜率图仅对比首尾 2 个时间点且可同时保留绝对数值斜率；凹凸排名图专攻 3 个以上连续时期的离散整数名次洗牌，完全舍弃绝对数值差。"
           }
         ],
         "pairs_with": [
@@ -683,6 +754,134 @@
       }
     },
     {
+      "id": "viz-cmp-forecast-band",
+      "name": "置信带预测折线图",
+      "aliases": [
+        "Forecast & Confidence Band",
+        "Uncertainty Fan Chart"
+      ],
+      "entity_type": "comparison_chart",
+      "dimension": "comparison",
+      "branch": "temporal-change",
+      "taxonomy_path": [
+        "对比与趋势图表",
+        "时序趋势与变化"
+      ],
+      "summary": "在历史实线末端无缝衔接虚线预测中值，并以向外逐渐张开的半透明渐变扇形带（如 50% / 95% 置信区间）诚实传达未来预测或估计值的不确定性边界。",
+      "distinguishing_features": [
+        "严格用“历史实线 | 垂直分界线 | 未来虚线 + 半透明置信带”把已发生事实与模型预测截然分开",
+        "随着预测期拉长，扇形带自然变宽（Fan Chart），直观防止决策者把单条预测线误当成板上钉钉的精确值",
+        "双层透明度（深色 50% 核心区间 + 浅色 95% 极端区间）让风险敞口一目了然"
+      ],
+      "production_use_cases": [
+        "营收、现金流与算力消耗滚动预测（带悲观/基准/乐观区间）",
+        "AI 时序模型预测、宏观经济 GDP/通胀预测扇形图",
+        "A/B 实验随时间演进的累计指标与 95% 置信带"
+      ],
+      "facets": {
+        "data_role": "compare_trend",
+        "variable_count": "multi_3plus",
+        "audience_level": "analytical",
+        "visual_encoding": "position_length",
+        "tool_fit": "chart_lib"
+      },
+      "asset_ref": "specimen-viz-cmp-forecast-band",
+      "ai_invocation": {
+        "prompt": "Generate a Time-Series Forecast Chart with Confidence Bands: solid historical line up to a crisp vertical 'Now' divider, transitioning to a dashed forecast median wrapped in nested translucent 50% (darker) and 95% (lighter) uncertainty fan bands widening over time.",
+        "negative_guardrails": "严禁用同一条实线把历史真实值与未来预测值连成一体不加区分；必须明确标注阴影带代表的置信水平（如 95% CI）。",
+        "parameters": {
+          "split": "Solid actuals | Dashed forecast",
+          "bands": "Nested 50% & 95% CI translucent fan"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-cmp-multi-line",
+            "reason": "两者都以连续时间横轴呈现折线演变趋势",
+            "focus": "多系列折线图呈现已发生的历史对比曲线；置信带预测折线图用实虚线切分历史与未来，并以渐变扇形带诚实传达预测不确定性范围。"
+          },
+          {
+            "target_id": "viz-dist-forest-plot",
+            "reason": "两者都是严谨呈现统计置信区间（95% CI）的不确定性图表",
+            "focus": "置信带预测折线图展示连续时间轴上的未来预测区间扩散；误差棒/森林图展示离散实验组或子人群的效应量估计与 0 线显著性判定。"
+          }
+        ],
+        "pairs_with": [
+          "viz-dist-forest-plot",
+          "viz-cmp-multi-line",
+          "viz-spa-annotated-story"
+        ]
+      }
+    },
+    {
+      "id": "viz-cmp-bump-chart",
+      "name": "凹凸排名变迁图",
+      "aliases": [
+        "Bump Chart",
+        "Multi-Period Rank Change Chart"
+      ],
+      "entity_type": "comparison_chart",
+      "dimension": "comparison",
+      "branch": "temporal-change",
+      "taxonomy_path": [
+        "对比与趋势图表",
+        "时序趋势与变化"
+      ],
+      "summary": "在 3 个以上连续时间节点上舍弃绝对数值、专攻“相对名次（#1, #2, #3...）”的升降交错轨迹，让榜单洗牌、黑马逆袭与头部易主一目了然。",
+      "distinguishing_features": [
+        "纵轴严格锁定为离散整数排名（第 1 名置顶），彻底消除量级悬殊导致的中尾部线条贴底挤作一团",
+        "使用平滑 S 型贝塞尔丝带连接相邻期排名节点，左右两端直接锚定实体名与最终名次，免去来回查图例",
+        "高亮 1–2 条逆势飙升或骤降的主角轨迹，其余竞争者统一压为浅灰背景丝带以防视觉过载"
+      ],
+      "production_use_cases": [
+        "多季度大模型榜单（LMSYS/SWE-bench）与编程语言流行度排名演进",
+        "各品牌/产品线连续 4–8 个季度的市场份额名次洗牌追踪",
+        "体育联赛积分榜、热门品类或城市竞争力历年排位变迁"
+      ],
+      "facets": {
+        "data_role": "compare_trend",
+        "variable_count": "multi_3plus",
+        "audience_level": "executive",
+        "visual_encoding": "position_length",
+        "tool_fit": "chart_lib"
+      },
+      "asset_ref": "specimen-viz-cmp-bump-chart",
+      "ai_invocation": {
+        "prompt": "Generate a crisp Bump Chart tracking rank changes (#1 at top to #6 at bottom) across 5 time periods: smooth S-curve ribbons with clear circular rank nodes at each period, 1–2 rising/falling focus entities highlighted in bold accent hues against muted grey peers, and direct left/right end entity labels.",
+        "negative_guardrails": "禁止把绝对数值差距很大的数据直接画成凹凸图却不提醒“仅看名次、不反映绝对差值”；实体数量控制在 5–10 条以免交叉成团。",
+        "parameters": {
+          "y_axis": "Discrete ordinal rank (#1 top)",
+          "periods": "3–8 time steps",
+          "focus": "1–2 accent ribbons + grey peers"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-cmp-slope",
+            "reason": "两者都用连线交叉表现排名变化，常在多期榜单对比时混用。",
+            "focus": "斜率图仅对比首尾 2 个时间点且可同时保留绝对数值斜率；凹凸排名图专攻 3 个以上连续时期的离散整数名次洗牌，完全舍弃绝对数值差。"
+          },
+          {
+            "target_id": "viz-cmp-multi-line",
+            "reason": "两者都在连续时间横轴上绘制多条趋势曲线。",
+            "focus": "多系列折线图纵轴是连续绝对指标（看增速与差距幅度）；凹凸排名图纵轴强制归一化为 #1, #2, #3 离散排位（专看谁反超了谁）。"
+          },
+          {
+            "target_id": "viz-hier-alluvial",
+            "reason": "两者在多期横向演进中都呈现丝带交错穿梭的视觉形态。",
+            "focus": "冲积图丝带宽度编码样本流向的绝对体量守恒与分流合并；凹凸排名图每条丝带等宽且一对一跟踪固定实体的名次升降。"
+          }
+        ],
+        "pairs_with": [
+          "viz-cmp-slope",
+          "viz-cmp-horizontal-bar",
+          "viz-spa-annotated-story"
+        ]
+      }
+    },
+    {
       "id": "viz-dist-histogram",
       "name": "频率直方图",
       "aliases": [
@@ -735,6 +934,11 @@
             "target_id": "viz-cmp-grouped-bar",
             "reason": "两者在视觉上都呈现为一排垂直矩形柱体",
             "focus": "柱状图横轴是离散类别且柱间留空隙；直方图横轴是连续数值等宽区间，柱体紧密相接以表达连续频率分布。"
+          },
+          {
+            "target_id": "viz-dist-ecdf",
+            "reason": "两者都用于刻画单连续变量的完整分布形态。",
+            "focus": "直方图依赖主观分箱宽度且易隐藏长尾分位精确值；ECDF 零分箱参数偏差，可直接从 0%–100% 纵轴精确读取 P50/P95/P99 分位阈值。"
           }
         ],
         "pairs_with": [
@@ -807,6 +1011,11 @@
             "target_id": "viz-dist-forest-plot",
             "reason": "两者都用水平或垂直线段+中心标记展示多组区间跨度",
             "focus": "箱线图概括原始样本自身的四分位离散分布（Q1–Q3）；森林图展示参数估计值（如平均提升率）的统计置信区间（95% CI）并对照 0 线判显著性。"
+          },
+          {
+            "target_id": "viz-dist-ecdf",
+            "reason": "两者都常用于多组延迟或指标分位数稳定性对比。",
+            "focus": "箱线图仅给出 5 个离散汇总点并丢失箱内分布细节；ECDF 完整保留从 P1 到 P99.9 的连续累积曲线，尤其擅长高分位 SLA 长尾对比。"
           }
         ],
         "pairs_with": [
@@ -1003,6 +1212,129 @@
           "viz-dist-boxplot",
           "viz-cmp-lollipop",
           "viz-dist-scatter-quadrant"
+        ]
+      }
+    },
+    {
+      "id": "viz-dist-diverging-bar",
+      "name": "正负发散条形图",
+      "aliases": [
+        "Diverging Bar Chart",
+        "Likert & Bipolar Deviation"
+      ],
+      "entity_type": "distribution_chart",
+      "dimension": "distribution",
+      "branch": "single-distribution",
+      "taxonomy_path": [
+        "分布与相关性图表",
+        "单维分布与离散度"
+      ],
+      "summary": "以中央 0 基准竖线为对称轴，将正向（赞同/盈利/增长）向右延伸、负向（反对/亏损/下滑）向左延伸，专攻双极态度分布与正负偏离的直观对比。",
+      "distinguishing_features": [
+        "中央清晰 0 基线瞬间将画布切分为左右正负两大阵营，情绪与方向判断零认知成本",
+        "在问卷李克特量表（Likert 5 级）中，把“非常反对/反对”左放、“赞同/非常赞同”右放，彻底解决普通 100% 堆叠柱看不出净倾向的痛点",
+        "中性/中立项可居中骑跨 0 轴或单独置右侧独立列，避免污染正负情绪对比基线"
+      ],
+      "production_use_cases": [
+        "用户满意度/NPS 调研李克特量表多题项分布",
+        "各业务线净利润正负偏离、员工敬业度调研对比",
+        "人口年龄性别金字塔与多空情绪对照"
+      ],
+      "facets": {
+        "data_role": "dist_corr",
+        "variable_count": "multi_3plus",
+        "audience_level": "executive",
+        "visual_encoding": "position_length",
+        "tool_fit": "chart_lib"
+      },
+      "asset_ref": "specimen-viz-dist-diverging-bar",
+      "ai_invocation": {
+        "prompt": "Generate a clean Diverging Bar Chart (Likert / Bipolar style) anchored on a bold central zero axis: negative/disagree bars extending left in warm coral/amber tints and positive/agree bars extending right in cool blue/teal tints, sorted by net positive score with direct end percentages.",
+        "negative_guardrails": "禁止使用不对称色阶或把正负两端画在同一侧；中性项过多时建议抽离右侧单独列示，以免破坏左右对齐基准。",
+        "parameters": {
+          "axis": "Bold central 0 baseline",
+          "palette": "Diverging semantic hues (Left - / Right +)"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-cmp-stacked-bar",
+            "reason": "两者都常用于展示问卷李克特量表或多项构成的百分比分布",
+            "focus": "普通 100% 堆叠柱从左 0 轴向右齐排，难以直接比较净赞同倾向；正负发散条形图锚定中央 0 轴左右分流，瞬间分清净正负阵营。"
+          },
+          {
+            "target_id": "viz-cmp-horizontal-bar",
+            "reason": "两者都采用水平条形长度精确编码各分类数值",
+            "focus": "排序水平条形图从左侧 0 基线单向延伸适合非负排行榜；正负发散条形图从中央 0 轴双向延伸，专攻双极态度、NPS 与盈亏偏离。"
+          }
+        ],
+        "pairs_with": [
+          "viz-cmp-horizontal-bar",
+          "viz-cmp-stacked-bar",
+          "viz-spa-annotated-story"
+        ]
+      }
+    },
+    {
+      "id": "viz-dist-ecdf",
+      "name": "经验累积分布与分位数图",
+      "aliases": [
+        "ECDF & Percentile Curve",
+        "P50/P95/P99 SLA Curve"
+      ],
+      "entity_type": "distribution_chart",
+      "dimension": "distribution",
+      "branch": "single-distribution",
+      "taxonomy_path": [
+        "分布与相关性图表",
+        "单维分布与离散度"
+      ],
+      "summary": "将样本按数值从小到大单调累加绘制 0%→100% 阶梯/平滑曲线，无需任何分箱宽度的主观假设，直接用水平虚线精准读出 P50 / P95 / P99 分位数与 SLA 达标率。",
+      "distinguishing_features": [
+        "彻底免去直方图分箱（Bin Width）与小提琴核带宽（Bandwidth）调参陷阱，100% 忠实保留每一个原始观测点的累积比例",
+        "在纵轴 50%、95%、99% 处拉出水平虚线与曲线交点，1 秒读出“95% 的请求在 180ms 内完成”",
+        "多条 ECDF 曲线同图叠加极度清爽（靠左越陡 = 性能越快越稳定），是工程性能优化与 SLA 验收的黄金标准图"
+      ],
+      "production_use_cases": [
+        "后端接口与 LLM 首字延迟（TTFT）P50 / P95 / P99 SLA 达标验收",
+        "版本优化前后（v1 vs v2）全量延迟分布整体左移验证",
+        "客单价、订单履约时长与金融风险 VaR 分位数阈值测算"
+      ],
+      "facets": {
+        "data_role": "dist_corr",
+        "variable_count": "uni_bi",
+        "audience_level": "technical",
+        "visual_encoding": "position_length",
+        "tool_fit": "chart_lib"
+      },
+      "asset_ref": "specimen-viz-dist-ecdf",
+      "ai_invocation": {
+        "prompt": "Generate a clean ECDF (Empirical Cumulative Distribution Function) percentile curve from 0% to 100% on the Y-axis against latency/value on the X-axis: compare v1 (muted) vs v2 (bold accent), with crisp dashed horizontal reference lines at P50 and P95/P99 dropping vertically to direct millisecond callouts.",
+        "negative_guardrails": "禁止随意截断纵轴 0%–100% 区间；向非技术受众展示时务必在曲线旁用一句自然语言标出 P95 读法（如“95% 请求 ≤ 180ms”）。",
+        "parameters": {
+          "y_axis": "Cumulative proportion 0%–100%",
+          "markers": "Explicit P50 / P95 / P99 crosshairs",
+          "advantage": "Zero binning or KDE parameter bias"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-dist-histogram",
+            "reason": "两者都用于刻画单连续变量的完整分布形态。",
+            "focus": "直方图依赖主观分箱宽度且易隐藏长尾分位精确值；ECDF 零分箱参数偏差，可直接从 0%–100% 纵轴精确读取 P50/P95/P99 分位阈值。"
+          },
+          {
+            "target_id": "viz-dist-boxplot",
+            "reason": "两者都常用于多组延迟或指标分位数稳定性对比。",
+            "focus": "箱线图仅给出 5 个离散汇总点并丢失箱内分布细节；ECDF 完整保留从 P1 到 P99.9 的连续累积曲线，尤其擅长高分位 SLA 长尾对比。"
+          }
+        ],
+        "pairs_with": [
+          "viz-dist-histogram",
+          "viz-hier-icicle",
+          "viz-cmp-bullet"
         ]
       }
     },
@@ -1329,6 +1661,72 @@
       }
     },
     {
+      "id": "viz-dist-forest-plot",
+      "name": "误差棒 / 森林图",
+      "aliases": [
+        "Error Bar & Forest Plot",
+        "Effect Size & 95% CI"
+      ],
+      "entity_type": "distribution_chart",
+      "dimension": "distribution",
+      "branch": "multi-correlation",
+      "taxonomy_path": [
+        "分布与相关性图表",
+        "多维相关与矩阵"
+      ],
+      "summary": "以中心点标示各实验组/子群体的平均效应值（如转化提升 +4.2%），左右延伸水平误差须线标示 95% 置信区间，并用垂直“无效应 0 线”一秒判定统计是否显著。",
+      "distinguishing_features": [
+        "黄金判据：凡是水平置信区间须线**完全不触碰垂直 0 基准线**的条目即为统计显著（高亮强调），跨越 0 线则置灰标注不显著",
+        "彻底消灭“只看均值提升 +3% 就盲目全量上线”的决策陷阱，同步呈现样本量权重与估计精度",
+        "是互联网 A/B 实验平台复盘、科研论文与临床 Meta 分析的工业标准图形"
+      ],
+      "production_use_cases": [
+        "A/B 实验多核心指标/多子人群相对提升率（Lift %）与 95% CI 复盘",
+        "机器学习多模型评测得分 ± 标准差置信对比",
+        "医学临床试验与多研究 Meta 分析综合效应汇总"
+      ],
+      "facets": {
+        "data_role": "dist_corr",
+        "variable_count": "multi_3plus",
+        "audience_level": "technical",
+        "visual_encoding": "position_length",
+        "tool_fit": "chart_lib"
+      },
+      "asset_ref": "specimen-viz-dist-forest-plot",
+      "ai_invocation": {
+        "prompt": "Generate a crisp Forest / Error Bar Plot for A/B experiment effect sizes: bold vertical dashed 'No Effect (0%)' reference line, horizontal 95% confidence interval whiskers with central point estimates, highlighting statistically significant intervals (not crossing 0) in accent blue/teal and non-significant ones in muted grey.",
+        "negative_guardrails": "必须明确标注误差须线含义（95% CI / SE / SD，三者含义截然不同绝不可省略）；禁止隐去 0 效应参考线。",
+        "parameters": {
+          "null_line": "Vertical dashed 0 / 1.0 reference",
+          "whisker": "Explicitly labeled 95% CI / SD"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-cmp-forecast-band",
+            "reason": "两者都是严谨呈现统计置信区间（95% CI）的不确定性图表",
+            "focus": "置信带预测折线图展示连续时间轴上的未来预测区间扩散；误差棒/森林图展示离散实验组或子人群的效应量估计与 0 线显著性判定。"
+          },
+          {
+            "target_id": "viz-dist-boxplot",
+            "reason": "两者都用水平或垂直线段+中心标记展示多组区间跨度",
+            "focus": "箱线图概括原始样本自身的四分位离散分布（Q1–Q3）；森林图展示参数估计值（如平均提升率）的统计置信区间（95% CI）并对照 0 线判显著性。"
+          },
+          {
+            "target_id": "viz-dist-dot-strip",
+            "reason": "两者都常用于 A/B 实验与科研多组结果对比",
+            "focus": "蜂群散点条直接展示每一条原始个体观测点；误差棒/森林图汇总大样本的效应估计点与 95% 置信须线，专攻统计显著性决策。"
+          }
+        ],
+        "pairs_with": [
+          "viz-cmp-forecast-band",
+          "viz-dist-dot-strip",
+          "viz-dist-boxplot"
+        ]
+      }
+    },
+    {
       "id": "viz-hier-donut",
       "name": "环形占比图",
       "aliases": [
@@ -1458,6 +1856,11 @@
             "target_id": "viz-hier-marimekko",
             "reason": "两者都用紧密拼合的矩形面积直接代表细分格绝对体量",
             "focus": "矩形树图按嵌套层次自动切分，适合任意深浅的二八长尾数据；马赛克图严格保持规整列宽（总盘子）× 柱高（内部份额 %），专攻咨询竞争格局。"
+          },
+          {
+            "target_id": "viz-hier-circle-packing",
+            "reason": "两者都用嵌套图形的面积编码多层级权重占比。",
+            "focus": "矩形树图铺满画布空间利用率近 100%，但深层父子边界易粘连；圆形打包牺牲约 20% 留白换取极强的父子包含直觉与编辑美感。"
           }
         ],
         "pairs_with": [
@@ -1520,6 +1923,11 @@
             "target_id": "viz-hier-icicle",
             "reason": "两者都能清晰展现 3–4 层树状结构的逐级占比拆分",
             "focus": "旭日图以同心圆环呈现、视觉紧凑吸睛但外圈文字易扭曲；冰柱/火焰图将其展平为水平矩形栈条，长度对比更精确且横排文字极易阅读。"
+          },
+          {
+            "target_id": "viz-hier-circle-packing",
+            "reason": "两者都以圆形视觉语言表达多层级隶属与占比关系。",
+            "focus": "旭日图由中心向外辐射同心扇环，强调层层路径展开；圆形打包以相切嵌套圆簇聚集，更擅长呈现主题聚类体量与有机分组。"
           }
         ],
         "pairs_with": [
@@ -1658,255 +2066,6 @@
       }
     },
     {
-      "id": "viz-cmp-dumbbell",
-      "name": "哑铃差值图",
-      "aliases": [
-        "Dumbbell Gap Chart",
-        "Range & Before-After Dot Plot"
-      ],
-      "entity_type": "comparison_chart",
-      "dimension": "comparison",
-      "branch": "categorical-compare",
-      "taxonomy_path": [
-        "对比与趋势图表",
-        "分类数值对比"
-      ],
-      "summary": "在同一水平轴上用连线连接每个类别的两个关键圆点（如 改造前 vs 改造后、目标 vs 实际、群体 A vs 群体 B），以极高数据墨水比凸显横向差距（Gap）。",
-      "distinguishing_features": [
-        "相比分组柱状图，省去大量冗余粗矩形色块，一眼锁定哪一项的差距最大、哪一项出现反超",
-        "连线颜色可按方向语义着色（正向提升用主色/青色，逆向退步用警示红），并在连线中点直接标出 Δ 差值",
-        "按差距大小或终值降序排列，最适合 5–15 个并列类别的两态对比"
-      ],
-      "production_use_cases": [
-        "产品改版前后各功能模块转化率提升差距对比",
-        "不同地区/性别/人群在两项基准指标上的横向鸿沟",
-        "预算目标 vs 实际支出、模型微调前 vs 微调后得分跃升"
-      ],
-      "facets": {
-        "data_role": "compare_trend",
-        "variable_count": "uni_bi",
-        "audience_level": "executive",
-        "visual_encoding": "position_length",
-        "tool_fit": "chart_lib"
-      },
-      "asset_ref": "specimen-viz-cmp-dumbbell",
-      "ai_invocation": {
-        "prompt": "Generate a crisp Horizontal Dumbbell Gap Chart comparing Before vs After across 6–8 categories sorted by gap magnitude: thin connecting gap bars with distinct start (muted) and end (bold accent) dots, direct Δ value callouts, clean horizontal labels, and minimal vertical gridlines.",
-        "negative_guardrails": "禁止在同一条线上塞入 4 个以上纠缠重叠的圆点（3 个以上状态应改用小多图或分组条形图）；须清晰区分起点与终点圆点视觉样式。",
-        "parameters": {
-          "points_per_row": "Exactly 2 (Start vs End / Group A vs B)",
-          "sort": "By end value or gap size"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "viz-cmp-slope",
-            "reason": "两者都聚焦于多个实体在两个状态/时点之间的前后变化",
-            "focus": "斜率图适合 4–6 个实体看排名交叉与升降陡峭度；哑铃差值图水平排开，支持多达 15 个长标签类别精确对比横向绝对差值 Δ。"
-          },
-          {
-            "target_id": "viz-cmp-grouped-bar",
-            "reason": "两者都用于并排比较每个分类下的两组数值",
-            "focus": "分组柱状图用粗柱体强调绝对体量感；哑铃差值图用细连线+双点极大降低墨水密度，让读者一眼聚焦于“两点之间的差距（Gap）”。"
-          }
-        ],
-        "pairs_with": [
-          "viz-cmp-slope",
-          "viz-cmp-horizontal-bar",
-          "viz-spa-annotated-story"
-        ]
-      }
-    },
-    {
-      "id": "viz-cmp-forecast-band",
-      "name": "置信带预测折线图",
-      "aliases": [
-        "Forecast & Confidence Band",
-        "Uncertainty Fan Chart"
-      ],
-      "entity_type": "comparison_chart",
-      "dimension": "comparison",
-      "branch": "temporal-change",
-      "taxonomy_path": [
-        "对比与趋势图表",
-        "时序趋势与变化"
-      ],
-      "summary": "在历史实线末端无缝衔接虚线预测中值，并以向外逐渐张开的半透明渐变扇形带（如 50% / 95% 置信区间）诚实传达未来预测或估计值的不确定性边界。",
-      "distinguishing_features": [
-        "严格用“历史实线 | 垂直分界线 | 未来虚线 + 半透明置信带”把已发生事实与模型预测截然分开",
-        "随着预测期拉长，扇形带自然变宽（Fan Chart），直观防止决策者把单条预测线误当成板上钉钉的精确值",
-        "双层透明度（深色 50% 核心区间 + 浅色 95% 极端区间）让风险敞口一目了然"
-      ],
-      "production_use_cases": [
-        "营收、现金流与算力消耗滚动预测（带悲观/基准/乐观区间）",
-        "AI 时序模型预测、宏观经济 GDP/通胀预测扇形图",
-        "A/B 实验随时间演进的累计指标与 95% 置信带"
-      ],
-      "facets": {
-        "data_role": "compare_trend",
-        "variable_count": "multi_3plus",
-        "audience_level": "analytical",
-        "visual_encoding": "position_length",
-        "tool_fit": "chart_lib"
-      },
-      "asset_ref": "specimen-viz-cmp-forecast-band",
-      "ai_invocation": {
-        "prompt": "Generate a Time-Series Forecast Chart with Confidence Bands: solid historical line up to a crisp vertical 'Now' divider, transitioning to a dashed forecast median wrapped in nested translucent 50% (darker) and 95% (lighter) uncertainty fan bands widening over time.",
-        "negative_guardrails": "严禁用同一条实线把历史真实值与未来预测值连成一体不加区分；必须明确标注阴影带代表的置信水平（如 95% CI）。",
-        "parameters": {
-          "split": "Solid actuals | Dashed forecast",
-          "bands": "Nested 50% & 95% CI translucent fan"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "viz-cmp-multi-line",
-            "reason": "两者都以连续时间横轴呈现折线演变趋势",
-            "focus": "多系列折线图呈现已发生的历史对比曲线；置信带预测折线图用实虚线切分历史与未来，并以渐变扇形带诚实传达预测不确定性范围。"
-          },
-          {
-            "target_id": "viz-dist-forest-plot",
-            "reason": "两者都是严谨呈现统计置信区间（95% CI）的不确定性图表",
-            "focus": "置信带预测折线图展示连续时间轴上的未来预测区间扩散；误差棒/森林图展示离散实验组或子人群的效应量估计与 0 线显著性判定。"
-          }
-        ],
-        "pairs_with": [
-          "viz-dist-forest-plot",
-          "viz-cmp-multi-line",
-          "viz-spa-annotated-story"
-        ]
-      }
-    },
-    {
-      "id": "viz-dist-diverging-bar",
-      "name": "正负发散条形图",
-      "aliases": [
-        "Diverging Bar Chart",
-        "Likert & Bipolar Deviation"
-      ],
-      "entity_type": "distribution_chart",
-      "dimension": "distribution",
-      "branch": "single-distribution",
-      "taxonomy_path": [
-        "分布与相关性图表",
-        "单维分布与离散度"
-      ],
-      "summary": "以中央 0 基准竖线为对称轴，将正向（赞同/盈利/增长）向右延伸、负向（反对/亏损/下滑）向左延伸，专攻双极态度分布与正负偏离的直观对比。",
-      "distinguishing_features": [
-        "中央清晰 0 基线瞬间将画布切分为左右正负两大阵营，情绪与方向判断零认知成本",
-        "在问卷李克特量表（Likert 5 级）中，把“非常反对/反对”左放、“赞同/非常赞同”右放，彻底解决普通 100% 堆叠柱看不出净倾向的痛点",
-        "中性/中立项可居中骑跨 0 轴或单独置右侧独立列，避免污染正负情绪对比基线"
-      ],
-      "production_use_cases": [
-        "用户满意度/NPS 调研李克特量表多题项分布",
-        "各业务线净利润正负偏离、员工敬业度调研对比",
-        "人口年龄性别金字塔与多空情绪对照"
-      ],
-      "facets": {
-        "data_role": "dist_corr",
-        "variable_count": "multi_3plus",
-        "audience_level": "executive",
-        "visual_encoding": "position_length",
-        "tool_fit": "chart_lib"
-      },
-      "asset_ref": "specimen-viz-dist-diverging-bar",
-      "ai_invocation": {
-        "prompt": "Generate a clean Diverging Bar Chart (Likert / Bipolar style) anchored on a bold central zero axis: negative/disagree bars extending left in warm coral/amber tints and positive/agree bars extending right in cool blue/teal tints, sorted by net positive score with direct end percentages.",
-        "negative_guardrails": "禁止使用不对称色阶或把正负两端画在同一侧；中性项过多时建议抽离右侧单独列示，以免破坏左右对齐基准。",
-        "parameters": {
-          "axis": "Bold central 0 baseline",
-          "palette": "Diverging semantic hues (Left - / Right +)"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "viz-cmp-stacked-bar",
-            "reason": "两者都常用于展示问卷李克特量表或多项构成的百分比分布",
-            "focus": "普通 100% 堆叠柱从左 0 轴向右齐排，难以直接比较净赞同倾向；正负发散条形图锚定中央 0 轴左右分流，瞬间分清净正负阵营。"
-          },
-          {
-            "target_id": "viz-cmp-horizontal-bar",
-            "reason": "两者都采用水平条形长度精确编码各分类数值",
-            "focus": "排序水平条形图从左侧 0 基线单向延伸适合非负排行榜；正负发散条形图从中央 0 轴双向延伸，专攻双极态度、NPS 与盈亏偏离。"
-          }
-        ],
-        "pairs_with": [
-          "viz-cmp-horizontal-bar",
-          "viz-cmp-stacked-bar",
-          "viz-spa-annotated-story"
-        ]
-      }
-    },
-    {
-      "id": "viz-dist-forest-plot",
-      "name": "误差棒 / 森林图",
-      "aliases": [
-        "Error Bar & Forest Plot",
-        "Effect Size & 95% CI"
-      ],
-      "entity_type": "distribution_chart",
-      "dimension": "distribution",
-      "branch": "multi-correlation",
-      "taxonomy_path": [
-        "分布与相关性图表",
-        "多维相关与矩阵"
-      ],
-      "summary": "以中心点标示各实验组/子群体的平均效应值（如转化提升 +4.2%），左右延伸水平误差须线标示 95% 置信区间，并用垂直“无效应 0 线”一秒判定统计是否显著。",
-      "distinguishing_features": [
-        "黄金判据：凡是水平置信区间须线**完全不触碰垂直 0 基准线**的条目即为统计显著（高亮强调），跨越 0 线则置灰标注不显著",
-        "彻底消灭“只看均值提升 +3% 就盲目全量上线”的决策陷阱，同步呈现样本量权重与估计精度",
-        "是互联网 A/B 实验平台复盘、科研论文与临床 Meta 分析的工业标准图形"
-      ],
-      "production_use_cases": [
-        "A/B 实验多核心指标/多子人群相对提升率（Lift %）与 95% CI 复盘",
-        "机器学习多模型评测得分 ± 标准差置信对比",
-        "医学临床试验与多研究 Meta 分析综合效应汇总"
-      ],
-      "facets": {
-        "data_role": "dist_corr",
-        "variable_count": "multi_3plus",
-        "audience_level": "technical",
-        "visual_encoding": "position_length",
-        "tool_fit": "chart_lib"
-      },
-      "asset_ref": "specimen-viz-dist-forest-plot",
-      "ai_invocation": {
-        "prompt": "Generate a crisp Forest / Error Bar Plot for A/B experiment effect sizes: bold vertical dashed 'No Effect (0%)' reference line, horizontal 95% confidence interval whiskers with central point estimates, highlighting statistically significant intervals (not crossing 0) in accent blue/teal and non-significant ones in muted grey.",
-        "negative_guardrails": "必须明确标注误差须线含义（95% CI / SE / SD，三者含义截然不同绝不可省略）；禁止隐去 0 效应参考线。",
-        "parameters": {
-          "null_line": "Vertical dashed 0 / 1.0 reference",
-          "whisker": "Explicitly labeled 95% CI / SD"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "viz-cmp-forecast-band",
-            "reason": "两者都是严谨呈现统计置信区间（95% CI）的不确定性图表",
-            "focus": "置信带预测折线图展示连续时间轴上的未来预测区间扩散；误差棒/森林图展示离散实验组或子人群的效应量估计与 0 线显著性判定。"
-          },
-          {
-            "target_id": "viz-dist-boxplot",
-            "reason": "两者都用水平或垂直线段+中心标记展示多组区间跨度",
-            "focus": "箱线图概括原始样本自身的四分位离散分布（Q1–Q3）；森林图展示参数估计值（如平均提升率）的统计置信区间（95% CI）并对照 0 线判显著性。"
-          },
-          {
-            "target_id": "viz-dist-dot-strip",
-            "reason": "两者都常用于 A/B 实验与科研多组结果对比",
-            "focus": "蜂群散点条直接展示每一条原始个体观测点；误差棒/森林图汇总大样本的效应估计点与 95% 置信须线，专攻统计显著性决策。"
-          }
-        ],
-        "pairs_with": [
-          "viz-cmp-forecast-band",
-          "viz-dist-dot-strip",
-          "viz-dist-boxplot"
-        ]
-      }
-    },
-    {
       "id": "viz-hier-upset",
       "name": "多集交集矩阵图",
       "aliases": [
@@ -1964,6 +2123,68 @@
           "viz-spa-venn-euler",
           "viz-dist-heatmap",
           "viz-cmp-horizontal-bar"
+        ]
+      }
+    },
+    {
+      "id": "viz-hier-circle-packing",
+      "name": "圆形嵌套打包图",
+      "aliases": [
+        "Circle Packing",
+        "Nested Bubble Hierarchy"
+      ],
+      "entity_type": "hierarchy_flow",
+      "dimension": "hierarchy",
+      "branch": "part-to-whole",
+      "taxonomy_path": [
+        "层级、构成与流向",
+        "占比与树状构成"
+      ],
+      "summary": "用大小相切嵌套的圆圈表达 2–3 层父子包含关系，以柔和的留白呼吸感让层级隶属比矩形树图更直观，适合主题集群、社区规模与内容分类全景展示。",
+      "distinguishing_features": [
+        "外层浅色半透明父圆包裹内层实心子圆，父子嵌套归属感比紧挨的矩形边界更一目了然",
+        "叶节点圆面积严格与数值成正比（半径 ∝ √数值），牺牲约 20% 画布填充率换取极高编辑审美与分组辨识度",
+        "最适合 2–3 层、15–80 个节点的宏观体量感知；若需精确比较相近数值，应改用排序水平条形图"
+      ],
+      "production_use_cases": [
+        "内容平台话题聚类、知识库目录结构与社区板块规模全景",
+        "产品功能模块使用体量与多级标签生态占比展示",
+        "投资组合赛道分布、开源仓库文件/代码量层级速览"
+      ],
+      "facets": {
+        "data_role": "part_flow",
+        "variable_count": "relational",
+        "audience_level": "executive",
+        "visual_encoding": "area_color",
+        "tool_fit": "editorial_svg"
+      },
+      "asset_ref": "specimen-viz-hier-circle-packing",
+      "ai_invocation": {
+        "prompt": "Generate a clean 2-level Circle Packing hierarchy diagram: soft tinted translucent outer parent circles with crisp subtle borders containing tightly packed inner child circles whose AREA is proportional to value (r = sqrt(v)), clear centered labels on major clusters, and harmonious categorical hues.",
+        "negative_guardrails": "严禁将数值直接映射到圆半径（必须按面积开方缩放）；禁止超过 3 层嵌套导致最内层圆点沦为不可读的像素噪点。",
+        "parameters": {
+          "depth": "2–3 nested hierarchy levels",
+          "scaling": "Circle area ∝ value (r ∝ √v)",
+          "tradeoff": "Clearer containment than treemap, lower space efficiency"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-hier-treemap",
+            "reason": "两者都用嵌套图形的面积编码多层级权重占比。",
+            "focus": "矩形树图铺满画布空间利用率近 100%，但深层父子边界易粘连；圆形打包牺牲约 20% 留白换取极强的父子包含直觉与编辑美感。"
+          },
+          {
+            "target_id": "viz-hier-sunburst",
+            "reason": "两者都以圆形视觉语言表达多层级隶属与占比关系。",
+            "focus": "旭日图由中心向外辐射同心扇环，强调层层路径展开；圆形打包以相切嵌套圆簇聚集，更擅长呈现主题聚类体量与有机分组。"
+          }
+        ],
+        "pairs_with": [
+          "viz-hier-treemap",
+          "viz-dist-bubble",
+          "viz-spa-annotated-story"
         ]
       }
     },
@@ -2219,6 +2440,11 @@
             "target_id": "viz-cmp-slope",
             "reason": "两者都追踪实体在不同时间点之间的状态或排序变化",
             "focus": "斜率图追踪单个个体的连续数值升降与排名交叉；冲积图追踪大批群体在离散分层（如高中低活跃度）间的体量迁徙与重组。"
+          },
+          {
+            "target_id": "viz-cmp-bump-chart",
+            "reason": "两者在多期横向演进中都呈现丝带交错穿梭的视觉形态。",
+            "focus": "冲积图丝带宽度编码样本流向的绝对体量守恒与分流合并；凹凸排名图每条丝带等宽且一对一跟踪固定实体的名次升降。"
           }
         ],
         "pairs_with": [
@@ -2286,6 +2512,67 @@
           "viz-hier-sunburst",
           "viz-spa-gantt",
           "viz-net-system-arch"
+        ]
+      }
+    },
+    {
+      "id": "viz-hier-cohort-retention",
+      "name": "同期群留存矩阵",
+      "aliases": [
+        "Cohort Retention Matrix",
+        "Triangular Decay Heatmap"
+      ],
+      "entity_type": "hierarchy_flow",
+      "dimension": "hierarchy",
+      "branch": "flow-conversion",
+      "taxonomy_path": [
+        "层级、构成与流向",
+        "流量与转化漏斗"
+      ],
+      "summary": "SaaS 与产品增长分析的标配三角阶梯热力表：行代表按注册周/月划分的同期群（Cohort），列代表第 1/2/3… 期留存率，一眼区分“整体留存曲线趋平”与“新批次质量变好/变差”。",
+      "distinguishing_features": [
+        "标志性的阶梯状右上三角空白形态（越新的批次经历的留存周期越短），同时实现横向看衰减、纵向看版本迭代效果",
+        "第一列标注每批初始样本量（N），单色由深至浅渐隐映射留存百分比并内嵌精确数字",
+        "横向对比每一行能否在后期趋于水平（Smile / Flatten Curve）是判断 Product-Market Fit（PMF）的黄金依据"
+      ],
+      "production_use_cases": [
+        "SaaS 月度/周度付费留存与净美元留存（NDR）监控",
+        "App 新用户次日/7 日/30 日留存随产品大版本迭代对比",
+        "电商首购客户复购周期衰减追踪"
+      ],
+      "facets": {
+        "data_role": "part_flow",
+        "variable_count": "multi_3plus",
+        "audience_level": "analytical",
+        "visual_encoding": "area_color",
+        "tool_fit": "chart_lib"
+      },
+      "asset_ref": "specimen-viz-hier-cohort-retention",
+      "ai_invocation": {
+        "prompt": "Generate a Triangular Cohort Retention Matrix Heatmap: rows for signup cohorts (Jan–Jun) with initial cohort size N, columns for Month 0 to Month 5, sequential single-hue blue/teal intensity ramp fading as retention decays, high-contrast centered percentage labels, and clean empty cells for future periods.",
+        "negative_guardrails": "禁止省略各批次初始样本量 N（小样本批次的 80% 留存毫无统计稳定性）；禁止用红绿双色乱染非对称衰减矩阵。",
+        "parameters": {
+          "axes": "Rows = Acquisition Cohort (N), Cols = Period +0..+N",
+          "shape": "Staircase upper-left triangle"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-hier-funnel",
+            "reason": "两者都是产品增长分析中最核心的用户转化与流失诊断图",
+            "focus": "转化漏斗追踪单次流程内各步骤的瞬时掉队率；同期群留存矩阵按注册时间分批追踪用户跨周/跨月的长期留存衰减与 PMF 趋平。"
+          },
+          {
+            "target_id": "viz-dist-heatmap",
+            "reason": "两者都用色阶矩阵配格内数字呈现二维数值强度",
+            "focus": "相关矩阵热力图面向任意特征交叉或对称相关系数；同期群留存矩阵特化为右上三角空白的阶梯衰减表，专看留存曲线与批次质量演进。"
+          }
+        ],
+        "pairs_with": [
+          "viz-hier-funnel",
+          "viz-dist-heatmap",
+          "viz-cmp-multi-line"
         ]
       }
     },
@@ -2612,6 +2899,67 @@
       }
     },
     {
+      "id": "viz-net-dag-lineage",
+      "name": "有向无环血缘图",
+      "aliases": [
+        "DAG & Data Lineage Graph",
+        "Upstream-Downstream Pipeline"
+      ],
+      "entity_type": "network_graph",
+      "dimension": "network",
+      "branch": "graph-topology",
+      "taxonomy_path": [
+        "关系网络与知识图谱",
+        "网络与知识图谱"
+      ],
+      "summary": "按严格拓扑层级从左向右铺开的“有向无环图（DAG）”，清晰追踪数据表、构建任务或 AI Agent 节点从上游源头到下游消费端的单向依赖与变更影响面。",
+      "distinguishing_features": [
+        "严格无环单向流动（上游 → 加工节点 → 下游产出），支持多对多汇聚与分叉，区别于单父树图与含循环分支的业务流程图",
+        "点击/高亮任意中间节点时，上游溯源链与下游受影响（Blast Radius）节点路径一目了然",
+        "是现代数据工程（dbt / Airflow / Spark）与 AI Workflow 编排管道的核心可视化范式"
+      ],
+      "production_use_cases": [
+        "数据仓库表级/字段级上下游血缘追踪与变更影响评估",
+        "CI/CD 构建依赖、Airflow/dbt 调度任务拓扑图",
+        "AI Multi-Agent 任务编排与工具依赖执行图"
+      ],
+      "facets": {
+        "data_role": "relation_struct",
+        "variable_count": "relational",
+        "audience_level": "technical",
+        "visual_encoding": "topology_link",
+        "tool_fit": "diagram_dsl"
+      },
+      "asset_ref": "specimen-viz-net-dag-lineage",
+      "ai_invocation": {
+        "prompt": "Generate a Left-to-Right Directed Acyclic Graph (DAG) for Data Lineage / Pipeline Dependencies: clearly tiered columns (Sources → Transforms → Marts/Outputs), compact typed node cards with status badges, smooth directional Bezier edges with zero backward loops, highlighting one critical upstream-to-downstream impact path.",
+        "negative_guardrails": "DAG 严禁出现首尾闭环循环箭头；连线应统一保持从左到右（或自上而下）单向流动以防阅读迷失。",
+        "parameters": {
+          "constraint": "Strictly acyclic & unidirectional",
+          "use": "Blast-radius & dependency tracing"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-net-flowchart",
+            "reason": "两者都以有向箭头串联多个处理步骤或任务节点",
+            "focus": "泳道流程图允许条件判断菱形与异常回退循环；有向无环血缘图（DAG）严格禁止回环，专注数据/任务的上游溯源与下游影响面追踪。"
+          },
+          {
+            "target_id": "viz-net-system-arch",
+            "reason": "两者都是数据工程与 AI 管道评审中的核心技术拓扑图",
+            "focus": "分层系统架构图表达静态服务模块与通信协议边界；DAG 血缘图表达具体的表级/任务级上游到下游执行顺序与数据加工依赖链。"
+          }
+        ],
+        "pairs_with": [
+          "viz-net-system-arch",
+          "viz-net-flowchart",
+          "viz-net-er-schema"
+        ]
+      }
+    },
+    {
       "id": "viz-net-flowchart",
       "name": "泳道决策流程图",
       "aliases": [
@@ -2673,6 +3021,16 @@
             "target_id": "viz-net-dag-lineage",
             "reason": "两者都以有向箭头串联多个处理步骤或任务节点",
             "focus": "泳道流程图允许条件判断菱形与异常回退循环；有向无环血缘图（DAG）严格禁止回环，专注数据/任务的上游溯源与下游影响面追踪。"
+          },
+          {
+            "target_id": "viz-net-service-blueprint",
+            "reason": "两者都采用多泳道与箭头刻画跨角色业务流程。",
+            "focus": "泳道流程图侧重系统分支判断与异常回退控制流；服务蓝图以端到端用户旅程为横轴、以“可见性分界线”纵向打通前台触点与后台系统瓶颈。"
+          },
+          {
+            "target_id": "viz-spa-decision-tree",
+            "reason": "两者都包含条件判断分叉与路径引导，极易混为一谈。",
+            "focus": "流程图允许循环回退、并行汇合与复杂状态流转；可视化决策树严格无环单向剪枝（MECE），目标是引导读者 30 秒直达唯一选型结论。"
           }
         ],
         "pairs_with": [
@@ -2806,6 +3164,11 @@
             "target_id": "viz-net-system-arch",
             "reason": "两者都是软件与 AI 工程方案设计最核心的配套技术图",
             "focus": "分层系统架构图是“静态空间拓扑”，展示模块边界与组件隶属；时序交互图是“动态时间切片”，展示一次请求在各组件间的先后调用往返。"
+          },
+          {
+            "target_id": "viz-net-service-blueprint",
+            "reason": "两者都从左到右按时间展开多主体之间的交互协作。",
+            "focus": "时序图聚焦接口级同步/异步消息协议与严格调用栈时序；服务蓝图聚焦用户体验阶段、服务触点与前后台组织支撑协同。"
           }
         ],
         "pairs_with": [
@@ -2940,6 +3303,129 @@
           "viz-net-system-arch",
           "viz-net-knowledge-graph",
           "viz-net-state-machine"
+        ]
+      }
+    },
+    {
+      "id": "viz-net-fishbone",
+      "name": "鱼骨因果分析图",
+      "aliases": [
+        "Ishikawa Fishbone Diagram",
+        "Cause-and-Effect Root Cause"
+      ],
+      "entity_type": "network_graph",
+      "dimension": "network",
+      "branch": "system-process",
+      "taxonomy_path": [
+        "关系网络与知识图谱",
+        "流程、架构与逻辑图"
+      ],
+      "summary": "由水平主脊指向右侧核心“问题/结果鱼头”，上下对称斜插 4–6 根大骨分类（如人/机/料/法/环或产品/渠道/技术/运营）与细枝根因，是结构化故障复盘与根因拆解的经典框架。",
+      "distinguishing_features": [
+        "强烈视觉收敛感：所有斜向因果分支都朝着右侧唯一结果节点汇流，天然强制团队聚焦“归因”而非发散漫谈",
+        "大骨采用 MECE 互斥维度分类（4–6 根），每根大骨下挂 2–3 条水平微枝具体诱因，避免漏掉系统性盲区",
+        "支持用高亮警示色标出经数据验证后的 1–2 个“主根因（Primary Root Cause）”"
+      ],
+      "production_use_cases": [
+        "线上 P0 事故复盘（Post-Mortem）多维根因定位",
+        "转化率骤降、客户流失飙升或交付延期的商业归因会",
+        "制造业良率下降与服务质量改进（6M 分析法）"
+      ],
+      "facets": {
+        "data_role": "relation_struct",
+        "variable_count": "relational",
+        "audience_level": "executive",
+        "visual_encoding": "topology_link",
+        "tool_fit": "editorial_svg"
+      },
+      "asset_ref": "specimen-viz-net-fishbone",
+      "ai_invocation": {
+        "prompt": "Generate a crisp Ishikawa Fishbone (Cause-and-Effect) Diagram: bold horizontal central spine pointing right into a boxed Problem/Effect head, 4–6 angled main category ribs above and below (e.g., People, Process, Tech, Data), clean horizontal sub-cause twigs, highlighting the verified root cause in accent coral/red.",
+        "negative_guardrails": "禁止把文字斜着旋转 45° 沿着大骨排版（大骨标签和细分原因必须保持水平易读）；大骨分类须 MECE 不重叠。",
+        "parameters": {
+          "spine": "Left-to-right converging on Effect head",
+          "ribs": "4–6 MECE cause categories"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-net-mindmap",
+            "reason": "两者都以主干配多级细枝的形式结构化拆解复杂主题",
+            "focus": "放射思维导图从中心向四周发散，适合自由脑暴与知识总览；鱼骨因果图严格向右侧单一问题鱼头收敛，强制按 MECE 大骨定位根因。"
+          },
+          {
+            "target_id": "viz-net-org-tree",
+            "reason": "两者都具备严格的树状主干与多级层级分类结构",
+            "focus": "层级树状组织图表达静态隶属汇报或目录包含关系；鱼骨因果图表达多类诱因向最终故障/结果汇聚的因果逻辑链。"
+          }
+        ],
+        "pairs_with": [
+          "viz-net-mindmap",
+          "viz-net-flowchart",
+          "viz-spa-matrix-2x2"
+        ]
+      }
+    },
+    {
+      "id": "viz-net-service-blueprint",
+      "name": "用户旅程与服务蓝图",
+      "aliases": [
+        "Service Blueprint",
+        "Frontstage & Backstage Journey Map"
+      ],
+      "entity_type": "network_graph",
+      "dimension": "network",
+      "branch": "system-process",
+      "taxonomy_path": [
+        "关系网络与知识图谱",
+        "流程、架构与逻辑图"
+      ],
+      "summary": "以水平阶段为时间轴、垂直泳道切分“物理触点 / 用户行为 / 前台交互 / 后台支撑”四层，并用清晰的“可见性分界线（Line of Visibility）”把前端体验痛点与后端系统瓶颈打通。",
+      "distinguishing_features": [
+        "顶部横向展开端到端用户旅程阶段（发现→试用→下单→售后），下方以两条关键虚线切分：交互线（用户 vs 前台）与可见性分界线（前台 vs 后台系统）",
+        "将看似纯体验侧的卡顿（如页面等待、人工审核）直接向下追溯到后台微服务的真实故障点或组织交接断点",
+        "常在底部附带情绪波动折线或瓶颈警示标，是产品设计、服务设计与跨部门运营对齐的顶层蓝图"
+      ],
+      "production_use_cases": [
+        "全渠道用户注册、购买、履约与退换货端到端体验瓶颈诊断",
+        "AI Copilot / 客服工单人机协同（前台对话 × 后台模型/知识库/人工兜底）设计",
+        "B2B 客户成功与企业实施交付全周期跨部门 SOP 对齐"
+      ],
+      "facets": {
+        "data_role": "relation_struct",
+        "variable_count": "relational",
+        "audience_level": "executive",
+        "visual_encoding": "topology_link",
+        "tool_fit": "diagram_dsl"
+      },
+      "asset_ref": "specimen-viz-net-service-blueprint",
+      "ai_invocation": {
+        "prompt": "Generate a structured Service Blueprint diagram spanning 4 horizontal journey stages across 4 stacked lanes: Customer Actions, Frontstage Touchpoints, dashed 'Line of Visibility', Backstage Processes, and Support Systems, with crisp vertical handoff arrows and amber callout badges marking friction bottlenecks.",
+        "negative_guardrails": "禁止缺少“可见性分界线（Line of Visibility）”退化成普通单层泳道图；禁止把细碎代码异常逻辑塞满服务蓝图。",
+        "parameters": {
+          "lanes": "Customer / Frontstage / Backstage / Support",
+          "divider": "Explicit dashed Line of Visibility",
+          "markers": "Pain points & wait-time bottlenecks"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-net-flowchart",
+            "reason": "两者都采用多泳道与箭头刻画跨角色业务流程。",
+            "focus": "泳道流程图侧重系统分支判断与异常回退控制流；服务蓝图以端到端用户旅程为横轴、以“可见性分界线”纵向打通前台触点与后台系统瓶颈。"
+          },
+          {
+            "target_id": "viz-net-sequence",
+            "reason": "两者都从左到右按时间展开多主体之间的交互协作。",
+            "focus": "时序图聚焦接口级同步/异步消息协议与严格调用栈时序；服务蓝图聚焦用户体验阶段、服务触点与前后台组织支撑协同。"
+          }
+        ],
+        "pairs_with": [
+          "viz-net-flowchart",
+          "viz-spa-decision-tree",
+          "viz-cmp-dumbbell"
         ]
       }
     },
@@ -3265,6 +3751,67 @@
       }
     },
     {
+      "id": "viz-spa-symbol-map",
+      "name": "比例符号气泡地图",
+      "aliases": [
+        "Proportional Symbol Map",
+        "Geo Bubble Magnitude Map"
+      ],
+      "entity_type": "spatial_infographic",
+      "dimension": "spatial",
+      "branch": "geo-temporal",
+      "taxonomy_path": [
+        "空间、时间与信息图解",
+        "地理与时间轴可视化"
+      ],
+      "summary": "在极简低噪地理底图上，于精确城市或区域质心放置面积与数值成正比的半透明气泡，专门用于可视化**绝对总量**（总人口、总销售额、门店数、震级），直接弥补分级填色地图不能画绝对量的硬伤。",
+      "distinguishing_features": [
+        "核心统计铁律：与分级填色地图形成完美分工——**比率/人均用填色地图，绝对总量用比例符号气泡地图**",
+        "气泡严格按“面积 ∝ 数值（半径 ∝ √数值）”缩放并带半透明填充与清晰描边，避免大都市气泡完全遮死邻近城市",
+        "角落必配同心嵌套尺寸图例，还可叠加气泡颜色编码第二变量（如同比增速正负）"
+      ],
+      "production_use_cases": [
+        "全国各城市绝对销售额、活跃用户数或门店总量分布",
+        "全球数据中心算力规模、机场吞吐量与港口货运量地图",
+        "地震震级、灾害影响人数等点位绝对体量空间展示"
+      ],
+      "facets": {
+        "data_role": "compare_trend",
+        "variable_count": "multi_3plus",
+        "audience_level": "executive",
+        "visual_encoding": "area_color",
+        "tool_fit": "chart_lib"
+      },
+      "asset_ref": "specimen-viz-spa-symbol-map",
+      "ai_invocation": {
+        "prompt": "Generate a Proportional Symbol (Geo Bubble) Map for absolute regional totals: ultra-light neutral map silhouette, translucent circular bubbles placed at city/region centroids whose AREA scales strictly linearly with raw volume (radius = sqrt(v)), crisp borders, nested size legend, and direct labels on top hubs.",
+        "negative_guardrails": "严禁按数值直接线性缩放半径（必须按面积缩放）；禁止在底图上同时叠加浓重行政区填色造成视觉打架。",
+        "parameters": {
+          "rule": "Raw totals / absolute counts (complements Choropleth)",
+          "scaling": "Area ∝ Value (r ∝ √v)"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-spa-choropleth",
+            "reason": "两者都是在地理行政轮廓上呈现区域数据差异的核心地图",
+            "focus": "分级填色地图必须填涂标准化比率/人均密度；比例符号气泡地图以气泡面积直接编码绝对总量（总人口/总销量），彻底消除大面积荒漠视觉偏差。"
+          },
+          {
+            "target_id": "viz-spa-cartogram-hex",
+            "reason": "两者都致力于解决传统填色地图的面积视觉失真问题",
+            "focus": "六边形网格地图让每个行政区等大以公平比较比率；比例符号气泡地图保留真实地理轮廓与精确城市坐标，用气泡面积直观呈现绝对体量分布。"
+          }
+        ],
+        "pairs_with": [
+          "viz-spa-choropleth",
+          "viz-spa-od-flow-map",
+          "viz-dist-bubble"
+        ]
+      }
+    },
+    {
       "id": "viz-spa-exploded-callout",
       "name": "爆炸解剖标注图",
       "aliases": [
@@ -3453,6 +4000,11 @@
             "target_id": "viz-spa-pyramid-layers",
             "reason": "两者都是高管汇报中 3 秒对齐共识的定性结构化信息图",
             "focus": "2×2 矩阵解决横向多维度权衡与优先级分流（选什么、弃什么）；金字塔模型解决纵向自底向上的依赖顺序与价值升维（先打地基、再攀顶层）。"
+          },
+          {
+            "target_id": "viz-spa-decision-tree",
+            "reason": "两者都是战略与产品沟通中高频使用的定性决策信息图。",
+            "focus": "2×2 象限矩阵同时用两条连续张力轴对一批候选对象做全景归类；决策树用一连串阶梯式是非问题逐层筛选出单个最终行动方案。"
           }
         ],
         "pairs_with": [
@@ -3595,250 +4147,6 @@
       }
     },
     {
-      "id": "viz-hier-cohort-retention",
-      "name": "同期群留存矩阵",
-      "aliases": [
-        "Cohort Retention Matrix",
-        "Triangular Decay Heatmap"
-      ],
-      "entity_type": "hierarchy_flow",
-      "dimension": "hierarchy",
-      "branch": "flow-conversion",
-      "taxonomy_path": [
-        "层级、构成与流向",
-        "流量与转化漏斗"
-      ],
-      "summary": "SaaS 与产品增长分析的标配三角阶梯热力表：行代表按注册周/月划分的同期群（Cohort），列代表第 1/2/3… 期留存率，一眼区分“整体留存曲线趋平”与“新批次质量变好/变差”。",
-      "distinguishing_features": [
-        "标志性的阶梯状右上三角空白形态（越新的批次经历的留存周期越短），同时实现横向看衰减、纵向看版本迭代效果",
-        "第一列标注每批初始样本量（N），单色由深至浅渐隐映射留存百分比并内嵌精确数字",
-        "横向对比每一行能否在后期趋于水平（Smile / Flatten Curve）是判断 Product-Market Fit（PMF）的黄金依据"
-      ],
-      "production_use_cases": [
-        "SaaS 月度/周度付费留存与净美元留存（NDR）监控",
-        "App 新用户次日/7 日/30 日留存随产品大版本迭代对比",
-        "电商首购客户复购周期衰减追踪"
-      ],
-      "facets": {
-        "data_role": "part_flow",
-        "variable_count": "multi_3plus",
-        "audience_level": "analytical",
-        "visual_encoding": "area_color",
-        "tool_fit": "chart_lib"
-      },
-      "asset_ref": "specimen-viz-hier-cohort-retention",
-      "ai_invocation": {
-        "prompt": "Generate a Triangular Cohort Retention Matrix Heatmap: rows for signup cohorts (Jan–Jun) with initial cohort size N, columns for Month 0 to Month 5, sequential single-hue blue/teal intensity ramp fading as retention decays, high-contrast centered percentage labels, and clean empty cells for future periods.",
-        "negative_guardrails": "禁止省略各批次初始样本量 N（小样本批次的 80% 留存毫无统计稳定性）；禁止用红绿双色乱染非对称衰减矩阵。",
-        "parameters": {
-          "axes": "Rows = Acquisition Cohort (N), Cols = Period +0..+N",
-          "shape": "Staircase upper-left triangle"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "viz-hier-funnel",
-            "reason": "两者都是产品增长分析中最核心的用户转化与流失诊断图",
-            "focus": "转化漏斗追踪单次流程内各步骤的瞬时掉队率；同期群留存矩阵按注册时间分批追踪用户跨周/跨月的长期留存衰减与 PMF 趋平。"
-          },
-          {
-            "target_id": "viz-dist-heatmap",
-            "reason": "两者都用色阶矩阵配格内数字呈现二维数值强度",
-            "focus": "相关矩阵热力图面向任意特征交叉或对称相关系数；同期群留存矩阵特化为右上三角空白的阶梯衰减表，专看留存曲线与批次质量演进。"
-          }
-        ],
-        "pairs_with": [
-          "viz-hier-funnel",
-          "viz-dist-heatmap",
-          "viz-cmp-multi-line"
-        ]
-      }
-    },
-    {
-      "id": "viz-net-dag-lineage",
-      "name": "有向无环血缘图",
-      "aliases": [
-        "DAG & Data Lineage Graph",
-        "Upstream-Downstream Pipeline"
-      ],
-      "entity_type": "network_graph",
-      "dimension": "network",
-      "branch": "graph-topology",
-      "taxonomy_path": [
-        "关系网络与知识图谱",
-        "网络与知识图谱"
-      ],
-      "summary": "按严格拓扑层级从左向右铺开的“有向无环图（DAG）”，清晰追踪数据表、构建任务或 AI Agent 节点从上游源头到下游消费端的单向依赖与变更影响面。",
-      "distinguishing_features": [
-        "严格无环单向流动（上游 → 加工节点 → 下游产出），支持多对多汇聚与分叉，区别于单父树图与含循环分支的业务流程图",
-        "点击/高亮任意中间节点时，上游溯源链与下游受影响（Blast Radius）节点路径一目了然",
-        "是现代数据工程（dbt / Airflow / Spark）与 AI Workflow 编排管道的核心可视化范式"
-      ],
-      "production_use_cases": [
-        "数据仓库表级/字段级上下游血缘追踪与变更影响评估",
-        "CI/CD 构建依赖、Airflow/dbt 调度任务拓扑图",
-        "AI Multi-Agent 任务编排与工具依赖执行图"
-      ],
-      "facets": {
-        "data_role": "relation_struct",
-        "variable_count": "relational",
-        "audience_level": "technical",
-        "visual_encoding": "topology_link",
-        "tool_fit": "diagram_dsl"
-      },
-      "asset_ref": "specimen-viz-net-dag-lineage",
-      "ai_invocation": {
-        "prompt": "Generate a Left-to-Right Directed Acyclic Graph (DAG) for Data Lineage / Pipeline Dependencies: clearly tiered columns (Sources → Transforms → Marts/Outputs), compact typed node cards with status badges, smooth directional Bezier edges with zero backward loops, highlighting one critical upstream-to-downstream impact path.",
-        "negative_guardrails": "DAG 严禁出现首尾闭环循环箭头；连线应统一保持从左到右（或自上而下）单向流动以防阅读迷失。",
-        "parameters": {
-          "constraint": "Strictly acyclic & unidirectional",
-          "use": "Blast-radius & dependency tracing"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "viz-net-flowchart",
-            "reason": "两者都以有向箭头串联多个处理步骤或任务节点",
-            "focus": "泳道流程图允许条件判断菱形与异常回退循环；有向无环血缘图（DAG）严格禁止回环，专注数据/任务的上游溯源与下游影响面追踪。"
-          },
-          {
-            "target_id": "viz-net-system-arch",
-            "reason": "两者都是数据工程与 AI 管道评审中的核心技术拓扑图",
-            "focus": "分层系统架构图表达静态服务模块与通信协议边界；DAG 血缘图表达具体的表级/任务级上游到下游执行顺序与数据加工依赖链。"
-          }
-        ],
-        "pairs_with": [
-          "viz-net-system-arch",
-          "viz-net-flowchart",
-          "viz-net-er-schema"
-        ]
-      }
-    },
-    {
-      "id": "viz-net-fishbone",
-      "name": "鱼骨因果分析图",
-      "aliases": [
-        "Ishikawa Fishbone Diagram",
-        "Cause-and-Effect Root Cause"
-      ],
-      "entity_type": "network_graph",
-      "dimension": "network",
-      "branch": "system-process",
-      "taxonomy_path": [
-        "关系网络与知识图谱",
-        "流程、架构与逻辑图"
-      ],
-      "summary": "由水平主脊指向右侧核心“问题/结果鱼头”，上下对称斜插 4–6 根大骨分类（如人/机/料/法/环或产品/渠道/技术/运营）与细枝根因，是结构化故障复盘与根因拆解的经典框架。",
-      "distinguishing_features": [
-        "强烈视觉收敛感：所有斜向因果分支都朝着右侧唯一结果节点汇流，天然强制团队聚焦“归因”而非发散漫谈",
-        "大骨采用 MECE 互斥维度分类（4–6 根），每根大骨下挂 2–3 条水平微枝具体诱因，避免漏掉系统性盲区",
-        "支持用高亮警示色标出经数据验证后的 1–2 个“主根因（Primary Root Cause）”"
-      ],
-      "production_use_cases": [
-        "线上 P0 事故复盘（Post-Mortem）多维根因定位",
-        "转化率骤降、客户流失飙升或交付延期的商业归因会",
-        "制造业良率下降与服务质量改进（6M 分析法）"
-      ],
-      "facets": {
-        "data_role": "relation_struct",
-        "variable_count": "relational",
-        "audience_level": "executive",
-        "visual_encoding": "topology_link",
-        "tool_fit": "editorial_svg"
-      },
-      "asset_ref": "specimen-viz-net-fishbone",
-      "ai_invocation": {
-        "prompt": "Generate a crisp Ishikawa Fishbone (Cause-and-Effect) Diagram: bold horizontal central spine pointing right into a boxed Problem/Effect head, 4–6 angled main category ribs above and below (e.g., People, Process, Tech, Data), clean horizontal sub-cause twigs, highlighting the verified root cause in accent coral/red.",
-        "negative_guardrails": "禁止把文字斜着旋转 45° 沿着大骨排版（大骨标签和细分原因必须保持水平易读）；大骨分类须 MECE 不重叠。",
-        "parameters": {
-          "spine": "Left-to-right converging on Effect head",
-          "ribs": "4–6 MECE cause categories"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "viz-net-mindmap",
-            "reason": "两者都以主干配多级细枝的形式结构化拆解复杂主题",
-            "focus": "放射思维导图从中心向四周发散，适合自由脑暴与知识总览；鱼骨因果图严格向右侧单一问题鱼头收敛，强制按 MECE 大骨定位根因。"
-          },
-          {
-            "target_id": "viz-net-org-tree",
-            "reason": "两者都具备严格的树状主干与多级层级分类结构",
-            "focus": "层级树状组织图表达静态隶属汇报或目录包含关系；鱼骨因果图表达多类诱因向最终故障/结果汇聚的因果逻辑链。"
-          }
-        ],
-        "pairs_with": [
-          "viz-net-mindmap",
-          "viz-net-flowchart",
-          "viz-spa-matrix-2x2"
-        ]
-      }
-    },
-    {
-      "id": "viz-spa-symbol-map",
-      "name": "比例符号气泡地图",
-      "aliases": [
-        "Proportional Symbol Map",
-        "Geo Bubble Magnitude Map"
-      ],
-      "entity_type": "spatial_infographic",
-      "dimension": "spatial",
-      "branch": "geo-temporal",
-      "taxonomy_path": [
-        "空间、时间与信息图解",
-        "地理与时间轴可视化"
-      ],
-      "summary": "在极简低噪地理底图上，于精确城市或区域质心放置面积与数值成正比的半透明气泡，专门用于可视化**绝对总量**（总人口、总销售额、门店数、震级），直接弥补分级填色地图不能画绝对量的硬伤。",
-      "distinguishing_features": [
-        "核心统计铁律：与分级填色地图形成完美分工——**比率/人均用填色地图，绝对总量用比例符号气泡地图**",
-        "气泡严格按“面积 ∝ 数值（半径 ∝ √数值）”缩放并带半透明填充与清晰描边，避免大都市气泡完全遮死邻近城市",
-        "角落必配同心嵌套尺寸图例，还可叠加气泡颜色编码第二变量（如同比增速正负）"
-      ],
-      "production_use_cases": [
-        "全国各城市绝对销售额、活跃用户数或门店总量分布",
-        "全球数据中心算力规模、机场吞吐量与港口货运量地图",
-        "地震震级、灾害影响人数等点位绝对体量空间展示"
-      ],
-      "facets": {
-        "data_role": "compare_trend",
-        "variable_count": "multi_3plus",
-        "audience_level": "executive",
-        "visual_encoding": "area_color",
-        "tool_fit": "chart_lib"
-      },
-      "asset_ref": "specimen-viz-spa-symbol-map",
-      "ai_invocation": {
-        "prompt": "Generate a Proportional Symbol (Geo Bubble) Map for absolute regional totals: ultra-light neutral map silhouette, translucent circular bubbles placed at city/region centroids whose AREA scales strictly linearly with raw volume (radius = sqrt(v)), crisp borders, nested size legend, and direct labels on top hubs.",
-        "negative_guardrails": "严禁按数值直接线性缩放半径（必须按面积缩放）；禁止在底图上同时叠加浓重行政区填色造成视觉打架。",
-        "parameters": {
-          "rule": "Raw totals / absolute counts (complements Choropleth)",
-          "scaling": "Area ∝ Value (r ∝ √v)"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "viz-spa-choropleth",
-            "reason": "两者都是在地理行政轮廓上呈现区域数据差异的核心地图",
-            "focus": "分级填色地图必须填涂标准化比率/人均密度；比例符号气泡地图以气泡面积直接编码绝对总量（总人口/总销量），彻底消除大面积荒漠视觉偏差。"
-          },
-          {
-            "target_id": "viz-spa-cartogram-hex",
-            "reason": "两者都致力于解决传统填色地图的面积视觉失真问题",
-            "focus": "六边形网格地图让每个行政区等大以公平比较比率；比例符号气泡地图保留真实地理轮廓与精确城市坐标，用气泡面积直观呈现绝对体量分布。"
-          }
-        ],
-        "pairs_with": [
-          "viz-spa-choropleth",
-          "viz-spa-od-flow-map",
-          "viz-dist-bubble"
-        ]
-      }
-    },
-    {
       "id": "viz-spa-timeline",
       "name": "横向里程碑时间轴",
       "aliases": [
@@ -3897,6 +4205,68 @@
           "viz-spa-gantt",
           "viz-spa-annotated-story",
           "viz-cmp-slope"
+        ]
+      }
+    },
+    {
+      "id": "viz-spa-decision-tree",
+      "name": "可视化决策树与选型导图",
+      "aliases": [
+        "Visual Decision Tree",
+        "Diagnostic Selection Guide"
+      ],
+      "entity_type": "spatial_infographic",
+      "dimension": "spatial",
+      "branch": "editorial-infographic",
+      "taxonomy_path": [
+        "空间、时间与信息图解",
+        "结构化信息图解"
+      ],
+      "summary": "以“二元/三元清晰判别问题”为分叉节点、逐层剪枝导向唯一可执行结论叶节点，把复杂的选型标准、排查手册或策略规则转化为 30 秒自助通关图解。",
+      "distinguishing_features": [
+        "严格无环单向树状分叉（区别于允许循环回退的系统流程图），每个分支边上必须标明互斥且穷尽（MECE）的判断条件（是 / 否、阈值区间）",
+        "叶节点用高辨识度色块胶囊直接给出明确动作或推荐方案，读完路径即刻落地决策",
+        "深度严格控制在 3–4 层以内，既可直接用作编辑级选型信息图，也可直接承载机器学习规则树解释"
+      ],
+      "production_use_cases": [
+        "技术选型指南（如“该用 RAG、微调还是长上下文？”可视化选型图）",
+        "图表选型导图、故障自助排查决策卡与审批权限分流规则",
+        "可解释 AI 分类决策树（CART）规则路径面向业务方的图解"
+      ],
+      "facets": {
+        "data_role": "relation_struct",
+        "variable_count": "relational",
+        "audience_level": "executive",
+        "visual_encoding": "topology_link",
+        "tool_fit": "editorial_svg"
+      },
+      "asset_ref": "specimen-viz-spa-decision-tree",
+      "ai_invocation": {
+        "prompt": "Generate an editorial Visual Decision Tree (3 levels deep) starting from a bold root diagnostic question, splitting via labeled Yes/No orthogonal branches with crisp condition pills, and terminating in color-coded actionable recommendation leaf cards.",
+        "negative_guardrails": "禁止出现死循环回指箭头（有循环应改用流程图或状态机）；禁止同一分叉下的条件相互重叠或遗漏（必须 MECE）。",
+        "parameters": {
+          "depth": "2–4 levels max (acyclic tree)",
+          "branches": "MECE labeled Yes/No or threshold splits",
+          "leaves": "Distinct actionable outcome badges"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "viz-net-flowchart",
+            "reason": "两者都包含条件判断分叉与路径引导，极易混为一谈。",
+            "focus": "流程图允许循环回退、并行汇合与复杂状态流转；可视化决策树严格无环单向剪枝（MECE），目标是引导读者 30 秒直达唯一选型结论。"
+          },
+          {
+            "target_id": "viz-spa-matrix-2x2",
+            "reason": "两者都是战略与产品沟通中高频使用的定性决策信息图。",
+            "focus": "2×2 象限矩阵同时用两条连续张力轴对一批候选对象做全景归类；决策树用一连串阶梯式是非问题逐层筛选出单个最终行动方案。"
+          }
+        ],
+        "pairs_with": [
+          "viz-spa-matrix-2x2",
+          "viz-net-service-blueprint",
+          "viz-spa-annotated-story"
         ]
       }
     }

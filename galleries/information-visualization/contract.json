@@ -1,9 +1,9 @@
 {
   "gallery_id": "information-visualization",
   "name": "信息可视化图鉴",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "delivery_status": "complete",
-  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交信息可视化本体、10 个子分支、60 条规范实例（100% 原生矢量 SVG 样本 + 色觉无障碍/黑白印刷调色板实时切换 + 视觉编码透视层 + 7 套多图叙事报告配方预设），补齐不确定性置信区间、多集交集、同期群留存、血缘依赖与比例符号地图闭环。",
+  "delivery_note": "v3.0 完整交付：65/65 条信息可视化实例均为实时色板响应高清矢量样本（每维度 13 条、支持专业蓝/Okabe-Ito 色觉无障碍/黑白印刷三色板切换与编码防误区标注层），全量满足 contrasts_with >= 2 与零搭配孤岛，内置 9 套五维零冲突数据叙事配方与 8 条防误导冲突规则。",
   "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体真实业务数据集在极端偏态分布、超高基数类别或出版印刷下的统计显著性与视觉无冲突性已通过人工复核。",
   "scope": {
     "core_object": "面向数据分析、商业决策沟通与 AI 图表/架构图生成的可直接感知、可辨视觉编码、可防误用陷阱、可对照、可组合、可调用的 60 种经典信息可视化原型。",
@@ -32,8 +32,14 @@
       "name": "对比与趋势图表",
       "entity_type": "comparison_chart",
       "branches": [
-        { "id": "categorical-compare", "name": "分类数值对比" },
-        { "id": "temporal-change", "name": "时序趋势与变化" }
+        {
+          "id": "categorical-compare",
+          "name": "分类数值对比"
+        },
+        {
+          "id": "temporal-change",
+          "name": "时序趋势与变化"
+        }
       ]
     },
     {
@@ -42,8 +48,14 @@
       "name": "分布与相关性图表",
       "entity_type": "distribution_chart",
       "branches": [
-        { "id": "single-distribution", "name": "单维分布与离散度" },
-        { "id": "multi-correlation", "name": "多维相关与矩阵" }
+        {
+          "id": "single-distribution",
+          "name": "单维分布与离散度"
+        },
+        {
+          "id": "multi-correlation",
+          "name": "多维相关与矩阵"
+        }
       ]
     },
     {
@@ -52,8 +64,14 @@
       "name": "层级、构成与流向",
       "entity_type": "hierarchy_flow",
       "branches": [
-        { "id": "part-to-whole", "name": "占比与树状构成" },
-        { "id": "flow-conversion", "name": "流量与转化漏斗" }
+        {
+          "id": "part-to-whole",
+          "name": "占比与树状构成"
+        },
+        {
+          "id": "flow-conversion",
+          "name": "流量与转化漏斗"
+        }
       ]
     },
     {
@@ -62,8 +80,14 @@
       "name": "关系网络与知识图谱",
       "entity_type": "network_graph",
       "branches": [
-        { "id": "graph-topology", "name": "网络与知识图谱" },
-        { "id": "system-process", "name": "流程、架构与逻辑图" }
+        {
+          "id": "graph-topology",
+          "name": "网络与知识图谱"
+        },
+        {
+          "id": "system-process",
+          "name": "流程、架构与逻辑图"
+        }
       ]
     },
     {
@@ -72,8 +96,14 @@
       "name": "空间、时间与信息图解",
       "entity_type": "spatial_infographic",
       "branches": [
-        { "id": "geo-temporal", "name": "地理与时间轴可视化" },
-        { "id": "editorial-infographic", "name": "结构化信息图解" }
+        {
+          "id": "geo-temporal",
+          "name": "地理与时间轴可视化"
+        },
+        {
+          "id": "editorial-infographic",
+          "name": "结构化信息图解"
+        }
       ]
     }
   ],
@@ -133,12 +163,14 @@
     "viz-cmp-waterfall",
     "viz-cmp-small-multiples",
     "viz-cmp-forecast-band",
+    "viz-cmp-bump-chart",
     "viz-dist-histogram",
     "viz-dist-boxplot",
     "viz-dist-violin",
     "viz-dist-ridgeline",
     "viz-dist-dot-strip",
     "viz-dist-diverging-bar",
+    "viz-dist-ecdf",
     "viz-dist-scatter-quadrant",
     "viz-dist-bubble",
     "viz-dist-heatmap",
@@ -151,6 +183,7 @@
     "viz-hier-waffle",
     "viz-hier-marimekko",
     "viz-hier-upset",
+    "viz-hier-circle-packing",
     "viz-hier-sankey",
     "viz-hier-funnel",
     "viz-hier-chord",
@@ -169,6 +202,7 @@
     "viz-net-state-machine",
     "viz-net-er-schema",
     "viz-net-fishbone",
+    "viz-net-service-blueprint",
     "viz-spa-choropleth",
     "viz-spa-cartogram-hex",
     "viz-spa-gantt",
@@ -180,6 +214,7 @@
     "viz-spa-matrix-2x2",
     "viz-spa-pyramid-layers",
     "viz-spa-annotated-story",
-    "viz-spa-timeline"
+    "viz-spa-timeline",
+    "viz-spa-decision-tree"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "gallery_id": "information-visualization",
-  "version": "2.0.0",
-  "total_assets": 60,
-  "ready_count": 60,
+  "version": "3.0.0",
+  "total_assets": 65,
+  "ready_count": 65,
   "assets": [
     {
       "asset_ref": "specimen-viz-cmp-grouped-bar",
@@ -45,6 +45,14 @@
       "focus_note": "三阶绩效底带 + 实际值内条 + 目标竖标线"
     },
     {
+      "asset_ref": "specimen-viz-cmp-dumbbell",
+      "item_id": "viz-cmp-dumbbell",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "双点连线高亮横向 Δ 差距 + 极简去噪替代分组柱"
+    },
+    {
       "asset_ref": "specimen-viz-cmp-multi-line",
       "item_id": "viz-cmp-multi-line",
       "media_type": "svg",
@@ -83,6 +91,22 @@
       "status": "ready",
       "renderer": "VIZSpecimens",
       "focus_note": "同尺微面板矩阵 + 彻底根治多线缠绕"
+    },
+    {
+      "asset_ref": "specimen-viz-cmp-forecast-band",
+      "item_id": "viz-cmp-forecast-band",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "历史实线 vs 预测虚线 + 渐变置信扇形带表达不确定性"
+    },
+    {
+      "asset_ref": "specimen-viz-cmp-bump-chart",
+      "item_id": "viz-cmp-bump-chart",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "离散名次纵轴（#1 置顶）+ 平滑 S 曲线追踪多期榜单洗牌"
     },
     {
       "asset_ref": "specimen-viz-dist-histogram",
@@ -125,6 +149,22 @@
       "focus_note": "个体圆点全透明 + 避让勾勒密度 + 暴露真实样本量"
     },
     {
+      "asset_ref": "specimen-viz-dist-diverging-bar",
+      "item_id": "viz-dist-diverging-bar",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "中央 0 轴左右分流 + 语义双色直击净正负倾向"
+    },
+    {
+      "asset_ref": "specimen-viz-dist-ecdf",
+      "item_id": "viz-dist-ecdf",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "零分箱偏差 + 0%–100% 累积曲线 + P50/P95/P99 直读"
+    },
+    {
       "asset_ref": "specimen-viz-dist-scatter-quadrant",
       "item_id": "viz-dist-scatter-quadrant",
       "media_type": "svg",
@@ -163,6 +203,14 @@
       "status": "ready",
       "renderer": "VIZSpecimens",
       "focus_note": "多独立量纲平行纵轴 + 平行正相关/交叉负相关"
+    },
+    {
+      "asset_ref": "specimen-viz-dist-forest-plot",
+      "item_id": "viz-dist-forest-plot",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "点估计 + 95% 置信须线 + 跨 0 线即判显著性"
     },
     {
       "asset_ref": "specimen-viz-hier-donut",
@@ -205,44 +253,20 @@
       "focus_note": "宽=总盘子 × 高=份额 % = 面积即绝对市场体量"
     },
     {
-      "asset_ref": "specimen-viz-cmp-dumbbell",
-      "item_id": "viz-cmp-dumbbell",
-      "media_type": "svg",
-      "status": "ready",
-      "renderer": "VIZSpecimens",
-      "focus_note": "双点连线高亮横向 Δ 差距 + 极简去噪替代分组柱"
-    },
-    {
-      "asset_ref": "specimen-viz-cmp-forecast-band",
-      "item_id": "viz-cmp-forecast-band",
-      "media_type": "svg",
-      "status": "ready",
-      "renderer": "VIZSpecimens",
-      "focus_note": "历史实线 vs 预测虚线 + 渐变置信扇形带表达不确定性"
-    },
-    {
-      "asset_ref": "specimen-viz-dist-diverging-bar",
-      "item_id": "viz-dist-diverging-bar",
-      "media_type": "svg",
-      "status": "ready",
-      "renderer": "VIZSpecimens",
-      "focus_note": "中央 0 轴左右分流 + 语义双色直击净正负倾向"
-    },
-    {
-      "asset_ref": "specimen-viz-dist-forest-plot",
-      "item_id": "viz-dist-forest-plot",
-      "media_type": "svg",
-      "status": "ready",
-      "renderer": "VIZSpecimens",
-      "focus_note": "点估计 + 95% 置信须线 + 跨 0 线即判显著性"
-    },
-    {
       "asset_ref": "specimen-viz-hier-upset",
       "item_id": "viz-hier-upset",
       "media_type": "svg",
       "status": "ready",
       "renderer": "VIZSpecimens",
       "focus_note": "下方点阵连线定交集 + 上方柱图精确比体量（≥4 集合闭环）"
+    },
+    {
+      "asset_ref": "specimen-viz-hier-circle-packing",
+      "item_id": "viz-hier-circle-packing",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "同心相切嵌套圆 + 强父子包含直觉 + 面积开方缩放"
     },
     {
       "asset_ref": "specimen-viz-hier-sankey",
@@ -285,6 +309,14 @@
       "focus_note": "水平宽条精确比占比 + 纵层显调用栈深度"
     },
     {
+      "asset_ref": "specimen-viz-hier-cohort-retention",
+      "item_id": "viz-hier-cohort-retention",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "阶梯三角衰减热力矩阵 + 横看 PMF 趋平 + 纵看版本改善"
+    },
+    {
       "asset_ref": "specimen-viz-net-force-graph",
       "item_id": "viz-net-force-graph",
       "media_type": "svg",
@@ -323,6 +355,14 @@
       "status": "ready",
       "renderer": "VIZSpecimens",
       "focus_note": "有序一维基线 + 半圆弧跨度 = 短距耦合 vs 远程依赖"
+    },
+    {
+      "asset_ref": "specimen-viz-net-dag-lineage",
+      "item_id": "viz-net-dag-lineage",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "严格无环单向拓扑 + 上游溯源 + 下游影响面高亮"
     },
     {
       "asset_ref": "specimen-viz-net-flowchart",
@@ -365,6 +405,22 @@
       "focus_note": "表卡 PK/FK 字段 + 鸦爪基数符号 = 数据模型真理图"
     },
     {
+      "asset_ref": "specimen-viz-net-fishbone",
+      "item_id": "viz-net-fishbone",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "水平主脊收敛至问题鱼头 + MECE 大骨拆因 + 标红主根因"
+    },
+    {
+      "asset_ref": "specimen-viz-net-service-blueprint",
+      "item_id": "viz-net-service-blueprint",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "端到端阶段 × 前后台可见性分界线 + 体验痛点直连后台瓶颈"
+    },
+    {
       "asset_ref": "specimen-viz-spa-choropleth",
       "item_id": "viz-spa-choropleth",
       "media_type": "svg",
@@ -403,6 +459,14 @@
       "status": "ready",
       "renderer": "VIZSpecimens",
       "focus_note": "极简低噪底图 + 方向宽弧线 + Top-N 干线剪枝"
+    },
+    {
+      "asset_ref": "specimen-viz-spa-symbol-map",
+      "item_id": "viz-spa-symbol-map",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "绝对总量专属地图 + 气泡面积缩放（闭环填色地图防误区）"
     },
     {
       "asset_ref": "specimen-viz-spa-exploded-callout",
@@ -445,44 +509,20 @@
       "focus_note": "结论型标题 + 图内拐点归因批注 + 规范来源尾注"
     },
     {
-      "asset_ref": "specimen-viz-hier-cohort-retention",
-      "item_id": "viz-hier-cohort-retention",
-      "media_type": "svg",
-      "status": "ready",
-      "renderer": "VIZSpecimens",
-      "focus_note": "阶梯三角衰减热力矩阵 + 横看 PMF 趋平 + 纵看版本改善"
-    },
-    {
-      "asset_ref": "specimen-viz-net-dag-lineage",
-      "item_id": "viz-net-dag-lineage",
-      "media_type": "svg",
-      "status": "ready",
-      "renderer": "VIZSpecimens",
-      "focus_note": "严格无环单向拓扑 + 上游溯源 + 下游影响面高亮"
-    },
-    {
-      "asset_ref": "specimen-viz-net-fishbone",
-      "item_id": "viz-net-fishbone",
-      "media_type": "svg",
-      "status": "ready",
-      "renderer": "VIZSpecimens",
-      "focus_note": "水平主脊收敛至问题鱼头 + MECE 大骨拆因 + 标红主根因"
-    },
-    {
-      "asset_ref": "specimen-viz-spa-symbol-map",
-      "item_id": "viz-spa-symbol-map",
-      "media_type": "svg",
-      "status": "ready",
-      "renderer": "VIZSpecimens",
-      "focus_note": "绝对总量专属地图 + 气泡面积缩放（闭环填色地图防误区）"
-    },
-    {
       "asset_ref": "specimen-viz-spa-timeline",
       "item_id": "viz-spa-timeline",
       "media_type": "svg",
       "status": "ready",
       "renderer": "VIZSpecimens",
       "focus_note": "横向主轴 + 上下交替节点 + 实线历史/虚线规划"
+    },
+    {
+      "asset_ref": "specimen-viz-spa-decision-tree",
+      "item_id": "viz-spa-decision-tree",
+      "media_type": "svg",
+      "status": "ready",
+      "renderer": "VIZSpecimens",
+      "focus_note": "无环 MECE 逐层剪枝 + 边条件标注 + 直达唯一动作叶节点"
     }
   ]
 }

@@ -133,10 +133,10 @@
       ],
       "status": "active",
       "entry": "./information-visualization/index.html",
-      "item_count": 60,
-      "ready_count": 60,
+      "item_count": 65,
+      "ready_count": 65,
       "delivery_level": "complete",
-      "summary": "v2.0 五大正交可视化本体、60 条实时色板响应矢量图表与结构图样本（100% 完整交付），新增置信带预测、误差棒/森林图、发散条形图、UpSet 多集交集、同期群留存、DAG 血缘、鱼骨图与比例符号地图，支持三色板切换、编码防误区透视与 7 套五维数据叙事配方。"
+      "summary": "v3.0 五大正交可视化本体、65 条实时色板响应矢量图表与结构图样本（每维度 13 条，100% 完整交付），新增凹凸排名变迁图、ECDF 分位数曲线、圆形嵌套打包图、服务蓝图与可视化决策树，全量对照 >= 2、零搭配孤岛，支持三色板切换、编码防误区透视、8 条防误导规则与 9 套五维零冲突数据叙事配方。"
     },
     {
       "id": "digital-product-forms",

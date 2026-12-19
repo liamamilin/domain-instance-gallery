@@ -1,4 +1,4 @@
-/* Information Visualization Gallery — 50 Live Palette-Reactive Vector SVG Specimens */
+/* Information Visualization Gallery — 65 Live Palette-Reactive Vector SVG Specimens (v3.0) */
 (function () {
   'use strict';
 
@@ -1193,6 +1193,123 @@
            .join('')}`,
         'ALTERNATING MILESTONES',
         `<circle cx="192" cy="79" r="10" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="2,2"/>`
+      ),
+
+    // ==================== v3.0 ADDITIONS (+5 SPECIMENS) ====================
+    'specimen-viz-cmp-bump-chart': () =>
+      svgStage(
+        `${['Q1', 'Q2', 'Q3', 'Q4']
+          .map((q, i) => `<line x1="${48 + i * 56}" y1="24" x2="${48 + i * 56}" y2="132" stroke="var(--v-grid)" stroke-dasharray="2,2"/><text x="${48 + i * 56}" y="146" font-size="7.5" fill="var(--v-muted)" text-anchor="middle">${q}</text>`)
+          .join('')}
+         ${['#1', '#2', '#3', '#4']
+          .map((r, i) => `<text x="28" y="${37 + i * 30}" font-size="8" font-weight="700" fill="var(--v-muted)" text-anchor="end">${r}</text>`)
+          .join('')}
+         <path d="M48,124 C76,124 76,94 104,94 C132,94 132,64 160,64 C188,64 188,34 216,34" fill="none" stroke="var(--v-c1)" stroke-width="2.8" stroke-linecap="round"/>
+         <path d="M48,34 C76,34 76,34 104,34 C132,34 132,64 160,94 C188,94 188,64 216,64" fill="none" stroke="var(--v-c4)" stroke-width="2.2" stroke-linecap="round"/>
+         <path d="M48,64 C76,64 76,64 104,64 C132,64 132,34 160,34 C188,34 188,94 216,94" fill="none" stroke="var(--v-c6)" stroke-width="1.8" stroke-linecap="round"/>
+         <path d="M48,94 C76,94 76,124 104,124 C132,124 132,124 160,124 C188,124 188,124 216,124" fill="none" stroke="var(--v-c6)" stroke-width="1.6" stroke-linecap="round"/>
+         ${[
+           [48, 124, 'var(--v-c1)'], [104, 94, 'var(--v-c1)'], [160, 64, 'var(--v-c1)'], [216, 34, 'var(--v-c1)'],
+           [48, 34, 'var(--v-c4)'], [104, 34, 'var(--v-c4)'], [160, 94, 'var(--v-c4)'], [216, 64, 'var(--v-c4)'],
+         ]
+          .map(([x, y, col]) => `<circle cx="${x}" cy="${y}" r="4" fill="${col}" stroke="var(--v-surface)" stroke-width="1.4"/>`)
+          .join('')}
+         <text x="224" y="37" font-size="8" font-weight="700" fill="var(--v-c1)">Model A</text>
+         <text x="224" y="67" font-size="8" fill="var(--v-c4)">Model B</text>
+         <text x="224" y="97" font-size="7.5" fill="var(--v-muted)">Model C</text>
+         <text x="224" y="127" font-size="7.5" fill="var(--v-muted)">Model D</text>`,
+        'ORDINAL RANK · #1 TOP',
+        `<circle cx="216" cy="34" r="9" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="2,2"/>`
+      ),
+
+    'specimen-viz-dist-ecdf': () =>
+      svgStage(
+        `<line x1="34" y1="132" x2="258" y2="132" stroke="var(--v-axis)"/>
+         <line x1="34" y1="20" x2="34" y2="132" stroke="var(--v-axis)"/>
+         <line x1="34" y1="76" x2="258" y2="76" stroke="var(--v-grid)" stroke-dasharray="2,2"/>
+         <line x1="34" y1="26" x2="258" y2="26" stroke="var(--v-c4)" stroke-dasharray="3,2"/>
+         <text x="29" y="134" font-size="7.5" fill="var(--v-muted)" text-anchor="end">0%</text>
+         <text x="29" y="79" font-size="7.5" fill="var(--v-muted)" text-anchor="end">P50</text>
+         <text x="29" y="29" font-size="7.5" font-weight="700" fill="var(--v-c4)" text-anchor="end">P95</text>
+         <path d="M34,132 C84,131 118,118 150,76 C178,40 208,28 256,22" fill="none" stroke="var(--v-c6)" stroke-width="2" stroke-dasharray="4,2"/>
+         <path d="M34,132 C62,130 82,114 102,76 C122,40 142,27 256,21" fill="none" stroke="var(--v-c1)" stroke-width="2.6"/>
+         <line x1="146" y1="26" x2="146" y2="132" stroke="var(--v-c1)" stroke-width="1.2" stroke-dasharray="2,2"/>
+         <circle cx="146" cy="26" r="4" fill="var(--v-c1)"/>
+         <text x="152" y="38" font-size="7.5" font-weight="700" fill="var(--v-c1)">v2 P95: 140ms</text>
+         <text x="254" y="64" font-size="7.5" fill="var(--v-muted)" text-anchor="end">v1 Baseline</text>
+         <text x="146" y="145" font-size="7.5" font-weight="700" fill="var(--v-c1)" text-anchor="middle">140ms</text>
+         <text x="256" y="145" font-size="7.5" fill="var(--v-muted)" text-anchor="end">500ms</text>`,
+        '0–100% ECDF · P50/P95/P99',
+        `<line x1="34" y1="26" x2="146" y2="26" stroke="#F59E0B" stroke-width="2"/><line x1="146" y1="26" x2="146" y2="132" stroke="#F59E0B" stroke-width="2" stroke-dasharray="3,2"/>`
+      ),
+
+    'specimen-viz-hier-circle-packing': () =>
+      svgStage(
+        `<circle cx="98" cy="80" r="56" fill="var(--v-c1)" opacity="0.12" stroke="var(--v-c1)" stroke-width="1.6"/>
+         <circle cx="80" cy="72" r="24" fill="var(--v-c1)" opacity="0.85"/>
+         <text x="80" y="75" font-size="8" font-weight="700" fill="#FFF" text-anchor="middle">Core AI</text>
+         <circle cx="124" cy="68" r="16" fill="var(--v-c1)" opacity="0.62"/>
+         <text x="124" y="71" font-size="7" font-weight="700" fill="#FFF" text-anchor="middle">RAG</text>
+         <circle cx="106" cy="106" r="17" fill="var(--v-c1)" opacity="0.48"/>
+         <text x="106" y="109" font-size="7" font-weight="700" fill="var(--v-ink)" text-anchor="middle">Eval</text>
+         <circle cx="206" cy="74" r="42" fill="var(--v-c2)" opacity="0.14" stroke="var(--v-c2)" stroke-width="1.6"/>
+         <circle cx="196" cy="68" r="19" fill="var(--v-c2)" opacity="0.84"/>
+         <text x="196" y="71" font-size="7.5" font-weight="700" fill="#FFF" text-anchor="middle">Data</text>
+         <circle cx="226" cy="84" r="12" fill="var(--v-c2)" opacity="0.55"/>
+         <circle cx="198" cy="98" r="9" fill="var(--v-c2)" opacity="0.45"/>
+         <circle cx="230" cy="126" r="18" fill="var(--v-c3)" opacity="0.18" stroke="var(--v-c3)" stroke-width="1.4"/>
+         <circle cx="230" cy="126" r="10" fill="var(--v-c3)" opacity="0.85"/>`,
+        'NESTED CONTAINMENT · √r',
+        `<circle cx="98" cy="80" r="58" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="3,2"/>`
+      ),
+
+    'specimen-viz-net-service-blueprint': () =>
+      svgStage(
+        `<text x="14" y="28" font-size="7" font-weight="700" fill="var(--v-muted)">USER</text>
+         <text x="14" y="62" font-size="7" font-weight="700" fill="var(--v-c1)">FRONT</text>
+         <text x="14" y="104" font-size="7" font-weight="700" fill="var(--v-c2)">BACK</text>
+         <text x="14" y="136" font-size="7" font-weight="700" fill="var(--v-muted)">INFRA</text>
+         <line x1="46" y1="79" x2="264" y2="79" stroke="var(--v-c4)" stroke-width="1.6" stroke-dasharray="4,2"/>
+         <text x="262" y="75" font-size="6.6" font-weight="700" fill="var(--v-c4)" text-anchor="end">LINE OF VISIBILITY</text>
+         ${[
+           [54, 'Discover', 'Landing', 'CDN', 'Analytics'],
+           [128, 'Try Demo', 'Chat UI', 'Agent API', 'LLM Pool'],
+           [202, 'Checkout', 'Pay Card', 'Billing', 'Ledger DB'],
+         ]
+          .map(
+            ([x, u, f, b, s]) => `
+           <rect x="${x}" y="16" width="58" height="18" rx="4" fill="var(--v-surface)" stroke="var(--v-grid)"/><text x="${x + 29}" y="28" font-size="7.2" font-weight="600" fill="var(--v-ink)" text-anchor="middle">${u}</text>
+           <rect x="${x}" y="48" width="58" height="18" rx="4" fill="var(--v-c1)"/><text x="${x + 29}" y="60" font-size="7.2" font-weight="700" fill="#FFF" text-anchor="middle">${f}</text>
+           <rect x="${x}" y="90" width="58" height="18" rx="4" fill="var(--v-c2)"/><text x="${x + 29}" y="102" font-size="7.2" font-weight="700" fill="#FFF" text-anchor="middle">${b}</text>
+           <rect x="${x}" y="122" width="58" height="18" rx="4" fill="var(--v-c6)"/><text x="${x + 29}" y="134" font-size="7" fill="var(--v-ink)" text-anchor="middle">${s}</text>
+           <line x1="${x + 29}" y1="34" x2="${x + 29}" y2="48" stroke="var(--v-axis)" stroke-width="1.2"/>
+           <line x1="${x + 29}" y1="66" x2="${x + 29}" y2="90" stroke="var(--v-axis)" stroke-width="1.2"/>
+         `
+          )
+          .join('')}`,
+        'FRONTSTAGE | BACKSTAGE',
+        `<line x1="44" y1="79" x2="266" y2="79" stroke="#F59E0B" stroke-width="2.4"/>`
+      ),
+
+    'specimen-viz-spa-decision-tree': () =>
+      svgStage(
+        `<path d="M140,36 V52 H74 V66 M140,52 H206 V66 M74,90 V106 H46 V118 M74,106 H104 V118 M206,90 V118" fill="none" stroke="var(--v-axis)" stroke-width="1.5"/>
+         <rect x="92" y="14" width="96" height="22" rx="6" fill="var(--v-ink)"/>
+         <text x="140" y="28" font-size="7.8" font-weight="700" fill="#FFF" text-anchor="middle">Need Live Data?</text>
+         <text x="102" y="48" font-size="7" font-weight="700" fill="var(--v-c1)" text-anchor="middle">Yes</text>
+         <text x="178" y="48" font-size="7" font-weight="700" fill="var(--v-c4)" text-anchor="middle">No</text>
+         <rect x="38" y="66" width="72" height="24" rx="5" fill="var(--v-surface)" stroke="var(--v-c1)" stroke-width="1.5"/>
+         <text x="74" y="81" font-size="7.5" font-weight="700" fill="var(--v-ink)" text-anchor="middle">Need Style?</text>
+         <rect x="170" y="66" width="72" height="24" rx="5" fill="var(--v-surface)" stroke="var(--v-c2)" stroke-width="1.5"/>
+         <text x="206" y="81" font-size="7.5" font-weight="700" fill="var(--v-ink)" text-anchor="middle">Static Fact</text>
+         <rect x="18" y="118" width="56" height="22" rx="11" fill="var(--v-c1)"/>
+         <text x="46" y="132" font-size="7.5" font-weight="700" fill="#FFF" text-anchor="middle">RAG + FT</text>
+         <rect x="80" y="118" width="50" height="22" rx="11" fill="var(--v-c2)"/>
+         <text x="105" y="132" font-size="7.5" font-weight="700" fill="#FFF" text-anchor="middle">RAG</text>
+         <rect x="170" y="118" width="72" height="22" rx="11" fill="var(--v-c3)"/>
+         <text x="206" y="132" font-size="7.5" font-weight="700" fill="#FFF" text-anchor="middle">Prompting</text>`,
+        'ACYCLIC MECE → ACTION',
+        `<rect x="16" y="115" width="228" height="28" rx="6" fill="none" stroke="#F59E0B" stroke-width="1.4" stroke-dasharray="3,2"/>`
       ),
   };
 

@@ -74,6 +74,26 @@
         spatial: 'viz-spa-timeline',
       },
     },
+    'platform-slo': {
+      label: '榜单演进与 SLA 观测',
+      slots: {
+        comparison: 'viz-cmp-bump-chart',
+        distribution: 'viz-dist-ecdf',
+        hierarchy: 'viz-hier-icicle',
+        network: 'viz-net-dag-lineage',
+        spatial: 'viz-spa-annotated-story',
+      },
+    },
+    'service-cx-design': {
+      label: '服务体验与选型蓝图',
+      slots: {
+        comparison: 'viz-cmp-dumbbell',
+        distribution: 'viz-dist-diverging-bar',
+        hierarchy: 'viz-hier-circle-packing',
+        network: 'viz-net-service-blueprint',
+        spatial: 'viz-spa-decision-tree',
+      },
+    },
   };
 
   const PALETTE_LABELS = {
@@ -695,13 +715,21 @@
       warnings.push('「双向弦图」与「OD 航线流向图」都在编码多主体之间的双边流量，建议二选一：需要真实地理空间方位留 OD 流向图，纯看品牌/部门互流留弦图。');
     }
 
+    if (comparison === 'viz-cmp-bump-chart' && hierarchy === 'viz-hier-alluvial') {
+      warnings.push('「凹凸排名变迁图」与「冲积演化图」都在横向展示多期交错丝带，极易造成视觉形态撞车与“名次 vs 体量”认知混淆，建议二选一或将对比槽位换为排序条形图/折线图。');
+    }
+
+    if (distribution === 'viz-dist-ecdf' && (spatial === 'viz-spa-pyramid-layers' || spatial === 'viz-spa-venn-euler')) {
+      warnings.push('「经验累积分布（ECDF）」属于高精度工程分位数曲线，与轻量定性概念图（金字塔/维恩图）同页混排会造成受众门槛断层，建议按工程复盘版或业务概念版拆分。');
+    }
+
     return warnings;
   }
 
   function buildMasterPrompt(recipeObj = state.recipe) {
     const filled = SLOT_ORDER.map((k) => ({ dim: k, item: recipeObj[k] ? state.itemById.get(recipeObj[k]) : null })).filter((x) => x.item);
     if (filled.length === 0) {
-      return '// 请在左侧卡片点击「+ 配方」或选用顶部 6 套数据叙事预设，系统将自动合成可直接投喂 AI 图表/看板/白皮书生成器的五维可视化总控指令。';
+      return '// 请在左侧卡片点击「+ 配方」或选用顶部 9 套数据叙事预设，系统将自动合成可直接投喂 AI 图表/看板/白皮书生成器的五维可视化总控指令。';
     }
 
     const warnings = analyzeRecipe(recipeObj);
