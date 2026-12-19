@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>跨模块总控配方台 · Cross-Gallery Studio</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/gallery.css" />
+  <link rel="stylesheet" href="../assets/css/studio.css" />
+</head>
+<body>
+  <header class="va-topbar">
+    <div class="va-topbar-inner">
+      <div class="va-brand">
+        <a class="va-back" href="../index.html">← 全部模块</a>
+        <div class="va-title-group">
+          <h1>跨模块总控配方台</h1>
+          <p>Cross-Gallery Studio · 跨 7 大图鉴检索 534 条实例 → 自由混搭项目配方栈 → 跨领域冲突审计 → 一键合成 AI Master Brief</p>
+        </div>
+      </div>
+
+      <div class="va-search-wrap">
+        <input
+          id="studio-search"
+          class="va-search-input"
+          type="search"
+          placeholder="全站跨模块检索（如 瑞士网格 / 哑铃图 / 坦诚直给 / 口播 / Bento / Schema 设计器 / FinOps）..."
+          autocomplete="off"
+        />
+        <button id="studio-search-clear" class="va-search-clear" type="button" aria-label="清空搜索">×</button>
+      </div>
+
+      <div class="va-top-actions">
+        <span class="badge badge-active" id="studio-total-badge">全站索引 · 534 实例</span>
+        <button id="studio-copy-top" class="btn-accent" type="button">复制总控 Brief (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="studio-shell">
+    <!-- Left: Unified Cross-Gallery Explorer -->
+    <section class="studio-explorer" aria-label="全站跨模块实例浏览器">
+      <div class="studio-filter-card">
+        <div class="studio-filter-row">
+          <span class="studio-filter-label">所属模块</span>
+          <div id="studio-module-pills" class="studio-pills"></div>
+        </div>
+        <div class="studio-filter-row" id="studio-dim-row" style="display:none;">
+          <span class="studio-filter-label">子维度</span>
+          <div id="studio-dim-pills" class="studio-pills"></div>
+        </div>
+      </div>
+
+      <div class="studio-status-bar">
+        <div id="studio-result-meta" class="va-result-meta">正在加载全站图鉴索引...</div>
+        <button id="studio-reset-filters" class="sidebar-reset" type="button">重置筛选</button>
+      </div>
+
+      <div id="studio-item-list" class="studio-item-list"></div>
+    </section>
+
+    <!-- Right: Sticky Cross-Module Stack & Master Brief -->
+    <aside class="studio-stack-panel" aria-label="跨模块项目配方栈与 AI 总控指令">
+      <div class="studio-panel-card">
+        <div class="studio-panel-head">
+          <div>
+            <h2>跨模块项目配方栈</h2>
+            <p class="studio-panel-sub">每模块最多选 2 项，自动检测跨领域风格与工程冲突</p>
+          </div>
+          <button id="studio-clear-stack" class="btn-outline" type="button" style="padding:4px 9px;font-size:11.5px;">清空栈</button>
+        </div>
+
+        <div class="studio-field">
+          <label for="studio-project-title">项目名称 / 目标（可选，写入总控 Prompt 头部）</label>
+          <input id="studio-project-title" type="text" placeholder="如：2026 Q4 AI 成本治理工作台 MVP" />
+        </div>
+
+        <div class="studio-presets-block">
+          <div class="studio-mini-label">一键套用 6 套零冲突跨模块项目蓝图</div>
+          <div id="studio-presets" class="studio-preset-grid"></div>
+        </div>
+
+        <div id="studio-stack-slots" class="studio-stack-slots"></div>
+
+        <div id="studio-conflicts" class="composer-conflicts is-clean"></div>
+
+        <div class="studio-brief-block">
+          <div class="studio-brief-head">
+            <span class="studio-mini-label" style="margin:0;">跨模块 AI Master Project Brief</span>
+            <div style="display:flex;gap:6px;">
+              <button id="studio-export-json" class="btn-outline" type="button" style="padding:4px 9px;font-size:11.5px;">导出 JSON</button>
+              <button id="studio-copy-brief" class="btn-accent" type="button" style="padding:4px 10px;font-size:11.5px;">一键复制 Brief</button>
+            </div>
+          </div>
+          <pre id="studio-brief-preview" class="prompt-box studio-brief-box"></pre>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Offline & static bundles for all active modules -->
+  <script src="../galleries/catalog-bundle.js"></script>
+  <script src="../galleries/visual-aesthetics/data-bundle.js"></script>
+  <script src="../galleries/document-and-presentation/data-bundle.js"></script>
+  <script src="../galleries/language-and-style/data-bundle.js"></script>
+  <script src="../galleries/video-and-animation/data-bundle.js"></script>
+  <script src="../galleries/ui-and-interaction/data-bundle.js"></script>
+  <script src="../galleries/information-visualization/data-bundle.js"></script>
+  <script src="../galleries/digital-product-forms/data-bundle.js"></script>
+  <script src="../assets/js/studio-app.js"></script>
+</body>
+</html>
