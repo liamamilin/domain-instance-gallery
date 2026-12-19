@@ -1,8 +1,8 @@
 {
   "gallery_id": "ui-and-interaction",
-  "version": "2.0.0",
-  "total_assets": 60,
-  "ready_count": 60,
+  "version": "3.0.0",
+  "total_assets": 80,
+  "ready_count": 80,
   "assets": [
     {
       "asset_ref": "specimen-ui-style-minimal-saas",
@@ -483,6 +483,166 @@
       "status": "ready",
       "renderer": "UISpecimens",
       "focus_note": "定量列出不可逆后果 + 输入名称解锁红键 + 打破惯性误点"
+    },
+    {
+      "asset_ref": "specimen-ui-style-m3-expressive",
+      "item_id": "ui-style-m3-expressive",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "动态色调容器 + 连接式按钮组形变 + 高对比强调排版"
+    },
+    {
+      "asset_ref": "specimen-ui-style-high-contrast-a11y",
+      "item_id": "ui-style-high-contrast-a11y",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "≥7:1 极致对比 + 显式偏移焦点环 + 图标文字双重语义编码"
+    },
+    {
+      "asset_ref": "specimen-ui-style-liquid-glass",
+      "item_id": "ui-style-liquid-glass",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "仅控制层悬浮液态折射 + 渐进模糊过渡 + 内容层保持清晰"
+    },
+    {
+      "asset_ref": "specimen-ui-style-spatial-layered",
+      "item_id": "ui-style-spatial-layered",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "三层 Z 轴景深面板 + 前探悬浮饰条 + 微光聚焦反馈"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-mobile-app-shell",
+      "item_id": "ui-layout-mobile-app-shell",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "100dvh 动态视口 + 上下安全区避让 + 底部拇指黄金操作区"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-settings-split",
+      "item_id": "ui-layout-settings-split",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "左侧设置分类 + 右侧分块表单卡 + 脏状态粘性保存条"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-dashboard-grid",
+      "item_id": "ui-layout-dashboard-grid",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "顶栏全局筛选 → 4 列 KPI → 8:4 图表行 → 底部明细表"
+    },
+    {
+      "asset_ref": "specimen-ui-layout-pricing-tiers",
+      "item_id": "ui-layout-pricing-tiers",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "月/年付切换 + 三档等高对齐 + 单推荐档位视觉锚点"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-fab-speed-dial",
+      "item_id": "ui-nav-fab-speed-dial",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "右下角唯一悬浮主钮 + 点击展开 3–4 项带标签快捷动作"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-tree-explorer",
+      "item_id": "ui-nav-tree-explorer",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "折叠箭头 + 垂直缩进引导线 + 键盘方向键层级漫游"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-infinite-scroll",
+      "item_id": "ui-nav-infinite-scroll",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "底部哨兵自动续载 + 显式加载更多兜底 + 进度计数"
+    },
+    {
+      "asset_ref": "specimen-ui-nav-floating-dock",
+      "item_id": "ui-nav-floating-dock",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "画布底部居中胶囊 + 分组工具图标 + 激活态高亮"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-date-range-picker",
+      "item_id": "ui-comp-date-range-picker",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "左侧快捷周期预设 + 双月历连续区间色带 + 显式应用确认"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-token-tag-input",
+      "item_id": "ui-comp-token-tag-input",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "内联可删胶囊令牌 + 回车成词/退格回删 + 下拉自动补全"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-bulk-action-bar",
+      "item_id": "ui-comp-bulk-action-bar",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "勾选即现的底部深色浮条 + 已选计数 + 批量动作与危险隔离"
+    },
+    {
+      "asset_ref": "specimen-ui-comp-ai-prompt-bar",
+      "item_id": "ui-comp-ai-prompt-bar",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "上下文范围芯片 + 嵌入式意图框 + 一键建议动作胶囊"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-offline-sync-banner",
+      "item_id": "ui-inter-offline-sync-banner",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "离线本地暂存提示 + 队列计数 + 自动重连与手动重试"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-coachmark-tour",
+      "item_id": "ui-inter-coachmark-tour",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "半透明遮罩挖空高亮目标 + 3 步内气泡 + 随时可跳过"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-ai-citation-trust",
+      "item_id": "ui-inter-ai-citation-trust",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "行内 [1] 溯源气泡 + 一键撤销回退 + 透明边界与失败降级"
+    },
+    {
+      "asset_ref": "specimen-ui-inter-inline-ghost-diff",
+      "item_id": "ui-inter-inline-ghost-diff",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "光标处半透明幽灵补全 + 原位红绿 Diff + Tab/Esc 极速采纳"
     }
   ]
 }

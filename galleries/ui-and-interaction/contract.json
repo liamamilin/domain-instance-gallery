@@ -1,9 +1,9 @@
 {
   "gallery_id": "ui-and-interaction",
   "name": "界面与交互图鉴",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "delivery_status": "complete",
-  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交界面与交互本体、10 个子分支、60 条规范实例（100% 原生可感知微界面样本 + 浅/暗画布切换 + 交互热区标注层 + 7 套五维界面配方预设）。",
+  "delivery_note": "完整交付（v3.0）：覆盖 5 大正交界面与交互本体、10 个子分支、80 条规范实例（每维度 16 项、每分支 8 项，100% 原生 HTML/CSS 实时微交互样本 + 浅/暗色主题令牌预览 + 交互热区标注 + 9 套五维界面系统预设与 9 条架构冲突规则）。",
   "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体产品在真实业务数据、无障碍（WCAG）或极端屏幕分辨率下的可用性已通过人工验收。",
   "scope": {
     "core_object": "面向 AI 前端生成与产品交互设计的可感知、可体验、可对照、可组合、可调用的界面视觉范式、页面骨架、导航架构、核心组件与状态反馈原型。",
@@ -32,8 +32,14 @@
       "name": "界面视觉范式",
       "entity_type": "ui_style",
       "branches": [
-        { "id": "classic-system", "name": "经典系统范式" },
-        { "id": "expressive-surface", "name": "材质与表现范式" }
+        {
+          "id": "classic-system",
+          "name": "经典系统范式"
+        },
+        {
+          "id": "expressive-surface",
+          "name": "材质与表现范式"
+        }
       ]
     },
     {
@@ -42,8 +48,14 @@
       "name": "页面骨架与空间布局",
       "entity_type": "page_layout",
       "branches": [
-        { "id": "app-shells", "name": "应用工作台骨架" },
-        { "id": "content-grids", "name": "内容与展示布局" }
+        {
+          "id": "app-shells",
+          "name": "应用工作台骨架"
+        },
+        {
+          "id": "content-grids",
+          "name": "内容与展示布局"
+        }
       ]
     },
     {
@@ -52,8 +64,14 @@
       "name": "导航与信息架构",
       "entity_type": "navigation_pattern",
       "branches": [
-        { "id": "global-nav", "name": "全局定位与切换" },
-        { "id": "local-nav", "name": "局部定位与进度" }
+        {
+          "id": "global-nav",
+          "name": "全局定位与切换"
+        },
+        {
+          "id": "local-nav",
+          "name": "局部定位与进度"
+        }
       ]
     },
     {
@@ -62,8 +80,14 @@
       "name": "核心交互组件",
       "entity_type": "core_component",
       "branches": [
-        { "id": "overlay-selection", "name": "浮层与选择组件" },
-        { "id": "data-action", "name": "数据与操作组件" }
+        {
+          "id": "overlay-selection",
+          "name": "浮层与选择组件"
+        },
+        {
+          "id": "data-action",
+          "name": "数据与操作组件"
+        }
       ]
     },
     {
@@ -72,8 +96,14 @@
       "name": "交互模式与状态反馈",
       "entity_type": "interaction_feedback",
       "branches": [
-        { "id": "loading-feedback", "name": "加载与系统反馈" },
-        { "id": "direct-manipulation", "name": "直接操控与 AI 交互" }
+        {
+          "id": "loading-feedback",
+          "name": "加载与系统反馈"
+        },
+        {
+          "id": "direct-manipulation",
+          "name": "直接操控与 AI 交互"
+        }
       ]
     }
   ],
@@ -179,6 +209,26 @@
     "ui-comp-file-dropzone",
     "ui-comp-activity-timeline",
     "ui-inter-swipe-actions",
-    "ui-inter-destructive-confirm"
+    "ui-inter-destructive-confirm",
+    "ui-style-m3-expressive",
+    "ui-style-high-contrast-a11y",
+    "ui-style-liquid-glass",
+    "ui-style-spatial-layered",
+    "ui-layout-mobile-app-shell",
+    "ui-layout-settings-split",
+    "ui-layout-dashboard-grid",
+    "ui-layout-pricing-tiers",
+    "ui-nav-fab-speed-dial",
+    "ui-nav-tree-explorer",
+    "ui-nav-infinite-scroll",
+    "ui-nav-floating-dock",
+    "ui-comp-date-range-picker",
+    "ui-comp-token-tag-input",
+    "ui-comp-bulk-action-bar",
+    "ui-comp-ai-prompt-bar",
+    "ui-inter-offline-sync-banner",
+    "ui-inter-coachmark-tour",
+    "ui-inter-ai-citation-trust",
+    "ui-inter-inline-ghost-diff"
   ]
 }

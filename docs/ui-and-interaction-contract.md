@@ -33,3 +33,13 @@
 
 - **100% 代码原生可交互微界面样本**：全部 50 条实例均采用纯 HTML/CSS 原生微界面渲染，支持卡片内直接悬停/切换预览、全局浅色/暗色画布切换、交互热区与尺寸标注透视层、并列对比及离线 `file://` 直接打开。
 - **诚实验证边界**：自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体产品在真实业务数据、无障碍（WCAG）或极端分辨率下的可用性已通过人工实测验收。
+
+
+## v3.0 全面补强记录（60 → 80 规范条目）
+- **新增 20 项高频经典界面与交互模式**（每维度 +4、每分支 +2，全 10 个子分支均衡为 8 项）：
+  - `style`：`ui-style-m3-expressive`、`ui-style-high-contrast-a11y`、`ui-style-liquid-glass`、`ui-style-spatial-layered`
+  - `layout`：`ui-layout-mobile-app-shell`、`ui-layout-settings-split`、`ui-layout-dashboard-grid`、`ui-layout-pricing-tiers`
+  - `navigation`：`ui-nav-fab-speed-dial`、`ui-nav-tree-explorer`、`ui-nav-infinite-scroll`、`ui-nav-floating-dock`
+  - `component`：`ui-comp-date-range-picker`、`ui-comp-token-tag-input`、`ui-comp-bulk-action-bar`、`ui-comp-ai-prompt-bar`
+  - `interaction`：`ui-inter-offline-sync-banner`、`ui-inter-coachmark-tour`、`ui-inter-ai-citation-trust`、`ui-inter-inline-ghost-diff`
+- **图谱与交互体验补强**：新增 38 组严格对称双向对照、清零全部 `pairs_with` 零入度孤立项、修复暗色预览模式下非锁定样本内联浅色穿透，并扩展五维界面系统组合器至 9 套预设（0 冲突）与 9 条架构冲突规则。

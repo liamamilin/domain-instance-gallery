@@ -998,6 +998,378 @@
         </div>`,
         'TYPE-TO-UNLOCK DANGER'
       ),
+
+    // ==================== v3.0 (+20 specimens) ====================
+    'specimen-ui-style-m3-expressive': () =>
+      stage(
+        `<div class="um-shell ui-lock-theme" style="flex-direction:column;padding:9px 11px;background:#FEF7FF;color:#1D1B20;border:1px solid #E6DCF0;gap:7px;justify-content:space-between;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:10px;font-weight:800;letter-spacing:-0.02em;color:#381E72;">Expressive</span>
+            <span style="background:#EADDFF;color:#21005D;font-size:7px;font-weight:700;padding:2px 7px;border-radius:999px;">Dynamic Color</span>
+          </div>
+          <div class="ui-hot" style="display:flex;gap:3px;">
+            <span style="flex:1;text-align:center;background:#6750A4;color:#FFF;font-size:7.5px;font-weight:700;padding:5px 6px;border-radius:12px 4px 4px 12px;">Day</span>
+            <span style="flex:1;text-align:center;background:#E8DEF8;color:#1D192B;font-size:7.5px;font-weight:700;padding:5px 6px;border-radius:4px;">Week</span>
+            <span style="flex:1;text-align:center;background:#E8DEF8;color:#1D192B;font-size:7.5px;font-weight:700;padding:5px 6px;border-radius:4px 12px 12px 4px;">Month</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:7.5px;color:#49454F;">Spring shape morph</span>
+            <span style="background:#6750A4;color:#FFF;padding:4px 10px;border-radius:11px;font-size:7.5px;font-weight:700;">+ Create</span>
+          </div>
+        </div>`,
+        'M3 EXPRESSIVE · CONNECTED'
+      ),
+
+    'specimen-ui-style-high-contrast-a11y': () =>
+      stage(
+        `<div class="um-shell ui-lock-theme" style="flex-direction:column;padding:9px 11px;background:#FFFFFF;color:#000000;border:2px solid #000000;gap:7px;justify-content:space-between;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:9px;font-weight:800;color:#000;">WCAG AAA 12:1</span>
+            <span style="border:2px solid #000;background:#FEF08A;color:#000;font-size:7px;font-weight:800;padding:1px 6px;border-radius:3px;">✓ Verified</span>
+          </div>
+          <div class="ui-hot" style="border:2px solid #000;outline:2px solid #1D4ED8;outline-offset:2px;border-radius:4px;padding:4px 7px;font-size:7.5px;font-weight:700;color:#000;">
+            Email address (required)
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:7.5px;font-weight:700;">
+            <span style="color:#B91C1C;">▲ Missing domain</span>
+            <span style="background:#000;color:#FFF;padding:3px 9px;border-radius:4px;">Submit</span>
+          </div>
+        </div>`,
+        'AAA >= 7:1 · FOCUS RING'
+      ),
+
+    'specimen-ui-style-liquid-glass': () =>
+      stage(
+        `<div class="um-shell ui-lock-theme" style="flex-direction:column;padding:0;background:linear-gradient(135deg,#DBEAFE 0%,#FCE7F3 50%,#FEF3C7 100%);overflow:hidden;position:relative;justify-content:space-between;">
+          <div style="padding:7px 10px 10px;background:linear-gradient(180deg,rgba(255,255,255,0.78),rgba(255,255,255,0));backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:8.5px;font-weight:800;color:#0F172A;">Gallery</span>
+            <span style="font-size:7px;color:#334155;background:rgba(255,255,255,0.65);border:1px solid rgba(255,255,255,0.9);padding:1px 6px;border-radius:999px;">Clear Layer</span>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:0 10px;">
+            <div style="height:34px;border-radius:6px;background:#FFFFFF;border:1px solid rgba(15,23,42,0.08);padding:4px 6px;font-size:7px;color:#0F172A;font-weight:700;">Opaque Card</div>
+            <div style="height:34px;border-radius:6px;background:#FFFFFF;border:1px solid rgba(15,23,42,0.08);padding:4px 6px;font-size:7px;color:#0F172A;font-weight:700;">Crisp Content</div>
+          </div>
+          <div class="ui-hot" style="margin:6px auto 8px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,0.58);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,0.92);box-shadow:0 4px 12px rgba(15,23,42,0.12);display:flex;gap:10px;font-size:7.5px;font-weight:700;color:#0F172A;">
+            <span style="color:#2563EB;">Home</span><span>Search</span><span>Library</span>
+          </div>
+        </div>`,
+        'CHROME-ONLY GLASS · BLUR'
+      ),
+
+    'specimen-ui-style-spatial-layered': () =>
+      stage(
+        `<div class="um-shell ui-lock-theme" style="flex-direction:column;padding:9px 11px;background:radial-gradient(circle at 25% 20%,#1E293B,#090D16);color:#F8FAFC;justify-content:space-between;align-items:center;">
+          <div style="width:92%;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.24);box-shadow:0 10px 24px rgba(0,0,0,0.45);display:flex;flex-direction:column;gap:5px;">
+            <div style="display:flex;justify-content:space-between;font-size:8px;font-weight:700;"><span>Spatial Window</span><span style="opacity:.65;">Z +1</span></div>
+            <div style="display:flex;gap:5px;">
+              <div style="flex:1;height:22px;border-radius:6px;background:rgba(255,255,255,0.12);"></div>
+              <div style="flex:1;height:22px;border-radius:6px;background:rgba(56,189,248,0.22);border:1px solid rgba(56,189,248,0.5);"></div>
+            </div>
+          </div>
+          <div class="ui-hot" style="padding:3px 12px;border-radius:999px;background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.35);box-shadow:0 6px 14px rgba(0,0,0,0.5);display:flex;gap:8px;font-size:7px;font-weight:700;">
+            <span>● Play</span><span style="opacity:.75;">Orbit</span><span style="opacity:.75;">Z +2</span>
+          </div>
+        </div>`,
+        'Z-AXIS DEPTH · ORNAMENT'
+      ),
+
+    'specimen-ui-layout-mobile-app-shell': () =>
+      stage(
+        `<div class="um-shell" style="justify-content:center;align-items:center;padding:6px;background:var(--u-surface-2);">
+          <div style="width:116px;height:132px;border-radius:14px;border:2px solid var(--u-border);background:var(--u-surface);display:flex;flex-direction:column;overflow:hidden;">
+            <div style="height:14px;display:flex;justify-content:center;align-items:center;border-bottom:1px solid var(--u-border);background:var(--u-surface-2);">
+              <span style="width:26px;height:4px;border-radius:999px;background:var(--u-ink);opacity:.7;"></span>
+            </div>
+            <div style="flex:1;padding:6px;display:flex;flex-direction:column;gap:4px;">
+              <div style="font-size:8px;font-weight:800;">Today</div>
+              <div style="height:18px;border-radius:5px;background:var(--u-surface-2);border:1px solid var(--u-border);"></div>
+              <div style="height:18px;border-radius:5px;background:var(--u-accent-soft);border:1px solid var(--u-accent);"></div>
+            </div>
+            <div class="ui-hot" style="padding:4px 6px 6px;border-top:1px solid var(--u-border);background:var(--u-surface-2);display:flex;flex-direction:column;align-items:center;gap:3px;">
+              <div style="width:100%;display:flex;justify-content:space-around;font-size:7px;font-weight:700;"><span style="color:var(--u-accent);">Home</span><span style="color:var(--u-muted);">Feed</span><span style="color:var(--u-muted);">Me</span></div>
+              <span style="width:34px;height:2.5px;border-radius:999px;background:var(--u-muted);opacity:.6;"></span>
+            </div>
+          </div>
+        </div>`,
+        '100DVH · SAFE-AREA INSET'
+      ),
+
+    'specimen-ui-layout-settings-split': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;overflow:hidden;">
+          <div style="flex:1;display:flex;min-height:0;">
+            <div style="width:54px;border-right:1px solid var(--u-border);padding:7px 5px;display:flex;flex-direction:column;gap:4px;background:var(--u-surface-2);font-size:7px;">
+              <span style="color:var(--u-accent);font-weight:700;">General</span>
+              <span style="color:var(--u-muted);">Billing</span>
+              <span style="color:var(--u-muted);">API Keys</span>
+              <span style="color:#DC2626;">Danger</span>
+            </div>
+            <div style="flex:1;padding:7px 8px;display:flex;flex-direction:column;gap:5px;">
+              <div style="border:1px solid var(--u-border);border-radius:5px;padding:4px 6px;font-size:7px;"><strong>Workspace Name</strong><div style="color:var(--u-muted);">Acme Studio</div></div>
+              <div style="border:1px solid rgba(220,38,38,0.4);border-radius:5px;padding:3px 6px;font-size:6.5px;color:#DC2626;font-weight:700;">Danger Zone · Delete</div>
+            </div>
+          </div>
+          <div class="ui-hot" style="padding:4px 8px;border-top:1px solid var(--u-border);background:var(--u-surface-2);display:flex;justify-content:space-between;align-items:center;font-size:7px;">
+            <span style="font-weight:700;color:var(--u-accent);">● Unsaved changes</span>
+            <div style="display:flex;gap:4px;"><span class="um-btn um-btn-ghost" style="padding:1px 5px;font-size:6.5px;">Discard</span><span class="um-btn" style="padding:1px 6px;font-size:6.5px;">Save</span></div>
+          </div>
+        </div>`,
+        'SECTIONED · DIRTY SAVE BAR'
+      ),
+
+    'specimen-ui-layout-dashboard-grid': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:7px 8px;gap:5px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:7px;">
+            <span style="font-weight:800;">Overview</span>
+            <span style="background:var(--u-surface-2);border:1px solid var(--u-border);padding:1px 6px;border-radius:4px;color:var(--u-muted);">Last 30d ▾</span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;">
+            <div style="border:1px solid var(--u-border);border-radius:4px;padding:3px 5px;background:var(--u-surface-2);"><div style="font-size:6px;color:var(--u-muted);">MRR</div><div style="font-size:8.5px;font-weight:800;">$84k</div></div>
+            <div style="border:1px solid var(--u-border);border-radius:4px;padding:3px 5px;background:var(--u-surface-2);"><div style="font-size:6px;color:var(--u-muted);">Active</div><div style="font-size:8.5px;font-weight:800;">12.4k</div></div>
+            <div style="border:1px solid var(--u-border);border-radius:4px;padding:3px 5px;background:var(--u-surface-2);"><div style="font-size:6px;color:var(--u-muted);">NRR</div><div style="font-size:8.5px;font-weight:800;color:#16A34A;">118%</div></div>
+          </div>
+          <div class="ui-hot" style="flex:1;display:grid;grid-template-columns:2fr 1fr;gap:4px;">
+            <div style="border:1px solid var(--u-border);border-radius:4px;padding:4px;display:flex;align-items:flex-end;gap:3px;">
+              <span style="flex:1;height:40%;background:var(--u-accent-soft);border-radius:2px;"></span>
+              <span style="flex:1;height:62%;background:var(--u-accent-soft);border-radius:2px;"></span>
+              <span style="flex:1;height:54%;background:var(--u-accent-soft);border-radius:2px;"></span>
+              <span style="flex:1;height:86%;background:var(--u-accent);border-radius:2px;"></span>
+            </div>
+            <div style="border:1px solid var(--u-border);border-radius:4px;padding:4px;display:flex;flex-direction:column;justify-content:center;gap:3px;">
+              <span style="height:5px;width:85%;background:var(--u-accent);border-radius:2px;"></span>
+              <span style="height:5px;width:60%;background:var(--u-muted);opacity:.45;border-radius:2px;"></span>
+              <span style="height:5px;width:35%;background:var(--u-muted);opacity:.3;border-radius:2px;"></span>
+            </div>
+          </div>
+        </div>`,
+        '12-COL · KPI → 8:4 CHART'
+      ),
+
+    'specimen-ui-layout-pricing-tiers': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:7px 8px;gap:5px;">
+          <div style="display:flex;justify-content:center;align-items:center;gap:5px;font-size:7px;">
+            <span style="color:var(--u-muted);">Monthly</span>
+            <span style="background:var(--u-accent-soft);color:var(--u-accent);font-weight:700;padding:1px 6px;border-radius:999px;">Annual -20%</span>
+          </div>
+          <div style="flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:5px;align-items:stretch;">
+            <div style="border:1px solid var(--u-border);border-radius:6px;padding:5px;display:flex;flex-direction:column;justify-content:space-between;background:var(--u-surface-2);">
+              <div style="font-size:7px;font-weight:700;">Free</div><div style="font-size:10px;font-weight:800;">$0</div><div style="font-size:6px;color:var(--u-muted);">Start →</div>
+            </div>
+            <div class="ui-hot" style="border:1.5px solid var(--u-accent);border-radius:6px;padding:5px;display:flex;flex-direction:column;justify-content:space-between;background:var(--u-accent-soft);">
+              <div style="font-size:6.5px;font-weight:800;color:var(--u-accent);">★ PRO</div><div style="font-size:10px;font-weight:800;">$24</div><div class="um-btn" style="padding:1px 4px;font-size:6px;text-align:center;">Upgrade</div>
+            </div>
+            <div style="border:1px solid var(--u-border);border-radius:6px;padding:5px;display:flex;flex-direction:column;justify-content:space-between;background:var(--u-surface-2);">
+              <div style="font-size:7px;font-weight:700;">Team</div><div style="font-size:9px;font-weight:800;">Custom</div><div style="font-size:6px;color:var(--u-muted);">Contact</div>
+            </div>
+          </div>
+        </div>`,
+        '3-TIER · PRO ANCHOR'
+      ),
+
+    'specimen-ui-nav-fab-speed-dial': () =>
+      stage(
+        `<div class="um-shell" style="position:relative;padding:8px 10px;flex-direction:column;gap:5px;">
+          <div style="height:16px;width:65%;border-radius:4px;background:var(--u-surface-2);border:1px solid var(--u-border);"></div>
+          <div style="height:16px;width:55%;border-radius:4px;background:var(--u-surface-2);border:1px solid var(--u-border);"></div>
+          <div class="ui-hot" style="position:absolute;right:9px;bottom:8px;display:flex;flex-direction:column;align-items:flex-end;gap:4px;">
+            <span style="background:var(--u-surface);border:1px solid var(--u-border);padding:2px 7px;border-radius:999px;font-size:7px;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,0.12);">New Note ✎</span>
+            <span style="background:var(--u-surface);border:1px solid var(--u-border);padding:2px 7px;border-radius:999px;font-size:7px;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,0.12);">Scan Doc ⊞</span>
+            <span style="width:24px;height:24px;border-radius:999px;background:var(--u-accent);color:#FFF;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;box-shadow:0 4px 10px rgba(37,99,235,0.35);">×</span>
+          </div>
+        </div>`,
+        'FAB · SPEED DIAL MENU'
+      ),
+
+    'specimen-ui-nav-tree-explorer': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;gap:3px;font-size:7.5px;font-family:ui-monospace,monospace;">
+          <div style="font-weight:700;">▾ src/</div>
+          <div style="padding-left:10px;border-left:1px solid var(--u-border);margin-left:3px;display:flex;flex-direction:column;gap:3px;">
+            <div style="font-weight:700;">▾ components/</div>
+            <div class="ui-hot" style="padding-left:10px;border-left:1px solid var(--u-border);margin-left:3px;display:flex;flex-direction:column;gap:2px;">
+              <div style="background:var(--u-accent-soft);color:var(--u-accent);font-weight:700;padding:1px 5px;border-radius:3px;">◇ PromptBar.tsx</div>
+              <div style="color:var(--u-muted);padding:1px 5px;">◇ TreeNode.tsx</div>
+            </div>
+            <div style="color:var(--u-muted);">▸ hooks/</div>
+          </div>
+        </div>`,
+        'TREE · 16PX INDENT GUIDES'
+      ),
+
+    'specimen-ui-nav-infinite-scroll': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:7px 10px;gap:4px;justify-content:space-between;">
+          <div style="display:flex;justify-content:space-between;font-size:7px;color:var(--u-muted);"><span>Explore Feed</span><strong>40 / 180</strong></div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;">
+            <div style="height:22px;border-radius:4px;background:var(--u-surface-2);border:1px solid var(--u-border);"></div>
+            <div style="height:22px;border-radius:4px;background:var(--u-surface-2);border:1px solid var(--u-border);"></div>
+            <div style="height:18px;border-radius:4px;background:var(--u-surface-2);opacity:.65;"></div>
+            <div style="height:18px;border-radius:4px;background:var(--u-surface-2);opacity:.65;"></div>
+          </div>
+          <div class="ui-hot" style="display:flex;justify-content:center;align-items:center;gap:6px;padding-top:2px;">
+            <span style="font-size:7px;color:var(--u-accent);font-weight:700;">◌ Sentinel</span>
+            <span class="um-btn um-btn-ghost" style="padding:2px 8px;font-size:7px;">Load More (20)</span>
+          </div>
+        </div>`,
+        'HYBRID · LOAD-MORE CAP'
+      ),
+
+    'specimen-ui-nav-floating-dock': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px;justify-content:space-between;align-items:center;background:radial-gradient(var(--u-border) 1px, transparent 1px) 0 0 / 10px 10px;">
+          <div style="width:76%;height:48px;border:1px dashed var(--u-border);border-radius:6px;background:var(--u-surface);display:flex;align-items:center;justify-content:center;font-size:7.5px;color:var(--u-muted);">Canvas Viewport</div>
+          <div class="ui-hot" style="display:flex;align-items:center;gap:4px;padding:4px 8px;border-radius:999px;background:var(--u-surface);border:1px solid var(--u-border);box-shadow:0 4px 12px rgba(0,0,0,0.12);font-size:7.5px;font-weight:700;">
+            <span style="background:var(--u-accent);color:#FFF;padding:2px 6px;border-radius:999px;">↖ V</span>
+            <span style="padding:2px 5px;color:var(--u-muted);">▭ R</span>
+            <span style="padding:2px 5px;color:var(--u-muted);">T</span>
+            <span style="width:1px;height:10px;background:var(--u-border);"></span>
+            <span style="padding:2px 5px;color:var(--u-accent);">✦ AI</span>
+          </div>
+        </div>`,
+        'FLOATING PILL DOCK'
+      ),
+
+    'specimen-ui-comp-date-range-picker': () =>
+      stage(
+        `<div class="um-shell" style="padding:0;overflow:hidden;">
+          <div style="width:52px;border-right:1px solid var(--u-border);background:var(--u-surface-2);padding:6px 5px;display:flex;flex-direction:column;gap:3px;font-size:6.5px;">
+            <span style="color:var(--u-muted);">Today</span>
+            <span style="background:var(--u-accent-soft);color:var(--u-accent);font-weight:700;padding:1px 4px;border-radius:3px;">Last 7d</span>
+            <span style="color:var(--u-muted);">Last 30d</span>
+            <span style="color:var(--u-muted);">Quarter</span>
+          </div>
+          <div class="ui-hot" style="flex:1;padding:6px 7px;display:flex;flex-direction:column;justify-content:space-between;">
+            <div style="display:flex;justify-content:space-between;font-size:7px;font-weight:700;"><span>‹ Dec 2026 ›</span><span style="color:var(--u-accent);">7 days</span></div>
+            <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:6.5px;">
+              <span style="color:var(--u-muted);">10</span><span style="color:var(--u-muted);">11</span>
+              <span style="background:var(--u-accent);color:#FFF;border-radius:4px 0 0 4px;font-weight:700;">12</span>
+              <span style="background:var(--u-accent-soft);color:var(--u-accent);">13</span>
+              <span style="background:var(--u-accent-soft);color:var(--u-accent);">14</span>
+              <span style="background:var(--u-accent-soft);color:var(--u-accent);">15</span>
+              <span style="background:var(--u-accent);color:#FFF;border-radius:0 4px 4px 0;font-weight:700;">18</span>
+            </div>
+            <div style="display:flex;justify-content:flex-end;gap:4px;"><span class="um-btn" style="padding:1px 6px;font-size:6.5px;">Apply</span></div>
+          </div>
+        </div>`,
+        'PRESETS + RANGE BAND'
+      ),
+
+    'specimen-ui-comp-token-tag-input': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 10px;gap:6px;justify-content:center;">
+          <div style="font-size:7px;font-weight:700;color:var(--u-muted);">Invite reviewers</div>
+          <div class="ui-hot" style="border:1.5px solid var(--u-accent);border-radius:6px;padding:5px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;background:var(--u-surface);">
+            <span style="background:var(--u-accent-soft);color:var(--u-accent);font-size:7px;font-weight:700;padding:2px 6px;border-radius:999px;">alex@acme ×</span>
+            <span style="background:var(--u-surface-2);border:1px solid var(--u-border);font-size:7px;font-weight:700;padding:2px 6px;border-radius:999px;">lin@acme ×</span>
+            <span style="font-size:7.5px;color:var(--u-muted);">sam<span class="ui-caret" style="height:8px;"></span></span>
+          </div>
+          <div style="font-size:6.5px;color:var(--u-muted);">Enter / Comma to add · Backspace removes last</div>
+        </div>`,
+        'TOKEN PILLS · BACKSPACE'
+      ),
+
+    'specimen-ui-comp-bulk-action-bar': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:7px 9px;justify-content:space-between;position:relative;">
+          <div style="display:flex;flex-direction:column;gap:4px;font-size:7px;">
+            <div style="display:flex;gap:5px;align-items:center;padding:3px 5px;border-radius:4px;background:var(--u-accent-soft);"><strong style="color:var(--u-accent);">☑</strong><span>INV-2041 · Paid</span></div>
+            <div style="display:flex;gap:5px;align-items:center;padding:3px 5px;border-radius:4px;background:var(--u-accent-soft);"><strong style="color:var(--u-accent);">☑</strong><span>INV-2042 · Draft</span></div>
+          </div>
+          <div class="ui-hot ui-lock-theme" style="margin:0 auto;padding:4px 9px;border-radius:999px;background:#0F172A;color:#F8FAFC;display:flex;align-items:center;gap:7px;font-size:7px;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,0.28);">
+            <span style="background:#38BDF8;color:#0F172A;padding:1px 5px;border-radius:999px;">2 selected</span>
+            <span>Tag</span><span>Export</span><span style="color:#F87171;">Delete</span>
+          </div>
+        </div>`,
+        'BULK BAR · SELECTED >= 1'
+      ),
+
+    'specimen-ui-comp-ai-prompt-bar': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;gap:6px;justify-content:center;">
+          <div class="ui-hot" style="border:1.5px solid var(--u-accent);border-radius:8px;padding:5px 7px;background:var(--u-surface);display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;font-size:7.5px;">
+              <span><strong style="color:var(--u-accent);">✦</strong> Ask AI about <span style="background:var(--u-accent-soft);color:var(--u-accent);padding:0 4px;border-radius:3px;font-weight:700;">@Q4_Table</span></span>
+              <span style="background:var(--u-accent);color:#FFF;padding:1px 5px;border-radius:4px;font-size:6.5px;font-weight:700;">↵</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:4px;flex-wrap:wrap;font-size:6.5px;font-weight:700;">
+            <span style="background:var(--u-surface-2);border:1px solid var(--u-border);padding:2px 6px;border-radius:999px;">Summarize</span>
+            <span style="background:var(--u-surface-2);border:1px solid var(--u-border);padding:2px 6px;border-radius:999px;">Find outliers</span>
+            <span style="background:var(--u-surface-2);border:1px solid var(--u-border);padding:2px 6px;border-radius:999px;">Draft memo</span>
+          </div>
+        </div>`,
+        '@CONTEXT · ACTION CHIPS'
+      ),
+
+    'specimen-ui-inter-offline-sync-banner': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;overflow:hidden;">
+          <div class="ui-hot" style="padding:5px 8px;background:rgba(245,158,11,0.16);border-bottom:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;font-size:7px;font-weight:700;color:#B45309;">
+            <span>● Offline · 3 edits saved locally</span>
+            <span style="border:1px solid currentColor;padding:1px 5px;border-radius:4px;font-size:6.5px;">Retry</span>
+          </div>
+          <div style="flex:1;padding:8px 10px;display:flex;flex-direction:column;gap:4px;justify-content:center;">
+            <div style="font-size:8px;font-weight:700;">Q4 Roadmap Draft</div>
+            <div style="height:6px;width:90%;border-radius:3px;background:var(--u-surface-2);"></div>
+            <div style="height:6px;width:65%;border-radius:3px;background:var(--u-surface-2);"></div>
+          </div>
+        </div>`,
+        'LOCAL-FIRST · RETRY QUEUE'
+      ),
+
+    'specimen-ui-inter-coachmark-tour': () =>
+      stage(
+        `<div class="um-shell ui-lock-theme" style="position:relative;padding:8px;background:rgba(15,23,42,0.72);color:#F8FAFC;justify-content:space-between;flex-direction:column;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="opacity:.4;font-size:7.5px;">Workspace</span>
+            <span style="background:#FFFFFF;color:#2563EB;padding:2px 7px;border-radius:5px;font-size:7.5px;font-weight:800;box-shadow:0 0 0 3px rgba(56,189,248,0.65);">✦ Quick AI</span>
+          </div>
+          <div class="ui-hot" style="align-self:flex-end;width:78%;background:#FFFFFF;color:#0F172A;border-radius:7px;padding:6px 8px;box-shadow:0 8px 18px rgba(0,0,0,0.35);display:flex;flex-direction:column;gap:4px;">
+            <div style="font-size:7.5px;font-weight:800;">Summarize any view in 1 click</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:6.5px;">
+              <span style="color:#64748B;">Step 2 / 3 · Skip</span>
+              <span style="background:#2563EB;color:#FFF;padding:1px 7px;border-radius:4px;font-weight:700;">Next →</span>
+            </div>
+          </div>
+        </div>`,
+        'SPOTLIGHT · 2/3 + SKIP'
+      ),
+
+    'specimen-ui-inter-ai-citation-trust': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:space-between;gap:5px;">
+          <div style="font-size:7.5px;line-height:1.45;">
+            Revenue grew 18% YoY <span class="ui-hot" style="background:var(--u-accent);color:#FFF;padding:0 4px;border-radius:3px;font-weight:700;font-size:6.5px;">[1]</span> driven by annual plans.
+          </div>
+          <div style="border:1px solid var(--u-border);background:var(--u-surface-2);border-radius:5px;padding:4px 6px;font-size:6.5px;color:var(--u-muted);">
+            <strong style="color:var(--u-ink);">[1] Q3_Finance.pdf · p.4</strong> — “Annual contracts +18.2% YoY”
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:6.5px;">
+            <span style="color:var(--u-muted);">AI draft · verify figures</span>
+            <span class="um-btn um-btn-ghost" style="padding:1px 6px;font-size:6.5px;">↶ Undo</span>
+          </div>
+        </div>`,
+        'INLINE [1] · UNDO TRUST'
+      ),
+
+    'specimen-ui-inter-inline-ghost-diff': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:space-between;font-family:ui-monospace,monospace;font-size:7.5px;">
+          <div style="display:flex;flex-direction:column;gap:3px;">
+            <div>const retry = <span style="opacity:.45;font-style:italic;">backoff(3, 500ms)</span> <span style="border:1px solid var(--u-border);padding:0 3px;border-radius:3px;font-size:6px;">Tab</span></div>
+            <div style="background:rgba(220,38,38,0.12);color:#DC2626;padding:1px 4px;border-radius:3px;text-decoration:line-through;">- timeout: 1000</div>
+            <div style="background:rgba(22,163,74,0.14);color:#15803D;padding:1px 4px;border-radius:3px;">+ timeout: 5000, jitter: true</div>
+          </div>
+          <div class="ui-hot" style="display:flex;justify-content:flex-end;gap:4px;font-family:sans-serif;">
+            <span class="um-btn um-btn-ghost" style="padding:1px 6px;font-size:6.5px;">Reject Esc</span>
+            <span class="um-btn" style="padding:1px 6px;font-size:6.5px;">Accept ⌘↵</span>
+          </div>
+        </div>`,
+        'GHOST TAB · INLINE DIFF'
+      ),
+
   };
 
   window.UISpecimens = {

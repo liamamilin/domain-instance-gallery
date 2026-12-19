@@ -112,10 +112,11 @@
       ],
       "status": "active",
       "entry": "./ui-and-interaction/index.html",
-      "item_count": 60,
+      "item_count": 80,
       "ready_count": 60,
       "delivery_level": "complete",
-      "summary": "v2.0 五大正交界面与交互本体、60 条原生 HTML/CSS 实时微交互样本（100% 完整交付），补齐终端极客风/移动原生风、AI 对话壳层/落地页、汉堡抽屉/分页、拖拽上传/时间轴与左滑手势/高危输入确认，支持 7 套五维界面系统配方。"
+      "summary": "5 大界面与交互本体（风格/布局/导航/组件/交互反馈）、80 条实时微交互样本，含 AI 信任态、Liquid Glass、M3 Expressive、日期/令牌/批量操作与 9 套五维界面系统预设。",
+      "ready_asset_count": 80
     },
     {
       "id": "information-visualization",

@@ -74,6 +74,27 @@
         interaction: 'ui-inter-keyboard-shortcuts',
       },
     },
+
+    'ai-trust-copilot': {
+      label: 'AI 可信副驾驶',
+      slots: {
+        style: 'ui-style-minimal-saas',
+        layout: 'ui-layout-split-pane',
+        navigation: 'ui-nav-command-palette',
+        component: 'ui-comp-ai-prompt-bar',
+        interaction: 'ui-inter-ai-citation-trust',
+      },
+    },
+    'enterprise-form-ops': {
+      label: '企业表单与运维',
+      slots: {
+        style: 'ui-style-high-contrast-a11y',
+        layout: 'ui-layout-settings-split',
+        navigation: 'ui-nav-tree-explorer',
+        component: 'ui-comp-date-range-picker',
+        interaction: 'ui-inter-offline-sync-banner',
+      },
+    },
   };
 
   const state = {
@@ -690,13 +711,27 @@
       warnings.push('「新粗野主义」的粗黑描边与强硬阴影在「画布+右侧属性检查器」的精细创作工具中容易造成视觉噪声，建议改用极简效率风或暗色微光风。');
     }
 
+    if (
+      layout === 'ui-layout-mobile-app-shell' &&
+      (navigation === 'ui-nav-tree-explorer' || component === 'ui-comp-bulk-action-bar' || component === 'ui-comp-date-range-picker')
+    ) {
+      warnings.push('「移动端安全区应用壳层」面向单手窄屏操作，塞入桌面重型「树形目录 / 悬浮批量操作栏 / 双月历日期选择器」会导致触控拥挤，建议移动端改用底部抽屉筛选或单月列表选择。');
+    }
+
+    if (
+      layout === 'ui-layout-pricing-tiers' &&
+      (style === 'ui-style-dense-pro' || style === 'ui-style-terminal-mono' || component === 'ui-comp-data-table')
+    ) {
+      warnings.push('「多档对比定价页」旨在用清晰留白与单一视觉锚点促成转化，搭配「高密专业后台风 / 终端极客风 / 高密数据表」会削弱价格层级可读性，建议改用极简 SaaS 或品牌发布画报风。');
+    }
+
     return warnings;
   }
 
   function buildMasterPrompt(recipeObj = state.recipe) {
     const filled = SLOT_ORDER.map((k) => ({ dim: k, item: recipeObj[k] ? state.itemById.get(recipeObj[k]) : null })).filter((x) => x.item);
     if (filled.length === 0) {
-      return '// 请在左侧卡片点击「+ 配方」或选用顶部 6 套界面系统预设，系统将自动合成可直接投喂 AI 前端/设计生成器的五维总控规范指令。';
+      return '// 请在左侧卡片点击「+ 配方」或选用顶部 9 套界面系统预设，系统将自动合成可直接投喂 AI 前端/设计生成器的五维总控规范指令。';
     }
 
     const warnings = analyzeRecipe(recipeObj);
