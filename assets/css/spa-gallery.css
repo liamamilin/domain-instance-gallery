@@ -1,0 +1,241 @@
+/* =========================================================
+   Module 10: Spatial, Studio & Flow Layouts
+   2D Architectural Top-Down Floorplan & Lighting Plot Styles
+   ========================================================= */
+
+.spa-stage-override {
+  padding: 0 !important;
+  height: 224px;
+  background: #F4F7FA !important;
+  border-bottom: 1px solid var(--border-subtle);
+  overflow: hidden;
+  position: relative;
+}
+
+.spa-detail-frame {
+  padding: 0 !important;
+  min-height: 280px;
+  height: 296px;
+  background: #F4F7FA !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.spa-compare-stage {
+  padding: 0 !important;
+  height: 214px;
+  background: #F4F7FA !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.spa-stage {
+  width: 100%;
+  height: 100%;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: var(--font-sans);
+  color: #0F172A;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.spa-frame {
+  width: 100%;
+  height: 100%;
+  border-radius: 9px;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.11) 1px, transparent 1px);
+  background-size: 14px 14px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
+  position: relative;
+}
+
+.spa-frame.is-trap {
+  border-color: #FDA4AF;
+  background-color: #FFFDFD;
+  background-image:
+    linear-gradient(to right, rgba(225, 29, 72, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(225, 29, 72, 0.07) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.spa-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(203, 213, 225, 0.8);
+  margin-bottom: 5px;
+  position: relative;
+  z-index: 2;
+}
+
+.spa-head-title {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #334155;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spa-tag {
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 1.5px 6px;
+  border-radius: 99px;
+  background: #E0F2FE;
+  color: #0369A1;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.spa-tag.is-teal {
+  background: #CCFBF1;
+  color: #0F766E;
+}
+
+.spa-tag.is-amber {
+  background: #FEF3C7;
+  color: #B45309;
+}
+
+.spa-tag.is-crimson {
+  background: #FFE4E6;
+  color: #BE123C;
+}
+
+.spa-tag.is-violet {
+  background: #EDE9FE;
+  color: #6D28D9;
+}
+
+.spa-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.spa-svg {
+  width: 100%;
+  height: 100%;
+  max-height: 158px;
+  display: block;
+}
+
+.spa-detail-frame .spa-svg {
+  max-height: 224px;
+}
+
+/* Clearance / Sightline / Hazard Overlay */
+.spa-risk-note {
+  display: none;
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  z-index: 6;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.93);
+  border-left: 3px solid #F59E0B;
+  color: #FEF3C7;
+  font-size: 10.5px;
+  line-height: 1.42;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.24);
+  pointer-events: none;
+}
+
+.spa-frame.is-trap .spa-risk-note {
+  background: rgba(136, 19, 55, 0.95);
+  border-left-color: #FDA4AF;
+  color: #FFF1F2;
+}
+
+.show-spa-risk .spa-risk-note {
+  display: block;
+}
+
+/* 5-Slot Spatial Plan Composer */
+.spa-slot-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.spa-slot-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.spa-slot-card.is-filled {
+  border-color: #0284C7;
+  background: #F0F9FF;
+}
+
+.spa-slot-card.is-trap-slot {
+  border-color: #E11D48;
+  background: #FFF1F2;
+}
+
+.spa-slot-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.spa-slot-dim {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.spa-slot-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.spa-slot-meta {
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+  font-family: var(--font-mono);
+}
+
+.spa-slot-empty {
+  font-size: 12px;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+@media (max-width: 720px) {
+  .spa-stage-override {
+    height: 214px;
+  }
+}

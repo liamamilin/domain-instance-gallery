@@ -14,6 +14,7 @@
     { id: 'digital-product-forms', globalKey: '__DPF_GALLERY_DATA__', entry: '../digital-product-forms/index.html' },
     { id: 'business-and-growth', globalKey: '__BIZ_GALLERY_DATA__', entry: '../business-and-growth/index.html' },
     { id: 'experimentation-and-evidence', globalKey: '__EXP_GALLERY_DATA__', entry: '../experimentation-and-evidence/index.html' },
+    { id: 'spatial-and-lighting', globalKey: '__SPA_GALLERY_DATA__', entry: '../spatial-and-lighting/index.html' },
   ];
 
   const STUDIO_PRESETS = {
@@ -61,7 +62,7 @@
     },
     'creator-video-pack': {
       label: '极简瑞士口播与封面工坊',
-      desc: '瑞士朱红 + 极简口播稿 + 黄金中近景 + 哑铃对比图',
+      desc: '瑞士朱红 + 极简口播稿 + 黄金中近景 + 紧凑口播棚',
       projectTitle: '瑞士极简编辑风口播视频流水线',
       ids: [
         'va-palette-swiss-vermilion',
@@ -70,6 +71,7 @@
         'vid-style-swiss-editorial',
         'viz-cmp-dumbbell',
         'dpf-cre-timeline-sequencer',
+        'spa-lgt-compact-talking-head',
       ],
     },
     'data-growth-ops': {
@@ -308,7 +310,21 @@
       );
     }
 
-    // 8. Instruction dilution when stack exceeds 10 items
+    // 8. Module 10 spatial anti-pattern red flag & hall exhibition vs solo talking-head clash
+    const spaTraps = items.filter((it) => it._moduleId === 'spatial-and-lighting' && it.dimension === 'spatial-antipatterns');
+    if (spaTraps.length > 0) {
+      warnings.push(
+        `跨模块空间反模式红牌：项目栈中包含了空间/布光排雷反模式（${spaTraps.map((x) => x.name).join(' / ')}），请移除后再生成正式项目 Brief。`
+      );
+    }
+    const hasHallFlow = idSet.has('spa-flw-single-loop') || idSet.has('spa-flw-free-island-grid') || idSet.has('spa-flw-popup-queue-serpentine');
+    if (hasHallFlow && idSet.has('ls-style-spoken-script')) {
+      warnings.push(
+        '跨模块场景错配：为单人「极简口播视频稿」搭配大型线下展馆动线布局会产生空间尺度割裂，建议切换为「紧凑单人口播布光棚」或「居中指挥工作台」。'
+      );
+    }
+
+    // 9. Instruction dilution when stack exceeds 10 items
     if (items.length > 10) {
       warnings.push(
         `指令稀释提醒：当前跨模块已选 ${items.length} 条规范，单次喂给 AI 容易触发注意力分散，建议收敛至 5–8 条核心锚点。`

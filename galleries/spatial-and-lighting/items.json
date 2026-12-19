@@ -1,0 +1,3990 @@
+{
+  "gallery_id": "spatial-and-lighting",
+  "version": "3.0.0",
+  "item_count": 60,
+  "items": [
+    {
+      "id": "spa-dsk-deep-work-single",
+      "name": "单屏极简深度工作台",
+      "aliases": [
+        "Minimal Single-Monitor Deep Work Desk",
+        "单屏专注工位"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "desk-zoning",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "桌面分区与视听工学"
+      ],
+      "summary": "以单台居中主屏与 75–80cm 深桌面为核心，消除副屏视角切换与桌面杂物干扰，建立最高信噪比的深度写作与思考工位。",
+      "distinguishing_features": [
+        "显示器居中正对视线（上沿与眼平齐），视距维持 60–75cm 避免颈椎偏转",
+        "桌面严格划分为前排输入区（键盘/触控板）、中排留白笔记区与后排走线槽",
+        "两侧预留 25cm+ 视觉留白，配合 4000K 屏幕挂灯照亮桌面而不反光"
+      ],
+      "production_use_cases": [
+        "长文写作、架构设计与深度阅读的日常主力书房桌面",
+        "极简桌面摄影与居家效率空间改造基准模板"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "daylight_guided",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Design a minimalist single-monitor deep-work desk floor plan (140x75cm desk, 90cm rear chair clearance): center one 27-32 inch monitor at 65cm viewing distance with top bezel at eye level, keep 40cm clean analog notebook zone in front, add an asymmetric 4000K monitor light bar, and route all cables through an under-desk tray.",
+        "negative_guardrails": "Do not place desk depth under 60cm, do not mount secondary distraction screens off-axis, and never place bare glossy walls directly behind the desk without soft matte contrast.",
+        "parameters": {
+          "desk_size": "140–160 × 75–80 cm",
+          "viewing_distance": "60–75 cm",
+          "chair_clearance": "≥ 90 cm",
+          "task_light": "4000K CRI≥95 屏幕挂灯"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-dual-coder-cockpit",
+            "reason": "同为桌面主力工位，单屏极简 vs 横竖双屏高密度的取舍边界",
+            "focus": "单屏居中消除视线跳转适合写作/深思；双屏横竖靠主屏居中+18°侧竖屏提升多窗口吞吐。"
+          },
+          {
+            "target_id": "spa-dsk-l-shape-dual-zone",
+            "reason": "单一桌面留白 vs L 型转角双模态分区",
+            "focus": "桌面宽裕且纯数字办公用单屏直桌；频繁在电脑与纸笔/硬件原型间切换必须用 L 型双区。"
+          },
+          {
+            "target_id": "spa-dsk-standing-sit-switch",
+            "reason": "动态升降工位 vs 固定高度极简桌的走线与净空差异",
+            "focus": "升降桌必须预留 5cm 墙面防夹缝、蛇形理线槽与 170cm 以上壁架净空，否则升降即出事故。"
+          },
+          {
+            "target_id": "spa-dsk-reading-lounge-corner",
+            "reason": "书房内“无屏发散阅读角” vs “高专注屏幕工位”的功能切分",
+            "focus": "阅读角用 2700K 暖光+单椅斜角切断屏幕反射；主力工位用 4000K 中性挂灯维持执行态。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-window-perpendicular",
+          "spa-stg-soft-furnishing-rt60",
+          "spa-dsk-reading-lounge-corner"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-deep-work-single",
+      "clearance_note": "桌深 <60cm 会迫使眼睛贴屏且前臂悬空；椅背距后墙须 ≥90cm 才能顺畅推拉。"
+    },
+    {
+      "id": "spa-dsk-dual-coder-cockpit",
+      "name": "双屏横竖工程驾驶舱",
+      "aliases": [
+        "Dual-Monitor Horizontal + Vertical Cockpit",
+        "横竖双屏开发台"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "desk-zoning",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "桌面分区与视听工学"
+      ],
+      "summary": "以正中横向主屏承担核心编码/剪辑，侧翼 15°–20° 内倾竖屏承载文档、终端或日志流，在有限桌宽内最大化纵向信息密度且不伤颈椎。",
+      "distinguishing_features": [
+        "主屏严格居中而非两屏接缝居中，确保 80% 视线停留时颈部零旋转",
+        "副屏采用 90° 竖置并向内偏转 18°，控制在单次微转头 ±30° 舒适视角内",
+        "悬臂支架释放底部桌面空间，便于放置音频接口、机械键盘与热键垫"
+      ],
+      "production_use_cases": [
+        "全栈开发、数据分析、文档对照与多窗口 AI 协作工作站",
+        "量化看盘与多通道监控紧凑工位"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "ambient_zoned",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Lay out a dual-monitor engineering cockpit on a 160x80cm desk: center the primary 27-32 inch horizontal display directly in front of the user, place a secondary 24-27 inch vertical monitor angled 18 degrees inward on the non-dominant eye side, mount both on gas-spring arms, and reserve 95cm rear chair clearance.",
+        "negative_guardrails": "Never align the bezel seam between two monitors at the center axis (causes chronic neck torsion); avoid placing the vertical monitor taller than 15 degrees above eye level.",
+        "parameters": {
+          "desk_width": "≥ 150 cm",
+          "side_angle": "15°–20° 内倾",
+          "neck_rotation": "≤ ±30°",
+          "arm_mount": "双气弹簧悬臂释放桌面"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-deep-work-single",
+            "reason": "同为桌面主力工位，单屏极简 vs 横竖双屏高密度的取舍边界",
+            "focus": "单屏居中消除视线跳转适合写作/深思；双屏横竖靠主屏居中+18°侧竖屏提升多窗口吞吐。"
+          },
+          {
+            "target_id": "spa-dsk-command-studio-desk",
+            "reason": "纯开发多屏台 vs 影音口播一体桌的冲突点",
+            "focus": "双屏高亮度屏幕易在口播时把蓝白杂光打到脸上且遮挡提词器；一体桌以居中镜头轴线优先。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-standing-sit-switch",
+          "spa-stg-studio-storage-wall",
+          "spa-dsk-deep-work-single"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-dual-coder-cockpit",
+      "clearance_note": "两屏接缝居中是最常见颈椎杀手；桌面宽 <140cm 时竖屏易与音箱或台灯打架。"
+    },
+    {
+      "id": "spa-dsk-l-shape-dual-zone",
+      "name": "L 型读写/电脑双功能分区",
+      "aliases": [
+        "L-Shape Analog + Digital Dual-Zone Desk",
+        "L型转角双区桌"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "desk-zoning",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "桌面分区与视听工学"
+      ],
+      "summary": "利用 90° 转角将“数字屏幕区”与“纸笔草图/手工/副机区”物理隔离，仅需旋转座椅 90° 即可无缝切换思考模态而不必反复收桌。",
+      "distinguishing_features": [
+        "主翼（150×75cm）专供屏幕与键盘，副翼（120×65cm）保持全空用于摊开 A3 纸、平板或硬件原型",
+        "转角内侧保留 ≥100cm 直径旋转圆，确保带扶手人体工学椅无磕碰自由转身",
+        "两翼配独立光源：主翼屏幕挂灯 + 副翼长臂柔光护眼台灯"
+      ],
+      "production_use_cases": [
+        "同时需要电脑开发与手绘草图、硬件焊接或纸质文献精读的书房",
+        "主工作台 + 侧翼常驻俯拍/开箱台的复合创作者书房"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "daylight_guided",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Create a 2D floor plan for an L-shaped dual-zone study desk: primary wing 150x75cm for digital screen work, perpendicular secondary wing 120x65cm kept completely clear for analog sketching/hardware prototyping, with a 105cm chair swivel diameter at the inner corner and dual task lighting.",
+        "negative_guardrails": "Do not place the monitor diagonally jammed into the 90-degree corner seam (wastes depth and causes awkward wrist posture); do not block the swivel radius with under-desk pedestals.",
+        "parameters": {
+          "primary_wing": "150 × 75 cm",
+          "secondary_wing": "120 × 65 cm",
+          "swivel_diameter": "≥ 105 cm",
+          "zone_split": "数字屏区 ⊥ 纸笔/原型区"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-deep-work-single",
+            "reason": "单一桌面留白 vs L 型转角双模态分区",
+            "focus": "桌面宽裕且纯数字办公用单屏直桌；频繁在电脑与纸笔/硬件原型间切换必须用 L 型双区。"
+          },
+          {
+            "target_id": "spa-dsk-micro-alcove-niche",
+            "reason": "宽裕转角双区 vs 1.2m 极限壁龛微空间",
+            "focus": "L 型需 ≥105cm 旋转直径与充裕拐角；壁龛书房靠悬空无腿桌+垂直上墙在 2㎡ 内极限榨取空间。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-topdown-overhead-rig",
+          "spa-dsk-whiteboard-war-room",
+          "spa-dsk-window-perpendicular"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-l-shape-dual-zone",
+      "clearance_note": "内角旋转直径 <100cm 会导致椅子扶手频繁撞桌沿；切忌把主屏斜塞进直角缝里。"
+    },
+    {
+      "id": "spa-dsk-standing-sit-switch",
+      "name": "升降坐站交替与线缆隐蔽区",
+      "aliases": [
+        "Sit-Stand Ergonomic Switch & Cable Spine",
+        "升降桌动线布局"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "desk-zoning",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "桌面分区与视听工学"
+      ],
+      "summary": "围绕 70–120cm 垂直行程设计的动态工位，通过柔性蛇形理线槽、预留墙距与抗疲劳站立垫，实现坐姿编码与站姿开会/录课零拉扯切换。",
+      "distinguishing_features": [
+        "桌面后沿与墙面/窗台预留 ≥5cm 安全防夹缝，避免升降刮伤墙漆或夹断显示器线",
+        "所有主机、排插与变压器随桌板底部托盘同步升降，仅留 1 根总电源线经蛇形线槽落地",
+        "桌下右侧预留 60×50cm 抗疲劳站立垫收纳位与 100cm 后方站姿净空"
+      ],
+      "production_use_cases": [
+        "每日连续伏案 8 小时以上的程序员、研究员与远程办公书房",
+        "需要频繁切换坐姿剪辑与站姿讲解/线上分享的个人工作室"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "ambient_zoned",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Plan a sit-stand desk ergonomic layout (height range 70-120cm): maintain a 5cm rear anti-pinch gap from the wall, mount power strips and docks directly under the tabletop so only one AC cord runs through a flexible vertical cable spine, and allocate a 100cm rear standing zone with an anti-fatigue mat.",
+        "negative_guardrails": "Never run taut cables from a floor-mounted PC tower to a lifting desk without 60cm slack; never place wall-mounted shelves lower than 165cm directly above the monitor sweep.",
+        "parameters": {
+          "height_travel": "70 – 120 cm",
+          "wall_gap": "≥ 5 cm 防夹缝",
+          "cable_slack": "单根主电源蛇形线槽",
+          "overhead_clear": "上方壁架高度 ≥ 170 cm"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-deep-work-single",
+            "reason": "动态升降工位 vs 固定高度极简桌的走线与净空差异",
+            "focus": "升降桌必须预留 5cm 墙面防夹缝、蛇形理线槽与 170cm 以上壁架净空，否则升降即出事故。"
+          },
+          {
+            "target_id": "spa-dsk-command-studio-desk",
+            "reason": "升降桌日常动态高度 vs 固定机位口播构图的兼容性",
+            "focus": "桌面一体机位若装在升降桌上，必须靠记忆高度预设锁定唯一“录制高度”，否则每次构图都会跑偏。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-dual-coder-cockpit",
+          "spa-dsk-command-studio-desk",
+          "spa-stg-studio-storage-wall"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-standing-sit-switch",
+      "clearance_note": "壁挂层板若低于 165cm 会在升桌时顶碎显示器；主机落地未留 60cm 线缆余量极易扯断接口。"
+    },
+    {
+      "id": "spa-dsk-window-perpendicular",
+      "name": "垂窗侧采光防眩光工位",
+      "aliases": [
+        "Perpendicular Window Glare-Free Desk",
+        "垂直窗户侧光工位"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "desk-zoning",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "桌面分区与视听工学"
+      ],
+      "summary": "将桌面与窗户呈 90° 垂直摆放，让自然光从非惯用手一侧柔和斜射桌面，同时彻底根除“面窗刺眼”与“背窗屏幕镜面反光”两大视觉疲劳源。",
+      "distinguishing_features": [
+        "视线轴线平行于窗面、桌面垂直于窗墙，屏幕与窗光呈 90° 零直反射角",
+        "右手写字者将窗户置于左侧（左手者置于右侧），手写时无自身阴影遮挡纸面",
+        "配可调柔光百叶帘或 5% 透光卷帘，在正午强光时快速转为柔和漫射侧光"
+      ],
+      "production_use_cases": [
+        "任何带南向/西向大窗户的居家书房、卧室改造与自然光工作室",
+        "既要看清高反光玻璃屏又要兼顾自然窗景远眺放松眼睛的工位"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "daylight_guided",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Arrange a study desk perpendicular (90 degrees) to the main window wall so daylight enters from the left side (for right-handed users), eliminating both direct glare behind the monitor and mirror reflections on the screen; add sheer roller shades for midday diffusion.",
+        "negative_guardrails": "Do not place the desk facing directly into an unshaded window (high contrast eye strain) or with the user's back directly to the window (screen reflection and backlit webcam silhouette).",
+        "parameters": {
+          "window_angle": "90° 垂直窗面",
+          "daylight_side": "非惯用手侧入光",
+          "glare_index": "屏幕零直反射",
+          "shading": "透光柔光帘 / 百叶"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-trp-screen-window-glare",
+            "reason": "垂窗 90° 侧采光 vs 背窗正对屏眩光的直接正反对比",
+            "focus": "同样有大窗户，桌位旋转 90° 即可从镜面反光+黑脸噩梦切换为最舒适的柔和侧自然光。"
+          },
+          {
+            "target_id": "spa-trp-backlit-window",
+            "reason": "窗光借用方向：90° 侧入光 vs 180° 背窗大逆光",
+            "focus": "垂窗把自然光转化为免费柔光主灯；背窗把自然光变成击穿动态范围的剪影黑脸元凶。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-deep-work-single",
+          "spa-lgt-motivated-practical",
+          "spa-dsk-l-shape-dual-zone"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-window-perpendicular",
+      "clearance_note": "若窗距桌边 <40cm 且无柔光帘，西晒时段桌面照度差仍会超过 10:1，需配百叶或柔光卷帘。"
+    },
+    {
+      "id": "spa-dsk-command-studio-desk",
+      "name": "影音剪辑/口播一体化桌面中控台",
+      "aliases": [
+        "Creator Edit & Talking-Head Command Desk",
+        "口播剪辑一体桌"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "desk-zoning",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "桌面分区与视听工学"
+      ],
+      "summary": "在日常办公桌后沿集成隐形桌面立柱（相机+提词器+主灯柔光箱+悬臂麦），无需每次搬三脚架，一键通电即可在 30 秒内从编码模式切入电影级口播录制。",
+      "distinguishing_features": [
+        "桌后 C 型夹立柱承载主相机、提词器与 60cm 八角柔光箱，地面零三脚架占地",
+        "桌面坐姿轴线与身后 ≥1.8m 纵深背景墙形成自然虚化景深，杜绝贴墙拍摄",
+        "主灯、辅灯与背景实用灯接入同一智能插座，实现“日常模式 / 录制模式”一键切换"
+      ],
+      "production_use_cases": [
+        "日更知识口播、技术教程录屏与高画质视频会议创作者书房",
+        "小户型不单独占影棚、需要“随时开录零阻力”的个人工作室"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Design a creator command desk facing away from a 2.0m deep styled background wall: clamp a central camera + teleprompter pole, a 45-degree key softbox arm, and a low-profile boom mic directly to the desk rear edge so zero floor tripods obstruct walkways, wired to a one-switch studio power strip.",
+        "negative_guardrails": "Do not push the desk against the wall facing into the room with zero rear background depth (<1.2m behind the chair); do not use lightweight clamp poles on hollow honeycomb desks without reinforcement plates.",
+        "parameters": {
+          "bg_depth": "椅后至背景墙 ≥ 1.8 m",
+          "rig_mount": "桌夹立柱免地脚架",
+          "switch_time": "< 30 秒切入录制",
+          "key_angle": "45° 桌夹柔光箱"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-dual-coder-cockpit",
+            "reason": "纯开发多屏台 vs 影音口播一体桌的冲突点",
+            "focus": "双屏高亮度屏幕易在口播时把蓝白杂光打到脸上且遮挡提词器；一体桌以居中镜头轴线优先。"
+          },
+          {
+            "target_id": "spa-dsk-standing-sit-switch",
+            "reason": "升降桌日常动态高度 vs 固定机位口播构图的兼容性",
+            "focus": "桌面一体机位若装在升降桌上，必须靠记忆高度预设锁定唯一“录制高度”，否则每次构图都会跑偏。"
+          },
+          {
+            "target_id": "spa-stg-multi-angle-triangle",
+            "reason": "三机位专业三角阵 vs 日常桌面一体单机中控台",
+            "focus": "桌面中控台追求 30 秒开录零阻力；三机位三角阵通过 35° 侧机与俯拍机换取电影级剪辑节奏。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-eye-level-teleprompter",
+          "spa-lgt-compact-talking-head",
+          "spa-stg-camera-depth-rule"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-command-studio-desk",
+      "clearance_note": "蜂窝纸板桌面直接上重型桌夹易压塌，需垫 3mm 钢板分散受力；椅后纵深 <1.2m 会丧失背景层次。"
+    },
+    {
+      "id": "spa-dsk-micro-alcove-niche",
+      "name": "1.2m 嵌入式壁龛微书房",
+      "aliases": [
+        "1.2m Alcove / Closet Micro-Studio",
+        "壁龛微型书房"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "creator-corners",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "居家书房与微空间布局"
+      ],
+      "summary": "利用卧室凹槽、走廊端头或衣柜改造出的 120×65cm 极限微空间，通过满墙垂直收纳与凹槽内嵌柔光灯带，在不到 2㎡ 占地内塞入完整独立工作角。",
+      "distinguishing_features": [
+        "桌面紧贴三面凹墙定制（宽 115–130cm），无桌腿悬空安装彻底释放脚部空间",
+        "上方 60cm 以上布置阶梯式垂直层板与洞洞板，底部暗藏 3500K 线性洗墙灯消除压抑感",
+        "选用无扶手或可收折扶手紧凑椅，推入桌底后完全不侵占外部过道动线"
+      ],
+      "production_use_cases": [
+        "一居室、租房卧室或客厅边角挤出的高专注度个人工作位",
+        "不需要额外房间的极简远程办公角（Cloffice）改造"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "ambient_zoned",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Plan a 120x65cm wall-alcove micro-study (cloffice): mount a floating legless desktop wall-to-wall inside the niche, install under-shelf 3500K linear LED lighting to prevent tunnel claustrophobia, add pegboard vertical storage above 60cm, and pair with a tuck-under armless ergonomic chair.",
+        "negative_guardrails": "Do not install deep (>30cm) upper cabinets at forehead height; never place a bulky gaming chair that blocks the adjacent hallway when pushed back.",
+        "parameters": {
+          "niche_width": "115 – 135 cm",
+          "desk_depth": "60 – 68 cm",
+          "shelf_depth": "≤ 25 cm 防碰头",
+          "aisle_clear": "外部通道净宽 ≥ 80 cm"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-l-shape-dual-zone",
+            "reason": "宽裕转角双区 vs 1.2m 极限壁龛微空间",
+            "focus": "L 型需 ≥105cm 旋转直径与充裕拐角；壁龛书房靠悬空无腿桌+垂直上墙在 2㎡ 内极限榨取空间。"
+          },
+          {
+            "target_id": "spa-trp-chair-door-collision",
+            "reason": "嵌入壁龛微书房 vs 门后座椅打架陷阱",
+            "focus": "壁龛书房通过无扶手可推进桌底的紧凑椅彻底避让外部过道与门扇开启半径。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-studio-storage-wall",
+          "spa-dsk-deep-work-single",
+          "spa-stg-day-night-convertible"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-micro-alcove-niche",
+      "clearance_note": "上层吊柜深 >30cm 极易起身碰头；三面硬墙若不贴毛毡吸音板会产生明显瓮声回响。"
+    },
+    {
+      "id": "spa-dsk-reading-lounge-corner",
+      "name": "独立阅读角与漫反射氛围区",
+      "aliases": [
+        "Dedicated Reading Corner & Ambient Lamp Zone",
+        "独立阅读休闲角"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "creator-corners",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "居家书房与微空间布局"
+      ],
+      "summary": "在书房远离屏幕的一角开辟 1.5×1.5m 无屏慢思考区，由单人躺椅、落地阅读灯与矮书架围合，用物理空间切换强行切断多巴胺刷屏反射。",
+      "distinguishing_features": [
+        "单椅背靠实墙或书架获得心理安全感，45° 朝向自然窗或房间对角线开阔视野",
+        "落地阅读灯置于椅后侧肩上方（高度 120–135cm，2700–3000K），精准照亮书页且不晃眼",
+        "地毯（≥140×200cm）锚定视觉边界并同步吸收中高频声学反射"
+      ],
+      "production_use_cases": [
+        "纸质书深度阅读、播客收听与脱离屏幕的发散思考区",
+        "兼作口播视频镜头中的温暖人文背景景深锚点"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Design a 1.5x1.5m screen-free reading lounge corner anchored by a woven rug: angle a lounge chair 45 degrees toward the room diagonal with solid wall/bookshelf backing, place a 2700K directional floor lamp behind the shoulder, and add a 40cm side table for tea and notebooks.",
+        "negative_guardrails": "Do not place the reading chair directly facing the computer desk (breaks mental context separation) or rely solely on a harsh ceiling downlight that casts shadows over the book page.",
+        "parameters": {
+          "zone_footprint": "1.5 × 1.5 m",
+          "lamp_kelvin": "2700–3000K 暖色局部光",
+          "rug_anchor": "≥ 140 × 200 cm",
+          "screen_policy": "严格无屏物理隔离"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-deep-work-single",
+            "reason": "书房内“无屏发散阅读角” vs “高专注屏幕工位”的功能切分",
+            "focus": "阅读角用 2700K 暖光+单椅斜角切断屏幕反射；主力工位用 4000K 中性挂灯维持执行态。"
+          },
+          {
+            "target_id": "spa-dsk-whiteboard-war-room",
+            "reason": "静态沉浸阅读角 vs 站立宏观推演白板墙",
+            "focus": "阅读角服务于安静输入吸收；白板墙预留 150cm 退距服务于站立输出与结构化推演。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-practical-bg-depth",
+          "spa-stg-soft-furnishing-rt60",
+          "spa-dsk-deep-work-single"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-reading-lounge-corner",
+      "clearance_note": "落地灯若放在椅前侧会直接直射眼球；单椅与边几间距需控制在 15–25cm 伸手可及。"
+    },
+    {
+      "id": "spa-dsk-dual-partner-home",
+      "name": "双人居家共处防干扰书房",
+      "aliases": [
+        "Dual-Partner Shared Home Office Layout",
+        "双人共处书房阵"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "creator-corners",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "居家书房与微空间布局"
+      ],
+      "summary": "针对两位远程办公者共用 12–16㎡ 书房的高频痛点，采用错位背靠背或带吸音屏风的并排长桌，隔离视频会议入镜穿帮与键盘/语音互相干扰。",
+      "distinguishing_features": [
+        "优先采用“背靠背间距 ≥160cm”或“L 型垂直错位”，避免开会摄像头互相拍到对方屏幕与走动",
+        "并排长桌（总宽 ≥240cm）时在中间增设 45cm 高毛毡吸音桌面隔板，阻断侧向视觉与直达声",
+        "每人保留独立 90cm 椅后退区，门扇开启路径绝不穿越任一人的座椅活动圆"
+      ],
+      "production_use_cases": [
+        "伴侣共同远程办公、各自需要频繁开视频会议的居家双人书房",
+        "两人微型创业团队的公寓式联合办公室"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "daylight_guided",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Lay out a shared two-person home office in a 14 sqm room to prevent video-call photobombing: arrange two 140x75cm desks either back-to-back with a 170cm center aisle or perpendicular in an L-configuration with acoustic felt dividers, ensuring camera fields of view never capture the partner's screen or walkway.",
+        "negative_guardrails": "Do not place two desks facing each other with zero visual barrier (causes constant micro-distraction and dual-mic echo); never leave less than 150cm between back-to-back desk edges.",
+        "parameters": {
+          "back_to_back_gap": "≥ 160 cm",
+          "side_by_side_width": "≥ 240 cm（含吸音隔板）",
+          "camera_fov": "双机位背景互不穿帮",
+          "acoustic_divider": "毛毡吸音屏风 NRC≥0.6"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-trp-chair-door-collision",
+            "reason": "双人共处书房防干扰净距 vs 座椅与门扇碰撞陷阱",
+            "focus": "双人房更易因塞入两张大桌而侵占门扇开启弧，必须先画 85cm 门弧再定双桌背靠背 160cm 净距。"
+          },
+          {
+            "target_id": "spa-stg-open-office-buffer",
+            "reason": "居家 2 人微共处 vs 团队 10–30 人开放办公声学缓冲",
+            "focus": "双人书房靠错位镜头角与桌面毛毡隔板解决；团队办公需成片 1.8m 缓冲带与独立新风静音舱。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-open-office-buffer",
+          "spa-stg-soft-furnishing-rt60",
+          "spa-dsk-window-perpendicular"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-dual-partner-home",
+      "clearance_note": "背靠背两桌净距 <150cm 会导致双人同时后仰撞椅；面对面同房开麦极易触发双麦啸叫回声。"
+    },
+    {
+      "id": "spa-dsk-topdown-overhead-rig",
+      "name": "俯拍开箱/手绘垂直机位桌面阵",
+      "aliases": [
+        "Overhead Top-Down Flatlay Desk Rig",
+        "俯拍开箱龙门架桌"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "creator-corners",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "居家书房与微空间布局"
+      ],
+      "summary": "以跨桌门式龙门架（C-Stand / 管架）垂直吊装 90° 俯拍相机与侧前方 45° 柔光灯，确保操作者双臂自然伸入画幅的同时机身零晃动、手影不遮产品。",
+      "distinguishing_features": [
+        "相机通过独立跨桌门架悬于桌面上方 75–95cm，与桌面操作力解耦防止打字/拆箱震动画面",
+        "主柔光灯置于操作者对面（镜头远侧 45° 斜打），将手部阴影推向身侧而非盖住被摄物",
+        "桌面铺设哑光纯色背景垫（90×60cm），侧旁配置外接监看屏实时校准水平与对焦"
+      ],
+      "production_use_cases": [
+        "数码开箱、桌搭测评、手绘教程、纸笔推演与手工 DIY 视频拍摄",
+        "电商产品细节展示与微缩模型制作记录台"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Diagram an overhead top-down flatlay studio desk: mount a rigid cross-bar gantry decoupled from the tabletop holding a camera pointing straight down at 85cm height, position a 45-degree softbox opposite the creator so hand shadows fall away from the product, and place a side field monitor for live framing.",
+        "negative_guardrails": "Never clamp a heavy camera boom directly to a wobbly desk surface without counterweight; never place the key light directly behind the creator's head (casts dark torso shadow across the table).",
+        "parameters": {
+          "camera_height": "75 – 95 cm 垂直俯拍",
+          "light_position": "操作者对面 45° 防手影",
+          "rig_isolation": "独立配重门架防抖",
+          "surface_mat": "哑光吸光背景垫防反光"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-topdown-product-tent",
+            "reason": "创作者交互式俯拍（带手部动作）vs 商业静态产品无影棚拍",
+            "focus": "开箱俯拍须把主灯放对面 45° 避手影并独立门架防震；静物棚拍靠顶柔光+双侧条形灯雕琢边缘反光。"
+          },
+          {
+            "target_id": "spa-stg-multi-angle-triangle",
+            "reason": "单机纯粹俯拍台 vs 三机位综合口播+俯拍阵",
+            "focus": "单机俯拍专攻手绘/开箱全画幅；三机位阵把俯拍降为 C 机切点，与正面/侧角人物形成多维叙事。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-topdown-product-tent",
+          "spa-stg-multi-angle-triangle",
+          "spa-dsk-l-shape-dual-zone"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-topdown-overhead-rig",
+      "clearance_note": "灯位若在拍摄者身后，身体会直接在画面中央投下大片黑影；悬臂无配重沙袋存在砸机风险。"
+    },
+    {
+      "id": "spa-dsk-podcast-face-to-face",
+      "name": "双人对谈播客桌面声学阵",
+      "aliases": [
+        "Two-Person Face-to-Face Podcast Desk",
+        "双人对谈播客桌"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "creator-corners",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "居家书房与微空间布局"
+      ],
+      "summary": "围绕 110–130cm 直径圆桌或深桌布置双人 120°–180° 对坐动圈麦位，利用心形指向背部盲区互相抑制串音，同步兼顾三机位视频播客构图。",
+      "distinguishing_features": [
+        "两位嘉宾间距 110–140cm，各自使用贴嘴 10cm 的心形动圈麦，麦尾精准对准对方以最大化串音抑制",
+        "桌面铺设厚绒桌垫消除拍桌/放水杯的刚性反射，背后墙面布置吸音板吸收一次反射",
+        "视频化时以一台中景全景机 + 两台过肩 35° 特写机形成经典双人播客机位阵"
+      ],
+      "production_use_cases": [
+        "双人深度访谈播客、视频播客（Video Podcast）与圆桌对谈录制",
+        "创作者联名对话与客户案例深度专访室"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Create a 2D floor plan for a two-person face-to-face video podcast desk: seat host and guest 125cm apart across a damped matte table with cardioid dynamic mics angled so each mic's null point faces the opposite speaker, flanked by two 35-degree close-up cameras and one wide safety camera.",
+        "negative_guardrails": "Do not seat two speakers side-by-side <80cm apart with condenser mics (causes severe phase comb-filtering bleed); avoid glass or bare lacquer tabletops without acoustic mats.",
+        "parameters": {
+          "speaker_spacing": "110 – 140 cm",
+          "mic_null_axis": "180° 心形背向防串音",
+          "mic_distance": "8 – 12 cm 贴近拾音",
+          "cam_setup": "1 全景 + 2 过肩特写"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-two-cam-interview",
+            "reason": "双人播客声学麦位阵 vs 双机位影视访谈 180° 轴线布光阵",
+            "focus": "播客桌核心是 180° 心形麦背向防串音与桌面吸音垫；影视访谈核心是 180° 同侧双机与对角交叉主/逆光。"
+          },
+          {
+            "target_id": "spa-trp-flutter-echo-box",
+            "reason": "近距动圈+软垫播客桌 vs 硬墙空房回声灾难",
+            "focus": "贴嘴 10cm 动圈麦加厚绒桌垫可大幅压低房间声占比，但空房仍须补齐第一反射点吸音。"
+          },
+          {
+            "target_id": "spa-stg-overhead-boom-zone",
+            "reason": "画外隐形顶吊超心形枪麦 vs 桌面入镜贴嘴动圈麦",
+            "focus": "顶吊枪麦保持画面极简但对房间声学要求高；贴嘴动圈麦虽入镜，却能在普通房间里扛住高环境底噪。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-two-cam-interview",
+          "spa-stg-first-reflection",
+          "spa-stg-multi-angle-triangle"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-podcast-face-to-face",
+      "clearance_note": "玻璃桌面会产生极强梳状滤波反射；两人间距 <90cm 时即使动圈麦也会出现严重双轨串音。"
+    },
+    {
+      "id": "spa-dsk-whiteboard-war-room",
+      "name": "白板思考墙 + 站立推演角",
+      "aliases": [
+        "Whiteboard Thinking Wall & Stand-Up Corner",
+        "白板推演作战角"
+      ],
+      "entity_type": "desk_layout",
+      "dimension": "desk-ergonomics",
+      "branch": "creator-corners",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "书房与桌面人体工学",
+        "居家书房与微空间布局"
+      ],
+      "summary": "在书房或工作室留出一面 ≥180×120cm 哑光磁性白板墙及前方 150cm 无障碍站立区，让复杂架构推演、流程梳理与镜头前板书讲解摆脱屏幕尺寸限制。",
+      "distinguishing_features": [
+        "白板底沿离地 85–95cm、顶沿 205cm，覆盖自然站姿平视与抬手书写黄金区",
+        "白板正前方预留 ≥150cm 无家具站立退距，便于“近写—退两步看全局”的认知缩放循环",
+        "选用低反光亚光烤漆/搪瓷板，顶灯呈 35° 斜角洗板而非垂直直射，避免录像出现刺眼光斑"
+      ],
+      "production_use_cases": [
+        "系统架构设计、复盘推演与跨学科思维建模的物理外脑空间",
+        "知识博主白板讲解视频与小团队每日 15 分钟站会角"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "ambient_zoned",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plan a whiteboard thinking wall corner: mount a 180x120cm low-glare matte magnetic whiteboard centered at 145cm height, preserve a 150cm clear standing step-back zone in front of it, and angle ceiling wash lighting at 35 degrees to prevent camera hotspot reflections.",
+        "negative_guardrails": "Do not install glossy glass whiteboards opposite a window or direct softbox (creates unreadable mirror glare on camera); do not block the step-back zone with rolling chairs.",
+        "parameters": {
+          "board_size": "≥ 180 × 120 cm 哑光",
+          "mount_height": "底沿 90 cm / 中心 145 cm",
+          "step_back_zone": "前方净空 ≥ 150 cm",
+          "wash_angle": "35° 斜角均匀洗墙"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-reading-lounge-corner",
+            "reason": "静态沉浸阅读角 vs 站立宏观推演白板墙",
+            "focus": "阅读角服务于安静输入吸收；白板墙预留 150cm 退距服务于站立输出与结构化推演。"
+          },
+          {
+            "target_id": "spa-stg-u-shape-seminar",
+            "reason": "个人/极小团队站立白板角 vs 16 人 U 型研讨会室",
+            "focus": "白板角只需单面墙+150cm 站立退距；U 型研讨会需 ≥4.8m 房宽确保全员视线通透。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-l-shape-dual-zone",
+          "spa-stg-u-shape-seminar",
+          "spa-flw-workshop-breakout"
+        ]
+      },
+      "asset_ref": "specimen-spa-dsk-whiteboard-war-room",
+      "clearance_note": "亮面玻璃白板在拍摄或开窗时几乎必反光；前方净距 <120cm 无法退后审视全局结构。"
+    },
+    {
+      "id": "spa-lgt-three-point",
+      "name": "经典三点布光俯视阵",
+      "aliases": [
+        "Classic 3-Point Key/Fill/Rim Plot",
+        "三点布光机位图"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "classic-portrait-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "经典人像与口播布光阵"
+      ],
+      "summary": "影视与口播最稳健的基础布光几何：45° 主光塑形、对侧低功率辅光控反差、后上方轮廓光将人物从背景中剥离，适用于绝大多数人像与知识口播。",
+      "distinguishing_features": [
+        "主光（Key）位于机位轴线一侧 45°、俯角 30°–45°，提供主导立体阴影方向",
+        "辅光（Fill）位于另一侧 45°–60°，亮度比主光低 1–2 档（光比 2:1 至 4:1）避免抹平立体感",
+        "轮廓光（Rim/Hair）置于人物后侧 135° 与主光对角呼应，勾勒肩发亮边分离背景"
+      ],
+      "production_use_cases": [
+        "标准知识口播、企业高管专访、在线课程录制与播客主讲位",
+        "需要稳定可复现、不挑脸型的商业级人像标准光位"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Generate a 2D top-down classic 3-point lighting floor plot: place Key light with 60-90cm softbox at 45 degrees off camera axis (30 degrees elevated), Fill light or white bounce at opposite 45 degrees at -1.5 stops (3:1 ratio), and Rim/Hair light at rear 135 degrees opposite the key to separate subject shoulders from a 2m deep background.",
+        "negative_guardrails": "Do not match Fill light intensity 1:1 with Key (flattens facial depth); do not aim the Rim light directly into the camera lens without a flag or barn doors.",
+        "parameters": {
+          "key_position": "45° 侧前 / 俯角 35°",
+          "key_fill_ratio": "3:1（辅光低 1.5 档）",
+          "rim_position": "后侧 135° 对角勾边",
+          "min_depth": "人物距背景 ≥ 1.8 m"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-rembrandt-45",
+            "reason": "均衡商业三点布光 vs 伦勃朗 45° 高反差戏剧光",
+            "focus": "三点光靠对侧辅灯控 3:1 温和光比；伦勃朗光撤掉辅灯换黑旗负补光，拉出 6:1–8:1 电影深度与暗侧三角亮区。"
+          },
+          {
+            "target_id": "spa-lgt-butterfly-clamshell",
+            "reason": "45° 侧光塑形三点阵 vs 0° 正面上下夹击贝壳光",
+            "focus": "三点光强调立体轮廓与通用性；贝壳光把主灯放正中轴+下弧反光板，专攻极致抚纹美颜与对称眼神光。"
+          },
+          {
+            "target_id": "spa-lgt-book-light",
+            "reason": "电影级双层反射书本光 vs 常规单层柔光箱三点光",
+            "focus": "书本光经反光板+柔光布两次漫射，阴影过渡丝滑无比，但占地 2×1.5m 且吃掉 2.5 档光量。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-camera-depth-rule",
+          "spa-stg-eye-level-teleprompter",
+          "spa-lgt-practical-bg-depth",
+          "spa-lgt-book-light"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-three-point",
+      "clearance_note": "辅光若开到与主光 1:1 会彻底抹平立体感；轮廓光未加格栅或挡旗极易在镜头产生灰雾眩光。"
+    },
+    {
+      "id": "spa-lgt-rembrandt-45",
+      "name": "伦勃朗 45° 戏剧三角光位",
+      "aliases": [
+        "Rembrandt 45° Key + Negative Fill",
+        "伦勃朗光俯视图"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "classic-portrait-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "经典人像与口播布光阵"
+      ],
+      "summary": "将单盏高格栅主灯推至侧前 45°–55° 高位，并在暗面一侧用黑旗吸光而非补光，在人物暗侧脸颊精准落下一枚倒三角形高光，营造极具质感与深度的电影感。",
+      "distinguishing_features": [
+        "主灯配蜂巢格栅收束溢出光，水平角 45°–55°、高度明显高于眼平线使鼻影连上颊影",
+        "暗面不放辅灯，改放吸光黑旗（Negative Fill）距脸 60–90cm 压深阴影形成 6:1–8:1 戏剧光比",
+        "与模块 01「伦勃朗光影」严格呼应，适合深度访谈、纪录片与高级感口播"
+      ],
+      "production_use_cases": [
+        "深度人文访谈、纪录片人物特写与高质感独立创作者口播",
+        "强调专业权威与沉稳氛围的暗调书房人物肖像"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Plot a top-down Rembrandt lighting diagram: place a gridded softbox Key light at 50 degrees off camera axis and 45 degrees elevation so the nose shadow merges with the cheek shadow leaving a crisp triangle of light under the far eye; place a matte black negative-fill flag 75cm away on the shadow side instead of a fill light.",
+        "negative_guardrails": "Do not let light bounce off a bright white side wall onto the shadow cheek (destroys the Rembrandt triangle contrast); do not raise the key so high that the eye sockets lose catchlights.",
+        "parameters": {
+          "key_azimuth": "45° – 55° 侧前",
+          "key_elevation": "40° – 45° 高位带格栅",
+          "shadow_side": "黑旗负补光（光比 6:1）",
+          "catchlight": "暗侧眼底保留三角亮区"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-three-point",
+            "reason": "均衡商业三点布光 vs 伦勃朗 45° 高反差戏剧光",
+            "focus": "三点光靠对侧辅灯控 3:1 温和光比；伦勃朗光撤掉辅灯换黑旗负补光，拉出 6:1–8:1 电影深度与暗侧三角亮区。"
+          },
+          {
+            "target_id": "spa-lgt-split-chiaroscuro",
+            "reason": "45° 伦勃朗三角光 vs 90° 正侧分裂暗调光",
+            "focus": "伦勃朗光保留暗侧眼底三角高光仍有亲和力；90° 分裂光将人脸沿鼻梁一劈为二，戏剧张力与悬疑感拉满。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-negative-fill-moody",
+          "spa-stg-camera-depth-rule",
+          "spa-lgt-practical-bg-depth"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-rembrandt-45",
+      "clearance_note": "暗侧若是白墙且距人物 <1.2m，墙面漫反射会冲淡阴影导致伦勃朗三角消失，必须挂黑布/黑旗。"
+    },
+    {
+      "id": "spa-lgt-butterfly-clamshell",
+      "name": "蝴蝶光 / 贝壳双柔光正面阵",
+      "aliases": [
+        "Butterfly / Clamshell Beauty Plot",
+        "蝴蝶贝壳布光阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "classic-portrait-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "经典人像与口播布光阵"
+      ],
+      "summary": "主柔光灯正对相机轴线上方 35° 下打，配合人物胸前下方弧形白/银反光板向上托光，形成上下夹击的“贝壳柔光”，最大程度抚平法令纹与眼袋并点亮双眸。",
+      "distinguishing_features": [
+        "主光严格位于相机中轴线（0° 水平偏移）正上方，在鼻下形成对称蝶形微影",
+        "人物下方 45° 放置弧形反光板或低功率长条柔光灯，形成经典“上下贝壳”包覆光",
+        "脸部无左右明暗切割，左右对称极度显年轻通透，适合美妆、时尚与正面播报"
+      ],
+      "production_use_cases": [
+        "美妆护肤评测、时尚肖像、主播正面精修感口播与证件/形象照",
+        "对肤质柔化与对称眼神光有极高要求的商业人像棚拍"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Diagram a top-down and side-profile Clamshell / Butterfly lighting setup: align the primary octa softbox directly on the camera axis (0 degrees horizontal) elevated 35 degrees above the lens, and position a curved silver/white reflector angled upward 45 degrees beneath the subject's chest to fill under-eye shadows.",
+        "negative_guardrails": "Do not make the bottom bounce brighter than the top key (creates unnatural horror uplighting); avoid placing the reflector directly in the camera's lower frame edge.",
+        "parameters": {
+          "horizontal_axis": "0° 正对机位中轴",
+          "key_elevation": "30° – 40° 俯角",
+          "lower_bounce": "胸前 45° 弧形反光板",
+          "contrast_ratio": "1.5:1 – 2:1 极柔"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-three-point",
+            "reason": "45° 侧光塑形三点阵 vs 0° 正面上下夹击贝壳光",
+            "focus": "三点光强调立体轮廓与通用性；贝壳光把主灯放正中轴+下弧反光板，专攻极致抚纹美颜与对称眼神光。"
+          },
+          {
+            "target_id": "spa-trp-glasses-glare",
+            "reason": "0° 正面贝壳光 vs 眼镜党正面环灯反光陷阱",
+            "focus": "贝壳光对不戴眼镜者极友好，但眼镜佩戴者采用 0° 正面低灯极易反光，须外移主灯至 45° 高位。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-eye-level-teleprompter",
+          "spa-stg-camera-depth-rule",
+          "spa-lgt-three-point"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-butterfly-clamshell",
+      "clearance_note": "戴眼镜受试者易在 0° 正面灯位产生镜片反光，需抬高灯位或微调镜架倾角；下反光不可强过主灯。"
+    },
+    {
+      "id": "spa-lgt-split-chiaroscuro",
+      "name": "90° 侧分明暗分裂光位",
+      "aliases": [
+        "90° Split Chiaroscuro Lighting Plot",
+        "90度分裂光阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "classic-portrait-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "经典人像与口播布光阵"
+      ],
+      "summary": "将窄束格栅主灯移至人物正侧面 90°（甚至微偏后 100°），沿鼻梁中线将面庞精准劈为极亮与极暗两半，制造最强烈的悬疑、力量感与雕塑肌理。",
+      "distinguishing_features": [
+        "主灯水平角 90° 与视线垂直，严控格栅角度不让杂光越过鼻梁中线",
+        "暗面零补光或仅保留微弱冷色环境轮廓光，光比可达 10:1 以上",
+        "强侧光极度放大皮肤、织物与雕塑表面微纹理，极具戏剧张力"
+      ],
+      "production_use_cases": [
+        "音乐人/创作者黑白概念肖像、悬疑解说频道与硬核科技暗调宣传片",
+        "需要强烈情绪反差与人物双面性隐喻的视觉叙事画面"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Draw a top-down 90-degree Split Chiaroscuro lighting plot: position a narrow gridded stripbox or Fresnel key light perpendicular (90 degrees) to the subject's nose axis at eye level, keep the opposite side dark with a black flag to achieve >8:1 contrast, and optionally add a subtle cool rim kicker.",
+        "negative_guardrails": "Do not use split lighting for upbeat corporate explainers or beauty demos; do not let stray light bounce off a nearby wall on the shadow side.",
+        "parameters": {
+          "key_azimuth": "90° 正侧平光",
+          "beam_control": "40° 蜂巢格栅控溢光",
+          "contrast_ratio": "≥ 8:1 强明暗",
+          "shadow_control": "全暗或黑旗吸光"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-rembrandt-45",
+            "reason": "45° 伦勃朗三角光 vs 90° 正侧分裂暗调光",
+            "focus": "伦勃朗光保留暗侧眼底三角高光仍有亲和力；90° 分裂光将人脸沿鼻梁一劈为二，戏剧张力与悬疑感拉满。"
+          },
+          {
+            "target_id": "spa-lgt-negative-fill-moody",
+            "reason": "90° 极侧灯位塑形 vs 白墙房黑旗吸光控反差",
+            "focus": "两者都追求暗调质感：分裂光靠改变主灯水平角度实现；黑旗负补光是在白墙环境下吞噬反弹光的必配物理手段。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-negative-fill-moody",
+          "spa-lgt-rembrandt-45",
+          "spa-stg-camera-depth-rule"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-split-chiaroscuro",
+      "clearance_note": "侧光距人物过远会导致光衰变慢、打亮后墙；须确保暗侧 1.5m 内无浅色反光面。"
+    },
+    {
+      "id": "spa-lgt-book-light",
+      "name": "书本反射双层柔光阵",
+      "aliases": [
+        "Book Light Ultra-Soft Bounce Plot",
+        "书本反射柔光阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "classic-portrait-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "经典人像与口播布光阵"
+      ],
+      "summary": "电影片场最高级的极柔光布法：灯头不直射人物，而是先打向呈 V 字打开的白色反光板，再穿过另一侧半透柔光布，形成像“翻开的书”一样的超大面积丝滑包覆光。",
+      "distinguishing_features": [
+        "光路经“反光板一次漫反射 + 柔光布二次散射”，阴影边缘呈奶油般渐隐过渡",
+        "V 字夹角呈 60°–90° 朝向人物侧前 45°，柔光面紧贴画幅边缘最大化相对发光面积",
+        "光效损耗约 2–3 档，需要 ≥150W–300W 高功率 COB 灯头才能保证正常曝光"
+      ],
+      "production_use_cases": [
+        "电影级人物纪录片专访、高端品牌创始人自述与高定商业人像",
+        "空间宽敞（≥20㎡）且追求极致肤质过渡的专业摄影棚"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Illustrate a 2D top-down Book Light floor plot: angle a 1.2x1.8m white bounce board and a 1.2x1.8m unbleached muslin diffusion frame in a 70-degree V-shape like an open book at 45 degrees to the subject; aim a 300W COB light into the bounce board so double-diffused wrap light exits through the muslin, flagged on the back to stop spill.",
+        "negative_guardrails": "Do not attempt a full Book Light in a cramped <10 sqm room (occupies ~2x1.5m floor footprint) or with underpowered <60W LED panels.",
+        "parameters": {
+          "v_angle": "60° – 80° 书本夹角",
+          "footprint": "约 1.8 × 1.5 m 灯阵占地",
+          "light_loss": "-2.5 档（需 ≥150W 灯）",
+          "softness": "双层漫射极柔过渡"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-three-point",
+            "reason": "电影级双层反射书本光 vs 常规单层柔光箱三点光",
+            "focus": "书本光经反光板+柔光布两次漫射，阴影过渡丝滑无比，但占地 2×1.5m 且吃掉 2.5 档光量。"
+          },
+          {
+            "target_id": "spa-lgt-compact-talking-head",
+            "reason": "宽敞专业棚书本光阵 vs 9㎡ 小房间极限对角口播阵",
+            "focus": "书本光需大空间与 ≥150W 大功率灯；9㎡ 小房必须改用 50cm 格栅柔光箱+墙臂+对角线借深。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-negative-fill-moody",
+          "spa-stg-camera-depth-rule",
+          "spa-lgt-two-cam-interview"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-book-light",
+      "clearance_note": "书本光阵本身占地约 2×1.5m，9㎡ 紧凑小房极难展开；低于 150W 的灯头经两次衰减会严重欠曝。"
+    },
+    {
+      "id": "spa-lgt-motivated-practical",
+      "name": "窗光/台灯动机式自然布光",
+      "aliases": [
+        "Motivated Window + Practical Lamp Plot",
+        "动机式自然布光阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "classic-portrait-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "经典人像与口播布光阵"
+      ],
+      "summary": "所有人工补光严格顺应画面中可见的自然光源（如侧窗或桌角台灯）的方向与色温，让观众感觉“完全没打灯”，却拥有远超纯自然光的稳定立体度。",
+      "distinguishing_features": [
+        "画面中可见侧窗（5600K）或暖色台灯（2800K）作为“光源动机”，影棚主灯紧贴同方向增强",
+        "拉起半透白纱帘将变化莫测的太阳直射光稳态化，人工灯色温严格锁定与动机光一致",
+        "背景处放置一盏低亮度暖色实用灯（Practical），与前景冷/中性主光形成自然冷暖层次"
+      ],
+      "production_use_cases": [
+        "生活化 Vlog、居家书房知识分享、建筑与室内空间纪实拍摄",
+        "追求真实呼吸感而非“演播室塑料感”的现代人物访谈"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "daylight_guided",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plot a motivated natural lighting floor plan: position the subject 45 degrees adjacent to a sheer-curtained window, place a 5600K softbox along the exact same window vector to reinforce daylight consistency, and add a 2800K practical desk lamp in the background depth for warm-cool separation.",
+        "negative_guardrails": "Never place an artificial key light on the opposite side of a bright visible window (breaks visual logic with double conflicting shadows); match Kelvin precisely to the motivating window.",
+        "parameters": {
+          "key_vector": "与可见窗光同向 100% 重合",
+          "daylight_kelvin": "5600K 匹配窗光",
+          "practical_bg": "2700–3000K 氛围点缀",
+          "shadow_logic": "单一主导投影方向"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-practical-bg-depth",
+            "reason": "自然窗光同向动机布光 vs 纯人工暗房前景/背景分层实用灯",
+            "focus": "动机光严格借用真实窗光向量做主力；景深实用灯阵则在全控暗房中靠冷暖光斑人工捏出纵深。"
+          },
+          {
+            "target_id": "spa-trp-mixed-kelvin-clash",
+            "reason": "色温严格同步的动机布光 vs 冷暖杂光乱混偏色陷阱",
+            "focus": "动机光要求人工主灯色温 100% 锁定窗光（如 5600K），绝不让 3000K 家用灯打到同一张脸上。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-window-perpendicular",
+          "spa-lgt-practical-bg-depth",
+          "spa-stg-camera-depth-rule"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-motivated-practical",
+      "clearance_note": "若人工主灯放在窗户对侧，画面会出现互相矛盾的双重鼻影，瞬间破坏自然真实感。"
+    },
+    {
+      "id": "spa-lgt-two-cam-interview",
+      "name": "双人访谈 180° 轴线与交叉逆光阵",
+      "aliases": [
+        "180°-Rule Dual-Cam Cross-Key Interview",
+        "双人访谈交叉布光阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "video-product-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "访谈、氛围与静物布光"
+      ],
+      "summary": "两台特写机位严格保持在人物对话轴线的同一侧（180° 法则），配合头顶对角“交叉主光/轮廓光”（A 的主灯同时兼任 B 的轮廓灯），用两盏灯高效照亮双人访谈。",
+      "distinguishing_features": [
+        "机位 A/B 均位于对话连线同侧，确保剪辑切换时两人视线自然相向而非朝同一方向看",
+        "两盏格栅主灯对角交叉架设：灯 1 照亮嘉宾 A 的远侧脸颊（Far-side Key）并顺带勾勒嘉宾 B 的发丝轮廓",
+        "机位始终拍摄人物的“暗侧脸（Shadow Side）”以保持电影感立体度"
+      ],
+      "production_use_cases": [
+        "双人深度视频播客、圆桌对谈、创始人专访与纪录片对话场景",
+        "与模块 04「双人关系中景 / 轴线剪辑」直接联动的物理机位蓝图"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Draw a 2D top-down 180-degree rule two-person interview plot: keep both A-cam and B-cam on the same side of the sightline axis, and rig two cross-key gridded softboxes on the far side of the axis so Light 1 acts as Subject A's far-side key and Subject B's rim light simultaneously.",
+        "negative_guardrails": "Never cross the 180-degree axis line with either camera (causes disorienting eyeline flips in editing); do not light from the camera side (creates flat front-lit interview faces).",
+        "parameters": {
+          "axis_rule": "双机严守 180° 同侧",
+          "cross_key": "2 灯兼任主光 + 逆光",
+          "framing_side": "远侧光（拍暗侧脸）",
+          "min_room": "≥ 4.5 × 3.5 m"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-podcast-face-to-face",
+            "reason": "双人播客声学麦位阵 vs 双机位影视访谈 180° 轴线布光阵",
+            "focus": "播客桌核心是 180° 心形麦背向防串音与桌面吸音垫；影视访谈核心是 180° 同侧双机与对角交叉主/逆光。"
+          },
+          {
+            "target_id": "spa-stg-multi-angle-triangle",
+            "reason": "双人对谈 180° 轴线交叉光 vs 单人主/侧/俯三机位阵",
+            "focus": "双人访谈守 180° 轴线且 2 盏灯兼任双方主/逆光；单人三机位守 30° 跳切法则并增加桌面俯拍视角。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-podcast-face-to-face",
+          "spa-stg-overhead-boom-zone",
+          "spa-stg-multi-angle-triangle"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-two-cam-interview",
+      "clearance_note": "任一机位越过 180° 轴线会导致剪辑时两人“同向看空气”；交叉灯需加格栅防止打入对面镜头。"
+    },
+    {
+      "id": "spa-lgt-negative-fill-moody",
+      "name": "暗调黑旗吸光高反差人像阵",
+      "aliases": [
+        "Moody Negative-Fill Flag Control Plot",
+        "黑旗负补光阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "video-product-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "访谈、氛围与静物布光"
+      ],
+      "summary": "“高级感往往不是靠加灯，而是靠减光”——在主灯对侧紧贴画幅边缘竖起 1.2×1.8m 哑光吸光黑旗，吞噬浅色墙面的反弹光，瞬间雕刻出沉稳立体的暗调电影质感。",
+      "distinguishing_features": [
+        "主灯加装深口格栅严格收窄光束，防止光线漫射到天花板与白墙",
+        "人物暗侧 60–90cm 处竖立黑绒吸光旗（Negative Fill），实测可再压暗 1.5–2 档暗部反差",
+        "小房间白墙环境下性价比最高的“去廉价感”物理光控手段"
+      ],
+      "production_use_cases": [
+        "白墙小书房拍出深邃暗调商业感与电影感口播",
+        "科技新品暗调开箱、腕表/金属质感人像与极简纪录片"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Create a top-down moody negative-fill lighting plot for a white-walled room: place a gridded 60cm octa key light at 45 degrees on one side, and stand a 120x180cm matte black duvetyn flag 70cm from the subject's shadow cheek just outside camera frame to absorb wall bounce and sculpt deep contrast.",
+        "negative_guardrails": "Do not place the black flag >1.5m away (absorption effect drops sharply with distance); never leave overhead room lights turned on.",
+        "parameters": {
+          "flag_distance": "60 – 90 cm 贴画边",
+          "flag_material": "哑光黑绒 / 黑卡板",
+          "contrast_boost": "暗部压低 1.5–2 档",
+          "ambient_kill": "关闭所有环境吸顶灯"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-split-chiaroscuro",
+            "reason": "90° 极侧灯位塑形 vs 白墙房黑旗吸光控反差",
+            "focus": "两者都追求暗调质感：分裂光靠改变主灯水平角度实现；黑旗负补光是在白墙环境下吞噬反弹光的必配物理手段。"
+          },
+          {
+            "target_id": "spa-lgt-topdown-product-tent",
+            "reason": "通透明亮无影静物顶光 vs 暗调黑旗雕塑反差光",
+            "focus": "通透静物靠顶柔光+白卡提亮铭牌；暗调高奢质感靠黑卡/黑旗在金属玻璃表面压出锋利暗边。"
+          },
+          {
+            "target_id": "spa-trp-overhead-raccoon",
+            "reason": "定向侧光+黑旗控影 vs 纯吸顶灯顶光熊猫眼",
+            "focus": "关掉吸顶灯并用黑旗压暗不需要的反光，是把廉价居家灯光变成电影感的核心分水岭。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-rembrandt-45",
+          "spa-lgt-split-chiaroscuro",
+          "spa-lgt-compact-talking-head"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-negative-fill-moody",
+      "clearance_note": "黑旗距脸超过 1.5m 吸光效果骤减；且必须关闭房间吸顶灯，否则顶部杂光会抵消黑旗作用。"
+    },
+    {
+      "id": "spa-lgt-green-screen-even",
+      "name": "绿幕抠像前后分离均光阵",
+      "aliases": [
+        "Green-Screen Even Back + Subject Separation",
+        "绿幕均光分离阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "video-product-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "访谈、氛围与静物布光"
+      ],
+      "summary": "把“人物布光区”与“绿幕背景布光区”严格划分为两个独立光路，通过 ≥2.5m 前后物理分离与双侧 45° 均匀板灯扫幕，彻底消除绿溢色（Green Spill）与抠像毛边。",
+      "distinguishing_features": [
+        "绿幕由左右两盏 45° 柔光板灯单独打平，幕面各点亮度差严控在 ±0.5 档以内且低于人物半档",
+        "人物站位距离绿幕 ≥2.5m，阻断绿幕反射绿光染绿人物肩膀与发丝",
+        "人物头后方增设微暖/品红偏移轮廓光，从光学层面进一步中和边缘绿色溢出"
+      ],
+      "production_use_cases": [
+        "虚拟演播室、实时课件抠像、合成特效与品牌发布会直播间",
+        "需要一键干净抠像、避免后期逐帧修边的专业视频制作"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Plot a 2D top-down green-screen lighting diagram: separate the subject at least 2.5 meters in front of a wrinkle-free chroma green backdrop; light the backdrop independently with two symmetrical 45-degree soft LED panels for even ±0.5-stop exposure, and light the subject separately with key + rim light carrying a slight magenta tint to neutralize green spill.",
+        "negative_guardrails": "Never stand the subject <1.5m from a green screen (causes severe green spill and cast shadows on the backdrop); never light both subject and green screen with the same single light.",
+        "parameters": {
+          "subject_to_bg": "≥ 2.5 m 防绿溢色",
+          "bg_uniformity": "全幕亮度差 ≤ ±0.5 EV",
+          "light_zones": "人物 2 灯 + 背景 2 灯独立",
+          "min_room_depth": "房间进深 ≥ 5.0 m"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-practical-bg-depth",
+            "reason": "前后完全分离绿幕抠像 vs 实景景深实用灯布景",
+            "focus": "绿幕需要 ≥2.5m 人物退距与 4 灯独立控光防绿边；中小房间用实景虚化+暖色台灯反而更自然省心。"
+          },
+          {
+            "target_id": "spa-lgt-compact-talking-head",
+            "reason": "大进深绿幕演播室（≥5m）vs 3×3m 紧凑实景口播",
+            "focus": "9㎡ 房间强塞绿幕必现绿溢色与投影，小房应果断放弃绿幕转用对角线实景景深。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-three-point",
+          "spa-stg-camera-depth-rule",
+          "spa-stg-overhead-boom-zone"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-green-screen-even",
+      "clearance_note": "9㎡ 小房进深不足 4.5m 时强上绿幕几乎必现严重绿边与人物投影，建议改用实景景深虚化。"
+    },
+    {
+      "id": "spa-lgt-topdown-product-tent",
+      "name": "静物/产品无影顶柔光双侧轮廓阵",
+      "aliases": [
+        "Overhead Softbox + Dual Rim Product Plot",
+        "静物顶柔双轮廓阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "video-product-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "访谈、氛围与静物布光"
+      ],
+      "summary": "以大面积顶部柔光箱营造柔和均匀的主光，左右后侧 120° 布置双长条轮廓灯（Stripbox）勾勒产品金属/玻璃边缘高光，前方置白卡补亮正面铭牌细节。",
+      "distinguishing_features": [
+        "顶部大柔光箱覆盖整个静物台面，消除杂乱硬影并提供自然顶面渐变反光",
+        "左右后侧双条形灯精准打亮产品两侧倒角与玻璃轮廓，呈现商业级立体分离度",
+        "镜头两侧置黑色吸光卡（或白色反光卡）精确控制曲面金属的高光暗条纹"
+      ],
+      "production_use_cases": [
+        "3C 数码产品测评、独立硬件官网主图、桌面器物与瓶罐静物棚拍",
+        "与模块 01「极简商业棚拍静物」呼应的标准化 2D 物理布光图"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Generate a top-down commercial product photography lighting plot: suspend a large overhead softbox centered above a seamless sweep table, place dual narrow stripboxes at rear-left and rear-right 120 degrees for crisp edge rim highlights, and position front-left/right black/white bounce cards to shape specular reflections.",
+        "negative_guardrails": "Do not blast direct bare LEDs at glossy metal or glass products (creates ugly harsh dot reflections); always shape reflections using large diffused surfaces.",
+        "parameters": {
+          "overhead_key": "大面积顶柔光箱",
+          "edge_rims": "左右后 120° 双条形灯",
+          "specular_cards": "黑卡描暗边 / 白卡提铭牌",
+          "table_sweep": "无影弧形背景纸"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-topdown-overhead-rig",
+            "reason": "创作者交互式俯拍（带手部动作）vs 商业静态产品无影棚拍",
+            "focus": "开箱俯拍须把主灯放对面 45° 避手影并独立门架防震；静物棚拍靠顶柔光+双侧条形灯雕琢边缘反光。"
+          },
+          {
+            "target_id": "spa-lgt-negative-fill-moody",
+            "reason": "通透明亮无影静物顶光 vs 暗调黑旗雕塑反差光",
+            "focus": "通透静物靠顶柔光+白卡提亮铭牌；暗调高奢质感靠黑卡/黑旗在金属玻璃表面压出锋利暗边。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-topdown-overhead-rig",
+          "spa-lgt-negative-fill-moody",
+          "spa-stg-multi-angle-triangle"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-topdown-product-tent",
+      "clearance_note": "高反光玻璃/金属表面会像镜子一样映出相机与摄影师，必须在大柔光布中间开孔或加挡光黑布。"
+    },
+    {
+      "id": "spa-lgt-practical-bg-depth",
+      "name": "前暗后亮背景层次与实用灯阵",
+      "aliases": [
+        "Depth-Layered Background Practical & Kicker",
+        "景深层次实用灯阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "video-product-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "访谈、氛围与静物布光"
+      ],
+      "summary": "利用前景—中景人物—背景墙三级明暗与冷暖错层（前景暗框、人物中性主光、背景暖色台灯与斜向洗墙光斑），在普通书房中一键拉出 3D 电影纵深感。",
+      "distinguishing_features": [
+        "背景墙不打均匀平光，而用 1 盏带光束筒（Snoot）的斜向洗墙灯制造自然明暗斜切光斑",
+        "背景书架或边几放置 2700K 暖色可调光台灯/灯带（Practical），在 f/1.8–f/2.8 下化成柔和散景光斑",
+        "人物与背景保持 1.8–2.5m 纵深，配合冷暖对比（人物 5200K vs 背景 2800K）形成天然立体分离"
+      ],
+      "production_use_cases": [
+        "YouTube / B 站高质感知识口播书房背景布光",
+        "把平淡出租屋白墙改造成极具氛围感个人演播室的黄金方案"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "ambient_zoned",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Design a depth-layered talking-head background lighting plot: light the foreground subject at 5200K, leave 2.0m depth to the rear bookshelf wall, place a dimmed 2700K practical table lamp in the rear third, and project a soft diagonal wall-wash slash across the background so light and shadow alternate from front to back.",
+        "negative_guardrails": "Do not run practical background lamps at full brightness (clips to distracting white blobs); never let background brightness exceed the subject's face exposure.",
+        "parameters": {
+          "subject_kelvin": "5000 – 5600K 主光",
+          "bg_practical": "2700K 调暗至 10–25%",
+          "layer_rhythm": "前景暗 → 人物亮 → 墙暗 → 灯斑亮",
+          "bg_distance": "≥ 1.8 m"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-motivated-practical",
+            "reason": "自然窗光同向动机布光 vs 纯人工暗房前景/背景分层实用灯",
+            "focus": "动机光严格借用真实窗光向量做主力；景深实用灯阵则在全控暗房中靠冷暖光斑人工捏出纵深。"
+          },
+          {
+            "target_id": "spa-lgt-green-screen-even",
+            "reason": "前后完全分离绿幕抠像 vs 实景景深实用灯布景",
+            "focus": "绿幕需要 ≥2.5m 人物退距与 4 灯独立控光防绿边；中小房间用实景虚化+暖色台灯反而更自然省心。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-camera-depth-rule",
+          "spa-dsk-reading-lounge-corner",
+          "spa-lgt-rembrandt-45"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-practical-bg-depth",
+      "clearance_note": "背景实用灯若不配调光器直接满功率点亮，会在画面中过曝成刺眼白团并抢夺人物视线。"
+    },
+    {
+      "id": "spa-lgt-compact-talking-head",
+      "name": "小房间 2.5m 贴墙口播极限布光",
+      "aliases": [
+        "Compact 2.5m Small-Room Talking-Head Plot",
+        "小房间极限口播阵"
+      ],
+      "entity_type": "lighting_plot",
+      "dimension": "studio-lighting",
+      "branch": "video-product-plots",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "影棚与口播布光俯视",
+        "访谈、氛围与静物布光"
+      ],
+      "summary": "专为 9㎡（3×3m）极限小书房设计的对角线借深布光法：将书桌斜转或借用房间对角线拉出最长景深，全部灯具与相机改用桌夹/墙臂上墙，彻底消灭三脚架拥堵。",
+      "distinguishing_features": [
+        "放弃正对短墙的死板摆法，让镜头沿房间对角线拍摄，将有效纵深从 2.5m 凭空拉伸至 3.6m",
+        "选用紧凑型 45–60cm 带格栅柔光箱或灯笼柔光球 + 桌夹/墙臂支架，地面 0 脚架占位",
+        "使用 24–28mm f/1.8 广角大光圈定焦拉近机位至 75cm，同时保持自然透视与背景虚化"
+      ],
+      "production_use_cases": [
+        "一线城市 7–10㎡ 小次卧、租房单间的高质量日常口播工作室",
+        "既要保留床/衣柜又想拍出专业演播室景深的极简创作者"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plan a compact 3x3m small-room talking-head studio plot: angle the camera along the room diagonal to maximize background depth to ~3.4m, mount a 24mm f/1.8 camera 75cm from the speaker on a desk clamp, rig a gridded 50cm key softbox on a wall boom arm, and hang a matte black negative-fill curtain on the opposite wall.",
+        "negative_guardrails": "Do not use 85mm telephoto lenses or giant 120cm softboxes on C-stands in a 9 sqm room; never sit with your back <50cm from a flat white wall.",
+        "parameters": {
+          "room_min": "3.0 × 3.0 m（9㎡ 可落地）",
+          "diagonal_depth": "对角线拉深至 ~3.5 m",
+          "lens_distance": "24–28mm @ 70–85 cm",
+          "floor_tripods": "0 地脚架（全桌夹/墙臂）"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-book-light",
+            "reason": "宽敞专业棚书本光阵 vs 9㎡ 小房间极限对角口播阵",
+            "focus": "书本光需大空间与 ≥150W 大功率灯；9㎡ 小房必须改用 50cm 格栅柔光箱+墙臂+对角线借深。"
+          },
+          {
+            "target_id": "spa-lgt-green-screen-even",
+            "reason": "大进深绿幕演播室（≥5m）vs 3×3m 紧凑实景口播",
+            "focus": "9㎡ 房间强塞绿幕必现绿溢色与投影，小房应果断放弃绿幕转用对角线实景景深。"
+          },
+          {
+            "target_id": "spa-trp-flat-wall-hugging",
+            "reason": "小房对角线借深布光 vs 贴死白墙零景深陷阱",
+            "focus": "同是 9㎡ 小房间，旋转机位沿对角线拉出 3.4m 纵深即可彻底告别审讯室贴墙硬影。"
+          },
+          {
+            "target_id": "spa-stg-camera-depth-rule",
+            "reason": "标准房间正轴 1:2 纵深分离 vs 9㎡ 小房对角线借深",
+            "focus": "进深 ≥3.5m 的标准房直接沿短轴拉开 1:2 距离；进深不足 3m 的紧凑房改沿对角线同样可凑出 1:2 比例。"
+          },
+          {
+            "target_id": "spa-stg-day-night-convertible",
+            "reason": "多用途起居快切方案 vs 专职 9㎡ 小书房固定口播阵",
+            "focus": "两者都针对小户型：快切方案用折叠墙臂+地面定位贴兼顾居住美学；固定口播阵则追求开机即录。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-command-studio-desk",
+          "spa-lgt-negative-fill-moody",
+          "spa-stg-day-night-convertible"
+        ]
+      },
+      "asset_ref": "specimen-spa-lgt-compact-talking-head",
+      "clearance_note": "小房间禁用 120cm 超大柔光箱与 85mm 长焦镜头；镜头距脸 <55cm 会出现明显广角畸变大鼻子。"
+    },
+    {
+      "id": "spa-flw-single-loop",
+      "name": "单向闭环全覆盖逛展动线",
+      "aliases": [
+        "Single-Loop One-Way Exhibition Flow",
+        "单向闭环展陈流"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "circulation-topologies",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "空间动线拓扑结构"
+      ],
+      "summary": "入口→展区 A→展区 B→高潮主展→周边出口首尾相连的单向环路，确保每位观众零遗漏看完 100% 展品且绝不走回头路，是叙事展与宜家式商业空间的经典骨架。",
+      "distinguishing_features": [
+        "全线无折返死胡同，出入口物理分离，彻底杜绝双向人流迎面对撞",
+        "通道净宽维持 ≥180cm（双人并行 + 1 人驻足观展），关键打卡点外扩为 260cm 停留港湾",
+        "在中途设置 1–2 条隐蔽“快捷捷径通道”，缓解重度疲劳观众的幽闭焦虑"
+      ],
+      "production_use_cases": [
+        "强时间线/故事线的艺术特展、品牌快闪展与体验式家居零售动线",
+        "高客流周末展馆需要精确控制吞吐量与防对冲拥堵的布局"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "architectural_build",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Design a 2D top-down single-loop one-way exhibition floor plan: route visitors smoothly from Entry through Zones 1-4 to a separate Gift/Exit without backtracking, maintain >=1.8m walkway width with 2.6m widened viewing bays at hero exhibits, and include one discreet mid-way shortcut bypass.",
+        "negative_guardrails": "Never create pinch points narrower than 1.2m along a one-way forced path; always provide clear fire-exit signage and at least one escape shortcut for accessibility.",
+        "parameters": {
+          "aisle_width": "主通道 ≥ 1.8 m",
+          "viewing_bay": "爆款展品区扩至 2.6 m",
+          "coverage_rate": "~100% 展品触达",
+          "shortcut": "中段设 1 处应急/快捷穿插口"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-hub-and-spoke",
+            "reason": "强制全覆盖单向闭环 vs 自由择序中央中庭放射流",
+            "focus": "单向环路确保 100% 展品触达但易受单点拥堵影响；中庭放射流方向感极强且各子厅队列互不传染。"
+          },
+          {
+            "target_id": "spa-flw-free-island-grid",
+            "reason": "强控制单行叙事流 vs 非线性自由岛屿漫游网格",
+            "focus": "单向环路适合强起承转合特展；自由岛屿网格靠 <120cm 低矮展台保持通透，适合探索型零售与市集。"
+          },
+          {
+            "target_id": "spa-flw-linear-gallery",
+            "reason": "带侧湾的线性往返/穿行长廊 vs 首尾相接大闭环",
+            "focus": "线性长廊专治狭长老厂房，靠每 6–8m 凹入停顿湾防疲劳；大闭环更适合方正大体量展馆。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-decompression-zone",
+          "spa-flw-back-of-house-split",
+          "spa-flw-museum-vista-axis"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-single-loop",
+      "clearance_note": "单向通道若在爆款展品前不设退让港湾，1 个人拍照就会让整条单行线彻底堵死。"
+    },
+    {
+      "id": "spa-flw-hub-and-spoke",
+      "name": "中央中庭放射式分流布局",
+      "aliases": [
+        "Central Hub-and-Spoke Radial Flow",
+        "中庭放射分流动线"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "circulation-topologies",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "空间动线拓扑结构"
+      ],
+      "summary": "以开阔中央中庭（Hub）作为空间坐标原点与集散广场，四周辐射 4–6 个独立主题展厅或活动区，观众每次进出展厅都回到原点，极强方向感且永不迷路。",
+      "distinguishing_features": [
+        "中央枢纽视觉通透、层高开阔，承载导视总览、主装置打卡与人群临时缓冲",
+        "各放射子厅相互独立，观众可按兴趣自由择序参观，某子厅排队不影响其他厅流转",
+        "显著降低多主题大型展览或科技峰会的找路认知负荷"
+      ],
+      "production_use_cases": [
+        "大型科技大会分论坛展区、综合博物馆与多主题创意市集",
+        "人流峰谷差异大、需要中央弹性集散广场的公共场馆"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "daylight_guided",
+        "setup_cost": "architectural_build",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Create a 2D hub-and-spoke radial floor plan: anchor the center with a spacious circular/octagonal atrium holding a hero focal installation and clear 360-degree wayfinding signage, radiating into 4-5 distinct topic rooms with wide 2.4m portals so crowds disperse without cross-zone queuing spill.",
+        "negative_guardrails": "Do not shrink the central hub below 25% of total floor area (turns the hub into a gridlocked traffic roundabout); avoid symmetrical unmarked doorways that confuse orientation.",
+        "parameters": {
+          "hub_ratio": "中庭占总面积 25–35%",
+          "portal_width": "各分厅门洞 ≥ 2.4 m",
+          "wayfinding": "中心原点 360° 可视导视",
+          "min_area": "建议 ≥ 120㎡ 场馆"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-single-loop",
+            "reason": "强制全覆盖单向闭环 vs 自由择序中央中庭放射流",
+            "focus": "单向环路确保 100% 展品触达但易受单点拥堵影响；中庭放射流方向感极强且各子厅队列互不传染。"
+          },
+          {
+            "target_id": "spa-flw-museum-vista-axis",
+            "reason": "中心放射多方向分流 vs 纵深单轴穿透框景",
+            "focus": "中庭放射流强调 360° 原点坐标与并行分流；远景轴线强调单一强烈纵深仪式感与端头高潮。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-decompression-zone",
+          "spa-flw-museum-vista-axis",
+          "spa-flw-salon-stage-mingle"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-hub-and-spoke",
+      "clearance_note": "中庭占比 <20% 会退化为拥堵转盘；门洞缺乏色彩或视觉锚点区分易导致“旋转门迷向”。"
+    },
+    {
+      "id": "spa-flw-linear-gallery",
+      "name": "线性叙事长廊与节奏停顿点",
+      "aliases": [
+        "Linear Narrative Spine with Pacing Bays",
+        "线性叙事长廊"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "circulation-topologies",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "空间动线拓扑结构"
+      ],
+      "summary": "沿单一主轴线由浅入深铺展内容，但绝不做单调笔直的“医院走廊”，而是每 6–8m 交错设置凹入式停顿港湾与座椅，形成“行走—驻足—沉思”的呼吸韵律。",
+      "distinguishing_features": [
+        "一条主脊椎串联起承转合四幕，端头设置远景视觉焦点（Vista Anchor）牵引观众前行",
+        "沿线左右交错设置凹入停顿区（Pacing Bays），把快行通道与慢看人群物理分流",
+        "非常适合狭长型建筑空间（如老厂房廊道、艺术画廊与品牌历史墙）"
+      ],
+      "production_use_cases": [
+        "品牌历史时间轴长廊、摄影作品个展与狭长型画廊空间改造",
+        "需要严格控制信息披露先后顺序的线性叙事策展"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "architectural_build",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Lay out a linear narrative gallery floor plan along a long rectangular hall: establish a clear central spine aiming toward a lit end-wall focal anchor, alternate recessed viewing bays every 6-8 meters along both sides so slow viewers step out of the walking lane, and add one mid-corridor bench.",
+        "negative_guardrails": "Do not place exhibits flush along a narrow <2.0m straight corridor without recessed bays (creates museum fatigue and visual monotony).",
+        "parameters": {
+          "spine_width": "主行进道 ≥ 1.6 m",
+          "bay_interval": "每 6–8 m 设凹入停顿湾",
+          "end_anchor": "端头强光视觉终点牵引",
+          "pacing": "行进—驻足—休憩三拍"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-single-loop",
+            "reason": "带侧湾的线性往返/穿行长廊 vs 首尾相接大闭环",
+            "focus": "线性长廊专治狭长老厂房，靠每 6–8m 凹入停顿湾防疲劳；大闭环更适合方正大体量展馆。"
+          },
+          {
+            "target_id": "spa-flw-museum-vista-axis",
+            "reason": "节奏停顿功能长廊 vs 多门洞穿透式建筑远景轴线",
+            "focus": "线性长廊侧重行进与驻足的动线分流；远景轴线侧重靠对齐门洞与终点强光焦点的视觉磁吸力。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-museum-vista-axis",
+          "spa-flw-decompression-zone",
+          "spa-flw-single-loop"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-linear-gallery",
+      "clearance_note": "超过 15m 的纯直线无停顿长廊会引发强烈“展馆疲劳”，必须靠侧湾与明暗光斑打破单调。"
+    },
+    {
+      "id": "spa-flw-free-island-grid",
+      "name": "自由探索岛屿漫游网格",
+      "aliases": [
+        "Free-Flow Island Discovery Grid",
+        "自由岛屿漫游阵"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "circulation-topologies",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "空间动线拓扑结构"
+      ],
+      "summary": "用低矮中岛展台、错落立柱与柔性灯光将开阔空间切割为可任意穿行的“知识/商品岛屿群”，观众按自身好奇心非线性探索，最大化停留时长与偶遇惊喜。",
+      "distinguishing_features": [
+        "中岛高度控制在 90–125cm 以下，保证全场视线通透，观众可一眼望见远处感兴趣的岛屿",
+        "岛屿间呈微错位网格布局，四周通道宽度 ≥150cm，支持多方向自由切入与分流",
+        "极低排队拥堵率，但展品触达率取决于视觉锚点与灯光对比度引导"
+      ],
+      "production_use_cases": [
+        "独立买手店、设计文创书店、交互硬件体验市集与开放式科技展厅",
+        "不依赖固定叙事顺序、鼓励高频触摸试用与自由发现的空间"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Generate a 2D free-flow island discovery floor plan: arrange staggered low-profile display islands (<120cm height) across an open hall with >=1.5m multi-directional walkways between every island, preserve diagonal sightlines across the room, and highlight hero islands with focused warm spotlights.",
+        "negative_guardrails": "Do not install tall opaque >180cm partitions in the center (breaks sightlines and creates hidden dead corners); do not align islands in rigid supermarket parallel aisles.",
+        "parameters": {
+          "island_height": "≤ 120 cm 保持全场通透",
+          "inter_island_gap": "岛间净距 ≥ 1.5 m",
+          "layout_geometry": "错位岛群非僵硬平行排",
+          "focal_lighting": "重点岛聚光比环境亮 3:1"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-single-loop",
+            "reason": "强控制单行叙事流 vs 非线性自由岛屿漫游网格",
+            "focus": "单向环路适合强起承转合特展；自由岛屿网格靠 <120cm 低矮展台保持通透，适合探索型零售与市集。"
+          },
+          {
+            "target_id": "spa-trp-dead-end-bottleneck",
+            "reason": "四周通透错位岛屿群 vs 封闭单口死胡同",
+            "focus": "岛屿群四周保持 ≥1.5m 多向通道，任何单点聚人都能自然绕行，彻底免疫死胡同拥堵。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-retail-speedbump",
+          "spa-flw-decompression-zone",
+          "spa-flw-cafe-third-place"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-free-island-grid",
+      "clearance_note": "中心岛若高过 160cm 会遮挡后方区域导致死角冷区；岛距 <120cm 两人背身挑选即发生蹭撞。"
+    },
+    {
+      "id": "spa-flw-decompression-zone",
+      "name": "入口减压缓冲区与首视焦点",
+      "aliases": [
+        "Decompression Entry Zone & Focal Anchor",
+        "入口减压缓冲区"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "circulation-topologies",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "空间动线拓扑结构"
+      ],
+      "summary": "进门后 1.8–3.5m 严禁堆放重要展品、密集文字或收银台，专门留作让访客调整瞳孔亮度、放慢步速与建立全局认知的减压区，并在正前方 4–6m 设立唯一强视觉焦点。",
+      "distinguishing_features": [
+        "入口 2–3m 减压带（Decompression Zone）保持地面开阔，承接雨伞、扫码与步速骤降",
+        "正前方 4–6m 落位首视焦点装置或高对比主视觉墙，3 秒内交代空间主题与行进方向",
+        "把核心文字说明与高转化展品移出前 2m“盲区”，有效信息吸收率可提升 2 倍以上"
+      ],
+      "production_use_cases": [
+        "美术馆、独立零售店、线下沙龙与工作室接待前厅的入口黄金布局",
+        "彻底根治“一进门就挤成一团且没人看门口海报”的空间动线病"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "daylight_guided",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plan an entry decompression zone for an exhibition or retail venue: keep the first 2.5 to 3.5 meters inside the entrance completely free of dense signage, checkout counters, or key merchandise; place a single high-contrast focal anchor 5 meters ahead to draw visitors inward and orient circulation.",
+        "negative_guardrails": "Never place a check-in desk, QR poster, or hero display within 1.5m of the inward-swinging entrance door (guarantees doorway bottleneck).",
+        "parameters": {
+          "buffer_depth": "入口后 2.5 – 3.5 m 留空",
+          "focal_distance": "4.5 – 6.0 m 设首视焦点",
+          "light_transition": "室外→室内梯度适应光",
+          "door_clearance": "门扇半径外再留 1.5 m"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-trp-entry-congestion",
+            "reason": "入口 3m 减压留白缓冲区 vs 入口 0 缓冲堵死大门陷阱",
+            "focus": "把前 2.5–3.5m 留空配 5m 处首视焦点，才能把涌入人群顺滑吸入场内而非栓塞在门框。"
+          },
+          {
+            "target_id": "spa-flw-retail-speedbump",
+            "reason": "入口减压定调区 vs 场内右转路径视觉减速带",
+            "focus": "减压区负责进门前 3 秒步速归零与定调；视觉减速带负责在逛游中段打断直线惯性、提升停留深度。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-single-loop",
+          "spa-flw-salon-stage-mingle",
+          "spa-flw-retail-speedbump"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-decompression-zone",
+      "clearance_note": "把签到台或爆款打卡墙直接贴在进门 1.5m 内，是线下活动开门 10 分钟即堵死大门的首号元凶。"
+    },
+    {
+      "id": "spa-flw-retail-speedbump",
+      "name": "商业右转习惯与视觉减速带",
+      "aliases": [
+        "Right-Turn Bias & Retail Speed-Bump Flow",
+        "右转习惯与减速带"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "circulation-topologies",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "空间动线拓扑结构"
+      ],
+      "summary": "顺应绝大多数访客进门后自然向右转并逆时针绕行的行为惯性，将核心主推墙置于右侧黄金视野（Power Wall），并在通道中点布设弧形展台作为“视觉减速带”延长停留。",
+      "distinguishing_features": [
+        "右侧首段墙面（过减压区后）作为 Power Wall 承载当季核心新品或策展核心命题",
+        "动线呈自然逆时针环绕，左侧靠近出口处顺势承接收银、咨询与轻决策小件区",
+        "每隔 4–5m 用材质地面变化或斜角矮展台打断直线惯性，将行走步速降至舒适浏览态"
+      ],
+      "production_use_cases": [
+        "精品零售店、快闪体验空间、独立出版物展销与品牌旗舰展厅",
+        "需要兼顾舒适体验与高转化率的空间陈列动线设计"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Diagram a retail circulation floor plan leveraging right-turn bias: after a 2.5m entry decompression zone, feature the hero Power Wall along the right perimeter to guide counter-clockwise flow, insert two angled low display speed-bumps along the path to slow walking pace, and position checkout/impulse items on the left exit flank.",
+        "negative_guardrails": "Do not place checkout counters directly on the right-hand entry sightline; avoid narrow dead-end alcoves where shoppers feel trapped.",
+        "parameters": {
+          "flow_direction": "右入 → 逆时针环游",
+          "power_wall": "入口右侧 3–6 m 黄金墙",
+          "speed_bump": "每 4–5 m 斜角中岛减速",
+          "checkout_zone": "出口左侧收尾承接"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-decompression-zone",
+            "reason": "入口减压定调区 vs 场内右转路径视觉减速带",
+            "focus": "减压区负责进门前 3 秒步速归零与定调；视觉减速带负责在逛游中段打断直线惯性、提升停留深度。"
+          },
+          {
+            "target_id": "spa-flw-popup-queue-serpentine",
+            "reason": "慢逛高停留商业减速流 vs 高爆发快闪单列蛇形排队流",
+            "focus": "零售店希望放慢步速增加接触面；快闪高并发期必须用蛇形围栏控队并把打卡区移出主通道。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-decompression-zone",
+          "spa-flw-free-island-grid",
+          "spa-flw-popup-queue-serpentine"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-retail-speedbump",
+      "clearance_note": "若入口本身强迫向左转（如墙体阻挡），必须用强地面导视光带或斜向陈列重新建立引导，不可硬套。"
+    },
+    {
+      "id": "spa-flw-cafe-third-place",
+      "name": "第三空间咖啡馆动静梯度动线",
+      "aliases": [
+        "Third-Place Cafe Quiet-to-Social Gradient",
+        "咖啡馆动静梯度流"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "event-hospitality-flows",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "沙龙、第三空间与多区流"
+      ],
+      "summary": "从入口点单喧闹区→中段长桌社交区→最深处低噪独处专注区，按声学与人流密度层层递减排布，让外带快客、双人洽谈与深度办公三类人群互不打扰。",
+      "distinguishing_features": [
+        "入口 3–5m 承接外带点单、取杯与高频进出，把磨豆机噪音与排队人流锁死在最前端",
+        "中段用 2.4m 共享长桌或双人小圆桌承载社交与轻度讨论，形成声学过渡缓冲带",
+        "最里侧或靠窗单排设单人电源卡座，动线尽头零路人穿行，实现最高专注度"
+      ],
+      "production_use_cases": [
+        "独立咖啡馆、社区图书馆、共享自习室与创意团队多功能休息区",
+        "需要在同一开敞空间内同时容纳“高频交易”与“长期停留”的混合业态"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "daylight_guided",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plan a third-place cafe floor layout with a quiet-to-social acoustic gradient: place the espresso bar, pickup counter, and quick-exit queue near the entrance (front 30%), position communal tables in the middle buffer zone, and tuck solo laptop booths with power outlets into the deepest quietest rear perimeter with zero through-traffic.",
+        "negative_guardrails": "Do not place solo focus desks between the front door and the restroom/pickup counter (constant foot-traffic disruption); never point espresso grinders directly into the quiet zone.",
+        "parameters": {
+          "front_zone": "点单/外带高噪快流区",
+          "middle_zone": "共享长桌社交缓冲带",
+          "rear_zone": "独处电源专注低噪区",
+          "aisle_clear": "主通道 ≥ 1.4 m"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-salon-stage-mingle",
+            "reason": "常态混合经营动静梯度流 vs 定时集中活动签到—舞台—茶歇流",
+            "focus": "咖啡馆同时并发快客与长留客，靠前噪后静空间分层；沙龙按时间阶段同步切换，靠后侧入座防穿镜。"
+          },
+          {
+            "target_id": "spa-flw-back-of-house-split",
+            "reason": "前台内部动静梯度划分 vs 前台宾客与后勤补给彻底分道",
+            "focus": "两者常叠加使用：前台内部按噪度分层，同时所有补货、清运与控台藏入后勤廊道绝不穿行前台。"
+          },
+          {
+            "target_id": "spa-stg-open-office-buffer",
+            "reason": "团队办公缓冲带+静音舱 vs 咖啡馆动静梯度动线",
+            "focus": "咖啡馆靠自然纵深分层过滤人流；办公区因高频内部语音通话，必须靠带新风静音舱硬隔离声源。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-back-of-house-split",
+          "spa-stg-open-office-buffer",
+          "spa-flw-free-island-grid"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-cafe-third-place",
+      "clearance_note": "若把洗手间通道穿过深度专注区，整条静区会沦为走廊；餐桌间椅背净距须 ≥90cm。"
+    },
+    {
+      "id": "spa-flw-salon-stage-mingle",
+      "name": "线下沙龙签到—主舞台—茶歇社交动线",
+      "aliases": [
+        "Salon Check-In, Stage & Mingle Circulation",
+        "线下沙龙全流程动线"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "event-hospitality-flows",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "沙龙、第三空间与多区流"
+      ],
+      "summary": "针对 30–100 人线下分享会的闭环动线：外廊签到缓冲→侧后方入座免穿镜头→主舞台黄金视距→场边独立茶歇社交岛，确保迟到者不挡屏、中场交流不堵门。",
+      "distinguishing_features": [
+        "签到桌设于主厅外廊或入口斜侧 3m 处，避免开场前签到长队挤入听众席",
+        "听众出入口位于座位区后侧或远离主屏的侧翼，迟到进出绝不横穿讲者视线与录像机位",
+        "茶歇台与站立高脚桌独立置于厅尾或侧廊（距末排 ≥2.2m），中场瞬间切换社交模式"
+      ],
+      "production_use_cases": [
+        "独立开发者沙龙、技术 Meetup、读书会与品牌小型新品发布会",
+        "需要同时兼顾现场观感、全程录像与会后高质量 Networking 的活动场"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Draw a 2D floor plan for a 60-person offline tech salon: position check-in outside or 3m offset from the door, place the audience entry at the rear so latecomers never cross the stage sightline, leave 2.2m front stage clearance, and set a rear-side refreshment & high-top mingling zone separated by >=2.2m from the last row.",
+        "negative_guardrails": "Never put the main entry door right next to the projection screen/stage (every latecomer walks across the presentation); never cram catering tables against the sole exit door.",
+        "parameters": {
+          "front_clear": "首排距主屏 ≥ 2.2 m",
+          "late_entry": "后侧入场不穿讲台轴线",
+          "mingle_buffer": "末排距茶歇台 ≥ 2.2 m",
+          "capacity_ref": "30 – 100 人弹性座椅"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-cafe-third-place",
+            "reason": "常态混合经营动静梯度流 vs 定时集中活动签到—舞台—茶歇流",
+            "focus": "咖啡馆同时并发快客与长留客，靠前噪后静空间分层；沙龙按时间阶段同步切换，靠后侧入座防穿镜。"
+          },
+          {
+            "target_id": "spa-flw-workshop-breakout",
+            "reason": "听讲+茶歇型沙龙动线 vs 零搬桌主讲—小组共创切换流",
+            "focus": "沙龙以单向信息输入+会后社交为主；工作坊采用 220° 半月桌组，实现听讲与分组实操 0 秒切换。"
+          },
+          {
+            "target_id": "spa-trp-stage-pillar-blindspot",
+            "reason": "无遮挡黄金视距沙龙排座 vs 忽略承重柱阴影锥的排座事故",
+            "focus": "有柱场馆排座前必须先在平面图上画满视线盲区锥并清空该区椅子，不可机械排满矩阵。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-decompression-zone",
+          "spa-flw-workshop-breakout",
+          "spa-flw-hub-and-spoke"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-salon-stage-mingle",
+      "clearance_note": "首排距大屏 <2m 会导致仰视颈痛且挡住后排视线；茶歇台贴墙单面取餐易排长队，宜做双面岛台。"
+    },
+    {
+      "id": "spa-flw-popup-queue-serpentine",
+      "name": "快闪店蛇形排队与打卡出片流",
+      "aliases": [
+        "Pop-Up Serpentine Queue & Photo-Op Exit",
+        "快闪蛇形排队流"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "event-hospitality-flows",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "沙龙、第三空间与多区流"
+      ],
+      "summary": "用柔性围栏将高爆发客流收束为单列蛇形等候区（公平且占地最小），把高耗时拍照打卡点与快速核销/购物流拆分，防止一位打卡者瘫痪整条快闪通道。",
+      "distinguishing_features": [
+        "单列蛇形队列（通道宽 110–120cm）通向多窗口并发核销，消除选错队焦躁并压缩 40% 外溢长度",
+        "排队沿线设置预浏览展板或扫码预览，将枯燥等待转化为认知预热",
+        "出片打卡装置设于结账/领礼之后的独立外摆区（Photo Bay），拍照流与离场流互不阻挡"
+      ],
+      "production_use_cases": [
+        "高人气 IP 快闪店、漫展/设计周热门展位与限时新品体验亭",
+        "单位面积客流极高、需严格防止队列外溢阻塞商场主通道的场景"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Design a pop-up booth floor plan with a serpentine single-line queue (1.15m lane width) feeding dual service counters, add visual preview boards along the queue rails, and separate the Instagrammable photo-op backdrop into an offset exit bay so photo-takers never block checkout or egress.",
+        "negative_guardrails": "Never place the photo-op spot inside the narrow entry throat; never allow serpentine queues to block mall fire hydrants or adjacent storefronts.",
+        "parameters": {
+          "lane_width": "1.1 – 1.2 m 单列蛇形道",
+          "dispatch_mode": "单队→多口并发核销",
+          "photo_bay": "独立侧置打卡区免堵主道",
+          "egress_split": "入口与出口物理分离"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-retail-speedbump",
+            "reason": "慢逛高停留商业减速流 vs 高爆发快闪单列蛇形排队流",
+            "focus": "零售店希望放慢步速增加接触面；快闪高并发期必须用蛇形围栏控队并把打卡区移出主通道。"
+          },
+          {
+            "target_id": "spa-trp-dead-end-bottleneck",
+            "reason": "单列蛇形分流+独立打卡湾 vs 爆款塞入死胡同双向对冲",
+            "focus": "同样面对网红爆款，蛇形队+外摆打卡湾保证单向高吞吐；死胡同凹槽会让进出人群迎面锁死。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-retail-speedbump",
+          "spa-flw-back-of-house-split",
+          "spa-flw-decompression-zone"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-popup-queue-serpentine",
+      "clearance_note": "打卡点若放在排队入口处，拍照停留 2 分钟会让后方排起数十米长龙；蛇形道过窄 (<95cm) 轮椅无法通行。"
+    },
+    {
+      "id": "spa-flw-back-of-house-split",
+      "name": "前台宾客与后勤补给双通道分离",
+      "aliases": [
+        "Front-of-House / Back-of-House Split Flow",
+        "前后台动线分离"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "event-hospitality-flows",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "沙龙、第三空间与多区流"
+      ],
+      "summary": "用隔断墙或服务廊道将宾客体验动线（FOH）与器材搬运、餐饮备货、垃圾清运等后勤动线（BOH）彻底解耦，确保前台永远保持精致、安静与零杂乱穿行。",
+      "distinguishing_features": [
+        "前台空间只暴露最终体验界面，储物、补货、控台与设备充电隐藏于背部服务夹层",
+        "工作人员可通过后勤暗门直达补给点与设备区，绝不推着物料车横穿观众或就餐区",
+        "音视频控台与茶歇后厨共享后勤供电与动线，大幅降低前台地面走线安全隐患"
+      ],
+      "production_use_cases": [
+        "精品咖啡馆/餐厅、高端展厅、线下发布会场馆与专业商业摄影棚",
+        "注重品牌仪式感与无打扰沉浸体验的商业与活动空间"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "architectural_build",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Create a 2D floor plan demonstrating Front-of-House (FOH) vs Back-of-House (BOH) circulation separation: route guests through a clean perimeter experience hall while dedicating a concealed 1.2m rear service corridor connecting storage, AV control, and restocking doors without ever crossing guest paths.",
+        "negative_guardrails": "Do not force staff carrying hot drinks, trash, or heavy gear cases through the main audience walkway; ensure BOH doors swing inward or into recessed pockets.",
+        "parameters": {
+          "boh_corridor": "后勤服务廊 ≥ 1.2 m",
+          "crossing_count": "前后台交叉点 = 0",
+          "hidden_zones": "备货 / 器材 / AV 控台",
+          "acoustic_seal": "暗门加隔音条防后场串噪"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-cafe-third-place",
+            "reason": "前台内部动静梯度划分 vs 前台宾客与后勤补给彻底分道",
+            "focus": "两者常叠加使用：前台内部按噪度分层，同时所有补货、清运与控台藏入后勤廊道绝不穿行前台。"
+          },
+          {
+            "target_id": "spa-trp-cables-trip-hazard",
+            "reason": "后勤隐藏走线/补给廊 vs 前台过道横穿脚架与裸线陷阱",
+            "focus": "将控台、补给与电源全部压入后勤侧廊，是从架构根源消除前台过道绊线事故的最优解。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-cafe-third-place",
+          "spa-flw-single-loop",
+          "spa-flw-popup-queue-serpentine"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-back-of-house-split",
+      "clearance_note": "后勤暗门若外开撞向宾客通道极易撞人，需改内开或缓冲移门；服务廊净宽 <1.1m 推车无法转身。"
+    },
+    {
+      "id": "spa-flw-museum-vista-axis",
+      "name": "博物馆远景轴线与框景借景",
+      "aliases": [
+        "Museum Sightline Vista Axis & Framed View",
+        "远景轴线与框景"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "event-hospitality-flows",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "沙龙、第三空间与多区流"
+      ],
+      "summary": "通过对齐多重门洞建立贯穿 2–3 个展厅的深远视线轴线（Vista Axis），并在轴线尽头以聚光雕塑或窗外绿意收束，用建筑几何本身替代廉价指示牌牵引脚步。",
+      "distinguishing_features": [
+        "多道墙体门洞中心共线，层层递进形成画框套画框的强烈空间纵深感",
+        "轴线终点安放高对比主展品或自然借景窗，天然产生“忍不住走过去看”的磁吸力",
+        "无需密集贴地箭标即可自然引导观众穿过复杂多厅布局"
+      ],
+      "production_use_cases": [
+        "美术馆、建筑展陈、高端品牌空间与大平层极简家居动线设计",
+        "追求强建筑秩序感与电影画面构图张力的策展布局"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "daylight_guided",
+        "setup_cost": "architectural_build",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Draw a 2D museum floor plan featuring an aligned sightline vista axis: align three sequential room portals along a single center axis framing a spotlighted hero sculpture on the far terminal wall, with subtle side-room entries branching orthogonally off the main sightline.",
+        "negative_guardrails": "Do not place a random pillar, trash bin, or freestanding display stand inside the aligned portal sightline; avoid over-lighting the foreground corridor brighter than the terminal focal point.",
+        "parameters": {
+          "portal_alignment": "多门洞中轴共线框景",
+          "focal_ratio": "终点照度比廊道亮 4:1",
+          "wayfinding_mode": "无文字建筑视线引导",
+          "axis_depth": "建议穿透 ≥ 12 m"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-linear-gallery",
+            "reason": "节奏停顿功能长廊 vs 多门洞穿透式建筑远景轴线",
+            "focus": "线性长廊侧重行进与驻足的动线分流；远景轴线侧重靠对齐门洞与终点强光焦点的视觉磁吸力。"
+          },
+          {
+            "target_id": "spa-flw-hub-and-spoke",
+            "reason": "中心放射多方向分流 vs 纵深单轴穿透框景",
+            "focus": "中庭放射流强调 360° 原点坐标与并行分流；远景轴线强调单一强烈纵深仪式感与端头高潮。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-linear-gallery",
+          "spa-flw-hub-and-spoke",
+          "spa-flw-single-loop"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-museum-vista-axis",
+      "clearance_note": "轴线中间切忌被柱子、绿植盆或临时易拉宝打断；终点亮度必须高于前段廊道才能产生视觉拉力。"
+    },
+    {
+      "id": "spa-flw-workshop-breakout",
+      "name": "工作坊主讲区与小组围坐切换流",
+      "aliases": [
+        "Workshop Plenary-to-Breakout Flow",
+        "工作坊主讲分组流"
+      ],
+      "entity_type": "flow_circulation",
+      "dimension": "exhibition-flow",
+      "branch": "event-hospitality-flows",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "展陈、商业与动线流场",
+        "沙龙、第三空间与多区流"
+      ],
+      "summary": "采用鱼骨形/半围合的“岛式圆桌或带轮可拼接桌”布局，前半场所有学员仅需微转座椅 30° 看主讲屏幕，后半场零搬桌直接进入 4–6 人小组共创与墙面贴纸巡展。",
+      "distinguishing_features": [
+        "采用半月形（Cabaret）座位排布：面向主屏一侧留空不坐人，杜绝有人全程背对讲师",
+        "桌组间留出 ≥160cm 环形走道，引导师可自由穿行各组辅导，墙面同步作为白板展示环",
+        "从“听讲模式”切入“小组共创模式”耗时 0 秒，无需嘈杂搬动重桌"
+      ],
+      "production_use_cases": [
+        "设计冲刺（Design Sprint）、企业共创工作坊、黑客松与互动教学室",
+        "高频在“集体宣讲”与“分组实操”之间来回切换的培训空间"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plan a workshop room using Cabaret half-moon breakout clusters: arrange 4-6 round or modular tables seating 5 participants around the far 220-degree arc (leaving the stage-facing side open so nobody sits with their back to the screen), separated by 1.6m facilitator walkways and surrounded by perimeter sticky-note walls.",
+        "negative_guardrails": "Never seat participants all the way around 360-degree banquet tables during plenary talks (forces 40% of attendees to crane their necks 180 degrees).",
+        "parameters": {
+          "table_arc": "220° 半月形免背对屏幕",
+          "group_size": "4 – 6 人/组",
+          "facilitator_aisle": "桌组间距 ≥ 1.6 m",
+          "mode_switch": "0 秒切入小组共创"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-salon-stage-mingle",
+            "reason": "听讲+茶歇型沙龙动线 vs 零搬桌主讲—小组共创切换流",
+            "focus": "沙龙以单向信息输入+会后社交为主；工作坊采用 220° 半月桌组，实现听讲与分组实操 0 秒切换。"
+          },
+          {
+            "target_id": "spa-stg-fishbowl-circle",
+            "reason": "带桌小组共创半月阵 vs 去桌化全员同心圆鱼缸对话",
+            "focus": "工作坊需要桌面摊开画布与电脑共创；鱼缸对话撤除所有桌子，靠“1 把空热座”激发深度观点交锋。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-u-shape-seminar",
+          "spa-dsk-whiteboard-war-room",
+          "spa-flw-salon-stage-mingle"
+        ]
+      },
+      "asset_ref": "specimen-spa-flw-workshop-breakout",
+      "clearance_note": "360° 满坐圆桌会让近半数人背对讲台；桌组间距 <140cm 引导师无法穿行且相邻小组语音严重串扰。"
+    },
+    {
+      "id": "spa-stg-first-reflection",
+      "name": "声学第一反射点与低频陷阱阵",
+      "aliases": [
+        "First-Reflection Panels & Corner Bass Traps",
+        "第一反射点声学阵"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "acoustics-camera-geometry",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "声学控制与机位景深"
+      ],
+      "summary": "用“镜面法”精准定位左右侧墙、桌面与顶棚的第一声学反射点，仅需 6–8 块高密度吸音板 + 四角低频陷阱即可干掉 80% 浑浊混响，远比贴满廉价薄海绵有效。",
+      "distinguishing_features": [
+        "在聆听/拾音位与音箱/人声之间的镜面反射点布置 ≥5cm 厚（NRC≥0.8）宽频吸音板",
+        "房间四个 90° 墙角是低频驻波轰鸣重灾区，布置跨角三角形低频陷阱（Bass Trap）",
+        "人物背后墙面优先放置扩散体（Diffuser）或满载不规则书架，保持自然听感而不发闷"
+      ],
+      "production_use_cases": [
+        "口播录音室、播客房间、近场监听混音室与高清晰度远程会议室",
+        "小预算科学声学改造（用 20% 覆盖面积拿走 80% 混响问题）"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Diagram a 2D acoustic treatment floor plan for a 15 sqm studio: mark the mirror-method first reflection points on both side walls and ceiling cloud with 50-100mm broadband mineral-wool panels (NRC>=0.85), place triangular bass traps straddling all four room corners, and put an irregular bookshelf diffuser on the rear wall.",
+        "negative_guardrails": "Do not plaster walls with thin 2cm egg-crate foam (only kills high frequencies, leaving muddy boxy mids and booming bass); never leave parallel bare walls directly flanking the mic.",
+        "parameters": {
+          "panel_thickness": "50 – 100 mm 宽频吸音",
+          "target_rt60": "0.25 – 0.40 s 人声干爽",
+          "corner_traps": "四角跨角低频陷阱",
+          "coverage": "墙面 20–30% 精准点位"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-stg-soft-furnishing-rt60",
+            "reason": "专业吸音板+四角低频陷阱精准声学 vs 居家软装隐形降混响",
+            "focus": "专业吸音板精准攻克第一反射点与低频驻波（RT60 0.3s）；居家软装兼顾美观与租房可逆（RT60 0.45s）。"
+          },
+          {
+            "target_id": "spa-trp-flutter-echo-box",
+            "reason": "科学声学点位治理 vs 四面裸墙空房颤动回声盒",
+            "focus": "仅覆盖 25% 关键第一反射点与墙角即可根治颤动回声，远胜盲目贴满廉价薄海绵或空房硬录。"
+          },
+          {
+            "target_id": "spa-stg-overhead-boom-zone",
+            "reason": "顶吊拾音几何 vs 房间吸音治理的强依赖关系",
+            "focus": "枪麦距嘴 40cm 比贴嘴麦远 4 倍，若不配合地毯与第一反射点吸音，录出的声音会明显发空。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-overhead-boom-zone",
+          "spa-dsk-podcast-face-to-face",
+          "spa-stg-soft-furnishing-rt60"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-first-reflection",
+      "clearance_note": "廉价 2cm 鸡蛋棉只吸超高频，贴满全屋反而让声音发闷发瓮；吸音板离墙留 3cm 空腔可显著提升中低频吸收。"
+    },
+    {
+      "id": "spa-stg-camera-depth-rule",
+      "name": "机位—人物—背景 1:2 景深分离法则",
+      "aliases": [
+        "Camera-Subject-Background 1:2 Depth Rule",
+        "1:2 机位景深法则"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "acoustics-camera-geometry",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "声学控制与机位景深"
+      ],
+      "summary": "让“人物到背景墙的距离”至少为“相机到人物距离”的 1.5–2 倍，即使使用普通 f/2.8 镜头或手机人像模式，也能获得自然通透的光学虚化与干净无硬影背景。",
+      "distinguishing_features": [
+        "典型口播比例：相机距人物 0.9–1.2m，人物距背景墙 ≥1.8–2.4m，建立强光学纵深差",
+        "根据反平方定律，拉大人物与背景距离可让主灯落在背景上的余光自然衰减 2 档以上，消除墙壁黑影",
+        "与模块 04「景别与焦点控制」无缝衔接，是从根源摆脱“证件照贴墙感”的第一物理铁律"
+      ],
+      "production_use_cases": [
+        "所有个人口播、高管访谈、课程录制与居家高级感视频会议机位摆放",
+        "无需砸钱买昂贵 f/1.2 镜头即可显著提升画面电影感的免费构图升级"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Illustrate the 1:2 camera-subject-background depth separation rule in a 2D floor plan: position the camera 1.0m in front of the speaker using a 35mm-50mm lens, and maintain at least 2.0m of clear space behind the speaker to the background wall so key-light falloff naturally darkens the wall and produces organic optical bokeh.",
+        "negative_guardrails": "Never seat the subject closer to the rear wall than to the camera (ratio <1:1 makes the background sharp and catches harsh key-light shadows).",
+        "parameters": {
+          "cam_to_subject": "0.9 – 1.2 m",
+          "subject_to_bg": "≥ 1.8 – 2.4 m（≥ 1.8x）",
+          "light_falloff": "背景自然降亮 ~2 档",
+          "focal_ref": "35 – 50 mm 等效焦段"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-trp-flat-wall-hugging",
+            "reason": "1:2 机位景深分离法则 vs 人物贴死白墙零景深陷阱",
+            "focus": "只要让人物距后墙 ≥1.8 倍相机距人，无需换贵镜头即可立现自然光学虚化与干净背景。"
+          },
+          {
+            "target_id": "spa-lgt-compact-talking-head",
+            "reason": "标准房间正轴 1:2 纵深分离 vs 9㎡ 小房对角线借深",
+            "focus": "进深 ≥3.5m 的标准房直接沿短轴拉开 1:2 距离；进深不足 3m 的紧凑房改沿对角线同样可凑出 1:2 比例。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-three-point",
+          "spa-lgt-practical-bg-depth",
+          "spa-dsk-command-studio-desk"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-camera-depth-rule",
+      "clearance_note": "人物距墙若小于相机距人物，不仅背景虚化失效，主灯还会在身后墙面投出巨大僵硬头影。"
+    },
+    {
+      "id": "spa-stg-eye-level-teleprompter",
+      "name": "提词器视线零偏移机位轴线",
+      "aliases": [
+        "Eye-Level Teleprompter Zero-Drift Axis",
+        "提词器零偏视轴线"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "acoustics-camera-geometry",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "声学控制与机位景深"
+      ],
+      "summary": "将镜头光轴精确校准至人眼平齐高度，并将提词器分光镜窗口收窄至画幅中央、视距拉至 ≥1.1m，彻底消除“扫字眼球左右乱飘”与“俯拍压迫/仰拍鼻孔”两大口播硬伤。",
+      "distinguishing_features": [
+        "镜头中心严格与坐姿/站姿瞳孔等高（±3cm），建立平等真诚的面对面交流视角",
+        "人眼距提词器维持 1.1–1.5m 且文字栏宽收窄至屏宽 55% 以内，将眼球水平扫视角压到 <6°",
+        "提词器分光镜会吸收约 0.5–1 档进光量并产生微弱偏色，需用遮光罩封死镜背防漏光"
+      ],
+      "production_use_cases": [
+        "高信息密度长口播、年终汇报录像、在线课程与远程演讲直播",
+        "需要边看稿/看对方画面边保持 100% 眼神交流的视频会议桌面"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Diagram an eye-level teleprompter camera axis: align the lens center horizontally with the speaker's eye height, place the beam-splitter teleprompter 1.2m away, narrow the scrolling text column to <=55% width so eye-scan angle stays under 6 degrees, and seal the rear hood against ambient spill.",
+        "negative_guardrails": "Do not sit <70cm from a wide 12-inch teleprompter (viewers visibly see eyes darting left-to-right); never leave the laptop webcam 25cm below eye level.",
+        "parameters": {
+          "lens_height": "瞳孔平齐（±3 cm）",
+          "read_distance": "1.1 – 1.5 m",
+          "text_column": "≤ 55% 屏宽（扫视角 <6°）",
+          "light_loss": "分光镜约降 0.7 EV"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-stg-hybrid-meeting-cam",
+            "reason": "单人提词器零偏视轴线 vs 多人混合会议室梯形桌齐眼镜位",
+            "focus": "单人轴线核心是 ≥1.1m 读距+55% 窄字栏防扫眼；多人会议核心是梯形桌+屏下齐眼广角防遮脸。"
+          },
+          {
+            "target_id": "spa-trp-glasses-glare",
+            "reason": "齐眼提词器轴线 vs 眼镜反光陷阱的兼容性注意",
+            "focus": "提词器分光镜本身不产生镜片强反光，但若为提词器配正面环灯就会立刻糊死眼镜，主灯仍须放 45° 侧高位。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-command-studio-desk",
+          "spa-lgt-three-point",
+          "spa-lgt-butterfly-clamshell"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-eye-level-teleprompter",
+      "clearance_note": "提词器离脸 <70cm 时眼球左右扫动极度明显；若环境主灯直射分光镜背面会出现重影发灰。"
+    },
+    {
+      "id": "spa-stg-overhead-boom-zone",
+      "name": "超心形枪麦顶吊隐形拾音锥",
+      "aliases": [
+        "Overhead Boom Mic Sweet-Spot Cone",
+        "顶吊枪麦拾音锥"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "acoustics-camera-geometry",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "声学控制与机位景深"
+      ],
+      "summary": "将超心形室内枪麦通过悬臂架在画幅顶边外 35–45cm 处、呈 45° 斜指胸口/嘴部，既保持画面极简无麦入镜，又将指向锥避开硬地面反射与电脑风扇噪音。",
+      "distinguishing_features": [
+        "麦头紧贴镜头上画幅边缘外侧（距嘴 35–45cm），获得接近贴身麦的饱满低频与极低环境噪",
+        "45° 俯角指向胸口上沿，让枪麦尾部盲区对准天花板吸顶灯/空调，同时下方面铺设地毯吸音",
+        "室内优先选超心形小振膜电容麦而非长干涉管户外枪麦，避免硬天花板回声产生相位发虚"
+      ],
+      "production_use_cases": [
+        "追求极简干净画面、不想让黑色大麦挡住半张脸的知识口播与专访",
+        "需要解放双手自由演示实体产品的测评与教学录制"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Plot an overhead boom microphone sweet-spot geometry: suspend a hypercardioid indoor boom mic 40cm above and slightly in front of the speaker just outside the top frame line, angled 45 degrees downward toward the sternum/mouth, with a thick rug underneath to absorb downward floor reflections.",
+        "negative_guardrails": "Never place the boom mic >70cm away in an untreated room (room reverb overwhelms voice); do not use long interference-tube shotgun mics directly under low <2.5m bare concrete ceilings.",
+        "parameters": {
+          "mic_distance": "35 – 45 cm（画幅外缘）",
+          "aim_angle": "45° 指向胸口/嘴唇",
+          "mic_pattern": "室内超心形（防反射干涉）",
+          "floor_damping": "正下方铺厚地毯吸音"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-podcast-face-to-face",
+            "reason": "画外隐形顶吊超心形枪麦 vs 桌面入镜贴嘴动圈麦",
+            "focus": "顶吊枪麦保持画面极简但对房间声学要求高；贴嘴动圈麦虽入镜，却能在普通房间里扛住高环境底噪。"
+          },
+          {
+            "target_id": "spa-stg-first-reflection",
+            "reason": "顶吊拾音几何 vs 房间吸音治理的强依赖关系",
+            "focus": "枪麦距嘴 40cm 比贴嘴麦远 4 倍，若不配合地毯与第一反射点吸音，录出的声音会明显发空。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-first-reflection",
+          "spa-lgt-two-cam-interview",
+          "spa-lgt-green-screen-even"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-overhead-boom-zone",
+      "clearance_note": "麦距嘴超过 65cm 时人声迅速发远发空；层高 <2.5m 的硬顶房间须在麦上方加挂顶面吸音云板。"
+    },
+    {
+      "id": "spa-stg-multi-angle-triangle",
+      "name": "主机+45° 侧机+俯拍三机位三角阵",
+      "aliases": [
+        "3-Cam Main / 45° Side / Overhead Triangle",
+        "三机位三角阵"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "acoustics-camera-geometry",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "声学控制与机位景深"
+      ],
+      "summary": "用正面主机（A 机）、35°–45° 侧角景别变化机（B 机）与桌面 90° 俯拍机（C 机）组成高效单人多机位阵，一次口播即可丝滑剪出节奏感极强的跳切与细节特写。",
+      "distinguishing_features": [
+        "B 机与 A 机夹角严格 ≥30°（避免跳切不适的 30° 法则），并搭配更长焦段形成景别差异",
+        "三机位统一手动白平衡（如 5200K）与色彩曲线，主灯置于 A/B 机外侧不挡任一镜头",
+        "C 机俯拍独立捕捉手部展示与产品细节，极大提升知识/测评视频的信息密度"
+      ],
+      "production_use_cases": [
+        "高完播率数码测评、深度科普视频与单人多视角教学栏目",
+        "与模块 04「中近景 / 特写 / 轴线剪辑」直接匹配的物理机位矩阵"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Map a 3-camera solo studio triangle floor plan: place A-cam dead center at eye level (35mm medium shot), B-cam 35-45 degrees off-axis on the shadow side (50-85mm tight shot obeying the 30-degree cut rule), and C-cam overhead above the desk, ensuring the key softbox stands outside all three camera FOV cones.",
+        "negative_guardrails": "Never place B-cam less than 25 degrees from A-cam with the same focal length (creates jarring jump cuts); never let the A-cam tripod enter B-cam's background frame.",
+        "parameters": {
+          "ab_angle": "35° – 45°（严守 30° 法则）",
+          "focal_combo": "A 35mm / B 50–85mm / C 俯拍",
+          "wb_sync": "三机锁定同一手动色温",
+          "fov_clear": "灯架/脚架互不穿帮"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-topdown-overhead-rig",
+            "reason": "单机纯粹俯拍台 vs 三机位综合口播+俯拍阵",
+            "focus": "单机俯拍专攻手绘/开箱全画幅；三机位阵把俯拍降为 C 机切点，与正面/侧角人物形成多维叙事。"
+          },
+          {
+            "target_id": "spa-lgt-two-cam-interview",
+            "reason": "双人对谈 180° 轴线交叉光 vs 单人主/侧/俯三机位阵",
+            "focus": "双人访谈守 180° 轴线且 2 盏灯兼任双方主/逆光；单人三机位守 30° 跳切法则并增加桌面俯拍视角。"
+          },
+          {
+            "target_id": "spa-dsk-command-studio-desk",
+            "reason": "三机位专业三角阵 vs 日常桌面一体单机中控台",
+            "focus": "桌面中控台追求 30 秒开录零阻力；三机位三角阵通过 35° 侧机与俯拍机换取电影级剪辑节奏。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-topdown-overhead-rig",
+          "spa-lgt-two-cam-interview",
+          "spa-dsk-podcast-face-to-face"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-multi-angle-triangle",
+      "clearance_note": "A/B 两机夹角 <25° 切换会产生难受的画面跳动感；B 机切记避开 A 机灯架入镜穿帮。"
+    },
+    {
+      "id": "spa-stg-soft-furnishing-rt60",
+      "name": "居家软装降混响 RT60 声学改造",
+      "aliases": [
+        "Home Soft-Furnishing RT60 Dampening",
+        "居家软装隐形吸音"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "acoustics-camera-geometry",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "声学控制与机位景深"
+      ],
+      "summary": "不在墙面贴丑陋黑色海绵，而是用厚褶遮光窗帘、满载不规则书架、大尺寸厚绒地毯与布艺单人沙发四件日常软装，把空旷毛坯回声房的混响时间压低 50%+。",
+      "distinguishing_features": [
+        "厚重双倍褶皱布帘（≥300g/㎡）挂在玻璃窗前，同时承担遮光控光与中高频吸音",
+        "高低错落填满书籍的开放书架天然充当宽频声学扩散体，彻底打散平行墙颤动回声",
+        "脚下铺设 ≥1.5cm 厚绒地毯 + 房间一角置布艺沙发/懒人豆袋充当隐形低频吸收体"
+      ],
+      "production_use_cases": [
+        "不想把家改造成丑陋机房、兼顾居家美学与录播/会议音质的书房",
+        "租房不可打孔贴板场景下的零破坏可逆声学优化方案"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "daylight_guided",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plan an invisible domestic acoustic treatment layout using everyday soft furnishings: hang heavy pleated blackout drapes over bare windows, cover 60% of hard flooring with a thick wool rug + felt pad, line the rear wall with unevenly filled bookshelves as natural diffusers, and anchor a corner with a fabric armchair.",
+        "negative_guardrails": "Do not leave empty glass-door bookcases (glass reflects high frequencies like a bare wall) or thin 2mm flat-weave rugs without felt underlay.",
+        "parameters": {
+          "drape_weight": "≥ 300 g/㎡ 2 倍褶皱",
+          "bookshelf_role": "不规则书脊自然扩散",
+          "rug_coverage": "地面覆盖 ≥ 50% 厚绒",
+          "rt60_drop": "空房 0.9s → 软装 0.42s"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-stg-first-reflection",
+            "reason": "专业吸音板+四角低频陷阱精准声学 vs 居家软装隐形降混响",
+            "focus": "专业吸音板精准攻克第一反射点与低频驻波（RT60 0.3s）；居家软装兼顾美观与租房可逆（RT60 0.45s）。"
+          },
+          {
+            "target_id": "spa-trp-flutter-echo-box",
+            "reason": "窗帘/书架/地毯软装吸音 vs 全硬面空房回声盒",
+            "focus": "在租房不打孔的前提下，厚帘+满书架+厚地毯三件套即可把 1.0s 金属回声压至舒适人声区。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-reading-lounge-corner",
+          "spa-stg-first-reflection",
+          "spa-dsk-deep-work-single"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-soft-furnishing-rt60",
+      "clearance_note": "带玻璃门的书柜不仅不吸音反而像大镜子一样反声反光；薄款纯棉平织地毯几乎无吸音效果。"
+    },
+    {
+      "id": "spa-stg-u-shape-seminar",
+      "name": "U 型研讨会视线全通布局",
+      "aliases": [
+        "U-Shape Seminar Full-Sightline Layout",
+        "U型研讨会布局"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "living-meeting-staging",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "协作空间与多功能快切"
+      ],
+      "summary": "桌面围合为敞口 U 型，所有 10–24 位参与者均面向中心敞口与前方主屏，既保证每人都能直视大屏与讲者，又能无遮挡看到其他每位成员的表情，是最强讨论型会场几何。",
+      "distinguishing_features": [
+        "U 型内侧完全留空不坐人，讲者/引导师可步入 U 型腹地与任意参与者近距离互动",
+        "所有人彼此视线无遮挡，天然激发跨桌辩论而非“教室式单向听讲”",
+        "U 型开口端正对大屏/白板，距首排桌端保留 ≥2.0m 讲者走动与投影净距"
+      ],
+      "production_use_cases": [
+        "10–24 人深度研讨会、战略复盘会、董事会与高互动精品小班课",
+        "既要看 PPT/白板又要全员平等眼神交流的决策会议室"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Lay out a U-shaped seminar room for 16 participants: arrange modular 60cm-deep tables in an open U facing a front projection screen/whiteboard with 2.0m front presenter clearance, seat attendees only along the outer perimeter (zero inner seating), and maintain >=1.2m rear chair clearance around the outer walls.",
+        "negative_guardrails": "Never seat people inside the U hollow (blocks cross-table sightlines and traps facilitators); do not squeeze a U-shape into a narrow <4.2m wide room.",
+        "parameters": {
+          "ideal_headcount": "10 – 24 人",
+          "inner_hollow": "净宽 ≥ 2.0 m 供讲者走入",
+          "outer_clearance": "外圈椅背距墙 ≥ 1.2 m",
+          "min_room_width": "房间净宽 ≥ 4.8 m"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-whiteboard-war-room",
+            "reason": "个人/极小团队站立白板角 vs 16 人 U 型研讨会室",
+            "focus": "白板角只需单面墙+150cm 站立退距；U 型研讨会需 ≥4.8m 房宽确保全员视线通透。"
+          },
+          {
+            "target_id": "spa-stg-fishbowl-circle",
+            "reason": "带桌面向大屏的 U 型研讨会 vs 去桌无主屏的鱼缸同心圆",
+            "focus": "U 型适合结合 PPT/白板的 10–24 人结构化决策；鱼缸阵适合无讲台、高流动性的开放观点对话。"
+          },
+          {
+            "target_id": "spa-stg-hybrid-meeting-cam",
+            "reason": "纯线下 U 型大讨论室 vs 线上线下混合视频会议室",
+            "focus": "U 型在纯线下互动最强，但广角镜头很难拍清两侧端头侧脸；混合会议优先改用前宽后窄微梯形桌。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-whiteboard-war-room",
+          "spa-flw-workshop-breakout",
+          "spa-stg-hybrid-meeting-cam"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-u-shape-seminar",
+      "clearance_note": "房间宽度 <4.5m 时强排 U 型会导致外圈座椅无法起身离席；超过 28 人后 U 型过长会削弱后排参与感。"
+    },
+    {
+      "id": "spa-stg-fishbowl-circle",
+      "name": "鱼缸式同心圆深度对话阵",
+      "aliases": [
+        "Fishbowl Concentric Circle Dialogue Layout",
+        "鱼缸同心圆阵"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "living-meeting-staging",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "协作空间与多功能快切"
+      ],
+      "summary": "内圈 4–5 把椅子（含 1 把常空“热座”）围坐深度对话，外圈 15–30 位观察者同心环绕聆听；任意外圈听众坐上空椅即可自然接棒发言，彻底打破主席台权威压迫感。",
+      "distinguishing_features": [
+        "撤除所有桌子与讲台，仅以椅子围合出内圈（直径 2.5m）与外圈（直径 5.0–6.0m）同心圆",
+        "内圈永远预留 1 把空椅（Open Fishbowl），外圈与内圈之间留出 ≥1.2m 进出环道",
+        "消除“台上讲、台下刷手机”的割裂感，适合多观点碰撞的社区沙龙与复盘会"
+      ],
+      "production_use_cases": [
+        "社区开放麦、读书圆桌、团队深度复古复盘与跨部门破冰对话",
+        "无需大屏 PPT、以高浓度人际观点碰撞为核心的活动形式"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Draw a 2D Fishbowl concentric circle seating plan: place 5 chairs in an inner dialogue ring (2.5m diameter, including 1 designated empty hot-seat), surround it with a 1.3m circular transition aisle, and arrange 20-24 observer chairs in an outer concentric ring with radial entry gaps.",
+        "negative_guardrails": "Do not place tables in the center (creates physical barrier); do not close off the outer circle without 3-4 radial gaps for people to step into the empty seat smoothly.",
+        "parameters": {
+          "inner_circle": "4 发言位 + 1 空热座（Ø2.5m）",
+          "ring_aisle": "内外圈净距 ≥ 1.2 m",
+          "outer_gaps": "外圈设 3–4 处放射入口",
+          "mic_setup": "中心全向麦或 2 支手麦"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-workshop-breakout",
+            "reason": "带桌小组共创半月阵 vs 去桌化全员同心圆鱼缸对话",
+            "focus": "工作坊需要桌面摊开画布与电脑共创；鱼缸对话撤除所有桌子，靠“1 把空热座”激发深度观点交锋。"
+          },
+          {
+            "target_id": "spa-stg-u-shape-seminar",
+            "reason": "带桌面向大屏的 U 型研讨会 vs 去桌无主屏的鱼缸同心圆",
+            "focus": "U 型适合结合 PPT/白板的 10–24 人结构化决策；鱼缸阵适合无讲台、高流动性的开放观点对话。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-salon-stage-mingle",
+          "spa-flw-workshop-breakout",
+          "spa-stg-u-shape-seminar"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-fishbowl-circle",
+      "clearance_note": "外圈若密不透风不留放射缺口，听众想坐入内圈空椅时会被迫跨腿穿行，极大抑制参与意愿。"
+    },
+    {
+      "id": "spa-stg-open-office-buffer",
+      "name": "开放办公声学电话亭与动静缓冲带",
+      "aliases": [
+        "Open-Office Acoustic Pod & Buffer Belt",
+        "开放办公声学缓冲带"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "living-meeting-staging",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "协作空间与多功能快切"
+      ],
+      "summary": "在开放式工作室中用书架储物柜、绿植岛与 1–2 座独立静音电话亭构成“声学缓冲带”，将高频语音通话/茶水区与深度开发工位物理隔离，根治开放办公噪音灾难。",
+      "distinguishing_features": [
+        "专注工位区与协作讨论区不直接相邻，中间插入 1.8m 宽储物柜/声学舱缓冲带",
+        "每 8–10 名成员配置 1 座静音电话亭（1×1m，带独立新风与柔和面光），专供临时视频通话",
+        "主通行走廊沿缓冲带外侧绕行，绝不让取咖啡/去洗手间的人流穿过专注桌背"
+      ],
+      "production_use_cases": [
+        "5–30 人创业团队开放式办公室、共享办公区与多成员工作室改造",
+        "需要同时保住“快速碰头效率”与“连续 2 小时零打扰编码”的团队空间"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "daylight_guided",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plan an open-office acoustic zoning floor layout: separate the deep-focus desk cluster from the pantry/collaboration zone using a 1.8m-wide acoustic buffer belt composed of storage cabinets, planters, and 2 ventilated solo phone booths (1x1m each), routing main foot traffic along the buffer rather than behind focus chairs.",
+        "negative_guardrails": "Never place phone booths without forced quiet ventilation (unusable after 15 minutes); never locate coffee machines immediately adjacent to quiet engineering desks.",
+        "parameters": {
+          "buffer_width": "缓冲带 ≥ 1.8 m",
+          "pod_ratio": "每 8–10 人配 1 座静音舱",
+          "pod_footprint": "1.0 × 1.0 m（带新风）",
+          "noise_drop": "静区背景噪降低 8–12 dB"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-dual-partner-home",
+            "reason": "居家 2 人微共处 vs 团队 10–30 人开放办公声学缓冲",
+            "focus": "双人书房靠错位镜头角与桌面毛毡隔板解决；团队办公需成片 1.8m 缓冲带与独立新风静音舱。"
+          },
+          {
+            "target_id": "spa-flw-cafe-third-place",
+            "reason": "团队办公缓冲带+静音舱 vs 咖啡馆动静梯度动线",
+            "focus": "咖啡馆靠自然纵深分层过滤人流；办公区因高频内部语音通话，必须靠带新风静音舱硬隔离声源。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-dual-partner-home",
+          "spa-flw-cafe-third-place",
+          "spa-stg-first-reflection"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-open-office-buffer",
+      "clearance_note": "静音电话亭若无静音新风循环，15 分钟内 CO₂ 飙升就会沦为摆设；缓冲带柜体背面宜加贴吸音毡。"
+    },
+    {
+      "id": "spa-stg-studio-storage-wall",
+      "name": "器材墙面洞洞板与快速取用动线",
+      "aliases": [
+        "Pegboard Gear Wall & Quick-Grab Zone",
+        "器材墙面快取动线"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "living-meeting-staging",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "协作空间与多功能快切"
+      ],
+      "summary": "将常用相机、镜头、电池充电坞、线材与脚架沿单面墙垂直上墙（洞洞板 + 磁吸条 + 底部带轮器材箱），把原本堆满地面的器材收进 35cm 进深立面，实现“伸手即取、拍完秒归位”。",
+      "distinguishing_features": [
+        "黄金视平区（离地 100–170cm）用洞洞板挂高频配件与线材，彻底告别翻箱倒柜",
+        "腰部台面（离地 85cm）集成多孔安全充电坞，电池/SD 卡读卡器就地归位满电待命",
+        "底部 0–75cm 停放带万向轮灯架与器材拉杆箱，墙前留出 90cm 操作通道"
+      ],
+      "production_use_cases": [
+        "内容创作者影棚、硬件极客工作台与小空间高效工具房",
+        "既可作为极致整洁的实用收纳墙，也能客串极具专业感的视频背景"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "focus_ergonomics",
+        "light_control": "ambient_zoned",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Design a studio gear storage wall elevation and floor clearance: allocate a 35cm-deep wall bay with pegboard hooks at 100-170cm height for daily cameras/cables, an 85cm-high charging workbench strip for batteries and card readers, rolling light-stand/case parking underneath, and 90cm clear floor access in front.",
+        "negative_guardrails": "Do not store heavy >5kg lenses or COB lights on thin plastic pegboards without wall-stud anchoring; keep charging docks clear of flammable curtains.",
+        "parameters": {
+          "wall_depth": "仅占 35 cm 进深",
+          "grab_height": "100 – 170 cm 黄金手及区",
+          "charge_hub": "85 cm 台面集中满电坞",
+          "front_aisle": "墙前操作净空 ≥ 90 cm"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-stg-day-night-convertible",
+            "reason": "开放展示型洞洞板器材墙 vs 隐藏快切型昼棚夜居方案",
+            "focus": "器材墙适合独立工作室随时快取；昼棚夜居面向卧室/客厅复合空间，强调折叠墙臂与滑轨帘 3 分钟隐身。"
+          },
+          {
+            "target_id": "spa-trp-cables-trip-hazard",
+            "reason": "垂直 35cm 上墙收纳 vs 地面脚架与裸线绊倒陷阱",
+            "focus": "把灯架与充电线全部收进 35cm 墙面立面，是保持影棚通道 ≥90cm 无障碍的最治本做法。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-micro-alcove-niche",
+          "spa-dsk-standing-sit-switch",
+          "spa-dsk-dual-coder-cockpit"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-studio-storage-wall",
+      "clearance_note": "重型镜头与灯头切忌挂在无膨胀螺丝锚固的薄塑料洞洞板上；高功率电池充电区须远离布帘并留散热空隙。"
+    },
+    {
+      "id": "spa-stg-day-night-convertible",
+      "name": "小户型白天影棚/夜晚起居快切布局",
+      "aliases": [
+        "Day-Studio / Night-Living Convertible Plan",
+        "昼棚夜居快切布局"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "living-meeting-staging",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "协作空间与多功能快切"
+      ],
+      "summary": "面向 12–16㎡ 兼作卧室或客厅的单房间，通过“固定机位墙臂 + 折叠柔光箱 + 地面定位胶带 + 隐藏滑轨背景布”，实现 3 分钟内从日常起居无缝变身专业影棚并同样快速复原。",
+      "distinguishing_features": [
+        "主灯与相机采用折叠墙臂或固定桌夹，日常收拢贴墙零占地，展开靠机械限位 100% 复现机位",
+        "地面隐蔽处贴 3 枚 L 形哑光定位贴（Spike Marks），脚架或座椅一摆即准无需重调构图",
+        "天花板暗藏单轨滑道，拉出即变纯色/吸音背景帘，收起即恢复温馨居家客厅/卧室"
+      ],
+      "production_use_cases": [
+        "一居室公寓、书房兼客房的独立创作者与自由职业者",
+        "拒绝家里常年像仓库一样堆满三脚架的极简生活方式"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "camera_lighting",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "low_safe"
+      },
+      "ai_invocation": {
+        "prompt": "Plan a 14 sqm day-studio / night-living convertible room: mount the key light on a folding wall boom arm that tucks flat when unused, install a ceiling track for a pull-out acoustic/backdrop curtain, place subtle floor spike-tape marks for repeatable chair/tripod placement, and keep all cables off the floor so conversion takes under 3 minutes.",
+        "negative_guardrails": "Do not require disassembling softboxes or re-threading cables every session (friction kills publishing consistency); never obstruct bedroom egress paths.",
+        "parameters": {
+          "convert_time": "< 3 分钟一键切换",
+          "wall_boom": "折叠墙臂日常贴墙 0 占地",
+          "floor_marks": "3 处隐蔽定位贴秒复现",
+          "ceiling_track": "隐形滑轨吸音/背景帘"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-stg-studio-storage-wall",
+            "reason": "开放展示型洞洞板器材墙 vs 隐藏快切型昼棚夜居方案",
+            "focus": "器材墙适合独立工作室随时快取；昼棚夜居面向卧室/客厅复合空间，强调折叠墙臂与滑轨帘 3 分钟隐身。"
+          },
+          {
+            "target_id": "spa-lgt-compact-talking-head",
+            "reason": "多用途起居快切方案 vs 专职 9㎡ 小书房固定口播阵",
+            "focus": "两者都针对小户型：快切方案用折叠墙臂+地面定位贴兼顾居住美学；固定口播阵则追求开机即录。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-compact-talking-head",
+          "spa-dsk-micro-alcove-niche",
+          "spa-stg-soft-furnishing-rt60"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-day-night-convertible",
+      "clearance_note": "若每次拍摄都要重新装卸柔光箱与理线，拍摄阻力会呈指数级上升；快切核心在于“只折叠不拆解”。"
+    },
+    {
+      "id": "spa-stg-hybrid-meeting-cam",
+      "name": "混合会议室广角镜头与桌面拾音几何",
+      "aliases": [
+        "Hybrid Meeting Room Camera & Mic Cone",
+        "混合会议室视听阵"
+      ],
+      "entity_type": "staging_acoustics",
+      "dimension": "acoustic-staging",
+      "branch": "living-meeting-staging",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "声学、机位与景深几何",
+        "协作空间与多功能快切"
+      ],
+      "summary": "用微梯形（V 型外扩）会议桌替代传统长方桌，配合屏幕下方齐眼 110° 低畸变广角摄像头与桌面线性波束麦，确保远程参会者看清桌上每一张正脸而非一排后脑勺。",
+      "distinguishing_features": [
+        "会议桌呈前宽后窄或微 V 形展开，消除传统长方桌两侧人员互相遮挡脸部的经典痛点",
+        "摄像头安装于大屏正下方（离地 115–125cm 齐坐姿眼高）而非屏顶，消除俯视感",
+        "全向/波束麦克风距任意发言者 ≤2.2m，桌面与对墙做声学吸音抑制会议室回声"
+      ],
+      "production_use_cases": [
+        "远程 + 现场混合办公团队的 4–10 人中型视频会议室",
+        "客户远程方案演示与跨国团队日常同步的高清协作空间"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "crowd_circulation",
+        "light_control": "controlled_studio",
+        "setup_cost": "modular_gear",
+        "risk_profile": "clearance_sensitive"
+      },
+      "ai_invocation": {
+        "prompt": "Diagram a 6-8 person hybrid video-conferencing room: use a gently tapered trapezoidal table widest toward the display so every seated attendee has an unobstructed face view to a 110-degree eye-level camera mounted below the 75-inch display, centered with a beamforming table mic array within 2.2m of all seats.",
+        "negative_guardrails": "Do not place a bare window directly behind the seated team (turns everyone into dark silhouettes on Zoom/Meet); do not mount the camera above 170cm on top of a huge TV.",
+        "parameters": {
+          "table_shape": "前宽后窄微梯形免遮挡",
+          "camera_mount": "屏下齐眼 115–125 cm",
+          "mic_radius": "全员距麦 ≤ 2.2 m",
+          "window_rule": "背墙严禁无遮光亮窗"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-stg-eye-level-teleprompter",
+            "reason": "单人提词器零偏视轴线 vs 多人混合会议室梯形桌齐眼镜位",
+            "focus": "单人轴线核心是 ≥1.1m 读距+55% 窄字栏防扫眼；多人会议核心是梯形桌+屏下齐眼广角防遮脸。"
+          },
+          {
+            "target_id": "spa-stg-u-shape-seminar",
+            "reason": "纯线下 U 型大讨论室 vs 线上线下混合视频会议室",
+            "focus": "U 型在纯线下互动最强，但广角镜头很难拍清两侧端头侧脸；混合会议优先改用前宽后窄微梯形桌。"
+          },
+          {
+            "target_id": "spa-trp-backlit-window",
+            "reason": "混合会议室齐眼防逆光布局 vs 背窗剪影黑脸陷阱",
+            "focus": "会议室最常犯的错误就是把大屏装在窗对面导致参会者集体背窗黑脸，必须加全遮光帘或调转朝向。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-u-shape-seminar",
+          "spa-stg-first-reflection",
+          "spa-stg-eye-level-teleprompter"
+        ]
+      },
+      "asset_ref": "specimen-spa-stg-hybrid-meeting-cam",
+      "clearance_note": "摄像头装在 85 寸大屏顶部会让远程同事全程俯视头顶；背墙若是亮窗且不拉帘会令全员变成剪影。"
+    },
+    {
+      "id": "spa-trp-backlit-window",
+      "name": "背窗大逆光黑脸陷阱",
+      "aliases": [
+        "Backlit Window Silhouette Face Trap",
+        "背窗大逆光黑脸"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "lighting-camera-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "布光、机位与声学踩坑"
+      ],
+      "summary": "最常见的视频会议与新手口播灾难：人背对未遮光大窗户坐着，相机自动测光被高亮窗景带偏，导致人物面部欠曝成一团黑影且发丝泛起廉价紫边眩光。",
+      "distinguishing_features": [
+        "窗外照度常达 10,000+ Lux，而室内人脸仅 200 Lux，超过 5 档动态范围直接击穿普通镜头",
+        "若强行拉高人脸曝光，身后窗户会彻底惨白过曝溢出吞没肩部轮廓",
+        "解药：将桌位转 90° 改为垂窗侧采光，或拉全遮光帘并从前方 45° 补足面光"
+      ],
+      "production_use_cases": [
+        "远程面试、重要线上演示与口播机位排雷检查清单第一项",
+        "混合会议室选址与窗帘遮光验收的红线对照样本"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "daylight_guided",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Audit a room floor plan for Backlit Window Silhouette traps: flag any camera or desk seating where an unshaded window lies within the camera's rear field of view behind the subject, and prescribe rotating the axis 90 degrees to perpendicular window lighting or adding blackout shading + front 45-degree key light.",
+        "negative_guardrails": "Never rely on webcam HDR software alone to rescue a 6-stop backlit window; fix the physical angle or shade the window first.",
+        "parameters": {
+          "contrast_fail": "窗/脸光差 > 5 EV",
+          "symptom": "黑脸剪影 + 窗面惨白溢出",
+          "fix_action": "转 90° 侧窗光或全遮光",
+          "severity": "P0 必避红线"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-window-perpendicular",
+            "reason": "窗光借用方向：90° 侧入光 vs 180° 背窗大逆光",
+            "focus": "垂窗把自然光转化为免费柔光主灯；背窗把自然光变成击穿动态范围的剪影黑脸元凶。"
+          },
+          {
+            "target_id": "spa-stg-hybrid-meeting-cam",
+            "reason": "混合会议室齐眼防逆光布局 vs 背窗剪影黑脸陷阱",
+            "focus": "会议室最常犯的错误就是把大屏装在窗对面导致参会者集体背窗黑脸，必须加全遮光帘或调转朝向。"
+          },
+          {
+            "target_id": "spa-trp-screen-window-glare",
+            "reason": "同一扇窗引发的两种后果：镜头黑脸剪影 vs 屏幕镜面眩光",
+            "focus": "背窗就坐同时破坏摄像头画质（逆光黑脸）与屏幕观感（镜面反光），转 90° 侧窗光一箭双雕。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-window-perpendicular",
+          "spa-lgt-motivated-practical",
+          "spa-stg-hybrid-meeting-cam",
+          "spa-trp-screen-window-glare"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-backlit-window",
+      "clearance_note": "红牌反模式：只要人物背后可见未遮光亮窗，人脸与背景光比必破 5 档，软件美颜与 HDR 均无法根治。"
+    },
+    {
+      "id": "spa-trp-flat-wall-hugging",
+      "name": "人物贴死白墙零景深与硬影陷阱",
+      "aliases": [
+        "Wall-Hugging Zero-Depth & Harsh Shadow",
+        "贴白墙零景深陷阱"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "lighting-camera-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "布光、机位与声学踩坑"
+      ],
+      "summary": "人物椅背紧贴身后大白墙（<40cm）拍摄，导致画面毫无空间景深、主灯在白墙上投下巨大生硬黑影，瞬间呈现廉价“审讯室/证件照”既视感。",
+      "distinguishing_features": [
+        "人物与墙面距离过近，镜头无法虚化背景，连墙皮瑕疵与插座都清晰抢戏",
+        "前置主灯同时把白墙打得比脸还亮，并在人物头侧印出刺眼双影",
+        "解药：遵循 1:2 景深分离法则拉出 ≥1.5m 墙距，或在 9㎡ 小房改沿对角线取景"
+      ],
+      "production_use_cases": [
+        "新手书房改造口播背景时最立竿见影的“去廉价感”诊断样本",
+        "小房间机位排雷：把靠墙摆法改为面向房间内侧或对角线摆法"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "controlled_studio",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Diagnose Wall-Hugging Zero-Depth traps in studio floor plans: flag any seating where the subject's back is within 60cm of a flat rear wall, and propose pulling the desk outward for >=1.8m background separation or angling along the room diagonal.",
+        "negative_guardrails": "Do not try to hide a wall-hugging shadow by blasting a second harsh light at the wall (creates flat overexposed mugshot lighting).",
+        "parameters": {
+          "trap_distance": "椅背距墙 < 50 cm",
+          "symptom": "审讯室硬影 + 零虚化",
+          "fix_action": "拉深 ≥1.8 m 或对角线构图",
+          "severity": "P0 高频踩坑"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-compact-talking-head",
+            "reason": "小房对角线借深布光 vs 贴死白墙零景深陷阱",
+            "focus": "同是 9㎡ 小房间，旋转机位沿对角线拉出 3.4m 纵深即可彻底告别审讯室贴墙硬影。"
+          },
+          {
+            "target_id": "spa-stg-camera-depth-rule",
+            "reason": "1:2 机位景深分离法则 vs 人物贴死白墙零景深陷阱",
+            "focus": "只要让人物距后墙 ≥1.8 倍相机距人，无需换贵镜头即可立现自然光学虚化与干净背景。"
+          },
+          {
+            "target_id": "spa-trp-overhead-raccoon",
+            "reason": "新手口播两大最常见廉价感元凶：贴墙零景深 vs 顶光熊猫眼",
+            "focus": "贴墙毁掉空间层次，顶光毁掉人物面部立体感；拉开 1.8m 墙距+关顶灯开 45° 柔光即可脱胎换骨。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-camera-depth-rule",
+          "spa-lgt-compact-talking-head",
+          "spa-lgt-practical-bg-depth",
+          "spa-trp-overhead-raccoon"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-flat-wall-hugging",
+      "clearance_note": "红牌反模式：背贴白墙 <50cm 会同时毁掉光学虚化与光衰层次，挪动 1.5m 胜过换万元镜头。"
+    },
+    {
+      "id": "spa-trp-overhead-raccoon",
+      "name": "纯吸顶灯顶光熊猫眼陷阱",
+      "aliases": [
+        "Harsh Overhead Ceiling Raccoon-Eyes Trap",
+        "顶光熊猫眼陷阱"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "lighting-camera-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "布光、机位与声学踩坑"
+      ],
+      "summary": "拍摄或开会时仅依赖房间正上方吸顶灯/筒灯垂直向下照射，在眼窝、鼻底与法令纹处投下深黑阴影，让精神饱满的人看起来像熬了三天通宵。",
+      "distinguishing_features": [
+        "入射角接近 80°–90° 垂直顶光，眉骨直接遮死双眼形成无眼神光的“熊猫黑眼窝”",
+        "普通家用吸顶灯显色指数低（CRI<80）且易频闪，令肤色发灰发蜡",
+        "解药：拍摄时果断关掉吸顶灯，改用 30°–45° 侧前高显色柔光主灯重新塑形"
+      ],
+      "production_use_cases": [
+        "居家会议、口播影棚与线下展演人物区照明的头号避坑项",
+        "区分“空间基础照明”与“人物面光塑形”的直观教学对照"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "controlled_studio",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Identify Overhead Ceiling Raccoon-Eyes lighting traps: warn whenever the primary face illumination comes from a >65-degree ceiling downlight directly above the subject, and prescribe switching off ceiling lights in favor of a 30-45 degree elevated softbox key with CRI>=95.",
+        "negative_guardrails": "Never try to fix overhead shadows by raising camera ISO (amplifies noise without restoring eye catchlights).",
+        "parameters": {
+          "trap_angle": "75° – 90° 垂直顶光",
+          "symptom": "深黑眼窝 + 丢失眼神光",
+          "fix_action": "关顶灯 + 35° 侧前柔光",
+          "severity": "P0 必关项"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-negative-fill-moody",
+            "reason": "定向侧光+黑旗控影 vs 纯吸顶灯顶光熊猫眼",
+            "focus": "关掉吸顶灯并用黑旗压暗不需要的反光，是把廉价居家灯光变成电影感的核心分水岭。"
+          },
+          {
+            "target_id": "spa-trp-mixed-kelvin-clash",
+            "reason": "家用吸顶灯的双重破坏：几何顶光熊猫眼 + 廉价绿偏色温污染",
+            "focus": "关闭房间吸顶灯同时解决眼窝黑影与色温发绿两大顽疾，是影棚开机前的第一动作。"
+          },
+          {
+            "target_id": "spa-trp-flat-wall-hugging",
+            "reason": "新手口播两大最常见廉价感元凶：贴墙零景深 vs 顶光熊猫眼",
+            "focus": "贴墙毁掉空间层次，顶光毁掉人物面部立体感；拉开 1.8m 墙距+关顶灯开 45° 柔光即可脱胎换骨。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-three-point",
+          "spa-lgt-butterfly-clamshell",
+          "spa-lgt-negative-fill-moody",
+          "spa-trp-mixed-kelvin-clash"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-overhead-raccoon",
+      "clearance_note": "红牌反模式：开启头顶吸顶灯不仅制造熊猫眼，还会向暗面洒满杂光破坏一切精心布置的光比。"
+    },
+    {
+      "id": "spa-trp-mixed-kelvin-clash",
+      "name": "冷暖色温乱混发绿偏色陷阱",
+      "aliases": [
+        "Mixed Kelvin Color-Cast Clash Trap",
+        "色温乱混偏色陷阱"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "lighting-camera-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "布光、机位与声学踩坑"
+      ],
+      "summary": "同一张人脸上同时混入 6500K 阴天窗光、3000K 暖黄台灯与带绿偏的廉价荧光吸顶灯，导致白平衡彻底失灵——调准左边右边发橙，调准右边左边发青，后期几乎无法救回。",
+      "distinguishing_features": [
+        "同一主体面部叠加 3 种以上色温/绿品偏移（Duv）光源，形成斑驳脏肤色",
+        "廉价白光 LED/荧光管缺乏红光光谱（R9 极低），让皮肤发青发蜡",
+        "解药：人脸主/辅光严格统一单一色温（如 5200K，CRI≥95），仅把暖色留给远离脸部的背景实用灯"
+      ],
+      "production_use_cases": [
+        "多灯位影棚布光、混合采光书房与商业展厅色彩一致性验收",
+        "彻底杜绝后期调色师最头疼的“阴阳脏脸”色温污染"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "controlled_studio",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Audit lighting plots for Mixed Kelvin Color-Cast traps: flag any setup where uncalibrated daylight (6500K), warm household bulbs (3000K), and low-CRI fluorescent overheads hit the subject's face simultaneously; enforce unified CRI>=95 key/fill Kelvin and isolate warm practical accents to the background.",
+        "negative_guardrails": "Never mix un-gelled daylight windows with 3000K tungsten key lights on the same face; never shoot with Auto White Balance enabled.",
+        "parameters": {
+          "trap_mix": "6500K + 3000K + 绿偏顶灯",
+          "symptom": "阴阳脏肤色 / 后期不可逆",
+          "fix_action": "主体锁单一色温 + 手动 WB",
+          "severity": "P0 色彩红线"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-motivated-practical",
+            "reason": "色温严格同步的动机布光 vs 冷暖杂光乱混偏色陷阱",
+            "focus": "动机光要求人工主灯色温 100% 锁定窗光（如 5600K），绝不让 3000K 家用灯打到同一张脸上。"
+          },
+          {
+            "target_id": "spa-trp-overhead-raccoon",
+            "reason": "家用吸顶灯的双重破坏：几何顶光熊猫眼 + 廉价绿偏色温污染",
+            "focus": "关闭房间吸顶灯同时解决眼窝黑影与色温发绿两大顽疾，是影棚开机前的第一动作。"
+          },
+          {
+            "target_id": "spa-trp-glasses-glare",
+            "reason": "面部布光的两类翻车：角度反射糊镜片 vs 多源色温脏肤色",
+            "focus": "前者靠把灯移出 ±15° 反射锥解决；后者靠关掉杂光锁定单一高显色色温解决。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-motivated-practical",
+          "spa-lgt-practical-bg-depth",
+          "spa-lgt-three-point",
+          "spa-trp-glasses-glare"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-mixed-kelvin-clash",
+      "clearance_note": "红牌反模式：不同色温打在同一张脸上无法靠全局白平衡拉回；须关掉一切杂色家用灯并锁定手动 WB。"
+    },
+    {
+      "id": "spa-trp-glasses-glare",
+      "name": "正面环灯眼镜片死白反光陷阱",
+      "aliases": [
+        "Direct Ring-Light Glasses Glare Trap",
+        "眼镜片死白反光陷阱"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "lighting-camera-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "布光、机位与声学踩坑"
+      ],
+      "summary": "戴眼镜的讲者直接使用正对机位的环形灯或低角度正面灯，依据“入射角=反射角”定律，镜片变成两块死白光盘彻底遮住双眸，切断与观众最核心的眼神连接。",
+      "distinguishing_features": [
+        "光源位于镜头轴线 ±15° 以内且与镜面平齐时，镜片将灯盘 100% 反射进相机镜头",
+        "环形灯还会在瞳孔映出夸张空心白圈，在专业知识口播中显得廉价出戏",
+        "解药：将主灯外移至 40°–50° 侧方并抬高 35°–45°，同时让镜腿尾部微抬 3–5mm 使镜片微前倾"
+      ],
+      "production_use_cases": [
+        "眼镜佩戴者的日常口播、线上演讲、采访与视频会议布光急救",
+        "直观演示反射光学几何在布光机位中的实战应用"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "controlled_studio",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Flag Direct Ring-Light Glasses Glare traps: whenever a glasses-wearing subject faces an on-axis ring light or low frontal panel within ±15 degrees of the lens axis, prescribe moving the key softbox 45 degrees off-axis and 35-45 degrees elevated (above the reflection cone) and slightly tilting the eyeglass temples upward.",
+        "negative_guardrails": "Do not advise removing prescription glasses if the speaker cannot read the teleprompter; fix the incidence-reflection light geometry instead.",
+        "parameters": {
+          "trap_zone": "镜头轴线 ±15° 正面低灯",
+          "optical_law": "入射角 = 反射角直入镜头",
+          "fix_angle": "主灯移至 45° 侧 + 40° 高",
+          "severity": "眼镜党 P0 陷阱"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-lgt-butterfly-clamshell",
+            "reason": "0° 正面贝壳光 vs 眼镜党正面环灯反光陷阱",
+            "focus": "贝壳光对不戴眼镜者极友好，但眼镜佩戴者采用 0° 正面低灯极易反光，须外移主灯至 45° 高位。"
+          },
+          {
+            "target_id": "spa-stg-eye-level-teleprompter",
+            "reason": "齐眼提词器轴线 vs 眼镜反光陷阱的兼容性注意",
+            "focus": "提词器分光镜本身不产生镜片强反光，但若为提词器配正面环灯就会立刻糊死眼镜，主灯仍须放 45° 侧高位。"
+          },
+          {
+            "target_id": "spa-trp-mixed-kelvin-clash",
+            "reason": "面部布光的两类翻车：角度反射糊镜片 vs 多源色温脏肤色",
+            "focus": "前者靠把灯移出 ±15° 反射锥解决；后者靠关掉杂光锁定单一高显色色温解决。"
+          }
+        ],
+        "pairs_with": [
+          "spa-lgt-rembrandt-45",
+          "spa-lgt-three-point",
+          "spa-stg-eye-level-teleprompter",
+          "spa-trp-flutter-echo-box"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-glasses-glare",
+      "clearance_note": "红牌反模式：正面环灯对眼镜党几乎 100% 糊死双眼；将主灯外推至 45° 侧高位即可瞬间清零反光。"
+    },
+    {
+      "id": "spa-trp-flutter-echo-box",
+      "name": "四面光墙空房颤动回声盒陷阱",
+      "aliases": [
+        "Bare Parallel-Wall Flutter Echo Box",
+        "空房颤动回声盒"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "lighting-camera-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "布光、机位与声学踩坑"
+      ],
+      "summary": "在地板、天花板与四面裸墙全为硬质平面的空房（尤其是近正方形 3×3m 房）录音，声波在平行墙之间高速来回乒乓弹跳，形成刺耳金属感颤动回声（Flutter Echo）与嗡嗡驻波。",
+      "distinguishing_features": [
+        "站房中用力拍手一次，可听到拖尾 >0.8s 且带金属“嗡——”尾音的明显颤动回声",
+        "哪怕换上万元级电容麦，远场拾音仍会录进大量浑浊浴室感混响，后期降噪也易伤人声",
+        "解药：优先换用贴嘴 10cm 动圈麦，并在平行墙第一反射点加吸音板、厚窗帘与厚地毯"
+      ],
+      "production_use_cases": [
+        "新搬入空旷工作室/毛坯改造间开录前的声学底线排雷",
+        "对比“砸钱换贵麦”与“花小钱治声学”的真实投入产出比"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Diagnose Bare Parallel-Wall Flutter Echo Box traps: flag empty hard-surfaced rectangular/square rooms with RT60 >0.8s where parallel reflections create metallic ringing; prescribe first-reflection absorption panels, thick rug/curtains, and close-miked dynamic microphones.",
+        "negative_guardrails": "Never recommend upgrading to an expensive sensitive condenser mic inside an untreated echo box (it captures even more room reverb).",
+        "parameters": {
+          "trap_rt60": "> 0.8 – 1.2 s 金属颤音",
+          "worst_geometry": "正方/近正方全硬墙空房",
+          "fix_action": "软装/吸音板 + 贴嘴动圈麦",
+          "severity": "音频 P0 灾难"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-podcast-face-to-face",
+            "reason": "近距动圈+软垫播客桌 vs 硬墙空房回声灾难",
+            "focus": "贴嘴 10cm 动圈麦加厚绒桌垫可大幅压低房间声占比，但空房仍须补齐第一反射点吸音。"
+          },
+          {
+            "target_id": "spa-stg-first-reflection",
+            "reason": "科学声学点位治理 vs 四面裸墙空房颤动回声盒",
+            "focus": "仅覆盖 25% 关键第一反射点与墙角即可根治颤动回声，远胜盲目贴满廉价薄海绵或空房硬录。"
+          },
+          {
+            "target_id": "spa-stg-soft-furnishing-rt60",
+            "reason": "窗帘/书架/地毯软装吸音 vs 全硬面空房回声盒",
+            "focus": "在租房不打孔的前提下，厚帘+满书架+厚地毯三件套即可把 1.0s 金属回声压至舒适人声区。"
+          }
+        ],
+        "pairs_with": [
+          "spa-stg-first-reflection",
+          "spa-stg-soft-furnishing-rt60",
+          "spa-dsk-podcast-face-to-face",
+          "spa-trp-flat-wall-hugging"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-flutter-echo-box",
+      "clearance_note": "红牌反模式：空房里换越贵的电容麦录出来的回声越清晰；先铺厚地毯挂厚帘+缩麦距，音质立升两档。"
+    },
+    {
+      "id": "spa-trp-dead-end-bottleneck",
+      "name": "展陈死胡同与双向对冲堵点",
+      "aliases": [
+        "Dead-End Exhibition Bottleneck Trap",
+        "展陈死胡同堵点"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "flow-ergonomics-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "动线拥堵与工学踩坑"
+      ],
+      "summary": "把人气最高的爆款展品塞进仅有一条 <1.5m 窄口进出的三面围合凹槽，进去看展的人与看完折返的人迎面锁死，瞬间引发全馆拥堵与烦躁流失。",
+      "distinguishing_features": [
+        "单口进出死胡同（Cul-de-sac）叠加热门展品停留时间，吞吐量瞬间跌至单向通道的 1/4",
+        "后排观众被挤在窄口无法看到展品，导致大量人群直接跳过该核心展区",
+        "解药：打通一侧做成“穿行式港湾”，或将爆款移至开阔中庭/大半径弧形展台"
+      ],
+      "production_use_cases": [
+        "展览平面图评审、快闪店动线预演与商业市集摊位排布避坑",
+        "预防高客流活动现场踩踏与体验崩溃的底线动线校验"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Audit exhibition floor plans for Dead-End Bottleneck traps: flag any single-entry alcove (<2.0m opening) housing a high-dwell hero exhibit where entering and exiting crowds collide head-on, and redesign into a pass-through viewing bay or open island.",
+        "negative_guardrails": "Never place interactive demos, VR headsets, or viral photo installations at the closed end of a narrow corridor.",
+        "parameters": {
+          "trap_geometry": "单口窄进窄出死胡同",
+          "capacity_drop": "吞吐量暴跌 75%",
+          "fix_action": "改穿行湾或移至开阔中庭",
+          "severity": "展陈 P0 堵点"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-popup-queue-serpentine",
+            "reason": "单列蛇形分流+独立打卡湾 vs 爆款塞入死胡同双向对冲",
+            "focus": "同样面对网红爆款，蛇形队+外摆打卡湾保证单向高吞吐；死胡同凹槽会让进出人群迎面锁死。"
+          },
+          {
+            "target_id": "spa-flw-free-island-grid",
+            "reason": "四周通透错位岛屿群 vs 封闭单口死胡同",
+            "focus": "岛屿群四周保持 ≥1.5m 多向通道，任何单点聚人都能自然绕行，彻底免疫死胡同拥堵。"
+          },
+          {
+            "target_id": "spa-trp-entry-congestion",
+            "reason": "展陈拥堵的两类位置：内部爆款死胡同 vs 门口 0 缓冲栓塞",
+            "focus": "门口拥堵把人挡在场外，内部死胡同让场内循环瘫痪；分别靠 3m 减压区与穿行湾彻底化解。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-single-loop",
+          "spa-flw-hub-and-spoke",
+          "spa-flw-free-island-grid",
+          "spa-trp-entry-congestion"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-dead-end-bottleneck",
+      "clearance_note": "红牌反模式：任何停留时间 >30 秒的爆款展品或互动体验都严禁塞入单口死胡同。"
+    },
+    {
+      "id": "spa-trp-entry-congestion",
+      "name": "入口 0 缓冲打卡排队堵死大门",
+      "aliases": [
+        "Zero-Decompression Entry Congestion Trap",
+        "入口零缓冲堵门"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "flow-ergonomics-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "动线拥堵与工学踩坑"
+      ],
+      "summary": "把签到台、领伴手礼桌或主题背景墙直接顶在进门 1.5m 内，开场 5 分钟排队人群就倒灌出门外，不仅阻碍消防疏散，还让内部宽敞展区空无一人。",
+      "distinguishing_features": [
+        "缺失 2.5–3.5m 入口减压缓冲区，进门瞬间步速归零形成高密度塞车栓塞",
+        "门外访客看到门口水泄不通误以为满员劝退，实际场内后半区空置率高达 60%",
+        "解药：将签到/核销退至入口 3m 外侧或前置外廊分流，打卡墙移至中后段独立侧湾"
+      ],
+      "production_use_cases": [
+        "线下技术沙龙、艺术展首日开幕与快闪店开业前的入口平面图自查",
+        "配合「入口减压缓冲区」一正一反对照的现场运营铁律"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "daylight_guided",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Detect Zero-Decompression Entry Congestion traps in venue floor plans: flag check-in desks, giveaways, or photo walls placed within 2.0m of the entrance threshold, and relocate them into an offset 3m+ buffer zone or serpentine side lane.",
+        "negative_guardrails": "Never allow check-in queues to obstruct inward/outward emergency exit doors.",
+        "parameters": {
+          "trap_zone": "门内 < 1.8 m 设停留点",
+          "symptom": "门外大排长龙 + 厅内空荡",
+          "fix_action": "留 3m 减压区 + 侧置签到",
+          "severity": "活动 P0 事故源"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-decompression-zone",
+            "reason": "入口 3m 减压留白缓冲区 vs 入口 0 缓冲堵死大门陷阱",
+            "focus": "把前 2.5–3.5m 留空配 5m 处首视焦点，才能把涌入人群顺滑吸入场内而非栓塞在门框。"
+          },
+          {
+            "target_id": "spa-trp-dead-end-bottleneck",
+            "reason": "展陈拥堵的两类位置：内部爆款死胡同 vs 门口 0 缓冲栓塞",
+            "focus": "门口拥堵把人挡在场外，内部死胡同让场内循环瘫痪；分别靠 3m 减压区与穿行湾彻底化解。"
+          },
+          {
+            "target_id": "spa-trp-stage-pillar-blindspot",
+            "reason": "线下活动会场规划两大硬伤：柱后视线死角 vs 门口签到堵死",
+            "focus": "两者都源于只看“面积数字”不画 2D 视线锥与人流缓冲带，在平面图阶段 5 分钟即可提前排雷。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-decompression-zone",
+          "spa-flw-popup-queue-serpentine",
+          "spa-flw-salon-stage-mingle",
+          "spa-trp-stage-pillar-blindspot"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-entry-congestion",
+      "clearance_note": "红牌反模式：门口 2m 内绝不可放置任何需要访客停下超过 5 秒的签到、扫码或拍照设施。"
+    },
+    {
+      "id": "spa-trp-screen-window-glare",
+      "name": "显示器正对窗户镜面眩光陷阱",
+      "aliases": [
+        "Monitor Facing Window Mirror-Glare Trap",
+        "屏幕正对窗眩光"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "flow-ergonomics-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "动线拥堵与工学踩坑"
+      ],
+      "summary": "书桌背窗摆放导致高亮窗户直射玻璃/光面显示器，屏幕上出现刺眼白色窗框倒影，迫使用户把屏幕亮度开到 100% 且不断偏头躲光，半小时即引发眼胀与偏头痛。",
+      "distinguishing_features": [
+        "尤其对 MacBook / Studio Display / OLED 镜面屏杀伤力极大，暗色代码界面几乎不可读",
+        "同时叠加“视频会议背窗黑脸”双重灾难，一错毁两用",
+        "解药：将书桌顺/逆时针旋转 90° 改为垂窗侧采光，或更换全遮光蜂巢帘"
+      ],
+      "production_use_cases": [
+        "居家书房与办公室工位平面图排布的第一人体工学排雷点",
+        "解释为何“坐北朝南面门背窗”传统摆法在屏幕时代已严重失效"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "daylight_guided",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Audit study floor plans for Monitor Facing Window Glare traps: flag any desk whose screen surface directly faces an unshaded window across the room, and recommend rotating the desk 90 degrees perpendicular to the window.",
+        "negative_guardrails": "Do not advise cranking monitor brightness to 100% to fight direct window reflection (accelerates eye fatigue).",
+        "parameters": {
+          "trap_angle": "屏幕法线 0° 正对亮窗",
+          "symptom": "暗色界面反光 + 眼疲劳",
+          "fix_action": "桌位转 90° 垂直窗户",
+          "severity": "工学 P0 陷阱"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-window-perpendicular",
+            "reason": "垂窗 90° 侧采光 vs 背窗正对屏眩光的直接正反对比",
+            "focus": "同样有大窗户，桌位旋转 90° 即可从镜面反光+黑脸噩梦切换为最舒适的柔和侧自然光。"
+          },
+          {
+            "target_id": "spa-trp-backlit-window",
+            "reason": "同一扇窗引发的两种后果：镜头黑脸剪影 vs 屏幕镜面眩光",
+            "focus": "背窗就坐同时破坏摄像头画质（逆光黑脸）与屏幕观感（镜面反光），转 90° 侧窗光一箭双雕。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-window-perpendicular",
+          "spa-dsk-deep-work-single",
+          "spa-dsk-dual-coder-cockpit",
+          "spa-trp-backlit-window"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-screen-window-glare",
+      "clearance_note": "红牌反模式：玻璃屏正对亮窗无药可救，把桌子转 90° 是零成本且唯一治本的解法。"
+    },
+    {
+      "id": "spa-trp-chair-door-collision",
+      "name": "座椅后退与推门动线打架陷阱",
+      "aliases": [
+        "Chair Clearance & Door-Swing Collision",
+        "座椅与推门打架"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "flow-ergonomics-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "动线拥堵与工学踩坑"
+      ],
+      "summary": "把书桌摆在房门内开扇形弧线旁边，座椅一往后推就会挡死房门，或家人推门进来直接撞飞椅背与手肘，带来持续的潜意识不安全感（缺乏背后庇护）。",
+      "distinguishing_features": [
+        "90cm 椅背活动圆与 80–90cm 门扇开启弧严重重叠，每次开关门都须起身让道",
+        "背对房门就坐违反环境心理学“指挥位（Command Position）”，极易在深度工作时受惊分心",
+        "解药：将书桌移至门扇开启弧外且视线斜向可见房门的位置，或改装移门/外开门"
+      ],
+      "production_use_cases": [
+        "小次卧（8–10㎡）书房改造平面图最易忽略的尺寸碰撞检验",
+        "双人共处书房与办公室入口工位的安全净距红线检查"
+      ],
+      "facets": {
+        "footprint_scale": "micro_desk",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Check 2D room floor plans for Chair Clearance & Door-Swing Collisions: draw the 85cm door-swing arc and the 90cm rear chair zone; flag any geometric overlap and reposition the desk outside the swing arc with diagonal door visibility.",
+        "negative_guardrails": "Never measure desk clearance only when the chair is tucked in; always verify the occupied 90cm pull-back circle against the full 90-degree door swing.",
+        "parameters": {
+          "door_arc": "80 – 90 cm 门扇半径",
+          "chair_zone": "桌沿后 ≥ 90 cm 活动圆",
+          "overlap_rule": "两圆严禁相交",
+          "severity": "小房 P0 尺寸坑"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-dsk-dual-partner-home",
+            "reason": "双人共处书房防干扰净距 vs 座椅与门扇碰撞陷阱",
+            "focus": "双人房更易因塞入两张大桌而侵占门扇开启弧，必须先画 85cm 门弧再定双桌背靠背 160cm 净距。"
+          },
+          {
+            "target_id": "spa-dsk-micro-alcove-niche",
+            "reason": "嵌入壁龛微书房 vs 门后座椅打架陷阱",
+            "focus": "壁龛书房通过无扶手可推进桌底的紧凑椅彻底避让外部过道与门扇开启半径。"
+          },
+          {
+            "target_id": "spa-trp-cables-trip-hazard",
+            "reason": "小空间的两类物理碰撞安全隐患：门扇撞椅 vs 过道绊线翻架",
+            "focus": "平面图审核必须同时叠画 85cm 门扇弧、90cm 椅退圆与 90cm 无障碍通道三条安全红线。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-micro-alcove-niche",
+          "spa-dsk-dual-partner-home",
+          "spa-dsk-l-shape-dual-zone",
+          "spa-trp-cables-trip-hazard"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-chair-door-collision",
+      "clearance_note": "红牌反模式：平面图上看似“放得下桌子”，画上 85cm 门扇弧与 90cm 椅子后退圆就会立刻现形撞车。"
+    },
+    {
+      "id": "spa-trp-cables-trip-hazard",
+      "name": "过道横穿脚架与电源线绊倒陷阱",
+      "aliases": [
+        "Walkway Tripod & Cable Trip Hazard",
+        "过道脚架绊线陷阱"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "flow-ergonomics-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "动线拥堵与工学踩坑"
+      ],
+      "summary": "影棚或活动现场将大型 C-Stand 脚架腿伸入主通道、电源线与 HDMI 线裸露横穿地面，极易一脚绊倒拉翻万元相机与主灯，甚至造成现场人员摔伤。",
+      "distinguishing_features": [
+        "三脚架展开半径常达 90–110cm，且黑色灯架腿在暗调影棚中极难察觉",
+        "单根绷紧的电源线横跨过道就是隐形绊马索，极易拽坏昂贵机身接口",
+        "解药：小房改用桌夹/墙臂实现 0 地脚架；必须落地的脚架加沙袋、灯腿顺墙贴边，过道线缆全覆盖重型减速过线槽/黄黑胶带"
+      ],
+      "production_use_cases": [
+        "个人影棚安全巡检、线下沙龙直播机位搭建与商业片场安全红线",
+        "保护昂贵相机/灯具与访客人身安全的必备动线审计项"
+      ],
+      "facets": {
+        "footprint_scale": "room_studio",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "controlled_studio",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Audit studio and event floor plans for Walkway Tripod & Cable Trip Hazards: flag any tripod footprint or exposed power/HDMI cable crossing a walking lane (<90cm clear), and prescribe wall/desk-clamp mounts, sandbagged stands aligned along walls, and gaffer-taped cable ramps.",
+        "negative_guardrails": "Never run loose cables across doorway thresholds or dark studio aisles without heavy-duty rubber ramps or high-visibility gaffer tape.",
+        "parameters": {
+          "tripod_span": "灯架腿展开半径 90–110 cm",
+          "safety_fix": "桌夹/墙臂 + 沙袋 + 过线槽",
+          "aisle_clear": "通道保持 ≥ 90 cm 无障碍",
+          "severity": "安全/器材 P0 红线"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-back-of-house-split",
+            "reason": "后勤隐藏走线/补给廊 vs 前台过道横穿脚架与裸线陷阱",
+            "focus": "将控台、补给与电源全部压入后勤侧廊，是从架构根源消除前台过道绊线事故的最优解。"
+          },
+          {
+            "target_id": "spa-stg-studio-storage-wall",
+            "reason": "垂直 35cm 上墙收纳 vs 地面脚架与裸线绊倒陷阱",
+            "focus": "把灯架与充电线全部收进 35cm 墙面立面，是保持影棚通道 ≥90cm 无障碍的最治本做法。"
+          },
+          {
+            "target_id": "spa-trp-chair-door-collision",
+            "reason": "小空间的两类物理碰撞安全隐患：门扇撞椅 vs 过道绊线翻架",
+            "focus": "平面图审核必须同时叠画 85cm 门扇弧、90cm 椅退圆与 90cm 无障碍通道三条安全红线。"
+          }
+        ],
+        "pairs_with": [
+          "spa-dsk-command-studio-desk",
+          "spa-stg-day-night-convertible",
+          "spa-flw-back-of-house-split",
+          "spa-trp-chair-door-collision"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-cables-trip-hazard",
+      "clearance_note": "红牌反模式：暗调影棚里一根绷紧的电源线或伸出过道的灯架腿，足以在 1 秒内毁掉整场录制与万元器材。"
+    },
+    {
+      "id": "spa-trp-stage-pillar-blindspot",
+      "name": "柱子遮挡视线与音响死角陷阱",
+      "aliases": [
+        "Column Sightline & Acoustic Blindspot",
+        "结构柱视线死角陷阱"
+      ],
+      "entity_type": "spatial_antipattern",
+      "dimension": "spatial-antipatterns",
+      "branch": "flow-ergonomics-traps",
+      "taxonomy_basis": "spatial_geometry",
+      "taxonomy_path": [
+        "空间与布光反模式排雷",
+        "动线拥堵与工学踩坑"
+      ],
+      "summary": "在带承重柱的沙龙或展厅中盲目按整齐矩阵排满座椅，忽略柱体向后投射的锥形视线阴影区，导致 15–25% 观众全程盯着柱子听“画外音”，现场体验断崖式崩塌。",
+      "distinguishing_features": [
+        "每根 60×60cm 承重柱会从主屏两端向后投射出宽达 2.5–4.0m 的巨大扇形视线盲区",
+        "柱体同时阻挡主音箱直达高频声波，令盲区观众既看不清 PPT 又听不清人声细节",
+        "解药：在平面图上先画出柱体视线阴影锥并清空该区座椅（改为通道/茶歇/控台），必要时配侧挂补声屏与延时音箱"
+      ],
+      "production_use_cases": [
+        "酒店宴会厅、老厂房改造沙龙与多柱商业展厅的排座前必做几何校验",
+        "大幅提升场馆实际“有效好座率”的空间排雷指南"
+      ],
+      "facets": {
+        "footprint_scale": "hall_venue",
+        "primary_purpose": "pitfall_avoidance",
+        "light_control": "ambient_zoned",
+        "setup_cost": "rearrange_only",
+        "risk_profile": "high_antipattern"
+      },
+      "ai_invocation": {
+        "prompt": "Audit event seating floor plans for Column Sightline & Acoustic Blindspots: project sightline shadow cones from both edges of the stage/screen past every structural pillar, remove all audience seats inside the shadow cone (repurpose for aisles or AV desks), and add side-fill repeater monitors if seating wraps behind columns.",
+        "negative_guardrails": "Never sell tickets or place chairs directly behind structural columns without dedicated repeater displays and delay-synced fill speakers.",
+        "parameters": {
+          "blind_cone": "主屏两端经柱体后延阴影锥",
+          "fix_repurpose": "盲区改通道 / AV 控台 / 补盲屏",
+          "audio_fix": "柱后区加延时补声音箱",
+          "severity": "沙龙体验 P0 坑"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "spa-flw-salon-stage-mingle",
+            "reason": "无遮挡黄金视距沙龙排座 vs 忽略承重柱阴影锥的排座事故",
+            "focus": "有柱场馆排座前必须先在平面图上画满视线盲区锥并清空该区椅子，不可机械排满矩阵。"
+          },
+          {
+            "target_id": "spa-trp-entry-congestion",
+            "reason": "线下活动会场规划两大硬伤：柱后视线死角 vs 门口签到堵死",
+            "focus": "两者都源于只看“面积数字”不画 2D 视线锥与人流缓冲带，在平面图阶段 5 分钟即可提前排雷。"
+          }
+        ],
+        "pairs_with": [
+          "spa-flw-salon-stage-mingle",
+          "spa-stg-u-shape-seminar",
+          "spa-stg-fishbowl-circle",
+          "spa-trp-dead-end-bottleneck"
+        ]
+      },
+      "asset_ref": "specimen-spa-trp-stage-pillar-blindspot",
+      "clearance_note": "红牌反模式：排座前必须在 2D 平面图上拉出从屏幕左右缘切过柱体的射线，射线夹角阴影内严禁摆观众椅。"
+    }
+  ]
+}

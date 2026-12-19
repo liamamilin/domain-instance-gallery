@@ -1,0 +1,487 @@
+{
+  "gallery_id": "spatial-and-lighting",
+  "version": "3.0.0",
+  "asset_count": 60,
+  "assets": [
+    {
+      "asset_ref": "specimen-spa-dsk-deep-work-single",
+      "item_id": "spa-dsk-deep-work-single",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "桌深 <60cm 会迫使眼睛贴屏且前臂悬空；椅背距后墙须 ≥90cm 才能顺畅推拉。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-dual-coder-cockpit",
+      "item_id": "spa-dsk-dual-coder-cockpit",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "两屏接缝居中是最常见颈椎杀手；桌面宽 <140cm 时竖屏易与音箱或台灯打架。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-l-shape-dual-zone",
+      "item_id": "spa-dsk-l-shape-dual-zone",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "内角旋转直径 <100cm 会导致椅子扶手频繁撞桌沿；切忌把主屏斜塞进直角缝里。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-standing-sit-switch",
+      "item_id": "spa-dsk-standing-sit-switch",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "壁挂层板若低于 165cm 会在升桌时顶碎显示器；主机落地未留 60cm 线缆余量极易扯断接口。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-window-perpendicular",
+      "item_id": "spa-dsk-window-perpendicular",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "若窗距桌边 <40cm 且无柔光帘，西晒时段桌面照度差仍会超过 10:1，需配百叶或柔光卷帘。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-command-studio-desk",
+      "item_id": "spa-dsk-command-studio-desk",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "蜂窝纸板桌面直接上重型桌夹易压塌，需垫 3mm 钢板分散受力；椅后纵深 <1.2m 会丧失背景层次。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-micro-alcove-niche",
+      "item_id": "spa-dsk-micro-alcove-niche",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "上层吊柜深 >30cm 极易起身碰头；三面硬墙若不贴毛毡吸音板会产生明显瓮声回响。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-reading-lounge-corner",
+      "item_id": "spa-dsk-reading-lounge-corner",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "落地灯若放在椅前侧会直接直射眼球；单椅与边几间距需控制在 15–25cm 伸手可及。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-dual-partner-home",
+      "item_id": "spa-dsk-dual-partner-home",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "背靠背两桌净距 <150cm 会导致双人同时后仰撞椅；面对面同房开麦极易触发双麦啸叫回声。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-topdown-overhead-rig",
+      "item_id": "spa-dsk-topdown-overhead-rig",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "灯位若在拍摄者身后，身体会直接在画面中央投下大片黑影；悬臂无配重沙袋存在砸机风险。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-podcast-face-to-face",
+      "item_id": "spa-dsk-podcast-face-to-face",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "玻璃桌面会产生极强梳状滤波反射；两人间距 <90cm 时即使动圈麦也会出现严重双轨串音。"
+    },
+    {
+      "asset_ref": "specimen-spa-dsk-whiteboard-war-room",
+      "item_id": "spa-dsk-whiteboard-war-room",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "亮面玻璃白板在拍摄或开窗时几乎必反光；前方净距 <120cm 无法退后审视全局结构。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-three-point",
+      "item_id": "spa-lgt-three-point",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "辅光若开到与主光 1:1 会彻底抹平立体感；轮廓光未加格栅或挡旗极易在镜头产生灰雾眩光。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-rembrandt-45",
+      "item_id": "spa-lgt-rembrandt-45",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "暗侧若是白墙且距人物 <1.2m，墙面漫反射会冲淡阴影导致伦勃朗三角消失，必须挂黑布/黑旗。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-butterfly-clamshell",
+      "item_id": "spa-lgt-butterfly-clamshell",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "戴眼镜受试者易在 0° 正面灯位产生镜片反光，需抬高灯位或微调镜架倾角；下反光不可强过主灯。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-split-chiaroscuro",
+      "item_id": "spa-lgt-split-chiaroscuro",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "侧光距人物过远会导致光衰变慢、打亮后墙；须确保暗侧 1.5m 内无浅色反光面。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-book-light",
+      "item_id": "spa-lgt-book-light",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "书本光阵本身占地约 2×1.5m，9㎡ 紧凑小房极难展开；低于 150W 的灯头经两次衰减会严重欠曝。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-motivated-practical",
+      "item_id": "spa-lgt-motivated-practical",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "若人工主灯放在窗户对侧，画面会出现互相矛盾的双重鼻影，瞬间破坏自然真实感。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-two-cam-interview",
+      "item_id": "spa-lgt-two-cam-interview",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "任一机位越过 180° 轴线会导致剪辑时两人“同向看空气”；交叉灯需加格栅防止打入对面镜头。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-negative-fill-moody",
+      "item_id": "spa-lgt-negative-fill-moody",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "黑旗距脸超过 1.5m 吸光效果骤减；且必须关闭房间吸顶灯，否则顶部杂光会抵消黑旗作用。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-green-screen-even",
+      "item_id": "spa-lgt-green-screen-even",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "9㎡ 小房进深不足 4.5m 时强上绿幕几乎必现严重绿边与人物投影，建议改用实景景深虚化。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-topdown-product-tent",
+      "item_id": "spa-lgt-topdown-product-tent",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "高反光玻璃/金属表面会像镜子一样映出相机与摄影师，必须在大柔光布中间开孔或加挡光黑布。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-practical-bg-depth",
+      "item_id": "spa-lgt-practical-bg-depth",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "背景实用灯若不配调光器直接满功率点亮，会在画面中过曝成刺眼白团并抢夺人物视线。"
+    },
+    {
+      "asset_ref": "specimen-spa-lgt-compact-talking-head",
+      "item_id": "spa-lgt-compact-talking-head",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "小房间禁用 120cm 超大柔光箱与 85mm 长焦镜头；镜头距脸 <55cm 会出现明显广角畸变大鼻子。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-single-loop",
+      "item_id": "spa-flw-single-loop",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "单向通道若在爆款展品前不设退让港湾，1 个人拍照就会让整条单行线彻底堵死。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-hub-and-spoke",
+      "item_id": "spa-flw-hub-and-spoke",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "中庭占比 <20% 会退化为拥堵转盘；门洞缺乏色彩或视觉锚点区分易导致“旋转门迷向”。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-linear-gallery",
+      "item_id": "spa-flw-linear-gallery",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "超过 15m 的纯直线无停顿长廊会引发强烈“展馆疲劳”，必须靠侧湾与明暗光斑打破单调。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-free-island-grid",
+      "item_id": "spa-flw-free-island-grid",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "中心岛若高过 160cm 会遮挡后方区域导致死角冷区；岛距 <120cm 两人背身挑选即发生蹭撞。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-decompression-zone",
+      "item_id": "spa-flw-decompression-zone",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "把签到台或爆款打卡墙直接贴在进门 1.5m 内，是线下活动开门 10 分钟即堵死大门的首号元凶。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-retail-speedbump",
+      "item_id": "spa-flw-retail-speedbump",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "若入口本身强迫向左转（如墙体阻挡），必须用强地面导视光带或斜向陈列重新建立引导，不可硬套。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-cafe-third-place",
+      "item_id": "spa-flw-cafe-third-place",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "若把洗手间通道穿过深度专注区，整条静区会沦为走廊；餐桌间椅背净距须 ≥90cm。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-salon-stage-mingle",
+      "item_id": "spa-flw-salon-stage-mingle",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "首排距大屏 <2m 会导致仰视颈痛且挡住后排视线；茶歇台贴墙单面取餐易排长队，宜做双面岛台。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-popup-queue-serpentine",
+      "item_id": "spa-flw-popup-queue-serpentine",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "打卡点若放在排队入口处，拍照停留 2 分钟会让后方排起数十米长龙；蛇形道过窄 (<95cm) 轮椅无法通行。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-back-of-house-split",
+      "item_id": "spa-flw-back-of-house-split",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "后勤暗门若外开撞向宾客通道极易撞人，需改内开或缓冲移门；服务廊净宽 <1.1m 推车无法转身。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-museum-vista-axis",
+      "item_id": "spa-flw-museum-vista-axis",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "轴线中间切忌被柱子、绿植盆或临时易拉宝打断；终点亮度必须高于前段廊道才能产生视觉拉力。"
+    },
+    {
+      "asset_ref": "specimen-spa-flw-workshop-breakout",
+      "item_id": "spa-flw-workshop-breakout",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "360° 满坐圆桌会让近半数人背对讲台；桌组间距 <140cm 引导师无法穿行且相邻小组语音严重串扰。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-first-reflection",
+      "item_id": "spa-stg-first-reflection",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "廉价 2cm 鸡蛋棉只吸超高频，贴满全屋反而让声音发闷发瓮；吸音板离墙留 3cm 空腔可显著提升中低频吸收。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-camera-depth-rule",
+      "item_id": "spa-stg-camera-depth-rule",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "人物距墙若小于相机距人物，不仅背景虚化失效，主灯还会在身后墙面投出巨大僵硬头影。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-eye-level-teleprompter",
+      "item_id": "spa-stg-eye-level-teleprompter",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "提词器离脸 <70cm 时眼球左右扫动极度明显；若环境主灯直射分光镜背面会出现重影发灰。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-overhead-boom-zone",
+      "item_id": "spa-stg-overhead-boom-zone",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "麦距嘴超过 65cm 时人声迅速发远发空；层高 <2.5m 的硬顶房间须在麦上方加挂顶面吸音云板。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-multi-angle-triangle",
+      "item_id": "spa-stg-multi-angle-triangle",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "A/B 两机夹角 <25° 切换会产生难受的画面跳动感；B 机切记避开 A 机灯架入镜穿帮。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-soft-furnishing-rt60",
+      "item_id": "spa-stg-soft-furnishing-rt60",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "带玻璃门的书柜不仅不吸音反而像大镜子一样反声反光；薄款纯棉平织地毯几乎无吸音效果。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-u-shape-seminar",
+      "item_id": "spa-stg-u-shape-seminar",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "房间宽度 <4.5m 时强排 U 型会导致外圈座椅无法起身离席；超过 28 人后 U 型过长会削弱后排参与感。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-fishbowl-circle",
+      "item_id": "spa-stg-fishbowl-circle",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "外圈若密不透风不留放射缺口，听众想坐入内圈空椅时会被迫跨腿穿行，极大抑制参与意愿。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-open-office-buffer",
+      "item_id": "spa-stg-open-office-buffer",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "静音电话亭若无静音新风循环，15 分钟内 CO₂ 飙升就会沦为摆设；缓冲带柜体背面宜加贴吸音毡。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-studio-storage-wall",
+      "item_id": "spa-stg-studio-storage-wall",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "重型镜头与灯头切忌挂在无膨胀螺丝锚固的薄塑料洞洞板上；高功率电池充电区须远离布帘并留散热空隙。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-day-night-convertible",
+      "item_id": "spa-stg-day-night-convertible",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "若每次拍摄都要重新装卸柔光箱与理线，拍摄阻力会呈指数级上升；快切核心在于“只折叠不拆解”。"
+    },
+    {
+      "asset_ref": "specimen-spa-stg-hybrid-meeting-cam",
+      "item_id": "spa-stg-hybrid-meeting-cam",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "摄像头装在 85 寸大屏顶部会让远程同事全程俯视头顶；背墙若是亮窗且不拉帘会令全员变成剪影。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-backlit-window",
+      "item_id": "spa-trp-backlit-window",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：只要人物背后可见未遮光亮窗，人脸与背景光比必破 5 档，软件美颜与 HDR 均无法根治。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-flat-wall-hugging",
+      "item_id": "spa-trp-flat-wall-hugging",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：背贴白墙 <50cm 会同时毁掉光学虚化与光衰层次，挪动 1.5m 胜过换万元镜头。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-overhead-raccoon",
+      "item_id": "spa-trp-overhead-raccoon",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：开启头顶吸顶灯不仅制造熊猫眼，还会向暗面洒满杂光破坏一切精心布置的光比。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-mixed-kelvin-clash",
+      "item_id": "spa-trp-mixed-kelvin-clash",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：不同色温打在同一张脸上无法靠全局白平衡拉回；须关掉一切杂色家用灯并锁定手动 WB。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-glasses-glare",
+      "item_id": "spa-trp-glasses-glare",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：正面环灯对眼镜党几乎 100% 糊死双眼；将主灯外推至 45° 侧高位即可瞬间清零反光。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-flutter-echo-box",
+      "item_id": "spa-trp-flutter-echo-box",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：空房里换越贵的电容麦录出来的回声越清晰；先铺厚地毯挂厚帘+缩麦距，音质立升两档。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-dead-end-bottleneck",
+      "item_id": "spa-trp-dead-end-bottleneck",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：任何停留时间 >30 秒的爆款展品或互动体验都严禁塞入单口死胡同。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-entry-congestion",
+      "item_id": "spa-trp-entry-congestion",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：门口 2m 内绝不可放置任何需要访客停下超过 5 秒的签到、扫码或拍照设施。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-screen-window-glare",
+      "item_id": "spa-trp-screen-window-glare",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：玻璃屏正对亮窗无药可救，把桌子转 90° 是零成本且唯一治本的解法。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-chair-door-collision",
+      "item_id": "spa-trp-chair-door-collision",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：平面图上看似“放得下桌子”，画上 85cm 门扇弧与 90cm 椅子后退圆就会立刻现形撞车。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-cables-trip-hazard",
+      "item_id": "spa-trp-cables-trip-hazard",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：暗调影棚里一根绷紧的电源线或伸出过道的灯架腿，足以在 1 秒内毁掉整场录制与万元器材。"
+    },
+    {
+      "asset_ref": "specimen-spa-trp-stage-pillar-blindspot",
+      "item_id": "spa-trp-stage-pillar-blindspot",
+      "media_type": "svg_2d_floorplan",
+      "status": "ready",
+      "renderer": "SpaSpecimens.render",
+      "focus_note": "红牌反模式：排座前必须在 2D 平面图上拉出从屏幕左右缘切过柱体的射线，射线夹角阴影内严禁摆观众椅。"
+    }
+  ]
+}

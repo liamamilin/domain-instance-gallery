@@ -1,0 +1,206 @@
+{
+  "gallery_id": "spatial-and-lighting",
+  "version": "3.0.0",
+  "name": "空间、布光与动线布局图鉴",
+  "english_name": "Spatial, Studio & Flow Layouts",
+  "delivery_status": "complete",
+  "delivery_note": "v3.0 完整交付 · 五大正交空间、布光与动线本体、60 条 2D 俯视平面图实时 SVG 样本（100% 就绪），支持紧凑 9㎡ / 标准 20㎡ / 宽敞 45㎡+ 尺度试算、视线声学与隐患透视层及五维空间方案组合器。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与 2D 俯视 SVG 渲染器映射完整，不替代建筑消防疏散规范、电气负载安全审计或专业声学实测。",
+  "entity_types": {
+    "desk_layout": "书房与桌面布局",
+    "lighting_plot": "布光与机位俯视阵",
+    "flow_circulation": "展陈与动线流场",
+    "staging_acoustics": "声学与景深几何",
+    "spatial_antipattern": "空间与布光反模式"
+  },
+  "taxonomy_basis_labels": {
+    "spatial_geometry": "按 2D 俯视几何关系、光路/视线轴线与人流动线拓扑正交分类"
+  },
+  "dimensions": [
+    {
+      "id": "desk-ergonomics",
+      "order": 1,
+      "name": "书房与桌面人体工学",
+      "entity_type": "desk_layout",
+      "branches": [
+        {
+          "id": "desk-zoning",
+          "name": "桌面分区与视听工学"
+        },
+        {
+          "id": "creator-corners",
+          "name": "居家书房与微空间布局"
+        }
+      ]
+    },
+    {
+      "id": "studio-lighting",
+      "order": 2,
+      "name": "影棚与口播布光俯视",
+      "entity_type": "lighting_plot",
+      "branches": [
+        {
+          "id": "classic-portrait-plots",
+          "name": "经典人像与口播布光阵"
+        },
+        {
+          "id": "video-product-plots",
+          "name": "访谈、氛围与静物布光"
+        }
+      ]
+    },
+    {
+      "id": "exhibition-flow",
+      "order": 3,
+      "name": "展陈、商业与动线流场",
+      "entity_type": "flow_circulation",
+      "branches": [
+        {
+          "id": "circulation-topologies",
+          "name": "空间动线拓扑结构"
+        },
+        {
+          "id": "event-hospitality-flows",
+          "name": "沙龙、第三空间与多区流"
+        }
+      ]
+    },
+    {
+      "id": "acoustic-staging",
+      "order": 4,
+      "name": "声学、机位与景深几何",
+      "entity_type": "staging_acoustics",
+      "branches": [
+        {
+          "id": "acoustics-camera-geometry",
+          "name": "声学控制与机位景深"
+        },
+        {
+          "id": "living-meeting-staging",
+          "name": "协作空间与多功能快切"
+        }
+      ]
+    },
+    {
+      "id": "spatial-antipatterns",
+      "order": 5,
+      "name": "空间与布光反模式排雷",
+      "entity_type": "spatial_antipattern",
+      "branches": [
+        {
+          "id": "lighting-camera-traps",
+          "name": "布光、机位与声学踩坑"
+        },
+        {
+          "id": "flow-ergonomics-traps",
+          "name": "动线拥堵与工学踩坑"
+        }
+      ]
+    }
+  ],
+  "facets": {
+    "footprint_scale": {
+      "label": "最小面积门槛",
+      "values": {
+        "micro_desk": "桌面/微角（≤6㎡）",
+        "room_studio": "单房间/书房（9–25㎡）",
+        "hall_venue": "展厅/公共场馆（40㎡+）"
+      }
+    },
+    "primary_purpose": {
+      "label": "核心空间目标",
+      "values": {
+        "focus_ergonomics": "深度专注与人体工学",
+        "camera_lighting": "拍摄布光与声学出片",
+        "crowd_circulation": "人流引导与协作交互",
+        "pitfall_avoidance": "反模式诊断与排雷"
+      }
+    },
+    "light_control": {
+      "label": "光环境要求",
+      "values": {
+        "daylight_guided": "借用自然窗光",
+        "controlled_studio": "全控人工影棚光",
+        "ambient_zoned": "分区氛围/导视光"
+      }
+    },
+    "setup_cost": {
+      "label": "改造落地成本",
+      "values": {
+        "rearrange_only": "零成本挪位可落地",
+        "modular_gear": "轻装器材/家具添置",
+        "architectural_build": "硬装/专业展陈搭建"
+      }
+    },
+    "risk_profile": {
+      "label": "空间风险等级",
+      "values": {
+        "low_safe": "稳健低风险",
+        "clearance_sensitive": "对净距/层高敏感",
+        "high_antipattern": "高危反模式陷阱"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "spa-dsk-deep-work-single",
+    "spa-dsk-dual-coder-cockpit",
+    "spa-dsk-l-shape-dual-zone",
+    "spa-dsk-standing-sit-switch",
+    "spa-dsk-window-perpendicular",
+    "spa-dsk-command-studio-desk",
+    "spa-dsk-micro-alcove-niche",
+    "spa-dsk-reading-lounge-corner",
+    "spa-dsk-dual-partner-home",
+    "spa-dsk-topdown-overhead-rig",
+    "spa-dsk-podcast-face-to-face",
+    "spa-dsk-whiteboard-war-room",
+    "spa-lgt-three-point",
+    "spa-lgt-rembrandt-45",
+    "spa-lgt-butterfly-clamshell",
+    "spa-lgt-split-chiaroscuro",
+    "spa-lgt-book-light",
+    "spa-lgt-motivated-practical",
+    "spa-lgt-two-cam-interview",
+    "spa-lgt-negative-fill-moody",
+    "spa-lgt-green-screen-even",
+    "spa-lgt-topdown-product-tent",
+    "spa-lgt-practical-bg-depth",
+    "spa-lgt-compact-talking-head",
+    "spa-flw-single-loop",
+    "spa-flw-hub-and-spoke",
+    "spa-flw-linear-gallery",
+    "spa-flw-free-island-grid",
+    "spa-flw-decompression-zone",
+    "spa-flw-retail-speedbump",
+    "spa-flw-cafe-third-place",
+    "spa-flw-salon-stage-mingle",
+    "spa-flw-popup-queue-serpentine",
+    "spa-flw-back-of-house-split",
+    "spa-flw-museum-vista-axis",
+    "spa-flw-workshop-breakout",
+    "spa-stg-first-reflection",
+    "spa-stg-camera-depth-rule",
+    "spa-stg-eye-level-teleprompter",
+    "spa-stg-overhead-boom-zone",
+    "spa-stg-multi-angle-triangle",
+    "spa-stg-soft-furnishing-rt60",
+    "spa-stg-u-shape-seminar",
+    "spa-stg-fishbowl-circle",
+    "spa-stg-open-office-buffer",
+    "spa-stg-studio-storage-wall",
+    "spa-stg-day-night-convertible",
+    "spa-stg-hybrid-meeting-cam",
+    "spa-trp-backlit-window",
+    "spa-trp-flat-wall-hugging",
+    "spa-trp-overhead-raccoon",
+    "spa-trp-mixed-kelvin-clash",
+    "spa-trp-glasses-glare",
+    "spa-trp-flutter-echo-box",
+    "spa-trp-dead-end-bottleneck",
+    "spa-trp-entry-congestion",
+    "spa-trp-screen-window-glare",
+    "spa-trp-chair-door-collision",
+    "spa-trp-cables-trip-hazard",
+    "spa-trp-stage-pillar-blindspot"
+  ]
+}
