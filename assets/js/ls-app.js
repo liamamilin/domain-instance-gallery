@@ -25,11 +25,11 @@
     'product-launch': {
       label: '新品发布宣言文案',
       slots: {
-        register: 'ls-style-hemingway-iceberg',
+        register: 'ls-style-apple-launch',
         tone: 'ls-tone-manifesto-bold',
         narrative: 'ls-narr-before-after-bridge',
         rhetoric: 'ls-rhet-contrast-antithesis',
-        rhythm: 'ls-rhythm-staccato-punch',
+        rhythm: 'ls-rhythm-parallel-cadence',
       },
     },
     'spoken-script': {
@@ -59,6 +59,26 @@
         tone: 'ls-tone-accountable-apology',
         narrative: 'ls-narr-star-postmortem',
         rhetoric: 'ls-rhet-data-humanize',
+        rhythm: 'ls-rhythm-modular-scannable',
+      },
+    },
+    'founder-letter': {
+      label: '创始人致用户公开信',
+      slots: {
+        register: 'ls-style-founder-letter',
+        tone: 'ls-tone-candid-direct',
+        narrative: 'ls-narr-chronicle-milestone',
+        rhetoric: 'ls-rhet-concession-pivot',
+        rhythm: 'ls-rhythm-airy-whitespace',
+      },
+    },
+    'tech-rfc': {
+      label: '技术架构权衡 RFC',
+      slots: {
+        register: 'ls-style-tech-docs',
+        tone: 'ls-tone-skeptical-analytical',
+        narrative: 'ls-narr-tradeoff-matrix',
+        rhetoric: 'ls-rhet-concession-pivot',
         rhythm: 'ls-rhythm-modular-scannable',
       },
     },
@@ -717,8 +737,12 @@
       warnings.push(`场景冲突：「${tone.name}」要求零修饰诚恳认错，搭配「${reg.name}」的锋利/营销感容易被误读为不真诚公关。`);
     }
 
-    if (reg && reg.id === 'ls-style-ap-newswire' && tone && (tone.id === 'ls-tone-witty-dry' || tone.id === 'ls-tone-provocative-contrarian')) {
-      warnings.push(`视角冲突：「${reg.name}」要求第三人称客观播报，与「${tone.name}」的强主观锋芒相悖。`);
+    if (reg && reg.id === 'ls-style-ap-newswire' && tone && (tone.id === 'ls-tone-witty-dry' || tone.id === 'ls-tone-provocative-contrarian' || tone.id === 'ls-tone-candid-direct')) {
+      warnings.push(`视角冲突：「${reg.name}」要求第三人称客观播报，与「${tone.name}」的强主观或第一人称直言相悖。`);
+    }
+
+    if (reg && reg.id === 'ls-style-product-ux-microcopy' && rhy && (rhy.id === 'ls-rhythm-flowing-periodic' || rhy.id === 'ls-rhythm-parallel-cadence')) {
+      warnings.push(`界面载体冲突：「${reg.name}」要求像素级极简与一步动作指引，搭配「${rhy.name}」的长复句或演讲排比会严重撑爆界面空间。`);
     }
 
     return warnings;
@@ -731,7 +755,7 @@
       .filter((x) => x.item);
 
     if (selected.length === 0) {
-      return '// 请先在主列表中点击「+ 选入配方」，或直接载入顶部 4 套黄金写作配方预设，系统将自动组装完整的跨维度 AI System Prompt。';
+      return '// 请先在主列表中点击「+ 选入配方」，或直接载入顶部 8 套黄金写作配方预设，系统将自动组装完整的跨维度 AI System Prompt。';
     }
 
     const lines = [

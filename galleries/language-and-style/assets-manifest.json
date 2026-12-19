@@ -1,6 +1,6 @@
 {
   "gallery_id": "language-and-style",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "assets": [
     {
       "asset_ref": "specimen-ls-style-mckinsey-brief",
@@ -103,6 +103,56 @@
       "focus_note": "首句反常识钩子 + 单句成段 + 可转发金句"
     },
     {
+      "asset_ref": "specimen-ls-style-apple-launch",
+      "item_id": "ls-style-apple-launch",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "定义新标准 + 感官物理动词 + 减法溢价感"
+    },
+    {
+      "asset_ref": "specimen-ls-style-ap-newswire",
+      "item_id": "ls-style-ap-newswire",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "首句 5W1H 事实导语 + 第三人称 + 引语归属"
+    },
+    {
+      "asset_ref": "specimen-ls-style-feynman-explainer",
+      "item_id": "ls-style-feynman-explainer",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "生活直觉破题 + 底层机制拆解 + 零黑话浓缩"
+    },
+    {
+      "asset_ref": "specimen-ls-style-product-ux-microcopy",
+      "item_id": "ls-style-product-ux-microcopy",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "像素级极简 + 动词前置 + 明确下一步动作"
+    },
+    {
+      "asset_ref": "specimen-ls-style-founder-letter",
+      "item_id": "ls-style-founder-letter",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "第一人称坦陈取舍 + 自曝纠结 + 长期主义定锚"
+    },
+    {
       "asset_ref": "specimen-ls-tone-clinical-objective",
       "item_id": "ls-tone-clinical-objective",
       "media_type": "annotated-text-specimen",
@@ -193,6 +243,56 @@
       "focus_note": "量化拖延代价 + 明确截止时点 + 极简动作指令"
     },
     {
+      "asset_ref": "specimen-ls-tone-diplomatic-tactful",
+      "item_id": "ls-tone-diplomatic-tactful",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "对齐共同目标 + 坚定清晰边界 + 体面替代方案"
+    },
+    {
+      "asset_ref": "specimen-ls-tone-accountable-apology",
+      "item_id": "ls-tone-accountable-apology",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "首句零借口担责 + 透明根因 + 明确止损补偿"
+    },
+    {
+      "asset_ref": "specimen-ls-tone-socratic-mentor",
+      "item_id": "ls-tone-socratic-mentor",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "提供诊断棱镜 + 精准引导追问 + 尊重自主判断"
+    },
+    {
+      "asset_ref": "specimen-ls-tone-candid-direct",
+      "item_id": "ls-tone-candid-direct",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "去粉饰直指事实 + 对事不对人 + 清晰边界期望"
+    },
+    {
+      "asset_ref": "specimen-ls-tone-curious-exploratory",
+      "item_id": "ls-tone-curious-exploratory",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "阶段性工作假设 + 坦诚暴露开放问题 + 邀请共创"
+    },
+    {
       "asset_ref": "specimen-ls-narr-scqa",
       "item_id": "ls-narr-scqa",
       "media_type": "annotated-text-specimen",
@@ -271,6 +371,46 @@
       "renderer": "assets/js/ls-specimens.js#render",
       "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
       "focus_note": "困局 → 真实试错低谷 → 关键顿悟 → 蜕变结果"
+    },
+    {
+      "asset_ref": "specimen-ls-narr-inverted-pyramid",
+      "item_id": "ls-narr-inverted-pyramid",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "首句全量核心事实 → 关键细节 → 末段延伸背景"
+    },
+    {
+      "asset_ref": "specimen-ls-narr-star-postmortem",
+      "item_id": "ls-narr-star-postmortem",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "基线瓶颈 → 关键机制动作 → 前后量化结果闭环"
+    },
+    {
+      "asset_ref": "specimen-ls-narr-tradeoff-matrix",
+      "item_id": "ls-narr-tradeoff-matrix",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "对称拆解多方案利弊 → 明确权重 → 推荐与回退条件"
+    },
+    {
+      "asset_ref": "specimen-ls-narr-chronicle-milestone",
+      "item_id": "ls-narr-chronicle-milestone",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "3 个演进拐点（曾有效 → 规模失效 → 今日必然跃迁）"
     },
     {
       "asset_ref": "specimen-ls-rhet-concrete-analogy",
@@ -353,6 +493,36 @@
       "focus_note": "高潮处压低音量 + 轻描淡写反差收束"
     },
     {
+      "asset_ref": "specimen-ls-rhet-myth-vs-reality",
+      "item_id": "ls-rhet-myth-vs-reality",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "精准命名直觉迷思 + 干脆反转 + 底层因果佐证"
+    },
+    {
+      "asset_ref": "specimen-ls-rhet-aphorism-compression",
+      "item_id": "ls-rhet-aphorism-compression",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "抽离具体细节 + 10–22 字原创底层原则压轴"
+    },
+    {
+      "asset_ref": "specimen-ls-rhet-concession-pivot",
+      "item_id": "ls-rhet-concession-pivot",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "抢先承认真实代价 + 因果转折锁定核心价值"
+    },
+    {
       "asset_ref": "specimen-ls-rhythm-staccato-punch",
       "item_id": "ls-rhythm-staccato-punch",
       "media_type": "annotated-text-specimen",
@@ -413,106 +583,6 @@
       "focus_note": "严格平行词性开头 + 单条单意原子化压缩"
     },
     {
-      "asset_ref": "specimen-ls-style-apple-launch",
-      "item_id": "ls-style-apple-launch",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "定义新标准 + 感官物理动词 + 减法溢价感"
-    },
-    {
-      "asset_ref": "specimen-ls-style-ap-newswire",
-      "item_id": "ls-style-ap-newswire",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "首句 5W1H 事实导语 + 第三人称 + 引语归属"
-    },
-    {
-      "asset_ref": "specimen-ls-style-feynman-explainer",
-      "item_id": "ls-style-feynman-explainer",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "生活直觉破题 + 底层机制拆解 + 零黑话浓缩"
-    },
-    {
-      "asset_ref": "specimen-ls-tone-diplomatic-tactful",
-      "item_id": "ls-tone-diplomatic-tactful",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "对齐共同目标 + 坚定清晰边界 + 体面替代方案"
-    },
-    {
-      "asset_ref": "specimen-ls-tone-accountable-apology",
-      "item_id": "ls-tone-accountable-apology",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "首句零借口担责 + 透明根因 + 明确止损补偿"
-    },
-    {
-      "asset_ref": "specimen-ls-tone-socratic-mentor",
-      "item_id": "ls-tone-socratic-mentor",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "提供诊断棱镜 + 精准引导追问 + 尊重自主判断"
-    },
-    {
-      "asset_ref": "specimen-ls-narr-inverted-pyramid",
-      "item_id": "ls-narr-inverted-pyramid",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "首句全量核心事实 → 关键细节 → 末段延伸背景"
-    },
-    {
-      "asset_ref": "specimen-ls-narr-star-postmortem",
-      "item_id": "ls-narr-star-postmortem",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "基线瓶颈 → 关键机制动作 → 前后量化结果闭环"
-    },
-    {
-      "asset_ref": "specimen-ls-rhet-myth-vs-reality",
-      "item_id": "ls-rhet-myth-vs-reality",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "精准命名直觉迷思 + 干脆反转 + 底层因果佐证"
-    },
-    {
-      "asset_ref": "specimen-ls-rhet-aphorism-compression",
-      "item_id": "ls-rhet-aphorism-compression",
-      "media_type": "annotated-text-specimen",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/ls-specimens.js#render",
-      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
-      "focus_note": "抽离具体细节 + 10–22 字原创底层原则压轴"
-    },
-    {
       "asset_ref": "specimen-ls-rhythm-airy-whitespace",
       "item_id": "ls-rhythm-airy-whitespace",
       "media_type": "annotated-text-specimen",
@@ -521,6 +591,16 @@
       "renderer": "assets/js/ls-specimens.js#render",
       "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
       "focus_note": "1–2 句独立成段 + 无标签大留白 + 放慢阅读流速"
+    },
+    {
+      "asset_ref": "specimen-ls-rhythm-parallel-cadence",
+      "item_id": "ls-rhythm-parallel-cadence",
+      "media_type": "annotated-text-specimen",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/ls-specimens.js#render",
+      "license": "CC0-1.0 (Original controlled-variable Chinese text specimen)",
+      "focus_note": "3 拍同构句头层层递进 + 末句破格释放势能"
     }
   ]
 }

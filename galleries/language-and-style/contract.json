@@ -1,9 +1,9 @@
 {
   "gallery_id": "language-and-style",
   "name": "语言与文风图鉴",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "delivery_status": "complete",
-  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交语言本体、10 个子分支、52 条规范实例（104 份双母题控制变量文本样本 + 52 组对称易混对照 + 6 套黄金写作配方），100% 本地实时可用。",
+  "delivery_note": "完整交付（v3.0）：覆盖 5 大正交语言本体、10 个子分支、60 条规范实例（120 份双母题控制变量文本样本 + 全量对照 >= 2、零搭配孤岛 + 8 套零冲突黄金写作配方），100% 本地实时可用。",
   "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表示范文本的文采、语感精度与专业代表性已通过人工验收。",
   "scope": {
     "core_object": "面向 AI 写作与专业表达的可感知、可对照、可组合、可调用的语言与文风原型。",
@@ -42,8 +42,14 @@
       "name": "文风与体裁",
       "entity_type": "writing_style",
       "branches": [
-        { "id": "editorial-pro", "name": "专业与出版体" },
-        { "id": "literary-media", "name": "叙事与传播体" }
+        {
+          "id": "editorial-pro",
+          "name": "专业与出版体"
+        },
+        {
+          "id": "literary-media",
+          "name": "叙事与传播体"
+        }
       ]
     },
     {
@@ -52,8 +58,14 @@
       "name": "语气与人设姿态",
       "entity_type": "tone_voice",
       "branches": [
-        { "id": "rational-authoritative", "name": "理性与权威姿态" },
-        { "id": "relational-expressive", "name": "共情与锋芒姿态" }
+        {
+          "id": "rational-authoritative",
+          "name": "理性与权威姿态"
+        },
+        {
+          "id": "relational-expressive",
+          "name": "共情与锋芒姿态"
+        }
       ]
     },
     {
@@ -62,8 +74,14 @@
       "name": "叙事结构与推进骨架",
       "entity_type": "narrative_structure",
       "branches": [
-        { "id": "persuasion-logic", "name": "说服与论证骨架" },
-        { "id": "story-sequence", "name": "故事与时间骨架" }
+        {
+          "id": "persuasion-logic",
+          "name": "说服与论证骨架"
+        },
+        {
+          "id": "story-sequence",
+          "name": "故事与时间骨架"
+        }
       ]
     },
     {
@@ -72,8 +90,14 @@
       "name": "表达技法与修辞装置",
       "entity_type": "rhetorical_device",
       "branches": [
-        { "id": "clarity-framing", "name": "降维与重构技法" },
-        { "id": "sensory-impact", "name": "画面与留白技法" }
+        {
+          "id": "clarity-framing",
+          "name": "降维与重构技法"
+        },
+        {
+          "id": "sensory-impact",
+          "name": "画面与留白技法"
+        }
       ]
     },
     {
@@ -82,7 +106,10 @@
       "name": "句式节奏与呼吸密度",
       "entity_type": "rhythm_pacing",
       "branches": [
-        { "id": "pacing-architecture", "name": "句长与呼吸控制" }
+        {
+          "id": "pacing-architecture",
+          "name": "句长与呼吸控制"
+        }
       ]
     }
   ],
@@ -142,6 +169,8 @@
     "ls-style-apple-launch",
     "ls-style-ap-newswire",
     "ls-style-feynman-explainer",
+    "ls-style-product-ux-microcopy",
+    "ls-style-founder-letter",
     "ls-tone-clinical-objective",
     "ls-tone-decisive-executive",
     "ls-tone-skeptical-analytical",
@@ -154,6 +183,8 @@
     "ls-tone-diplomatic-tactful",
     "ls-tone-accountable-apology",
     "ls-tone-socratic-mentor",
+    "ls-tone-candid-direct",
+    "ls-tone-curious-exploratory",
     "ls-narr-scqa",
     "ls-narr-prep-pyramid",
     "ls-narr-pas-copy",
@@ -164,6 +195,8 @@
     "ls-narr-hero-journey-compact",
     "ls-narr-inverted-pyramid",
     "ls-narr-star-postmortem",
+    "ls-narr-tradeoff-matrix",
+    "ls-narr-chronicle-milestone",
     "ls-rhet-concrete-analogy",
     "ls-rhet-steelman-reframe",
     "ls-rhet-contrast-antithesis",
@@ -174,12 +207,14 @@
     "ls-rhet-understatement-punch",
     "ls-rhet-myth-vs-reality",
     "ls-rhet-aphorism-compression",
+    "ls-rhet-concession-pivot",
     "ls-rhythm-staccato-punch",
     "ls-rhythm-long-short-wave",
     "ls-rhythm-modular-scannable",
     "ls-rhythm-flowing-periodic",
     "ls-rhythm-dialogue-qa",
     "ls-rhythm-listicle-atomic",
-    "ls-rhythm-airy-whitespace"
+    "ls-rhythm-airy-whitespace",
+    "ls-rhythm-parallel-cadence"
   ]
 }
