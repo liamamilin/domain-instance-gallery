@@ -215,6 +215,12 @@ def validate_module(
     elif combined_js:
         still_missing = []
         for ref in sorted(ready_refs):
+            m = manifest_by_ref.get(ref) or {}
+            if m.get("medium") == "raster_image":
+                rf = m.get("raster_file") or ""
+                if not rf or not (ROOT / rf).exists() or (ROOT / rf).stat().st_size <= 0:
+                    errors.append(f"[{module_id}] {ref}: missing or empty raster_file '{rf}'")
+                continue
             iid = ref.replace("specimen-", "", 1)
             if (
                 f"'{ref}'" not in combined_js

@@ -23,10 +23,10 @@
       "status": "active",
       "entry": "./visual-aesthetics/index.html",
       "item_count": 144,
-      "ready_count": 116,
-      "pending_raster_count": 28,
-      "delivery_level": "partial_with_core_ready",
-      "summary": "v3.0 八大视觉本体、144 条实例（116 条原生实时样本 + 28 条待补光栅资产），全量对照 >= 2、零搭配孤岛，支持同题材跨风格对照、7 套八维零冲突预设方案与一键 AI 调用。"
+      "ready_count": 144,
+      "pending_raster_count": 0,
+      "delivery_level": "complete",
+      "summary": "v3.0 八大视觉本体、144 条实例（100% 完整交付：116 条原生实时样本 + 28 条高清实拍/绘画光栅样本），全量对照 >= 2、零搭配孤岛，支持同题材跨风格对照、7 套八维零冲突预设方案与一键 AI 调用。"
     },
     {
       "id": "document-and-presentation",

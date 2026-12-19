@@ -2,8 +2,8 @@
   "gallery_id": "visual-aesthetics",
   "version": "3.0.0",
   "total_count": 144,
-  "ready_count": 116,
-  "pending_raster_count": 28,
+  "ready_count": 144,
+  "pending_raster_count": 0,
   "items": [
     {
       "id": "va-style-renaissance",
@@ -16,7 +16,7 @@
       ],
       "branch": "classical-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以线性焦点透视、金字塔稳定构图、解剖比例精准与晕涂柔光（Sfumato）为核心的 15–16 世纪西方古典美学。",
       "facets": {
         "contrast": "medium",
@@ -78,7 +78,8 @@
       ],
       "asset_ref": "specimen-va-style-renaissance",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-renaissance.jpg"
     },
     {
       "id": "va-style-baroque",
@@ -91,7 +92,7 @@
       ],
       "branch": "classical-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以剧烈明暗对照（Chiaroscuro）、漆黑深渊背景、斜向动势与浓郁丝绒金红质感构成的 17 世纪强戏剧古典风格。",
       "facets": {
         "contrast": "high",
@@ -157,7 +158,8 @@
       ],
       "asset_ref": "specimen-va-style-baroque",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-baroque.jpg"
     },
     {
       "id": "va-style-rococo",
@@ -170,7 +172,7 @@
       ],
       "branch": "classical-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以轻盈高调粉彩（婴儿蓝、淡蔷薇、奶油金）、非对称 C/S 形贝壳卷草曲线与柔光丝绸质感为特征的 18 世纪优雅装饰风格。",
       "facets": {
         "contrast": "low",
@@ -231,7 +233,8 @@
       ],
       "asset_ref": "specimen-va-style-rococo",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-rococo.jpg"
     },
     {
       "id": "va-style-neoclassicism",
@@ -244,7 +247,7 @@
       ],
       "branch": "classical-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以古希腊罗马雕塑般锐利清晰的轮廓、冷静克制的色彩与水平/对称宏大架构反叛洛可可浮华的 18–19 世纪理性古典风格。",
       "facets": {
         "contrast": "medium",
@@ -303,7 +306,8 @@
       ],
       "asset_ref": "specimen-va-style-neoclassicism",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-neoclassicism.jpg"
     },
     {
       "id": "va-style-impressionism",
@@ -316,7 +320,7 @@
       ],
       "branch": "modern-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以可见的短促并置色点笔触（Broken Color）、户外瞬息自然光与蓝紫彩色阴影取代黑色轮廓的 19 世纪光色革命风格。",
       "facets": {
         "contrast": "medium",
@@ -378,7 +382,8 @@
       ],
       "asset_ref": "specimen-va-style-impressionism",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-impressionism.jpg"
     },
     {
       "id": "va-style-post-impressionism",
@@ -391,7 +396,7 @@
       ],
       "branch": "modern-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "在印象派明亮色彩基础上重新强化主观情绪、粗重轮廓线与富有韵律感的旋涡或几何色块笔触。",
       "facets": {
         "contrast": "high",
@@ -453,7 +458,8 @@
       ],
       "asset_ref": "specimen-va-style-post-impressionism",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-post-impressionism.jpg"
     },
     {
       "id": "va-style-expressionism",
@@ -466,7 +472,7 @@
       ],
       "branch": "modern-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以刻意夸张扭曲的锐角造型、激烈刺眼的非自然撞色与粗犷狂放笔触/刀痕直接外化内心情绪冲击。",
       "facets": {
         "contrast": "high",
@@ -526,7 +532,8 @@
       ],
       "asset_ref": "specimen-va-style-expressionism",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-expressionism.jpg"
     },
     {
       "id": "va-style-cubism",
@@ -539,7 +546,7 @@
       ],
       "branch": "modern-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "打破单一焦点透视，将主体拆解为正面、侧面与顶面同时并置的几何棱面与浅空间拼贴结构。",
       "facets": {
         "contrast": "medium",
@@ -601,7 +608,8 @@
       ],
       "asset_ref": "specimen-va-style-cubism",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-cubism.jpg"
     },
     {
       "id": "va-style-surrealism",
@@ -614,7 +622,7 @@
       ],
       "branch": "modern-art",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "用高度逼真清晰的写实光影与材质，将逻辑上不可能共存的物体、尺度与空间（如悬浮巨石、无尽地平线、异质置换）冷静并置。",
       "facets": {
         "contrast": "high",
@@ -673,7 +681,8 @@
       ],
       "asset_ref": "specimen-va-style-surrealism",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-surrealism.jpg"
     },
     {
       "id": "va-style-pop-art",
@@ -845,7 +854,7 @@
       "branch": "eastern-aesthetics",
       "taxonomy_basis": "historical_consensus",
       "taxonomy_note": "本条目聚焦中国水墨的整体美学语法（留白造境、墨分五色、散点透视与诗书画印）；具体笔墨渲染媒介见「08 图像表现技法 → 水墨晕染技法」。",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以「计白当黑」的虚实留白、焦浓重淡清「墨分五色」、散点透视与朱红印章落款构成的东方写意视觉体系。",
       "facets": {
         "contrast": "high",
@@ -904,7 +913,8 @@
       ],
       "asset_ref": "specimen-va-style-chinese-ink",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-chinese-ink.jpg"
     },
     {
       "id": "va-style-gongbi-aesthetic",
@@ -917,7 +927,7 @@
       ],
       "branch": "eastern-aesthetics",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以极细匀称的毛笔墨线勾勒轮廓，在熟绢/熟宣上经多次矿物颜料分染罩染形成的典雅精微东方装饰美学。",
       "facets": {
         "contrast": "medium",
@@ -974,7 +984,8 @@
       ],
       "asset_ref": "specimen-va-style-gongbi-aesthetic",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-gongbi-aesthetic.jpg"
     },
     {
       "id": "va-style-dunhuang",
@@ -987,7 +998,7 @@
       ],
       "branch": "eastern-aesthetics",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "融合中原线描与西域凹凸晕染，以青金石蓝、石绿、土红、金箔与风化泥壁斑驳肌理铸就的瑰丽丝路壁画美学。",
       "facets": {
         "contrast": "high",
@@ -1044,7 +1055,8 @@
       ],
       "asset_ref": "specimen-va-style-dunhuang",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-dunhuang.jpg"
     },
     {
       "id": "va-style-ukiyo-e",
@@ -1057,7 +1069,7 @@
       ],
       "branch": "eastern-aesthetics",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以均匀墨线勾边、无投影纯平色块、木版擦印渐变（Bokashi）与戏剧性近景裁切构图著称的江户木刻版画美学。",
       "facets": {
         "contrast": "high",
@@ -1117,7 +1129,8 @@
       ],
       "asset_ref": "specimen-va-style-ukiyo-e",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-ukiyo-e.jpg"
     },
     {
       "id": "va-style-swiss-international",
@@ -2081,7 +2094,7 @@
       ],
       "branch": "contemporary-digital",
       "taxonomy_basis": "industry_convention",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以潮湿雨夜高密都市、高饱和霓虹青/洋红/琥珀反光、密集全息招牌与暗沉工业机械细节构建的反乌托邦科幻视觉。",
       "facets": {
         "contrast": "high",
@@ -2138,7 +2151,8 @@
       ],
       "asset_ref": "specimen-va-style-cyberpunk",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-cyberpunk.jpg"
     },
     {
       "id": "va-style-vaporwave",
@@ -2448,7 +2462,7 @@
       ],
       "branch": "illustration-aesthetics",
       "taxonomy_basis": "industry_convention",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以柔和圆润造型、可见水粉/彩铅手绘笔触、温暖童话光感与富有故事细节的亲切场景构成的绘本插画美学。",
       "facets": {
         "contrast": "low",
@@ -2505,7 +2519,8 @@
       ],
       "asset_ref": "specimen-va-style-picture-book",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-picture-book.jpg"
     },
     {
       "id": "va-style-scientific-illustration",
@@ -2518,7 +2533,7 @@
       ],
       "branch": "illustration-aesthetics",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以客观精准的形态解剖细节、干净纯白/米黄图版底色、精细点画排线与编号拉丁文标注构成的 18–19 世纪自然史图鉴美学。",
       "facets": {
         "contrast": "medium",
@@ -2576,7 +2591,8 @@
       ],
       "asset_ref": "specimen-va-style-scientific-illustration",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-scientific-illustration.jpg"
     },
     {
       "id": "va-style-film-analog",
@@ -2589,7 +2605,7 @@
       ],
       "branch": "photographic-visual",
       "taxonomy_basis": "industry_convention",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以有机银盐颗粒、柔和滚落的高光（Highlight Rolloff）、微微抬起的暗部黑位与胶片标志性暖黄/青绿偏色构成的经典模拟影像质感。",
       "facets": {
         "contrast": "medium",
@@ -2656,7 +2672,8 @@
       ],
       "asset_ref": "specimen-va-style-film-analog",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-film-analog.jpg"
     },
     {
       "id": "va-style-bw-documentary",
@@ -2669,7 +2686,7 @@
       ],
       "branch": "photographic-visual",
       "taxonomy_basis": "industry_convention",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "彻底剥离色彩干扰，以丰富黑白灰阶、果断硬影构图与真实「决定性瞬间」抓拍直击人物情绪与空间结构的纪实影像美学。",
       "facets": {
         "contrast": "high",
@@ -2731,7 +2748,8 @@
       ],
       "asset_ref": "specimen-va-style-bw-documentary",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-bw-documentary.jpg"
     },
     {
       "id": "va-style-cinematic-teal-orange",
@@ -2744,7 +2762,7 @@
       ],
       "branch": "photographic-visual",
       "taxonomy_basis": "industry_convention",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以 2.39:1 宽银幕画幅、冷青暗部与暖琥珀高光（Teal & Orange）互补调色、浅景深散景与层次化大气光影构建的叙事影像美学。",
       "facets": {
         "contrast": "high",
@@ -2805,7 +2823,8 @@
       ],
       "asset_ref": "specimen-va-style-cinematic-teal-orange",
       "origin": "v2_added",
-      "supports_subjects": true
+      "supports_subjects": true,
+      "raster_file": "assets/raster/va-style-cinematic-teal-orange.jpg"
     },
     {
       "id": "va-palette-bauhaus-primary",
@@ -6304,7 +6323,7 @@
       ],
       "branch": "natural-organic",
       "taxonomy_basis": "industry_convention",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以自然细密鹅卵石皮纹、温润油脂包浆光泽与干邑棕/深褐厚重触感构成的经典手工皮具材质。",
       "facets": {
         "contrast": "medium",
@@ -6358,7 +6377,8 @@
         "自然本体材质"
       ],
       "asset_ref": "specimen-va-mat-raw-leather",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-mat-raw-leather.jpg"
     },
     {
       "id": "va-mat-matte-clay",
@@ -8696,7 +8716,7 @@
       ],
       "branch": "traditional-media",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以石墨铅笔或木炭条在素描纸上通过平行/交叉排线（Hatching）、擦笔揉擦与留白高光表现形体结构与明暗调子的经典单色绘制技法。",
       "facets": {
         "contrast": "medium",
@@ -8749,7 +8769,8 @@
         "传统绘画媒介"
       ],
       "asset_ref": "specimen-va-tech-pencil-sketch",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-tech-pencil-sketch.jpg"
     },
     {
       "id": "va-tech-watercolor",
@@ -8762,7 +8783,7 @@
       ],
       "branch": "traditional-media",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以水为稀释媒介、依靠透明颜料在水彩纸上自然扩散、层层罩染与水痕边缘（Blooms）形成清透空灵质感的绘画技法。",
       "facets": {
         "contrast": "low",
@@ -8820,7 +8841,8 @@
         "传统绘画媒介"
       ],
       "asset_ref": "specimen-va-tech-watercolor",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-tech-watercolor.jpg"
     },
     {
       "id": "va-tech-oil-impasto",
@@ -8833,7 +8855,7 @@
       ],
       "branch": "traditional-media",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以浓郁黏稠油画颜料借猪鬃刷与刮刀层层堆叠（Impasto），在亚麻画布上留下真实三维笔触厚度与微润油彩光泽的经典厚重媒介。",
       "facets": {
         "contrast": "high",
@@ -8886,7 +8908,8 @@
         "传统绘画媒介"
       ],
       "asset_ref": "specimen-va-tech-oil-impasto",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-tech-oil-impasto.jpg"
     },
     {
       "id": "va-tech-gouache-acrylic",
@@ -8899,7 +8922,7 @@
       ],
       "branch": "traditional-media",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "高遮盖力、干后呈天鹅绒般纯哑光粉质平面的不透明水性颜料技法，兼得饱满平整色块与温柔手绘笔触边缘。",
       "facets": {
         "contrast": "medium",
@@ -8952,7 +8975,8 @@
         "传统绘画媒介"
       ],
       "asset_ref": "specimen-va-tech-gouache-acrylic",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-tech-gouache-acrylic.jpg"
     },
     {
       "id": "va-tech-ink-wash",
@@ -8966,7 +8990,7 @@
       "branch": "traditional-media",
       "taxonomy_basis": "historical_consensus",
       "taxonomy_note": "本条目聚焦水墨作为图像渲染媒介的笔触与渗化物理特性（枯湿浓淡、宣纸渗化），与「01 视觉风格 → 中国水墨美学」的整体文化构图体系区分。",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以碳素墨汁与清水在吸水性生宣上的快速渗化、浓淡破墨与枯笔飞白表现明暗与动态张力的单色水墨渲染媒介。",
       "facets": {
         "contrast": "high",
@@ -9019,7 +9043,8 @@
         "传统绘画媒介"
       ],
       "asset_ref": "specimen-va-tech-ink-wash",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-tech-ink-wash.jpg"
     },
     {
       "id": "va-tech-fine-line-ink",
@@ -9169,7 +9194,7 @@
       ],
       "branch": "printmaking-collage",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "用尖锐雕刀在金属铜板上刻出极细弧形凹槽填墨压印的凹版印刷技法，线条精准如钞票与古籍插图，自带古典权威与微缩精工感。",
       "facets": {
         "contrast": "high",
@@ -9222,7 +9247,8 @@
         "版画、拼贴与点彩"
       ],
       "asset_ref": "specimen-va-tech-copperplate-engraving",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-tech-copperplate-engraving.jpg"
     },
     {
       "id": "va-tech-screenprint",
@@ -9509,7 +9535,7 @@
       ],
       "branch": "digital-3d-photo",
       "taxonomy_basis": "industry_convention",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "基于物理光学追踪（Raytracing / Global Illumination）与 PBR 材质球渲染出的真实三维立体画面，涵盖温润极简黏土 3D 与高精度工业写实渲染。",
       "facets": {
         "contrast": "medium",
@@ -9562,7 +9588,8 @@
         "数字、三维与摄影"
       ],
       "asset_ref": "specimen-va-tech-3d-clay-pbr",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-tech-3d-clay-pbr.jpg"
     },
     {
       "id": "va-tech-photographic-capture",
@@ -9575,7 +9602,7 @@
       ],
       "branch": "digital-3d-photo",
       "taxonomy_basis": "historical_consensus",
-      "asset_status": "pending_raster",
+      "asset_status": "ready",
       "summary": "以真实光学镜头成像物理为核心——依赖焦段透视、光圈景深虚化（Bokeh）、快门动态模糊与真实传感器/胶片宽容度记录世界的写实媒介。",
       "facets": {
         "contrast": "medium",
@@ -9628,7 +9655,8 @@
         "数字、三维与摄影"
       ],
       "asset_ref": "specimen-va-tech-photographic-capture",
-      "origin": "v2_added"
+      "origin": "v2_added",
+      "raster_file": "assets/raster/va-tech-photographic-capture.jpg"
     },
     {
       "id": "va-light-golden-hour",

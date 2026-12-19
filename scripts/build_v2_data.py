@@ -280,7 +280,13 @@ def build():
         if item.get("asset_status") == "pending_raster":
             iid = item["id"]
             cand = None
-            for rel in (f"assets/raster/{iid}.png", f"assets/raster/{iid}-object.png", f"assets/raster/{iid}-scene.png", f"assets/raster/{iid}-portrait.png"):
+            for rel in (
+                f"assets/raster/{iid}.jpg",
+                f"assets/raster/{iid}.png",
+                f"assets/raster/{iid}-object.png",
+                f"assets/raster/{iid}-scene.png",
+                f"assets/raster/{iid}-portrait.png",
+            ):
                 if (ROOT / rel).exists() and (ROOT / rel).stat().st_size > 0:
                     cand = rel
                     break
@@ -446,10 +452,19 @@ def build():
     ]
     ready_cnt = sum(1 for x in all_items if x["asset_status"] == "ready")
     pend_cnt = sum(1 for x in all_items if x["asset_status"] == "pending_raster")
-    contract["delivery_note"] = (
-        f"V3 完整交付：覆盖八大基础视觉维度共 {len(all_items)} 条规范实例（{ready_cnt}/{len(all_items)} 就绪，{pend_cnt} 待补光栅），"
-        "全图谱双向对照度 >= 2、零 pairs_with 孤立项，配 7 套零冲突八维视觉方案预设。"
-    )
+    raster_cnt = sum(1 for x in all_items if x.get("raster_file"))
+    native_cnt = ready_cnt - raster_cnt
+    contract["delivery_status"] = "complete" if pend_cnt == 0 else "partial_with_core_ready"
+    if pend_cnt == 0:
+        contract["delivery_note"] = (
+            f"V3 完整交付：覆盖八大基础视觉维度共 {len(all_items)} 条规范实例（{ready_cnt}/{len(all_items)} 100% 就绪：{native_cnt} 原生实时 + {raster_cnt} 高清光栅），"
+            "全图谱双向对照度 >= 2、零 pairs_with 孤立项，配 7 套零冲突八维视觉方案预设。"
+        )
+    else:
+        contract["delivery_note"] = (
+            f"V3 交付：覆盖八大基础视觉维度共 {len(all_items)} 条规范实例（{ready_cnt}/{len(all_items)} 就绪，{pend_cnt} 待补光栅），"
+            "全图谱双向对照度 >= 2、零 pairs_with 孤立项，配 7 套零冲突八维视觉方案预设。"
+        )
     contract["coverage_checklist"] = [x["id"] for x in all_items]
     (VA_DIR / "contract.json").write_text(
         json.dumps(contract, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

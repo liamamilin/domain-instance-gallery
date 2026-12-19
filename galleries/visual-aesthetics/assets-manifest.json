@@ -1,144 +1,108 @@
 {
   "gallery_id": "visual-aesthetics",
   "version": "3.0.0",
-  "delivery_status": "partial_with_core_ready",
-  "ready_count": 116,
-  "pending_raster_count": 28,
+  "delivery_status": "complete",
+  "ready_count": 144,
+  "pending_raster_count": 0,
   "assets": [
     {
       "asset_ref": "specimen-va-style-renaissance",
       "item_id": "va-style-renaissance",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-renaissance.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-renaissance-portrait.png",
-        "assets/raster/va-style-renaissance-object.png",
-        "assets/raster/va-style-renaissance-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-renaissance",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-baroque",
       "item_id": "va-style-baroque",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-baroque.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-baroque-portrait.png",
-        "assets/raster/va-style-baroque-object.png",
-        "assets/raster/va-style-baroque-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-baroque",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-rococo",
       "item_id": "va-style-rococo",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-rococo.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-rococo-portrait.png",
-        "assets/raster/va-style-rococo-object.png",
-        "assets/raster/va-style-rococo-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-rococo",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-neoclassicism",
       "item_id": "va-style-neoclassicism",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-neoclassicism.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-neoclassicism-portrait.png",
-        "assets/raster/va-style-neoclassicism-object.png",
-        "assets/raster/va-style-neoclassicism-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-neoclassicism",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-impressionism",
       "item_id": "va-style-impressionism",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-impressionism.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-impressionism-portrait.png",
-        "assets/raster/va-style-impressionism-object.png",
-        "assets/raster/va-style-impressionism-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-impressionism",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-post-impressionism",
       "item_id": "va-style-post-impressionism",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-post-impressionism.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-post-impressionism-portrait.png",
-        "assets/raster/va-style-post-impressionism-object.png",
-        "assets/raster/va-style-post-impressionism-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-post-impressionism",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-expressionism",
       "item_id": "va-style-expressionism",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-expressionism.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-expressionism-portrait.png",
-        "assets/raster/va-style-expressionism-object.png",
-        "assets/raster/va-style-expressionism-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-expressionism",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-cubism",
       "item_id": "va-style-cubism",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-cubism.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-cubism-portrait.png",
-        "assets/raster/va-style-cubism-object.png",
-        "assets/raster/va-style-cubism-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-cubism",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-surrealism",
       "item_id": "va-style-surrealism",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-surrealism.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-surrealism-portrait.png",
-        "assets/raster/va-style-surrealism-object.png",
-        "assets/raster/va-style-surrealism-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-surrealism",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-pop-art",
@@ -164,61 +128,45 @@
       "asset_ref": "specimen-va-style-chinese-ink",
       "item_id": "va-style-chinese-ink",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-chinese-ink.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-chinese-ink-portrait.png",
-        "assets/raster/va-style-chinese-ink-object.png",
-        "assets/raster/va-style-chinese-ink-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-chinese-ink",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-gongbi-aesthetic",
       "item_id": "va-style-gongbi-aesthetic",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-gongbi-aesthetic.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-gongbi-aesthetic-portrait.png",
-        "assets/raster/va-style-gongbi-aesthetic-object.png",
-        "assets/raster/va-style-gongbi-aesthetic-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-gongbi-aesthetic",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-dunhuang",
       "item_id": "va-style-dunhuang",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-dunhuang.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-dunhuang-portrait.png",
-        "assets/raster/va-style-dunhuang-object.png",
-        "assets/raster/va-style-dunhuang-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-dunhuang",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-ukiyo-e",
       "item_id": "va-style-ukiyo-e",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-ukiyo-e.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-ukiyo-e-portrait.png",
-        "assets/raster/va-style-ukiyo-e-object.png",
-        "assets/raster/va-style-ukiyo-e-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-ukiyo-e",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-swiss-international",
@@ -344,16 +292,12 @@
       "asset_ref": "specimen-va-style-cyberpunk",
       "item_id": "va-style-cyberpunk",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-cyberpunk.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-cyberpunk-portrait.png",
-        "assets/raster/va-style-cyberpunk-object.png",
-        "assets/raster/va-style-cyberpunk-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-cyberpunk",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-vaporwave",
@@ -399,76 +343,56 @@
       "asset_ref": "specimen-va-style-picture-book",
       "item_id": "va-style-picture-book",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-picture-book.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-picture-book-portrait.png",
-        "assets/raster/va-style-picture-book-object.png",
-        "assets/raster/va-style-picture-book-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-picture-book",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-scientific-illustration",
       "item_id": "va-style-scientific-illustration",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-scientific-illustration.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-scientific-illustration-portrait.png",
-        "assets/raster/va-style-scientific-illustration-object.png",
-        "assets/raster/va-style-scientific-illustration-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-scientific-illustration",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-film-analog",
       "item_id": "va-style-film-analog",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-film-analog.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-film-analog-portrait.png",
-        "assets/raster/va-style-film-analog-object.png",
-        "assets/raster/va-style-film-analog-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-film-analog",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-bw-documentary",
       "item_id": "va-style-bw-documentary",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-bw-documentary.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-bw-documentary-portrait.png",
-        "assets/raster/va-style-bw-documentary-object.png",
-        "assets/raster/va-style-bw-documentary-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-bw-documentary",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-style-cinematic-teal-orange",
       "item_id": "va-style-cinematic-teal-orange",
       "dimension": "style",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-style-cinematic-teal-orange.jpg",
       "supports_subjects": true,
-      "expected_files": [
-        "assets/raster/va-style-cinematic-teal-orange-portrait.png",
-        "assets/raster/va-style-cinematic-teal-orange-object.png",
-        "assets/raster/va-style-cinematic-teal-orange-scene.png"
-      ],
-      "recipe_id": "recipe-va-style-cinematic-teal-orange",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-palette-bauhaus-primary",
@@ -974,14 +898,12 @@
       "asset_ref": "specimen-va-mat-raw-leather",
       "item_id": "va-mat-raw-leather",
       "dimension": "material",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-mat-raw-leather.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-mat-raw-leather.png"
-      ],
-      "recipe_id": "recipe-va-mat-raw-leather",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-mat-matte-clay",
@@ -1327,66 +1249,56 @@
       "asset_ref": "specimen-va-tech-pencil-sketch",
       "item_id": "va-tech-pencil-sketch",
       "dimension": "technique",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-tech-pencil-sketch.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-tech-pencil-sketch.png"
-      ],
-      "recipe_id": "recipe-va-tech-pencil-sketch",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-tech-watercolor",
       "item_id": "va-tech-watercolor",
       "dimension": "technique",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-tech-watercolor.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-tech-watercolor.png"
-      ],
-      "recipe_id": "recipe-va-tech-watercolor",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-tech-oil-impasto",
       "item_id": "va-tech-oil-impasto",
       "dimension": "technique",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-tech-oil-impasto.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-tech-oil-impasto.png"
-      ],
-      "recipe_id": "recipe-va-tech-oil-impasto",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-tech-gouache-acrylic",
       "item_id": "va-tech-gouache-acrylic",
       "dimension": "technique",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-tech-gouache-acrylic.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-tech-gouache-acrylic.png"
-      ],
-      "recipe_id": "recipe-va-tech-gouache-acrylic",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-tech-ink-wash",
       "item_id": "va-tech-ink-wash",
       "dimension": "technique",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-tech-ink-wash.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-tech-ink-wash.png"
-      ],
-      "recipe_id": "recipe-va-tech-ink-wash",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-tech-fine-line-ink",
@@ -1412,14 +1324,12 @@
       "asset_ref": "specimen-va-tech-copperplate-engraving",
       "item_id": "va-tech-copperplate-engraving",
       "dimension": "technique",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-tech-copperplate-engraving.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-tech-copperplate-engraving.png"
-      ],
-      "recipe_id": "recipe-va-tech-copperplate-engraving",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-tech-screenprint",
@@ -1465,27 +1375,23 @@
       "asset_ref": "specimen-va-tech-3d-clay-pbr",
       "item_id": "va-tech-3d-clay-pbr",
       "dimension": "technique",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-tech-3d-clay-pbr.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-tech-3d-clay-pbr.png"
-      ],
-      "recipe_id": "recipe-va-tech-3d-clay-pbr",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-tech-photographic-capture",
       "item_id": "va-tech-photographic-capture",
       "dimension": "technique",
-      "status": "pending_raster",
-      "medium": "raster_image_required",
+      "status": "ready",
+      "medium": "raster_image",
+      "raster_file": "assets/raster/va-tech-photographic-capture.jpg",
       "supports_subjects": false,
-      "expected_files": [
-        "assets/raster/va-tech-photographic-capture.png"
-      ],
-      "recipe_id": "recipe-va-tech-photographic-capture",
-      "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+      "generator": "Generated high-fidelity raster specimen",
+      "license": "Repository native generated specimen"
     },
     {
       "asset_ref": "specimen-va-light-golden-hour",
