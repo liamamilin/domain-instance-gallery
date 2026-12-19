@@ -1,6 +1,6 @@
 {
   "gallery_id": "document-and-presentation",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "assets": [
     {
       "asset_ref": "specimen-dp-slide-hero-title",
@@ -123,6 +123,66 @@
       "focus_note": "高权重观点句 + 底部明确 Next Step 行动条"
     },
     {
+      "asset_ref": "specimen-dp-slide-agenda-toc",
+      "item_id": "dp-slide-agenda-toc",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-agenda-toc",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "32/68 左导语右编号议程 + 时长/页码右对齐"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-layered-architecture",
+      "item_id": "dp-slide-layered-architecture",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-layered-architecture",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "4 层水平堆叠能力带 + 右侧纵向横切治理柱"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-device-mockup",
+      "item_id": "dp-slide-device-mockup",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-device-mockup",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "58% 极简设备框 + 3 编号热点对应右侧价值标注"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-team-grid",
+      "item_id": "dp-slide-team-grid",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-team-grid",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "4 等宽人物卡 + 统一裁切头像 + 履历背书底条"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-pricing-tiers",
+      "item_id": "dp-slide-pricing-tiers",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-pricing-tiers",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "3 列定价阶梯 + 中间推荐列高亮 + 对齐权益行"
+    },
+    {
+      "asset_ref": "specimen-dp-slide-case-spotlight",
+      "item_id": "dp-slide-case-spotlight",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-case-spotlight",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "45% 客户原声证言 + 55% 落地结果量化条"
+    },
+    {
       "asset_ref": "specimen-dp-brief-exec-memo",
       "item_id": "dp-brief-exec-memo",
       "media_type": "html-svg-layout",
@@ -181,6 +241,26 @@
       "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-comparison-matrix",
       "license": "CC0-1.0 (Original code-generated layout archetype)",
       "focus_note": "对称评估矩阵 + 推荐列高亮 + 符号化评分"
+    },
+    {
+      "asset_ref": "specimen-dp-brief-business-canvas",
+      "item_id": "dp-brief-business-canvas",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-business-canvas",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "经典 9 宫格非对称战略骨架 + 底部成本/收入双栏"
+    },
+    {
+      "asset_ref": "specimen-dp-brief-postmortem-rca",
+      "item_id": "dp-brief-postmortem-rca",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-brief-postmortem-rca",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "SEV 事故眉栏 + 分钟级时间线 + 5-Why 根因与防复发表"
     },
     {
       "asset_ref": "specimen-dp-report-two-col-academic",
@@ -243,6 +323,56 @@
       "focus_note": "顶部 3-KPI 成果条 + 挑战/方案/结果三段叙事"
     },
     {
+      "asset_ref": "specimen-dp-report-academic-poster",
+      "item_id": "dp-report-academic-poster",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-academic-poster",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "横版 A0 三栏展板 + 中栏核心结果大图 + QR 入口"
+    },
+    {
+      "asset_ref": "specimen-dp-report-cornell-handout",
+      "item_id": "dp-report-cornell-handout",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-cornell-handout",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "28% 左线索栏 + 72% 右笔记区 + 底部 18% 总结框"
+    },
+    {
+      "asset_ref": "specimen-dp-report-exam-worksheet",
+      "item_id": "dp-report-exam-worksheet",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-exam-worksheet",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "考生评分眉栏 + 悬挂题号分值 + 预留作答区"
+    },
+    {
+      "asset_ref": "specimen-dp-report-architecture-rfc",
+      "item_id": "dp-report-architecture-rfc",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-architecture-rfc",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "RFC 状态元信息表 + 架构图示 + 备选方案权衡表"
+    },
+    {
+      "asset_ref": "specimen-dp-report-annual-financial",
+      "item_id": "dp-report-annual-financial",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-annual-financial",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "4 维财务亮点带 + 双横线精密财务表 + 审计口径附注"
+    },
+    {
       "asset_ref": "specimen-dp-profile-ats-single",
       "item_id": "dp-profile-ats-single",
       "media_type": "html-svg-layout",
@@ -291,6 +421,26 @@
       "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-media-kit",
       "license": "CC0-1.0 (Original code-generated layout archetype)",
       "focus_note": "定位头图 + 4 维受众数据条 + 合作方案底栏"
+    },
+    {
+      "asset_ref": "specimen-dp-profile-proposal-cover",
+      "item_id": "dp-profile-proposal-cover",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-proposal-cover",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "客户定制抬头 + 下半区范围/周期/预算三联摘要"
+    },
+    {
+      "asset_ref": "specimen-dp-profile-exec-bio",
+      "item_id": "dp-profile-exec-bio",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-exec-bio",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "34% 肖像背书侧栏 + 66% 第三人称叙事传记与议题"
     },
     {
       "asset_ref": "specimen-dp-news-editorial-digest",
@@ -353,86 +503,6 @@
       "focus_note": "文档受控眉栏 + 分阶段实体勾选框 + 关键闸门警示"
     },
     {
-      "asset_ref": "specimen-dp-slide-agenda-toc",
-      "item_id": "dp-slide-agenda-toc",
-      "media_type": "html-svg-layout",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-agenda-toc",
-      "license": "CC0-1.0 (Original code-generated layout archetype)",
-      "focus_note": "32/68 左导语右编号议程 + 时长/页码右对齐"
-    },
-    {
-      "asset_ref": "specimen-dp-slide-layered-architecture",
-      "item_id": "dp-slide-layered-architecture",
-      "media_type": "html-svg-layout",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-layered-architecture",
-      "license": "CC0-1.0 (Original code-generated layout archetype)",
-      "focus_note": "4 层水平堆叠能力带 + 右侧纵向横切治理柱"
-    },
-    {
-      "asset_ref": "specimen-dp-slide-device-mockup",
-      "item_id": "dp-slide-device-mockup",
-      "media_type": "html-svg-layout",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-device-mockup",
-      "license": "CC0-1.0 (Original code-generated layout archetype)",
-      "focus_note": "58% 极简设备框 + 3 编号热点对应右侧价值标注"
-    },
-    {
-      "asset_ref": "specimen-dp-slide-team-grid",
-      "item_id": "dp-slide-team-grid",
-      "media_type": "html-svg-layout",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/dp-specimens.js#specimen-dp-slide-team-grid",
-      "license": "CC0-1.0 (Original code-generated layout archetype)",
-      "focus_note": "4 等宽人物卡 + 统一裁切头像 + 履历背书底条"
-    },
-    {
-      "asset_ref": "specimen-dp-report-academic-poster",
-      "item_id": "dp-report-academic-poster",
-      "media_type": "html-svg-layout",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-academic-poster",
-      "license": "CC0-1.0 (Original code-generated layout archetype)",
-      "focus_note": "横版 A0 三栏展板 + 中栏核心结果大图 + QR 入口"
-    },
-    {
-      "asset_ref": "specimen-dp-report-cornell-handout",
-      "item_id": "dp-report-cornell-handout",
-      "media_type": "html-svg-layout",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-cornell-handout",
-      "license": "CC0-1.0 (Original code-generated layout archetype)",
-      "focus_note": "28% 左线索栏 + 72% 右笔记区 + 底部 18% 总结框"
-    },
-    {
-      "asset_ref": "specimen-dp-report-exam-worksheet",
-      "item_id": "dp-report-exam-worksheet",
-      "media_type": "html-svg-layout",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/dp-specimens.js#specimen-dp-report-exam-worksheet",
-      "license": "CC0-1.0 (Original code-generated layout archetype)",
-      "focus_note": "考生评分眉栏 + 悬挂题号分值 + 预留作答区"
-    },
-    {
-      "asset_ref": "specimen-dp-profile-proposal-cover",
-      "item_id": "dp-profile-proposal-cover",
-      "media_type": "html-svg-layout",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/dp-specimens.js#specimen-dp-profile-proposal-cover",
-      "license": "CC0-1.0 (Original code-generated layout archetype)",
-      "focus_note": "客户定制抬头 + 下半区范围/周期/预算三联摘要"
-    },
-    {
       "asset_ref": "specimen-dp-news-social-carousel",
       "item_id": "dp-news-social-carousel",
       "media_type": "html-svg-layout",
@@ -491,6 +561,46 @@
       "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-contract-clauses",
       "license": "CC0-1.0 (Original code-generated layout archetype)",
       "focus_note": "多级悬挂条款编号 + 页码防篡改 + 双栏签署区"
+    },
+    {
+      "asset_ref": "specimen-dp-formal-press-release",
+      "item_id": "dp-formal-press-release",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-press-release",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "IMMEDIATE RELEASE 眉栏 + 标准电头 + 文末 Boilerplate & ###"
+    },
+    {
+      "asset_ref": "specimen-dp-formal-policy-memo",
+      "item_id": "dp-formal-policy-memo",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-policy-memo",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "受控元信息表 + 编号制度条文 + 底部修订历史审计表"
+    },
+    {
+      "asset_ref": "specimen-dp-formal-sow-deliverables",
+      "item_id": "dp-formal-sow-deliverables",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-sow-deliverables",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "验收标准表 + 里程碑付款表 + Out-of-Scope 边界与签署区"
+    },
+    {
+      "asset_ref": "specimen-dp-formal-certificate-award",
+      "item_id": "dp-formal-certificate-award",
+      "media_type": "html-svg-layout",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/dp-specimens.js#specimen-dp-formal-certificate-award",
+      "license": "CC0-1.0 (Original code-generated layout archetype)",
+      "focus_note": "横版双层礼序边框 + 居中受奖人焦点 + 中央印章与双签字区"
     }
   ]
 }

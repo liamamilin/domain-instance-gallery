@@ -46,10 +46,10 @@
       ],
       "status": "active",
       "entry": "./document-and-presentation/index.html",
-      "item_count": 49,
-      "ready_count": 49,
+      "item_count": 60,
+      "ready_count": 60,
       "delivery_level": "complete",
-      "summary": "v2.0 六大知识交付物本体、49 条本地实时版式原型（100% 完整交付），新增正式商务单据与学术教学版式，支持一键透视栏格比例、并列对比、4 套多页演示流预设与一键 AI 调用。"
+      "summary": "v3.0 六大知识交付物本体、60 条本地实时版式原型（100% 完整交付），补齐定价阶梯、案例聚光灯、商业画布、故障复盘、技术 RFC、年报财报、高管简介、新闻通稿、政策备忘录、SOW 交付表与荣誉证书，全量对照 >= 2、零搭配孤岛，支持栏格透视、7 套零警告多页流预设与一键 AI 调用。"
     },
     {
       "id": "language-and-style",

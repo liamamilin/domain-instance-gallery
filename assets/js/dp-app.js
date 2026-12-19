@@ -15,7 +15,9 @@
       'dp-slide-agenda-toc',
       'dp-slide-exec-summary',
       'dp-slide-device-mockup',
+      'dp-slide-case-spotlight',
       'dp-slide-kpi-hero',
+      'dp-slide-pricing-tiers',
       'dp-slide-layered-architecture',
       'dp-slide-team-grid',
       'dp-slide-quote-cta',
@@ -27,11 +29,31 @@
       'dp-slide-two-column-compare',
       'dp-slide-chart-insight',
       'dp-slide-timeline-roadmap',
+      'dp-slide-quote-cta',
     ],
     'product-launch': [
       'dp-brief-exec-memo',
       'dp-brief-prd-onepager',
+      'dp-report-architecture-rfc',
       'dp-brief-project-status',
+    ],
+    'commercial-proposal': [
+      'dp-profile-proposal-cover',
+      'dp-formal-sow-deliverables',
+      'dp-formal-invoice-quote',
+      'dp-formal-contract-clauses',
+    ],
+    'academic-course': [
+      'dp-report-two-col-academic',
+      'dp-report-cornell-handout',
+      'dp-report-exam-worksheet',
+      'dp-profile-academic-cv',
+    ],
+    'incident-ops': [
+      'dp-brief-postmortem-rca',
+      'dp-formal-meeting-minutes',
+      'dp-formal-policy-memo',
+      'dp-news-sop-checklist',
     ],
   };
 
@@ -595,6 +617,28 @@
         warnings.push('当前全幻灯片序列未以「金句引述与行动收束页」结尾，建议增加明确 Next Step 收束页。');
       }
     }
+    // 连续重复页型检测
+    const dupPages = [];
+    for (let i = 1; i < flowItems.length; i++) {
+      if (flowItems[i].id === flowItems[i - 1].id) {
+        dupPages.push(`P${i}-P${i + 1}（${flowItems[i].name}）`);
+      }
+    }
+    if (dupPages.length > 0) {
+      warnings.push(`相邻页面连续重复同一版式（${dupPages.join('、')}），容易造成视觉疲劳，建议插入过渡页或切换版式节奏。`);
+    }
+    // 幻灯片高密度连续疲劳检测
+    if (allSlides && flowItems.length >= 3) {
+      let denseStreak = 0;
+      let maxDenseStreak = 0;
+      for (const it of flowItems) {
+        if (it.facets.density === 'dense') { denseStreak++; maxDenseStreak = Math.max(maxDenseStreak, denseStreak); }
+        else denseStreak = 0;
+      }
+      if (maxDenseStreak >= 3) {
+        warnings.push(`连续出现 ${maxDenseStreak} 页高信息密度幻灯片，现场演讲易导致观众认知过载，建议穿插留白过渡页或大数字 KPI 页缓和节奏。`);
+      }
+    }
     return warnings;
   }
 
@@ -629,10 +673,13 @@
             <p style="margin:0 0 10px;font-weight:700;color:var(--ink);">尚未添加任何页面</p>
             <p style="margin:0 0 14px;font-size:12.5px;">可以直接载入下方经典骨架，或在主列表中点击「+ 加入流」自由拼接。</p>
             <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
-              <button type="button" class="btn-primary" data-flow-preset="strategy-deck">载入 6 页战略汇报流</button>
-              <button type="button" class="btn-outline" data-flow-preset="pitch-deck">载入 8 页融资路演流</button>
-              <button type="button" class="btn-outline" data-flow-preset="tech-review">载入 6 页技术架构评审</button>
-              <button type="button" class="btn-outline" data-flow-preset="product-launch">载入 3 件套产品立项包</button>
+              <button type="button" class="btn-primary" data-flow-preset="strategy-deck">6 页战略汇报流</button>
+              <button type="button" class="btn-outline" data-flow-preset="pitch-deck">10 页融资路演流</button>
+              <button type="button" class="btn-outline" data-flow-preset="tech-review">7 页技术评审流</button>
+              <button type="button" class="btn-outline" data-flow-preset="product-launch">产品研发 4 件套</button>
+              <button type="button" class="btn-outline" data-flow-preset="commercial-proposal">商务签约 4 件套</button>
+              <button type="button" class="btn-outline" data-flow-preset="academic-course">学术教学 4 件套</button>
+              <button type="button" class="btn-outline" data-flow-preset="incident-ops">运维复盘 4 件套</button>
             </div>
           </div>`
         : `<div class="flow-sequence-list">${flowItems
@@ -939,6 +986,7 @@
   }
 
   window.__DP_APP_API__ = {
+    FLOW_PRESETS,
     analyzeFlow,
     buildFlowMasterPrompt,
     getState: () => state,

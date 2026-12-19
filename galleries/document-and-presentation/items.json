@@ -1,6 +1,6 @@
 {
   "gallery_id": "document-and-presentation",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "items": [
     {
       "id": "dp-slide-hero-title",
@@ -308,6 +308,16 @@
             "target_id": "dp-slide-device-mockup",
             "reason": "两者常用于讲解产品三大卖点",
             "focus": "样机标注页围绕同一张真实软件界面做局部拆解；三支柱页用于抽象概念或无单一界面的三大战略能力。"
+          },
+          {
+            "target_id": "dp-slide-pricing-tiers",
+            "reason": "两者都采用三列并列等宽卡片骨架",
+            "focus": "三支柱页用于平等阐述三大能力/卖点（三列权重相等）；定价梯度页通过价格递增与中间推荐列抬升引导商业转化。"
+          },
+          {
+            "target_id": "dp-news-social-carousel",
+            "reason": "两者都将观点拆解为精炼的短句卡片",
+            "focus": "社媒滑屏卡片是 1:1/4:5 竖屏单点连续翻页（首帧强钩子、末帧收藏 CTA）；三支柱页是 16:9 宽屏同屏并列展示三项框架。"
           }
         ],
         "pairs_with": [
@@ -366,6 +376,11 @@
             "target_id": "dp-slide-two-column-compare",
             "reason": "两者都用于方案对比与定位决策",
             "focus": "二栏对照用于单一对象或两方案逐项 PK；四象限矩阵通过两条正交坐标轴同时定位 5–8 个选项。"
+          },
+          {
+            "target_id": "dp-brief-comparison-matrix",
+            "reason": "两者都用于多选项综合评估与决策",
+            "focus": "四象限矩阵通过 2 个核心连续变量直观呈现空间分布；选型对比单页通过 6–8 个离散维度打分表做详尽横向核对。"
           }
         ],
         "pairs_with": [
@@ -429,6 +444,11 @@
             "target_id": "dp-slide-layered-architecture",
             "reason": "两者都由多个模块化矩形块组成",
             "focus": "分层架构页强调严格的上下层级依赖与横切柱；便当盒总览强调大小面积权重展示亮点，不表达调用层级。"
+          },
+          {
+            "target_id": "dp-brief-business-canvas",
+            "reason": "两者都是多模块不等大矩形网格总览",
+            "focus": "商业模式画布遵循固定 9 宫格战略框架（价值主张居中 + 底部成本/收入）；便当盒总览是自由面积权重的发布会亮点页。"
           }
         ],
         "pairs_with": [
@@ -487,6 +507,11 @@
             "target_id": "dp-slide-chart-insight",
             "reason": "两者都是数据汇报核心页型",
             "focus": "KPI 大数字页聚焦 1–3 个结果数字制造震撼；左图右洞见页展示趋势过程与归因分析。"
+          },
+          {
+            "target_id": "dp-report-annual-financial",
+            "reason": "两者都突出展示核心业绩与财务数字",
+            "focus": "KPI 大数字页在 16:9 演讲中只放 1–3 个震撼数字；财报综述页在竖版 A4 严谨披露完整多年财务明细表与会计附注。"
           }
         ],
         "pairs_with": [
@@ -739,12 +764,395 @@
             "target_id": "dp-slide-hero-title",
             "reason": "两者都有高留白和大字重心",
             "focus": "封面页位于开场宣告主题；金句收束页位于尾声沉淀观点并给出明确 Next Step 行动指令。"
+          },
+          {
+            "target_id": "dp-slide-case-spotlight",
+            "reason": "两者都包含醒目的大号引语元素",
+            "focus": "金句收束页用于整场演讲尾声沉淀核心观点与 Next Step；客户案例证言页将客户高管原声与前后量化 ROI 指标绑定作商业实证。"
           }
         ],
         "pairs_with": [
           "dp-slide-hero-title",
           "dp-slide-exec-summary",
           "dp-profile-media-kit"
+        ]
+      }
+    },
+    {
+      "id": "dp-slide-agenda-toc",
+      "name": "目录与议程页",
+      "aliases": [
+        "Agenda / TOC Slide",
+        "Session Roadmap"
+      ],
+      "entity_type": "slide_layout",
+      "dimension": "slide",
+      "branch": "opening-structure",
+      "taxonomy_path": [
+        "幻灯片核心页型",
+        "开场与结构页"
+      ],
+      "summary": "在封面之后建立整场汇报的心智地图，以 3–5 项编号章节与预计时长管理听众注意力预期。",
+      "distinguishing_features": [
+        "左侧放汇报总旨与总时长（约 32%），右侧纵向排列 3–5 条编号议程项（约 68%）",
+        "每条议程由等宽大序号（01–05）+ 加粗章节名 + 1 行核心交付/时长标尺构成",
+        "支持在后续章节复用为“当前高亮进度目录”，强化长汇报方向感"
+      ],
+      "production_use_cases": [
+        "超过 10 页的正式汇报第 2 页",
+        "客户提案与评审会开场议程",
+        "课程/工作坊全天大纲"
+      ],
+      "facets": {
+        "aspect": "widescreen_16_9",
+        "density": "sparse",
+        "structure": "multi_col",
+        "visual_ratio": "text_led",
+        "reading_mode": "glance"
+      },
+      "asset_ref": "specimen-dp-slide-agenda-toc",
+      "ai_invocation": {
+        "prompt": "Design a 16:9 Presentation Agenda / Table of Contents slide: split asymmetrically 32% left / 68% right. Left column features a bold 'AGENDA' title, 1-line meeting objective, and total duration badge; right column lists 4 to 5 numbered chapters (01–05) separated by crisp horizontal hairlines, each with a bold title, 1-line preview, and right-aligned time/page indicator.",
+        "negative_guardrails": "禁止列出超过 6 条细碎小节；禁止只写空洞序号不写章节核心议题。",
+        "parameters": {
+          "aspect_ratio": "16:9",
+          "split_ratio": "32% Intro / 68% Index",
+          "max_chapters": "3–5 items",
+          "indicators": "Monospace index + time/page"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-slide-section-divider",
+            "reason": "两者都用于交代汇报结构与章节推进",
+            "focus": "目录议程页位于开场一次性展示全局章节与时长；章节过场页位于中途以反色大序号制造单章切换停顿。"
+          },
+          {
+            "target_id": "dp-slide-exec-summary",
+            "reason": "两者常作为汇报第 2 页出现",
+            "focus": "目录议程页只交代“接下来讲什么顺序”；执行摘要页直接给出“最终结论与核心证据”，高管汇报优先用后者。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-hero-title",
+          "dp-slide-section-divider",
+          "dp-slide-exec-summary"
+        ]
+      }
+    },
+    {
+      "id": "dp-slide-layered-architecture",
+      "name": "分层架构堆叠页",
+      "aliases": [
+        "Layered Architecture Stack",
+        "System Layers Slide"
+      ],
+      "entity_type": "slide_layout",
+      "dimension": "slide",
+      "branch": "argument-comparison",
+      "taxonomy_path": [
+        "幻灯片核心页型",
+        "论证与对比页"
+      ],
+      "summary": "以自底向上的 3–4 层水平堆叠带清晰表达技术栈、平台能力分层或商业生态依赖关系。",
+      "distinguishing_features": [
+        "3–4 条全宽水平分层带（如基础设施层 → 引擎层 → 应用层），每层左侧标层名、右侧并列模块胶囊",
+        "右侧或左侧可加一条贯穿所有层级的纵向“横切支撑柱”（如安全/治理/运维）",
+        "用明度渐变而非杂乱彩虹色区分层级，一眼看清上下依赖与归属"
+      ],
+      "production_use_cases": [
+        "技术平台与系统架构评审",
+        "AI 产品技术栈与中台说明",
+        "商业生态与业务分层全景"
+      ],
+      "facets": {
+        "aspect": "widescreen_16_9",
+        "density": "dense",
+        "structure": "modular_grid",
+        "visual_ratio": "visual_led",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-slide-layered-architecture",
+      "ai_invocation": {
+        "prompt": "Design a 16:9 Layered System Architecture slide: stack 4 clean horizontal architectural bands vertically (Experience, Orchestration, Core Engine, Infrastructure), each with a dark left layer label (18%) and evenly distributed modular component pills inside (68%), flanked on the far right (14%) by a vertical cross-cutting Governance/Security pillar.",
+        "negative_guardrails": "禁止画成蜘蛛网式乱连线拓扑图；禁止超过 5 层导致文字小到无法投影辨认。",
+        "parameters": {
+          "aspect_ratio": "16:9",
+          "layers": "3–4 horizontal bands",
+          "cross_cutting": "1 vertical side pillar",
+          "color_coding": "Monochrome luminance steps + 1 accent"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-slide-process-funnel",
+            "reason": "两者都是结构化框图页型",
+            "focus": "分层架构页自底向上表达静态能力层级与依赖关系；步骤漏斗页从左到右表达时间顺序与转化衰减。"
+          },
+          {
+            "target_id": "dp-slide-bento-grid",
+            "reason": "两者都由多个模块化矩形块组成",
+            "focus": "分层架构页强调严格的上下层级依赖与横切柱；便当盒总览强调大小面积权重展示亮点，不表达调用层级。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-process-funnel",
+          "dp-slide-bento-grid",
+          "dp-report-api-handbook"
+        ]
+      }
+    },
+    {
+      "id": "dp-slide-device-mockup",
+      "name": "产品界面样机标注页",
+      "aliases": [
+        "Device Mockup + Callouts",
+        "Product Demo Slide"
+      ],
+      "entity_type": "slide_layout",
+      "dimension": "slide",
+      "branch": "argument-comparison",
+      "taxonomy_path": [
+        "幻灯片核心页型",
+        "论证与对比页"
+      ],
+      "summary": "将真实软件/App 界面置入克制设备框中占据主舞台，配以编号指示线精准解说 3 个核心交互亮点。",
+      "distinguishing_features": [
+        "左侧或居中偏左 58% 展示带极简浏览器/手机外框的产品真实界面截图",
+        "右侧 42% 纵向排布 3 条带编号徽章（①②③）的价值解说，与界面上的对应热点一一呼应",
+        "拒绝把整屏密密麻麻的后台截图直接裸贴而不做视觉引导"
+      ],
+      "production_use_cases": [
+        "SaaS / App 产品功能发布会",
+        "融资路演 Product Demo 页",
+        "客户售前方案交互演示"
+      ],
+      "facets": {
+        "aspect": "widescreen_16_9",
+        "density": "balanced",
+        "structure": "multi_col",
+        "visual_ratio": "visual_led",
+        "reading_mode": "glance"
+      },
+      "asset_ref": "specimen-dp-slide-device-mockup",
+      "ai_invocation": {
+        "prompt": "Design a 16:9 Product UI Showcase slide: place a crisp minimal browser or mobile device mockup on the left 58% displaying a focused UI screen with 3 numbered accent hotspot badges (1, 2, 3); allocate the right 42% to 3 aligned callout blocks explaining user value rather than button labels.",
+        "negative_guardrails": "禁止同时堆砌 4 张缩小到看不清的界面截图；禁止标注超过 3 个交互热点。",
+        "parameters": {
+          "aspect_ratio": "16:9",
+          "split_ratio": "58% Device Frame / 42% Callouts",
+          "hotspots": "Max 3 numbered callouts",
+          "frame_style": "Flat minimal bezel"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-profile-visual-portfolio",
+            "reason": "两者都以界面/视觉作品为主体占 60% 以上画面",
+            "focus": "界面样机标注页强调功能热点编号（①②③）与交互价值解说；作品集跨页强调策展审美与角色成果元信息。"
+          },
+          {
+            "target_id": "dp-slide-three-pillar",
+            "reason": "两者常用于讲解产品三大卖点",
+            "focus": "样机标注页围绕同一张真实软件界面做局部拆解；三支柱页用于抽象概念或无单一界面的三大战略能力。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-bento-grid",
+          "dp-slide-three-pillar",
+          "dp-profile-visual-portfolio"
+        ]
+      }
+    },
+    {
+      "id": "dp-slide-team-grid",
+      "name": "团队与人物矩阵页",
+      "aliases": [
+        "Team / Bio Grid Slide",
+        "Leadership Showcase"
+      ],
+      "entity_type": "slide_layout",
+      "dimension": "slide",
+      "branch": "data-process-closing",
+      "taxonomy_path": [
+        "幻灯片核心页型",
+        "数据、流程与收束页"
+      ],
+      "summary": "用统一头像裁切、头衔与过往履历背书条建立团队可信度，常见于融资路演与项目启动会。",
+      "distinguishing_features": [
+        "3–4 列等宽人物卡，头像严格统一比例与色调处理（如统一圆角或黑白去色）",
+        "每张卡固定 4 要素：头像 → 姓名与角色 → 1–2 行关键履历 → 底部前雇主/院校背书标",
+        "底部可加一条顾问团或团队规模汇总横条，增强整体阵容厚度"
+      ],
+      "production_use_cases": [
+        "创业融资 Pitch Deck 团队页",
+        "咨询/外包项目核心交付团队介绍",
+        "峰会嘉宾阵容总览页"
+      ],
+      "facets": {
+        "aspect": "widescreen_16_9",
+        "density": "balanced",
+        "structure": "modular_grid",
+        "visual_ratio": "balanced",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-slide-team-grid",
+      "ai_invocation": {
+        "prompt": "Design a 16:9 Team & Leadership Grid slide: Action Title highlighting collective domain credentials; 4 equal-width clean member cards in a row, each with a uniform square monochrome portrait slot, bold Name, accent Role label, 2-line track-record bio, and a muted bottom strip of prior company/university credentials.",
+        "negative_guardrails": "禁止混用风格迥异的自拍与证件照而不做统一裁切；禁止每张卡片写超过 40 字个人小传。",
+        "parameters": {
+          "aspect_ratio": "16:9",
+          "columns": "3–4 equal bio cards",
+          "portrait_treatment": "Uniform crop & tone",
+          "bio_limit": "≤ 2 lines + credential tags"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-profile-media-kit",
+            "reason": "两者都用于展示人物/团队背书",
+            "focus": "团队矩阵页是 16:9 演讲中展示 3–4 位核心成员阵容；媒体合作一页通是竖版 A4 面向商业招商的受众数据与报价单。"
+          },
+          {
+            "target_id": "dp-profile-exec-bio",
+            "reason": "两者都用于展示核心人物肖像与履历背书",
+            "focus": "团队矩阵页是 16:9 演讲中同时展示 3–4 位成员的精简卡片；高管简介卡是竖版 A4 聚焦单一专家的完整传记与媒体约稿单页。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-hero-title",
+          "dp-slide-quote-cta",
+          "dp-profile-media-kit"
+        ]
+      }
+    },
+    {
+      "id": "dp-slide-pricing-tiers",
+      "name": "定价梯度与套餐矩阵页",
+      "aliases": [
+        "Pricing Tiers Slide",
+        "Good-Better-Best Plans"
+      ],
+      "entity_type": "slide_layout",
+      "dimension": "slide",
+      "branch": "argument-comparison",
+      "taxonomy_path": [
+        "幻灯片核心页型",
+        "论证与对比页"
+      ],
+      "summary": "以 3–4 列阶梯卡片横向呈现不同套餐的价格、适用规模与权益边界，并用推荐高亮列锚定转化重心。",
+      "distinguishing_features": [
+        "经典 3 列（Starter / Pro / Enterprise）等宽对比，中间推荐列略微抬升并配深色边框或「最受欢迎」徽章",
+        "每列顶部统一「套餐名 + 大号等宽价格 + 计费周期」，中部 4–6 条对齐核心权益，底部明确 CTA 或适用团队规模",
+        "高阶定制版以「联系销售」收口，避免把复杂采购条款堆在定价页"
+      ],
+      "production_use_cases": [
+        "SaaS 融资路演商业模式页",
+        "B2B 售前报价方案汇报",
+        "会员体系与分层权益发布页"
+      ],
+      "facets": {
+        "aspect": "widescreen_16_9",
+        "density": "balanced",
+        "structure": "multi_col",
+        "visual_ratio": "balanced",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-slide-pricing-tiers",
+      "ai_invocation": {
+        "prompt": "Design a 16:9 Pricing Tiers presentation slide featuring 3 structured plan columns (Starter, Pro, Enterprise): visually elevate the center recommended tier with an accent top border and 'RECOMMENDED' pill; display large tabular pricing with billing cadence at top, 5 aligned feature rows in the middle, and clear target-segment footers at bottom.",
+        "negative_guardrails": "禁止超过 4 个套餐列导致字号缩水；禁止在每列塞入 15 条以上细碎功能清单。",
+        "parameters": {
+          "aspect_ratio": "16:9",
+          "tiers": "3–4 columns (Good / Better / Best)",
+          "anchor_tier": "Center elevated highlight",
+          "features_per_tier": "4–6 aligned items"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-brief-comparison-matrix",
+            "reason": "两者都以多列对比结构呈现不同方案与推荐高亮列",
+            "focus": "定价梯度页是 16:9 演讲中面向客户转化的 3–4 档套餐报价（价格大字主导）；选型对比单页是内部采购/技术比选的精细打分表。"
+          },
+          {
+            "target_id": "dp-slide-three-pillar",
+            "reason": "两者都采用三列并列等宽卡片骨架",
+            "focus": "三支柱页用于平等阐述三大能力/卖点（三列权重相等）；定价梯度页通过价格递增与中间推荐列抬升引导商业转化。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-three-pillar",
+          "dp-brief-comparison-matrix",
+          "dp-formal-invoice-quote"
+        ]
+      }
+    },
+    {
+      "id": "dp-slide-case-spotlight",
+      "name": "客户案例与量化证言页",
+      "aliases": [
+        "Customer Case Spotlight",
+        "Social Proof Slide"
+      ],
+      "entity_type": "slide_layout",
+      "dimension": "slide",
+      "branch": "data-process-closing",
+      "taxonomy_path": [
+        "幻灯片核心页型",
+        "数据、流程与收束页"
+      ],
+      "summary": "在单页幻灯片内将客户背景、核心落地成果数字与高管原声引语组合成高转化社会证明。",
+      "distinguishing_features": [
+        "左 45% 呈现客户品牌标识、行业场景与带引号的决策者原声证言（含姓名与职位）",
+        "右 55% 以「背景痛点 → 解决方案 → 2–3 个大号量化结果」快速闭环商业价值",
+        "相比纯金句页更具业务实证力，适合售前宣讲与投资人路演牵引力背书"
+      ],
+      "production_use_cases": [
+        "B2B 销售标杆客户案例页",
+        "融资路演客户验证与口碑页",
+        "发布会合作生态证言页"
+      ],
+      "facets": {
+        "aspect": "widescreen_16_9",
+        "density": "balanced",
+        "structure": "multi_col",
+        "visual_ratio": "balanced",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-slide-case-spotlight",
+      "ai_invocation": {
+        "prompt": "Design a 16:9 Customer Case Spotlight slide split 45/55: left dark or tinted panel displays the customer badge, a crisp pull-quote from an executive sponsor, and attribution (Name, Title, Company); right panel shows concise Challenge & Solution bullets above a prominent 3-metric quantified ROI strip.",
+        "negative_guardrails": "禁止使用匿名无职务的空泛好评；禁止省略具体前后对比指标。",
+        "parameters": {
+          "aspect_ratio": "16:9",
+          "split_ratio": "45% Quote & Brand / 55% Outcome KPIs",
+          "metrics": "2–3 quantified results",
+          "attribution": "Named role + industry required"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-slide-quote-cta",
+            "reason": "两者都包含醒目的大号引语元素",
+            "focus": "金句收束页用于整场演讲尾声沉淀核心观点与 Next Step；客户案例证言页将客户高管原声与前后量化 ROI 指标绑定作商业实证。"
+          },
+          {
+            "target_id": "dp-report-case-study",
+            "reason": "两者都围绕客户成功案例展开",
+            "focus": "客户案例证言页是 16:9 单页演讲扫视卡片（1 句证言 + 3 指标）；深度案例复盘页是竖版 A4 完整挑战/方案/结果深度叙述。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-kpi-hero",
+          "dp-slide-quote-cta",
+          "dp-report-case-study"
         ]
       }
     },
@@ -875,6 +1283,16 @@
             "target_id": "dp-brief-project-status",
             "reason": "两者都是产品与研发管理单页",
             "focus": "PRD 一页纸在立项前定义“做什么与不做什么”；RAG 状态周报在执行中追踪红黄绿进度与阻塞项。"
+          },
+          {
+            "target_id": "dp-brief-business-canvas",
+            "reason": "两者都是立项前的一页纸战略/产品框架",
+            "focus": "商业模式画布回答“生意如何赚钱闭环”（商业视角）；PRD 一页纸回答“产品做什么、不做什么与如何验收”（交付视角）。"
+          },
+          {
+            "target_id": "dp-report-architecture-rfc",
+            "reason": "两者都包含目标与 Non-Goals 范围边界",
+            "focus": "PRD 一页纸由产品主导定义用户痛点与业务成功指标；技术 RFC 由工程主导深入系统架构、接口契约与迁移风险。"
           }
         ],
         "pairs_with": [
@@ -1122,12 +1540,148 @@
             "target_id": "dp-slide-two-column-compare",
             "reason": "两者都在对比备选方案",
             "focus": "二栏对照页适合演讲时聚焦 2 个方案的强对比；选型对比单页适合 3–4 个方案 × 6–8 维度的精细打分表。"
+          },
+          {
+            "target_id": "dp-slide-pricing-tiers",
+            "reason": "两者都以多列对比结构呈现不同方案与推荐高亮列",
+            "focus": "定价梯度页是 16:9 演讲中面向客户转化的 3–4 档套餐报价（价格大字主导）；选型对比单页是内部采购/技术比选的精细打分表。"
+          },
+          {
+            "target_id": "dp-slide-2x2-matrix",
+            "reason": "两者都用于多选项综合评估与决策",
+            "focus": "四象限矩阵通过 2 个核心连续变量直观呈现空间分布；选型对比单页通过 6–8 个离散维度打分表做详尽横向核对。"
           }
         ],
         "pairs_with": [
           "dp-slide-two-column-compare",
           "dp-slide-2x2-matrix",
           "dp-brief-exec-memo"
+        ]
+      }
+    },
+    {
+      "id": "dp-brief-business-canvas",
+      "name": "商业模式画布一页纸",
+      "aliases": [
+        "Business Model Canvas",
+        "Lean Strategy Canvas"
+      ],
+      "entity_type": "one_pager",
+      "dimension": "one-pager",
+      "branch": "exec-product",
+      "taxonomy_path": [
+        "一页纸与决策简报",
+        "高管与产品简报"
+      ],
+      "summary": "遵循经典 9 宫格非对称战略画布，在一页纸内完整映射价值主张、客户细分、渠道、成本结构与收入来源。",
+      "distinguishing_features": [
+        "严格 5 列 × 2 层 + 底部双栏财务底盘（成本结构 / 收入来源）的经典 9 区块骨架",
+        "中央「价值主张（Value Propositions）」通高居中，左半区聚焦效率与供给，右半区聚焦市场与价值",
+        "每个格子用简短标签式要点填写（3–5 条），支持团队工作坊一页全局推演"
+      ],
+      "production_use_cases": [
+        "新业务孵化与创业项目梳理",
+        "战略工作坊商业模式推演",
+        "产品商业化闭环一页概览"
+      ],
+      "facets": {
+        "aspect": "landscape_print",
+        "density": "dense",
+        "structure": "modular_grid",
+        "visual_ratio": "text_led",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-brief-business-canvas",
+      "ai_invocation": {
+        "prompt": "Design a landscape A4/A3 Business Model Canvas one-pager using the canonical 9-block asymmetric grid: top section split into 5 columns (Key Partners, Key Activities/Resources, tall central Value Propositions, Customer Relationships/Channels, Customer Segments) and bottom section split 50/50 into Cost Structure and Revenue Streams, with crisp header metadata and concise bullet items in every cell.",
+        "negative_guardrails": "禁止把 9 宫格改成普通均等 3×3 网格而破坏价值主张居中与底部财务双栏结构；禁止格子内写长段散文。",
+        "parameters": {
+          "aspect_ratio": "A4 / A3 Landscape",
+          "grid_structure": "Canonical 9-block Osterwalder grid",
+          "bottom_band": "50% Cost / 50% Revenue",
+          "bullets_per_cell": "3–5 concise tags"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-slide-bento-grid",
+            "reason": "两者都是多模块不等大矩形网格总览",
+            "focus": "商业模式画布遵循固定 9 宫格战略框架（价值主张居中 + 底部成本/收入）；便当盒总览是自由面积权重的发布会亮点页。"
+          },
+          {
+            "target_id": "dp-brief-prd-onepager",
+            "reason": "两者都是立项前的一页纸战略/产品框架",
+            "focus": "商业模式画布回答“生意如何赚钱闭环”（商业视角）；PRD 一页纸回答“产品做什么、不做什么与如何验收”（交付视角）。"
+          }
+        ],
+        "pairs_with": [
+          "dp-brief-exec-memo",
+          "dp-brief-prd-onepager",
+          "dp-slide-bento-grid"
+        ]
+      }
+    },
+    {
+      "id": "dp-brief-postmortem-rca",
+      "name": "故障复盘与根因分析单",
+      "aliases": [
+        "Incident Postmortem & RCA",
+        "Blameless Retro Brief"
+      ],
+      "entity_type": "one_pager",
+      "dimension": "one-pager",
+      "branch": "commercial-reference",
+      "taxonomy_path": [
+        "一页纸与决策简报",
+        "商业与速查单页"
+      ],
+      "summary": "面向工程与运营团队的无指责故障复盘一页纸，以事故定级、精确时间线、5-Why 根因与防复发行动项闭环。",
+      "distinguishing_features": [
+        "顶部事故受控眉栏：事故编号（INC-ID）、严重级别徽章（SEV-1/2）、影响时长（MTTR）与受影响范围",
+        "中部核心三段：精确到分钟的「故障时间线」+「直接原因与 5-Why 根因」+「业务影响量化」",
+        "底部强制配备「防复发改进行动表（Preventive Actions | Owner | Due | Ticket）」"
+      ],
+      "production_use_cases": [
+        "线上服务 P0/P1 故障复盘",
+        "供应链或大型活动事故复盘",
+        "安全事件响应与合规归档"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "dense",
+        "structure": "modular_grid",
+        "visual_ratio": "text_led",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-brief-postmortem-rca",
+      "ai_invocation": {
+        "prompt": "Design a single-page A4 Blameless Incident Postmortem & RCA brief: top header strip with Incident ID, Severity badge (SEV-1), Duration/MTTR, and Customer Impact metrics; structured body containing Executive Summary, tabular minute-by-minute Timeline, Root Cause Analysis (5-Whys), and a bottom Preventive Action Items table with Owner, Priority, and Due Date.",
+        "negative_guardrails": "禁止指责具体个人姓名（必须聚焦系统与流程缺陷）；禁止缺失精确时间戳与可追踪改进行动。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait / Web",
+          "header_meta": "INC-ID / SEV / MTTR / Impact",
+          "core_zones": "Summary + Timeline + RCA + Action Table",
+          "tone": "Blameless, factual, chronological"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-formal-meeting-minutes",
+            "reason": "两者都包含事件记录与底部带责任人的行动项表",
+            "focus": "会议纪要记录常规例会的决议与分工；故障复盘单聚焦异常事故，强制包含 SEV 定级、分钟级时间线与 5-Why 根因分析。"
+          },
+          {
+            "target_id": "dp-news-sop-checklist",
+            "reason": "两者都是工程与运营团队的可靠性文档",
+            "focus": "SOP 核对清单用于事前按步骤打勾防出错；故障复盘单用于事后无指责溯源并沉淀防复发改进项。"
+          }
+        ],
+        "pairs_with": [
+          "dp-brief-project-status",
+          "dp-formal-meeting-minutes",
+          "dp-news-sop-checklist"
         ]
       }
     },
@@ -1316,6 +1870,11 @@
             "target_id": "dp-report-consulting-deckdoc",
             "reason": "两者都用于正式商业报告交付",
             "focus": "杂志型白皮书为竖版连续出版物；咨询 Slidedoc 为横版单页自洽结构，每页自带完整结论与图注。"
+          },
+          {
+            "target_id": "dp-report-annual-financial",
+            "reason": "两者都常出现在企业年度报告中",
+            "focus": "杂志型白皮书偏行业趋势叙事与编辑视觉节奏；财报经营综述页以右对齐等宽数字、多年财务对比表与审计口径附注为核心。"
           }
         ],
         "pairs_with": [
@@ -1437,6 +1996,11 @@
             "target_id": "dp-news-changelog-release",
             "reason": "两者都是软件工程与产品文档",
             "focus": "三栏技术手册按知识体系常驻检索；更新日志按版本号时间倒序记录每次增量变化（New/Improved/Fixed）。"
+          },
+          {
+            "target_id": "dp-report-architecture-rfc",
+            "reason": "两者都是面向研发工程师的深度技术文档",
+            "focus": "技术 RFC 是变更实施前的提案与权衡评审文档（含非目标、备选方案与回滚）；三栏 API 手册是已上线系统的常驻查阅参考文档。"
           }
         ],
         "pairs_with": [
@@ -1495,927 +2059,17 @@
             "target_id": "dp-profile-visual-portfolio",
             "reason": "两者都用于展示代表性项目成果",
             "focus": "深度案例复盘偏商业逻辑与量化 ROI（文字与指标主导）；视觉作品集跨页把 70% 面积让给作品画面本身。"
+          },
+          {
+            "target_id": "dp-slide-case-spotlight",
+            "reason": "两者都围绕客户成功案例展开",
+            "focus": "客户案例证言页是 16:9 单页演讲扫视卡片（1 句证言 + 3 指标）；深度案例复盘页是竖版 A4 完整挑战/方案/结果深度叙述。"
           }
         ],
         "pairs_with": [
           "dp-report-annual-editorial",
           "dp-profile-visual-portfolio",
           "dp-slide-kpi-hero"
-        ]
-      }
-    },
-    {
-      "id": "dp-profile-ats-single",
-      "name": "单栏 ATS 友好极简简历",
-      "aliases": [
-        "Single-Column ATS Resume",
-        "Classic Executive Resume"
-      ],
-      "entity_type": "profile_portfolio",
-      "dimension": "profile",
-      "branch": "resume-cv",
-      "taxonomy_path": [
-        "简历与作品集",
-        "职业履历与学术 CV"
-      ],
-      "summary": "遵循机器解析（ATS）与猎头 6 秒扫视规律的纯单栏结构，靠清晰字重与细横线建立极高专业度。",
-      "distinguishing_features": [
-        "严格单栏线性阅读流，零复杂多栏表格或图标进度条，确保 ATS 解析 100% 准确",
-        "每段经历统一「左侧公司/职位加粗 + 右侧时间右对齐」，下方 3–4 条 STAR 量化要点",
-        "黑白极简高对比排版，把全部注意力集中在经历含金量与成果数字上"
-      ],
-      "production_use_cases": [
-        "科技/金融/咨询大厂网申",
-        "中高级工程师与管理岗简历",
-        "跨国英文标准 Resume"
-      ],
-      "facets": {
-        "aspect": "portrait_a4",
-        "density": "dense",
-        "structure": "single_col",
-        "visual_ratio": "text_led",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-profile-ats-single",
-      "ai_invocation": {
-        "prompt": "Design a strict Single-Column ATS-Friendly Resume on A4/US Letter: clean centered or left-aligned name & single-line contact bar; crisp uppercase section headers with full-width bottom hairlines (Experience, Projects, Education, Skills); each role displays bold Title/Company on left and right-aligned dates, followed by 3–4 quantified bullet points. Pure monochrome, zero skill-bar graphics.",
-        "negative_guardrails": "禁止使用“技能熟练度 80% 进度条”；禁止嵌套多栏文本框导致 ATS 乱序解析。",
-        "parameters": {
-          "aspect_ratio": "A4 / US Letter (1 page)",
-          "columns": "Strict 1 column",
-          "typography": "Clean Sans or Serif, 10–10.5pt",
-          "color_limit": "Monochrome or 1 restrained dark accent"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-profile-two-col-modern",
-            "reason": "两者都是 1 页纸求职简历",
-            "focus": "单栏 ATS 简历牺牲视觉花哨换取 100% 机器解析与最高信息密度；双栏现代简历用 30% 侧栏提升人工直投的视觉分区感。"
-          },
-          {
-            "target_id": "dp-profile-academic-cv",
-            "reason": "两者都是严谨的文字型履历",
-            "focus": "ATS 简历压缩在 1 页强调商业战绩；学术 CV 不限页数，以左侧年份标尺系统归档论文、基金与教学记录。"
-          }
-        ],
-        "pairs_with": [
-          "dp-profile-two-col-modern",
-          "dp-profile-academic-cv",
-          "dp-profile-visual-portfolio"
-        ]
-      }
-    },
-    {
-      "id": "dp-profile-two-col-modern",
-      "name": "左窄右宽双栏现代简历",
-      "aliases": [
-        "Sidebar-Main Modern Resume",
-        "Two-Column Designer CV"
-      ],
-      "entity_type": "profile_portfolio",
-      "dimension": "profile",
-      "branch": "resume-cv",
-      "taxonomy_path": [
-        "简历与作品集",
-        "职业履历与学术 CV"
-      ],
-      "summary": "用 30% 浅底侧边栏收纳联系方式、技能标签与教育背景，将 70% 主舞台留给核心项目与工作履历。",
-      "distinguishing_features": [
-        "30/70 非对称双栏：左侧淡灰/暖米侧栏放静态属性，右侧白底主栏放动态经历",
-        "视觉分区清晰，一页纸内能比单栏更自然地隔离“技能栈”与“项目战绩”",
-        "适合直接发送 PDF 给招聘经理或设计/产品/运营类岗位阅读"
-      ],
-      "production_use_cases": [
-        "产品/设计/创意岗位直投 PDF",
-        "创业公司与工作室申请",
-        "个人简介单页展示"
-      ],
-      "facets": {
-        "aspect": "portrait_a4",
-        "density": "balanced",
-        "structure": "multi_col",
-        "visual_ratio": "balanced",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-profile-two-col-modern",
-      "ai_invocation": {
-        "prompt": "Design a Two-Column Modern Resume on A4: a subtle tinted 30% left sidebar containing Name, Contact details, Core Skills tags, Languages, and Education; and a crisp white 70% main column dedicated to a concise Profile Summary and chronological Work Experience with quantified outcomes. Use one restrained accent color for section labels.",
-        "negative_guardrails": "禁止左右两栏 50/50 对半分导致主经历被挤压换行；禁止使用超过 2 种强调色。",
-        "parameters": {
-          "aspect_ratio": "A4 Portrait (1 page)",
-          "split_ratio": "30% Sidebar / 70% Main",
-          "sidebar_content": "Contact, Skills, Education",
-          "main_content": "Summary + Quantified Experience"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-profile-ats-single",
-            "reason": "两者都是 1 页纸求职简历",
-            "focus": "单栏 ATS 简历牺牲视觉花哨换取 100% 机器解析与最高信息密度；双栏现代简历用 30% 侧栏提升人工直投的视觉分区感。"
-          }
-        ],
-        "pairs_with": [
-          "dp-profile-ats-single",
-          "dp-profile-visual-portfolio",
-          "dp-profile-media-kit"
-        ]
-      }
-    },
-    {
-      "id": "dp-profile-academic-cv",
-      "name": "学术型长篇履历",
-      "aliases": [
-        "Academic Curriculum Vitae",
-        "Scholar CV"
-      ],
-      "entity_type": "profile_portfolio",
-      "dimension": "profile",
-      "branch": "resume-cv",
-      "taxonomy_path": [
-        "简历与作品集",
-        "职业履历与学术 CV"
-      ],
-      "summary": "面向高校教职、科研基金与博士申请的编年体多页履历，强调论文发表、基金项目与教学记录的完整归档。",
-      "distinguishing_features": [
-        "左窄年份标尺列（18%）+ 右宽条目详情列（82%）的经典悬挂编年体结构",
-        "按学术惯例排序：教育背景 → 研究方向 → 发表论文（含会议/期刊与作者位次加粗）→ 基金与奖项",
-        "不强求压缩至一页，强调引用格式一致与学术严谨感"
-      ],
-      "production_use_cases": [
-        "博士/博士后与教职申请",
-        "科研基金申报个人简介",
-        "学者个人主页 PDF 履历"
-      ],
-      "facets": {
-        "aspect": "portrait_a4",
-        "density": "dense",
-        "structure": "multi_col",
-        "visual_ratio": "text_led",
-        "reading_mode": "deep_read"
-      },
-      "asset_ref": "specimen-dp-profile-academic-cv",
-      "ai_invocation": {
-        "prompt": "Design an Academic Curriculum Vitae (CV) on A4 using a classic hanging-year layout: left 18% column reserved exclusively for right-aligned year ranges, right 82% column for serif academic entries organized into Education, Research Interests, Selected Publications (with own name bolded), Grants, and Teaching. Clean horizontal rules, no decorative icons.",
-        "negative_guardrails": "禁止套用商业创意简历的彩色侧栏或个人照片大头贴；禁止论文引用格式前后不一。",
-        "parameters": {
-          "aspect_ratio": "A4 / US Letter (Multi-page)",
-          "column_split": "18% Year Margin / 82% Entries",
-          "typography": "Classical Serif",
-          "sections": "Education, Publications, Grants, Teaching"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-profile-ats-single",
-            "reason": "两者都是严谨的文字型履历",
-            "focus": "ATS 简历压缩在 1 页强调商业战绩；学术 CV 不限页数，以左侧年份标尺系统归档论文、基金与教学记录。"
-          }
-        ],
-        "pairs_with": [
-          "dp-report-two-col-academic",
-          "dp-profile-ats-single",
-          "dp-report-tufte-sidenote"
-        ]
-      }
-    },
-    {
-      "id": "dp-profile-visual-portfolio",
-      "name": "画册式视觉作品集跨页",
-      "aliases": [
-        "Visual Portfolio Spread",
-        "Design Showcase Sheet"
-      ],
-      "entity_type": "profile_portfolio",
-      "dimension": "profile",
-      "branch": "portfolio-kit",
-      "taxonomy_path": [
-        "简历与作品集",
-        "作品集与媒体包"
-      ],
-      "summary": "以 70% 以上的视觉画面面积展示代表作品，将项目元信息、角色与设计思考压缩为克制的边栏图注。",
-      "distinguishing_features": [
-        "横版跨页或 16:9 画幅，大图主展区（70%）+ 精炼策展说明栏（30%）",
-        "包含清晰的项目元信息（角色、年份、交付形态、核心指标），避免只有图没有思考",
-        "统一的外框留白与页码编号，连续翻阅时具备实体设计画册的秩序感"
-      ],
-      "production_use_cases": [
-        "UI/品牌/建筑设计师作品集",
-        "创意工作室代表作案例页",
-        "独立开发者产品展示页"
-      ],
-      "facets": {
-        "aspect": "widescreen_16_9",
-        "density": "sparse",
-        "structure": "modular_grid",
-        "visual_ratio": "visual_led",
-        "reading_mode": "glance"
-      },
-      "asset_ref": "specimen-dp-profile-visual-portfolio",
-      "ai_invocation": {
-        "prompt": "Design a 16:9 Visual Portfolio Spread: allocate 70% of the canvas to a crisp primary project showcase image plus two secondary detail crops aligned on a strict grid; reserve the left 30% column for project index (01), bold title, structured metadata (Role, Year, Outcome), and a tight 3-line design rationale.",
-        "negative_guardrails": "禁止把文字铺满图片表面破坏作品观感；禁止在一页内塞入 6 个互不相关的作品缩略图。",
-        "parameters": {
-          "aspect_ratio": "16:9 Landscape",
-          "visual_to_text": "70% Work Showcase / 30% Curatorial Note",
-          "metadata": "Role / Year / Deliverable / Impact",
-          "whitespace": "Generous gallery margin"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-report-case-study",
-            "reason": "两者都用于展示代表性项目成果",
-            "focus": "深度案例复盘偏商业逻辑与量化 ROI（文字与指标主导）；视觉作品集跨页把 70% 面积让给作品画面本身。"
-          },
-          {
-            "target_id": "dp-profile-media-kit",
-            "reason": "两者都是个人/品牌对外展示单页",
-            "focus": "视觉作品集展示过往作品的审美与过程；媒体合作一页通聚焦受众数据、背书与商业合作报价包。"
-          },
-          {
-            "target_id": "dp-slide-device-mockup",
-            "reason": "两者都以界面/视觉作品为主体占 60% 以上画面",
-            "focus": "界面样机标注页强调功能热点编号（①②③）与交互价值解说；作品集跨页强调策展审美与角色成果元信息。"
-          }
-        ],
-        "pairs_with": [
-          "dp-profile-two-col-modern",
-          "dp-report-case-study",
-          "dp-slide-bento-grid"
-        ]
-      }
-    },
-    {
-      "id": "dp-profile-media-kit",
-      "name": "创作者/品牌合作一页通",
-      "aliases": [
-        "Creator Media Kit",
-        "Brand Press Sheet"
-      ],
-      "entity_type": "profile_portfolio",
-      "dimension": "profile",
-      "branch": "portfolio-kit",
-      "taxonomy_path": [
-        "简历与作品集",
-        "作品集与媒体包"
-      ],
-      "summary": "把个人/品牌定位、核心受众画像、渠道数据与合作方式浓缩在一页，用于商务洽谈与媒体背书。",
-      "distinguishing_features": [
-        "顶部品牌头图/简介 + 中部 3–4 项核心影响力数字（订阅数、打开率、受众构成）",
-        "下部左右分栏：左侧「合作品牌/代表作背书」，右侧「合作形式与联系入口」",
-        "兼具媒体专业质感与明确的商业转化路径"
-      ],
-      "production_use_cases": [
-        "独立创作者/播客/Newsletter 招商",
-        "KOL/讲师媒体资料包",
-        "早期创业品牌 Press Kit"
-      ],
-      "facets": {
-        "aspect": "portrait_a4",
-        "density": "balanced",
-        "structure": "modular_grid",
-        "visual_ratio": "balanced",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-profile-media-kit",
-      "ai_invocation": {
-        "prompt": "Design a single-page A4 Creator / Brand Media Kit: top editorial bio header with positioning tagline; a high-contrast 4-column audience metrics bar (Reach, Engagement, Demographics, Avg Views); lower 2-column grid pairing Past Collaborations/Testimonials on the left with Sponsorship Packages & Direct Contact CTA on the right.",
-        "negative_guardrails": "禁止缺少受众画像与真实互动率指标；禁止把合作方式写得含糊不清。",
-        "parameters": {
-          "aspect_ratio": "A4 Portrait",
-          "core_modules": "Bio + 4 KPIs + Proof + Packages/CTA",
-          "tone": "Editorial commercial credibility",
-          "page_limit": "Strict 1 page"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-profile-visual-portfolio",
-            "reason": "两者都是个人/品牌对外展示单页",
-            "focus": "视觉作品集展示过往作品的审美与过程；媒体合作一页通聚焦受众数据、背书与商业合作报价包。"
-          },
-          {
-            "target_id": "dp-slide-team-grid",
-            "reason": "两者都用于展示人物/团队背书",
-            "focus": "团队矩阵页是 16:9 演讲中展示 3–4 位核心成员阵容；媒体合作一页通是竖版 A4 面向商业招商的受众数据与报价单。"
-          }
-        ],
-        "pairs_with": [
-          "dp-slide-kpi-hero",
-          "dp-slide-quote-cta",
-          "dp-news-editorial-digest"
-        ]
-      }
-    },
-    {
-      "id": "dp-news-editorial-digest",
-      "name": "杂志感邮件简报",
-      "aliases": [
-        "Editorial Newsletter Digest",
-        "Substack / Magazine Email"
-      ],
-      "entity_type": "newsletter_collateral",
-      "dimension": "newsletter",
-      "branch": "digital-digest",
-      "taxonomy_path": [
-        "信息通讯与说明单页",
-        "数字通讯与长图"
-      ],
-      "summary": "适配 600–680px 单栏邮件视口的深度通讯版式，以报头、头条深读与分隔精选块维持高打开阅读率。",
-      "distinguishing_features": [
-        "固定 600–680px 居中单栏容器，确保桌面与手机邮件客户端零错位",
-        "顶部报头（刊名 + 期号 + 日期）+ 1 篇头条深度短文 + 2–3 条次级快讯卡",
-        "清晰的水平分隔线与节制的单色行动按钮，拒绝电商促销式闪烁弹窗感"
-      ],
-      "production_use_cases": [
-        "个人/机构每周深度 Newsletter",
-        "公司内部高管月度通讯",
-        "社区会员精选季刊"
-      ],
-      "facets": {
-        "aspect": "scroll_fluid",
-        "density": "balanced",
-        "structure": "single_col",
-        "visual_ratio": "balanced",
-        "reading_mode": "deep_read"
-      },
-      "asset_ref": "specimen-dp-news-editorial-digest",
-      "ai_invocation": {
-        "prompt": "Design a 640px centered single-column Editorial Newsletter Digest: crisp newspaper-style masthead (Publication Name, Issue #, Date), one Hero Feature Story with a serif headline, subtle lead graphic, and 2 concise paragraphs, followed by hairline-separated 'Quick Signals' mini-items and a clean footer.",
-        "negative_guardrails": "禁止做成超过 680px 宽的多栏复杂表格（移动端邮件会崩溃）；禁止满屏按钮轰炸。",
-        "parameters": {
-          "max_width": "600–680px centered",
-          "structure": "Masthead + 1 Hero + 2–3 Briefs",
-          "typography": "Serif headline + 15–16px readable body",
-          "email_safe": "Single-column fluid"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-news-curated-links",
-            "reason": "两者都是 640px 邮件通讯版式",
-            "focus": "杂志感简报以 1 篇深度头条为主角；精选清单周刊以 5–10 条同构短评链接流为核心，追求 2 分钟速览。"
-          },
-          {
-            "target_id": "dp-news-mobile-longcard",
-            "reason": "两者都用于轻量化知识传播",
-            "focus": "邮件简报面向邮箱收件箱的 640px 流畅文字阅读；移动端知识长图面向 390px 手机社交转发，强依赖大字号与序号卡片。"
-          }
-        ],
-        "pairs_with": [
-          "dp-news-curated-links",
-          "dp-report-tufte-sidenote",
-          "dp-profile-media-kit"
-        ]
-      }
-    },
-    {
-      "id": "dp-news-curated-links",
-      "name": "精选清单式周刊",
-      "aliases": [
-        "Curated Link-List Newsletter",
-        "Digest Roundup"
-      ],
-      "entity_type": "newsletter_collateral",
-      "dimension": "newsletter",
-      "branch": "digital-digest",
-      "taxonomy_path": [
-        "信息通讯与说明单页",
-        "数字通讯与长图"
-      ],
-      "summary": "以分类标签 + 高信息密度条目流，每周精选 5–10 条工具、文章或行业信号，专为 2 分钟速览设计。",
-      "distinguishing_features": [
-        "每条精选严格同构：[分类胶囊] 加粗标题链接 → 1–2 句编辑点评（Why it matters）→ 来源耗时",
-        "弱化大图干扰，把空间留给清晰的条目标题与编辑筛选理由",
-        "适合高频更新的行业情报、AI 工具周报与技术雷达"
-      ],
-      "production_use_cases": [
-        "AI/技术行业情报周报",
-        "团队每周必读信息聚合",
-        "工具与资源精选导航刊"
-      ],
-      "facets": {
-        "aspect": "scroll_fluid",
-        "density": "dense",
-        "structure": "single_col",
-        "visual_ratio": "text_led",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-news-curated-links",
-      "ai_invocation": {
-        "prompt": "Design a 640px single-column Curated Link-List Newsletter: compact issue header with reading-time estimate, grouped into 2–3 clear thematic categories. Each entry uses a uniform scannable pattern: small category tag, bold clickable title, 1–2 sentence editorial 'Why it matters' note, and muted source/domain metadata.",
-        "negative_guardrails": "禁止只丢裸链接不写筛选点评；禁止每条长度差异过大破坏扫读节奏。",
-        "parameters": {
-          "max_width": "600–680px",
-          "items_per_issue": "5–10 curated links",
-          "entry_pattern": "Tag + Bold Title + 2-line Takeaway + Source",
-          "reading_time": "2–3 min scan"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-news-editorial-digest",
-            "reason": "两者都是 640px 邮件通讯版式",
-            "focus": "杂志感简报以 1 篇深度头条为主角；精选清单周刊以 5–10 条同构短评链接流为核心，追求 2 分钟速览。"
-          }
-        ],
-        "pairs_with": [
-          "dp-news-editorial-digest",
-          "dp-news-changelog-release",
-          "dp-brief-cheatsheet-grid"
-        ]
-      }
-    },
-    {
-      "id": "dp-news-mobile-longcard",
-      "name": "移动端知识长图卡片",
-      "aliases": [
-        "Mobile Long-Form Card",
-        "Vertical Share Graphic"
-      ],
-      "entity_type": "newsletter_collateral",
-      "dimension": "newsletter",
-      "branch": "digital-digest",
-      "taxonomy_path": [
-        "信息通讯与说明单页",
-        "数字通讯与长图"
-      ],
-      "summary": "专为手机竖屏（390px 基准）阅读与社交转发优化的卡片化长图，大字号、强序号、模块化分节。",
-      "distinguishing_features": [
-        "窄幅竖屏比例（9:16 延展），正文强制大字号（等效 ≥16px）与宽行距（1.65）",
-        "顶部醒目封面头卡 + 中部带大号序号（01/02/03）的独立圆角知识卡片 + 底部来源水印条",
-        "单屏内确保至少完整呈现 1 个知识点，便于截屏或长图保存"
-      ],
-      "production_use_cases": [
-        "微信/即刻/小红书干货知识长图",
-        "播客/演讲精华一图总结",
-        "产品使用技巧移动端分享卡"
-      ],
-      "facets": {
-        "aspect": "scroll_fluid",
-        "density": "balanced",
-        "structure": "single_col",
-        "visual_ratio": "balanced",
-        "reading_mode": "glance"
-      },
-      "asset_ref": "specimen-dp-news-mobile-longcard",
-      "ai_invocation": {
-        "prompt": "Design a Mobile Vertical Knowledge Long-Card (390px base width, 2x/3x export): bold high-contrast top title header, followed by a vertical stack of crisp numbered insight cards (01–04) with large readable typography (16px+ equivalent), generous card padding, key phrase highlighting, and a clean bottom source attribution strip.",
-        "negative_guardrails": "禁止把 A4 电脑排版直接缩小塞进手机图导致字小如蚁；禁止每张卡片超过 80 字。",
-        "parameters": {
-          "base_width": "390px (export @2x/3x)",
-          "body_size": "16–18px equivalent",
-          "card_limit": "≤ 80 chars per card",
-          "footer": "Author / Source handle"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-news-editorial-digest",
-            "reason": "两者都用于轻量化知识传播",
-            "focus": "邮件简报面向邮箱收件箱的 640px 流畅文字阅读；移动端知识长图面向 390px 手机社交转发，强依赖大字号与序号卡片。"
-          },
-          {
-            "target_id": "dp-news-social-carousel",
-            "reason": "两者都是面向手机端的干货视觉分享",
-            "focus": "移动端知识长图是一张纵向连贯长图（适合一次性保存）；社媒滑屏卡片拆为 1:1/4:5 多帧横滑，首帧强依赖封面钩子。"
-          }
-        ],
-        "pairs_with": [
-          "dp-slide-three-pillar",
-          "dp-news-sop-checklist",
-          "dp-news-editorial-digest"
-        ]
-      }
-    },
-    {
-      "id": "dp-news-changelog-release",
-      "name": "产品版本更新日志页",
-      "aliases": [
-        "Release Notes / Changelog",
-        "Product Update Page"
-      ],
-      "entity_type": "newsletter_collateral",
-      "dimension": "newsletter",
-      "branch": "collateral-guide",
-      "taxonomy_path": [
-        "信息通讯与说明单页",
-        "版本日志与执行单"
-      ],
-      "summary": "以时间倒序版本号为左轴、语义变更徽章（New / Improved / Fixed）为索引的清晰产品演进记录。",
-      "distinguishing_features": [
-        "左侧固定版本号与发布日期（如 v2.4 · 2026-12），右侧为当期变更详情流",
-        "使用统一色彩编码的语义标签：`NEW`（新功能）、`IMPROVED`（优化）、`FIXED`（修复）",
-        "重大版本顶部配 1 张功能示意图或动图槽位，兼具产品营销与用户透明沟通价值"
-      ],
-      "production_use_cases": [
-        "SaaS 产品公开 Changelog 页",
-        "开源项目 Release Notes",
-        "App 版本更新内部公告"
-      ],
-      "facets": {
-        "aspect": "scroll_fluid",
-        "density": "balanced",
-        "structure": "multi_col",
-        "visual_ratio": "balanced",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-news-changelog-release",
-      "ai_invocation": {
-        "prompt": "Design a clean Product Changelog / Release Notes layout: left 22% sticky column showing monospace version pill (v2.4.0) and release date; right 78% content column with a headline summary, optional compact feature preview frame, and grouped change bullets prefixed with color-coded semantic badges (NEW, IMPROVED, FIXED).",
-        "negative_guardrails": "禁止直接贴 Git 原始 commit 日志给终端用户看；禁止不区分新功能与 Bug 修复。",
-        "parameters": {
-          "aspect_ratio": "Fluid Web / Email",
-          "split_ratio": "22% Version Rail / 78% Notes",
-          "semantic_badges": "NEW / IMPROVED / FIXED",
-          "order": "Reverse chronological"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-report-api-handbook",
-            "reason": "两者都是软件工程与产品文档",
-            "focus": "三栏技术手册按知识体系常驻检索；更新日志按版本号时间倒序记录每次增量变化（New/Improved/Fixed）。"
-          }
-        ],
-        "pairs_with": [
-          "dp-report-api-handbook",
-          "dp-news-curated-links",
-          "dp-brief-project-status"
-        ]
-      }
-    },
-    {
-      "id": "dp-news-event-agenda",
-      "name": "峰会活动日程单页",
-      "aliases": [
-        "Event Schedule & Speaker Sheet",
-        "Workshop Agenda"
-      ],
-      "entity_type": "newsletter_collateral",
-      "dimension": "newsletter",
-      "branch": "collateral-guide",
-      "taxonomy_path": [
-        "信息通讯与说明单页",
-        "版本日志与执行单"
-      ],
-      "summary": "以精确等宽时间轴串联活动时段、议题、讲者与场地，兼顾线上预览与现场打印查阅。",
-      "distinguishing_features": [
-        "顶部活动主视觉信息条（时间、地点/线上入口、核心主题）",
-        "主体采用严格对齐的「等宽时间段列（09:30–10:15）+ 议题/讲者列 + 会场/形式标签」",
-        "茶歇、午餐与分组讨论用浅色横带区分，避免参会者看花眼"
-      ],
-      "production_use_cases": [
-        "行业峰会与沙龙日程单",
-        "企业战略工作坊议程表",
-        "线下课程/训练营时间表"
-      ],
-      "facets": {
-        "aspect": "portrait_a4",
-        "density": "balanced",
-        "structure": "multi_col",
-        "visual_ratio": "text_led",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-news-event-agenda",
-      "ai_invocation": {
-        "prompt": "Design a single-page A4 Event Agenda & Speaker Sheet: crisp top event banner with Date, Venue, and Track info; main chronological schedule table with a tabular monospace time column (22%), bold session title + speaker name/role (63%), and room/format tag (15%), using subtle shaded bands to distinguish breaks and networking.",
-        "negative_guardrails": "禁止时间格式不统一（如混用 9:30 与 09:30）；禁止遗漏茶歇与场地指引。",
-        "parameters": {
-          "aspect_ratio": "A4 Portrait / Mobile",
-          "time_format": "24h tabular monospace (HH:MM)",
-          "columns": "22% Time / 63% Session / 15% Track",
-          "breaks": "Subtle shaded divider rows"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-slide-timeline-roadmap",
-            "reason": "两者都围绕时间顺序组织内容",
-            "focus": "路线图面向中长期跨月/季度战略里程碑；活动日程单页精确到小时分钟（HH:MM）并标注讲者与场地。"
-          }
-        ],
-        "pairs_with": [
-          "dp-slide-timeline-roadmap",
-          "dp-news-sop-checklist",
-          "dp-profile-media-kit"
-        ]
-      }
-    },
-    {
-      "id": "dp-news-sop-checklist",
-      "name": "标准作业核对清单",
-      "aliases": [
-        "SOP & Action Checklist",
-        "Operational Runbook Sheet"
-      ],
-      "entity_type": "newsletter_collateral",
-      "dimension": "newsletter",
-      "branch": "collateral-guide",
-      "taxonomy_path": [
-        "信息通讯与说明单页",
-        "版本日志与执行单"
-      ],
-      "summary": "将复杂流程拆解为可逐项勾选的动作步骤与警示检查点，最大限度降低人为遗漏与执行偏差。",
-      "distinguishing_features": [
-        "顶部含流程编号、适用角色、预计耗时与生效版本，明确责任归属",
-        "按阶段分组，每条动作前置实体勾选框（☐）+ 动词开头的唯一明确指令 + 预期验收结果",
-        "关键不可逆步骤使用红色/琥珀色警示框（CRITICAL CHECK）强制停顿确认"
-      ],
-      "production_use_cases": [
-        "上线发布与回滚核对清单",
-        "内容制作/拍摄前检查表",
-        "新人入职与客户交付 SOP"
-      ],
-      "facets": {
-        "aspect": "portrait_a4",
-        "density": "balanced",
-        "structure": "single_col",
-        "visual_ratio": "text_led",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-news-sop-checklist",
-      "ai_invocation": {
-        "prompt": "Design an A4 Standard Operating Procedure (SOP) & Action Checklist: structured document control header (SOP ID, Owner, Est. Time, Version); 3 phased checklist sections where every item has a crisp printable checkbox, a verb-led actionable step, and an expected verification result, plus a highlighted 'Critical Gate Check' warning callout before irreversible steps.",
-        "negative_guardrails": "禁止把 3 个动作揉进同一个勾选框；禁止缺少可验证的完成标准。",
-        "parameters": {
-          "aspect_ratio": "A4 Portrait",
-          "item_format": "Checkbox + Verb-led Action + Verify",
-          "critical_gate": "Accent warning callout box",
-          "header_meta": "SOP ID / Owner / Version"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-slide-process-funnel",
-            "reason": "两者都描述操作步骤流程",
-            "focus": "流程漏斗页用于汇报宏观链路与瓶颈；SOP 核对清单用于一线执行者逐条打勾防遗漏。"
-          }
-        ],
-        "pairs_with": [
-          "dp-slide-process-funnel",
-          "dp-brief-project-status",
-          "dp-brief-cheatsheet-grid"
-        ]
-      }
-    },
-    {
-      "id": "dp-slide-agenda-toc",
-      "name": "目录与议程页",
-      "aliases": [
-        "Agenda / TOC Slide",
-        "Session Roadmap"
-      ],
-      "entity_type": "slide_layout",
-      "dimension": "slide",
-      "branch": "opening-structure",
-      "taxonomy_path": [
-        "幻灯片核心页型",
-        "开场与结构页"
-      ],
-      "summary": "在封面之后建立整场汇报的心智地图，以 3–5 项编号章节与预计时长管理听众注意力预期。",
-      "distinguishing_features": [
-        "左侧放汇报总旨与总时长（约 32%），右侧纵向排列 3–5 条编号议程项（约 68%）",
-        "每条议程由等宽大序号（01–05）+ 加粗章节名 + 1 行核心交付/时长标尺构成",
-        "支持在后续章节复用为“当前高亮进度目录”，强化长汇报方向感"
-      ],
-      "production_use_cases": [
-        "超过 10 页的正式汇报第 2 页",
-        "客户提案与评审会开场议程",
-        "课程/工作坊全天大纲"
-      ],
-      "facets": {
-        "aspect": "widescreen_16_9",
-        "density": "sparse",
-        "structure": "multi_col",
-        "visual_ratio": "text_led",
-        "reading_mode": "glance"
-      },
-      "asset_ref": "specimen-dp-slide-agenda-toc",
-      "ai_invocation": {
-        "prompt": "Design a 16:9 Presentation Agenda / Table of Contents slide: split asymmetrically 32% left / 68% right. Left column features a bold 'AGENDA' title, 1-line meeting objective, and total duration badge; right column lists 4 to 5 numbered chapters (01–05) separated by crisp horizontal hairlines, each with a bold title, 1-line preview, and right-aligned time/page indicator.",
-        "negative_guardrails": "禁止列出超过 6 条细碎小节；禁止只写空洞序号不写章节核心议题。",
-        "parameters": {
-          "aspect_ratio": "16:9",
-          "split_ratio": "32% Intro / 68% Index",
-          "max_chapters": "3–5 items",
-          "indicators": "Monospace index + time/page"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-slide-section-divider",
-            "reason": "两者都用于交代汇报结构与章节推进",
-            "focus": "目录议程页位于开场一次性展示全局章节与时长；章节过场页位于中途以反色大序号制造单章切换停顿。"
-          },
-          {
-            "target_id": "dp-slide-exec-summary",
-            "reason": "两者常作为汇报第 2 页出现",
-            "focus": "目录议程页只交代“接下来讲什么顺序”；执行摘要页直接给出“最终结论与核心证据”，高管汇报优先用后者。"
-          }
-        ],
-        "pairs_with": [
-          "dp-slide-hero-title",
-          "dp-slide-section-divider",
-          "dp-slide-exec-summary"
-        ]
-      }
-    },
-    {
-      "id": "dp-slide-layered-architecture",
-      "name": "分层架构堆叠页",
-      "aliases": [
-        "Layered Architecture Stack",
-        "System Layers Slide"
-      ],
-      "entity_type": "slide_layout",
-      "dimension": "slide",
-      "branch": "argument-comparison",
-      "taxonomy_path": [
-        "幻灯片核心页型",
-        "论证与对比页"
-      ],
-      "summary": "以自底向上的 3–4 层水平堆叠带清晰表达技术栈、平台能力分层或商业生态依赖关系。",
-      "distinguishing_features": [
-        "3–4 条全宽水平分层带（如基础设施层 → 引擎层 → 应用层），每层左侧标层名、右侧并列模块胶囊",
-        "右侧或左侧可加一条贯穿所有层级的纵向“横切支撑柱”（如安全/治理/运维）",
-        "用明度渐变而非杂乱彩虹色区分层级，一眼看清上下依赖与归属"
-      ],
-      "production_use_cases": [
-        "技术平台与系统架构评审",
-        "AI 产品技术栈与中台说明",
-        "商业生态与业务分层全景"
-      ],
-      "facets": {
-        "aspect": "widescreen_16_9",
-        "density": "dense",
-        "structure": "modular_grid",
-        "visual_ratio": "visual_led",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-slide-layered-architecture",
-      "ai_invocation": {
-        "prompt": "Design a 16:9 Layered System Architecture slide: stack 4 clean horizontal architectural bands vertically (Experience, Orchestration, Core Engine, Infrastructure), each with a dark left layer label (18%) and evenly distributed modular component pills inside (68%), flanked on the far right (14%) by a vertical cross-cutting Governance/Security pillar.",
-        "negative_guardrails": "禁止画成蜘蛛网式乱连线拓扑图；禁止超过 5 层导致文字小到无法投影辨认。",
-        "parameters": {
-          "aspect_ratio": "16:9",
-          "layers": "3–4 horizontal bands",
-          "cross_cutting": "1 vertical side pillar",
-          "color_coding": "Monochrome luminance steps + 1 accent"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-slide-process-funnel",
-            "reason": "两者都是结构化框图页型",
-            "focus": "分层架构页自底向上表达静态能力层级与依赖关系；步骤漏斗页从左到右表达时间顺序与转化衰减。"
-          },
-          {
-            "target_id": "dp-slide-bento-grid",
-            "reason": "两者都由多个模块化矩形块组成",
-            "focus": "分层架构页强调严格的上下层级依赖与横切柱；便当盒总览强调大小面积权重展示亮点，不表达调用层级。"
-          }
-        ],
-        "pairs_with": [
-          "dp-slide-process-funnel",
-          "dp-slide-bento-grid",
-          "dp-report-api-handbook"
-        ]
-      }
-    },
-    {
-      "id": "dp-slide-device-mockup",
-      "name": "产品界面样机标注页",
-      "aliases": [
-        "Device Mockup + Callouts",
-        "Product Demo Slide"
-      ],
-      "entity_type": "slide_layout",
-      "dimension": "slide",
-      "branch": "argument-comparison",
-      "taxonomy_path": [
-        "幻灯片核心页型",
-        "论证与对比页"
-      ],
-      "summary": "将真实软件/App 界面置入克制设备框中占据主舞台，配以编号指示线精准解说 3 个核心交互亮点。",
-      "distinguishing_features": [
-        "左侧或居中偏左 58% 展示带极简浏览器/手机外框的产品真实界面截图",
-        "右侧 42% 纵向排布 3 条带编号徽章（①②③）的价值解说，与界面上的对应热点一一呼应",
-        "拒绝把整屏密密麻麻的后台截图直接裸贴而不做视觉引导"
-      ],
-      "production_use_cases": [
-        "SaaS / App 产品功能发布会",
-        "融资路演 Product Demo 页",
-        "客户售前方案交互演示"
-      ],
-      "facets": {
-        "aspect": "widescreen_16_9",
-        "density": "balanced",
-        "structure": "multi_col",
-        "visual_ratio": "visual_led",
-        "reading_mode": "glance"
-      },
-      "asset_ref": "specimen-dp-slide-device-mockup",
-      "ai_invocation": {
-        "prompt": "Design a 16:9 Product UI Showcase slide: place a crisp minimal browser or mobile device mockup on the left 58% displaying a focused UI screen with 3 numbered accent hotspot badges (1, 2, 3); allocate the right 42% to 3 aligned callout blocks explaining user value rather than button labels.",
-        "negative_guardrails": "禁止同时堆砌 4 张缩小到看不清的界面截图；禁止标注超过 3 个交互热点。",
-        "parameters": {
-          "aspect_ratio": "16:9",
-          "split_ratio": "58% Device Frame / 42% Callouts",
-          "hotspots": "Max 3 numbered callouts",
-          "frame_style": "Flat minimal bezel"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-profile-visual-portfolio",
-            "reason": "两者都以界面/视觉作品为主体占 60% 以上画面",
-            "focus": "界面样机标注页强调功能热点编号（①②③）与交互价值解说；作品集跨页强调策展审美与角色成果元信息。"
-          },
-          {
-            "target_id": "dp-slide-three-pillar",
-            "reason": "两者常用于讲解产品三大卖点",
-            "focus": "样机标注页围绕同一张真实软件界面做局部拆解；三支柱页用于抽象概念或无单一界面的三大战略能力。"
-          }
-        ],
-        "pairs_with": [
-          "dp-slide-bento-grid",
-          "dp-slide-three-pillar",
-          "dp-profile-visual-portfolio"
-        ]
-      }
-    },
-    {
-      "id": "dp-slide-team-grid",
-      "name": "团队与人物矩阵页",
-      "aliases": [
-        "Team / Bio Grid Slide",
-        "Leadership Showcase"
-      ],
-      "entity_type": "slide_layout",
-      "dimension": "slide",
-      "branch": "data-process-closing",
-      "taxonomy_path": [
-        "幻灯片核心页型",
-        "数据、流程与收束页"
-      ],
-      "summary": "用统一头像裁切、头衔与过往履历背书条建立团队可信度，常见于融资路演与项目启动会。",
-      "distinguishing_features": [
-        "3–4 列等宽人物卡，头像严格统一比例与色调处理（如统一圆角或黑白去色）",
-        "每张卡固定 4 要素：头像 → 姓名与角色 → 1–2 行关键履历 → 底部前雇主/院校背书标",
-        "底部可加一条顾问团或团队规模汇总横条，增强整体阵容厚度"
-      ],
-      "production_use_cases": [
-        "创业融资 Pitch Deck 团队页",
-        "咨询/外包项目核心交付团队介绍",
-        "峰会嘉宾阵容总览页"
-      ],
-      "facets": {
-        "aspect": "widescreen_16_9",
-        "density": "balanced",
-        "structure": "modular_grid",
-        "visual_ratio": "balanced",
-        "reading_mode": "scan"
-      },
-      "asset_ref": "specimen-dp-slide-team-grid",
-      "ai_invocation": {
-        "prompt": "Design a 16:9 Team & Leadership Grid slide: Action Title highlighting collective domain credentials; 4 equal-width clean member cards in a row, each with a uniform square monochrome portrait slot, bold Name, accent Role label, 2-line track-record bio, and a muted bottom strip of prior company/university credentials.",
-        "negative_guardrails": "禁止混用风格迥异的自拍与证件照而不做统一裁切；禁止每张卡片写超过 40 字个人小传。",
-        "parameters": {
-          "aspect_ratio": "16:9",
-          "columns": "3–4 equal bio cards",
-          "portrait_treatment": "Uniform crop & tone",
-          "bio_limit": "≤ 2 lines + credential tags"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "dp-profile-media-kit",
-            "reason": "两者都用于展示人物/团队背书",
-            "focus": "团队矩阵页是 16:9 演讲中展示 3–4 位核心成员阵容；媒体合作一页通是竖版 A4 面向商业招商的受众数据与报价单。"
-          }
-        ],
-        "pairs_with": [
-          "dp-slide-hero-title",
-          "dp-slide-quote-cta",
-          "dp-profile-media-kit"
         ]
       }
     },
@@ -2594,12 +2248,468 @@
             "target_id": "dp-report-cornell-handout",
             "reason": "两者都是教学与学习场景打印页",
             "focus": "康奈尔讲义用于知识输入、整理与复习；测评练习卷用于输出考核，带分值标注与专用作答空白区。"
+          },
+          {
+            "target_id": "dp-formal-certificate-award",
+            "reason": "两者常出现在教育培训与专业认证闭环中",
+            "focus": "测评卷用于考核前期的题目作答与评分记录；正式证书用于考核通过后的荣誉授予与资格背书凭证。"
           }
         ],
         "pairs_with": [
           "dp-report-cornell-handout",
           "dp-news-sop-checklist",
           "dp-report-two-col-academic"
+        ]
+      }
+    },
+    {
+      "id": "dp-report-architecture-rfc",
+      "name": "技术设计文档与 RFC 提案",
+      "aliases": [
+        "Engineering RFC / Design Doc",
+        "Technical Proposal"
+      ],
+      "entity_type": "long_form_report",
+      "dimension": "long-form",
+      "branch": "technical-consulting",
+      "taxonomy_path": [
+        "长文档与研究报告",
+        "咨询与技术交付"
+      ],
+      "summary": "大型工程团队评审技术架构变更的标准长文档版式，以状态元信息表、系统架构框图与备选权衡为核心。",
+      "distinguishing_features": [
+        "顶部标准化 RFC 元信息表（RFC 编号、作者、评审人、状态 Draft/In-Review/Accepted、目标里程碑）",
+        "严格章节骨架：背景与目标 → 非目标（Non-Goals）→ 详细架构设计与数据流图 → 备选方案权衡表 → 迁移与回滚计划",
+        "正文中自然嵌入等宽接口契约代码块与关键架构决策记录（ADR）呼出框"
+      ],
+      "production_use_cases": [
+        "核心系统重构与架构评审",
+        "跨团队 API / 协议标准提案",
+        "基础设施迁移与安全设计评审"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "dense",
+        "structure": "single_col",
+        "visual_ratio": "balanced",
+        "reading_mode": "deep_read"
+      },
+      "asset_ref": "specimen-dp-report-architecture-rfc",
+      "ai_invocation": {
+        "prompt": "Design an Engineering RFC / Technical Design Document layout on A4/Web: top structured metadata table (RFC-ID, Author, Reviewers, Status pill, Target Release); clear numbered sections for Context & Goals, Explicit Non-Goals, Proposed Architecture (with clean block diagram + monospace API schema), Alternatives Considered comparison table, and Rollout & Rollback Plan.",
+        "negative_guardrails": "禁止跳过「备选方案与权衡（Alternatives Considered）」直接推销单一方案；禁止缺少回滚与兼容性评估。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait / Fluid Web",
+          "meta_block": "RFC-ID / Status / Reviewers",
+          "mandatory_sections": "Goals, Non-Goals, Design, Trade-offs, Rollback",
+          "code_style": "Monospace interface blocks"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-report-api-handbook",
+            "reason": "两者都是面向研发工程师的深度技术文档",
+            "focus": "技术 RFC 是变更实施前的提案与权衡评审文档（含非目标、备选方案与回滚）；三栏 API 手册是已上线系统的常驻查阅参考文档。"
+          },
+          {
+            "target_id": "dp-brief-prd-onepager",
+            "reason": "两者都包含目标与 Non-Goals 范围边界",
+            "focus": "PRD 一页纸由产品主导定义用户痛点与业务成功指标；技术 RFC 由工程主导深入系统架构、接口契约与迁移风险。"
+          }
+        ],
+        "pairs_with": [
+          "dp-brief-prd-onepager",
+          "dp-report-api-handbook",
+          "dp-slide-layered-architecture"
+        ]
+      }
+    },
+    {
+      "id": "dp-report-annual-financial",
+      "name": "财报与经营综述跨页",
+      "aliases": [
+        "Annual Financial & ESG Sheet",
+        "Investor Highlight Spread"
+      ],
+      "entity_type": "long_form_report",
+      "dimension": "long-form",
+      "branch": "academic-editorial",
+      "taxonomy_path": [
+        "长文档与研究报告",
+        "学术与出版型"
+      ],
+      "summary": "面向股东与投资人的正式财务与经营摘要版式，将顶部核心财务指标带、多年对比财务表与管理层致信融于一体。",
+      "distinguishing_features": [
+        "顶部深色或细线财务亮点带（营收、净利、自由现金流、毛利率及 YoY 变动）",
+        "主体采用精密财务报表排版（右对齐等宽数字、千分位逗号、括号表示负值、底部双横线总计栏）",
+        "配管理层经营评论栏与审计/口径附注脚标，严谨克制且高度可信"
+      ],
+      "production_use_cases": [
+        "上市公司年度/季度财务摘要",
+        "基金LP 年度经营汇报册",
+        "企业 ESG 关键绩效披露页"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "dense",
+        "structure": "modular_grid",
+        "visual_ratio": "balanced",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-report-annual-financial",
+      "ai_invocation": {
+        "prompt": "Design a formal A4 Annual Financial & Investor Highlight sheet: authoritative header with fiscal period; 4-metric Financial Highlights KPI band (Revenue, Operating Margin, FCF, YoY); multi-year comparative financial table with right-aligned tabular figures, parentheses for negatives, and double-ruled totals; accompanied by a concise Management Commentary column and audited basis footnotes.",
+        "negative_guardrails": "禁止财务数字不右对齐或缺失货币单位与会计口径说明；禁止用浮夸营销配色破坏财报公信力。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait",
+          "table_rules": "Right-aligned tabular nums + double-rule totals",
+          "kpi_band": "4 headline financial metrics",
+          "footnotes": "Accounting basis & currency required"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-report-annual-editorial",
+            "reason": "两者都常出现在企业年度报告中",
+            "focus": "杂志型白皮书偏行业趋势叙事与编辑视觉节奏；财报经营综述页以右对齐等宽数字、多年财务对比表与审计口径附注为核心。"
+          },
+          {
+            "target_id": "dp-slide-kpi-hero",
+            "reason": "两者都突出展示核心业绩与财务数字",
+            "focus": "KPI 大数字页在 16:9 演讲中只放 1–3 个震撼数字；财报综述页在竖版 A4 严谨披露完整多年财务明细表与会计附注。"
+          }
+        ],
+        "pairs_with": [
+          "dp-report-annual-editorial",
+          "dp-slide-kpi-hero",
+          "dp-formal-invoice-quote"
+        ]
+      }
+    },
+    {
+      "id": "dp-profile-ats-single",
+      "name": "单栏 ATS 友好极简简历",
+      "aliases": [
+        "Single-Column ATS Resume",
+        "Classic Executive Resume"
+      ],
+      "entity_type": "profile_portfolio",
+      "dimension": "profile",
+      "branch": "resume-cv",
+      "taxonomy_path": [
+        "简历与作品集",
+        "职业履历与学术 CV"
+      ],
+      "summary": "遵循机器解析（ATS）与猎头 6 秒扫视规律的纯单栏结构，靠清晰字重与细横线建立极高专业度。",
+      "distinguishing_features": [
+        "严格单栏线性阅读流，零复杂多栏表格或图标进度条，确保 ATS 解析 100% 准确",
+        "每段经历统一「左侧公司/职位加粗 + 右侧时间右对齐」，下方 3–4 条 STAR 量化要点",
+        "黑白极简高对比排版，把全部注意力集中在经历含金量与成果数字上"
+      ],
+      "production_use_cases": [
+        "科技/金融/咨询大厂网申",
+        "中高级工程师与管理岗简历",
+        "跨国英文标准 Resume"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "dense",
+        "structure": "single_col",
+        "visual_ratio": "text_led",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-profile-ats-single",
+      "ai_invocation": {
+        "prompt": "Design a strict Single-Column ATS-Friendly Resume on A4/US Letter: clean centered or left-aligned name & single-line contact bar; crisp uppercase section headers with full-width bottom hairlines (Experience, Projects, Education, Skills); each role displays bold Title/Company on left and right-aligned dates, followed by 3–4 quantified bullet points. Pure monochrome, zero skill-bar graphics.",
+        "negative_guardrails": "禁止使用“技能熟练度 80% 进度条”；禁止嵌套多栏文本框导致 ATS 乱序解析。",
+        "parameters": {
+          "aspect_ratio": "A4 / US Letter (1 page)",
+          "columns": "Strict 1 column",
+          "typography": "Clean Sans or Serif, 10–10.5pt",
+          "color_limit": "Monochrome or 1 restrained dark accent"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-profile-two-col-modern",
+            "reason": "两者都是 1 页纸求职简历",
+            "focus": "单栏 ATS 简历牺牲视觉花哨换取 100% 机器解析与最高信息密度；双栏现代简历用 30% 侧栏提升人工直投的视觉分区感。"
+          },
+          {
+            "target_id": "dp-profile-academic-cv",
+            "reason": "两者都是严谨的文字型履历",
+            "focus": "ATS 简历压缩在 1 页强调商业战绩；学术 CV 不限页数，以左侧年份标尺系统归档论文、基金与教学记录。"
+          }
+        ],
+        "pairs_with": [
+          "dp-profile-two-col-modern",
+          "dp-profile-academic-cv",
+          "dp-profile-visual-portfolio"
+        ]
+      }
+    },
+    {
+      "id": "dp-profile-two-col-modern",
+      "name": "左窄右宽双栏现代简历",
+      "aliases": [
+        "Sidebar-Main Modern Resume",
+        "Two-Column Designer CV"
+      ],
+      "entity_type": "profile_portfolio",
+      "dimension": "profile",
+      "branch": "resume-cv",
+      "taxonomy_path": [
+        "简历与作品集",
+        "职业履历与学术 CV"
+      ],
+      "summary": "用 30% 浅底侧边栏收纳联系方式、技能标签与教育背景，将 70% 主舞台留给核心项目与工作履历。",
+      "distinguishing_features": [
+        "30/70 非对称双栏：左侧淡灰/暖米侧栏放静态属性，右侧白底主栏放动态经历",
+        "视觉分区清晰，一页纸内能比单栏更自然地隔离“技能栈”与“项目战绩”",
+        "适合直接发送 PDF 给招聘经理或设计/产品/运营类岗位阅读"
+      ],
+      "production_use_cases": [
+        "产品/设计/创意岗位直投 PDF",
+        "创业公司与工作室申请",
+        "个人简介单页展示"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "balanced",
+        "structure": "multi_col",
+        "visual_ratio": "balanced",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-profile-two-col-modern",
+      "ai_invocation": {
+        "prompt": "Design a Two-Column Modern Resume on A4: a subtle tinted 30% left sidebar containing Name, Contact details, Core Skills tags, Languages, and Education; and a crisp white 70% main column dedicated to a concise Profile Summary and chronological Work Experience with quantified outcomes. Use one restrained accent color for section labels.",
+        "negative_guardrails": "禁止左右两栏 50/50 对半分导致主经历被挤压换行；禁止使用超过 2 种强调色。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait (1 page)",
+          "split_ratio": "30% Sidebar / 70% Main",
+          "sidebar_content": "Contact, Skills, Education",
+          "main_content": "Summary + Quantified Experience"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-profile-ats-single",
+            "reason": "两者都是 1 页纸求职简历",
+            "focus": "单栏 ATS 简历牺牲视觉花哨换取 100% 机器解析与最高信息密度；双栏现代简历用 30% 侧栏提升人工直投的视觉分区感。"
+          },
+          {
+            "target_id": "dp-profile-exec-bio",
+            "reason": "两者都是左窄右宽的个人介绍单页",
+            "focus": "双栏现代简历面向求职筛选（按工作经历倒序罗列 STAR 战绩）；高管/讲者简介卡面向峰会与媒体，采用第三人称叙事传记与演讲议题。"
+          },
+          {
+            "target_id": "dp-profile-academic-cv",
+            "reason": "两者都是用于展示个人履历的文档",
+            "focus": "双栏现代简历压缩为 1 页突出商业岗位匹配度；学术 CV 以左侧年份标尺系统归档多页论文、基金与教学记录。"
+          }
+        ],
+        "pairs_with": [
+          "dp-profile-ats-single",
+          "dp-profile-visual-portfolio",
+          "dp-profile-media-kit"
+        ]
+      }
+    },
+    {
+      "id": "dp-profile-academic-cv",
+      "name": "学术型长篇履历",
+      "aliases": [
+        "Academic Curriculum Vitae",
+        "Scholar CV"
+      ],
+      "entity_type": "profile_portfolio",
+      "dimension": "profile",
+      "branch": "resume-cv",
+      "taxonomy_path": [
+        "简历与作品集",
+        "职业履历与学术 CV"
+      ],
+      "summary": "面向高校教职、科研基金与博士申请的编年体多页履历，强调论文发表、基金项目与教学记录的完整归档。",
+      "distinguishing_features": [
+        "左窄年份标尺列（18%）+ 右宽条目详情列（82%）的经典悬挂编年体结构",
+        "按学术惯例排序：教育背景 → 研究方向 → 发表论文（含会议/期刊与作者位次加粗）→ 基金与奖项",
+        "不强求压缩至一页，强调引用格式一致与学术严谨感"
+      ],
+      "production_use_cases": [
+        "博士/博士后与教职申请",
+        "科研基金申报个人简介",
+        "学者个人主页 PDF 履历"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "dense",
+        "structure": "multi_col",
+        "visual_ratio": "text_led",
+        "reading_mode": "deep_read"
+      },
+      "asset_ref": "specimen-dp-profile-academic-cv",
+      "ai_invocation": {
+        "prompt": "Design an Academic Curriculum Vitae (CV) on A4 using a classic hanging-year layout: left 18% column reserved exclusively for right-aligned year ranges, right 82% column for serif academic entries organized into Education, Research Interests, Selected Publications (with own name bolded), Grants, and Teaching. Clean horizontal rules, no decorative icons.",
+        "negative_guardrails": "禁止套用商业创意简历的彩色侧栏或个人照片大头贴；禁止论文引用格式前后不一。",
+        "parameters": {
+          "aspect_ratio": "A4 / US Letter (Multi-page)",
+          "column_split": "18% Year Margin / 82% Entries",
+          "typography": "Classical Serif",
+          "sections": "Education, Publications, Grants, Teaching"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-profile-ats-single",
+            "reason": "两者都是严谨的文字型履历",
+            "focus": "ATS 简历压缩在 1 页强调商业战绩；学术 CV 不限页数，以左侧年份标尺系统归档论文、基金与教学记录。"
+          },
+          {
+            "target_id": "dp-profile-two-col-modern",
+            "reason": "两者都是用于展示个人履历的文档",
+            "focus": "双栏现代简历压缩为 1 页突出商业岗位匹配度；学术 CV 以左侧年份标尺系统归档多页论文、基金与教学记录。"
+          }
+        ],
+        "pairs_with": [
+          "dp-report-two-col-academic",
+          "dp-profile-ats-single",
+          "dp-report-tufte-sidenote"
+        ]
+      }
+    },
+    {
+      "id": "dp-profile-visual-portfolio",
+      "name": "画册式视觉作品集跨页",
+      "aliases": [
+        "Visual Portfolio Spread",
+        "Design Showcase Sheet"
+      ],
+      "entity_type": "profile_portfolio",
+      "dimension": "profile",
+      "branch": "portfolio-kit",
+      "taxonomy_path": [
+        "简历与作品集",
+        "作品集与媒体包"
+      ],
+      "summary": "以 70% 以上的视觉画面面积展示代表作品，将项目元信息、角色与设计思考压缩为克制的边栏图注。",
+      "distinguishing_features": [
+        "横版跨页或 16:9 画幅，大图主展区（70%）+ 精炼策展说明栏（30%）",
+        "包含清晰的项目元信息（角色、年份、交付形态、核心指标），避免只有图没有思考",
+        "统一的外框留白与页码编号，连续翻阅时具备实体设计画册的秩序感"
+      ],
+      "production_use_cases": [
+        "UI/品牌/建筑设计师作品集",
+        "创意工作室代表作案例页",
+        "独立开发者产品展示页"
+      ],
+      "facets": {
+        "aspect": "widescreen_16_9",
+        "density": "sparse",
+        "structure": "modular_grid",
+        "visual_ratio": "visual_led",
+        "reading_mode": "glance"
+      },
+      "asset_ref": "specimen-dp-profile-visual-portfolio",
+      "ai_invocation": {
+        "prompt": "Design a 16:9 Visual Portfolio Spread: allocate 70% of the canvas to a crisp primary project showcase image plus two secondary detail crops aligned on a strict grid; reserve the left 30% column for project index (01), bold title, structured metadata (Role, Year, Outcome), and a tight 3-line design rationale.",
+        "negative_guardrails": "禁止把文字铺满图片表面破坏作品观感；禁止在一页内塞入 6 个互不相关的作品缩略图。",
+        "parameters": {
+          "aspect_ratio": "16:9 Landscape",
+          "visual_to_text": "70% Work Showcase / 30% Curatorial Note",
+          "metadata": "Role / Year / Deliverable / Impact",
+          "whitespace": "Generous gallery margin"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-report-case-study",
+            "reason": "两者都用于展示代表性项目成果",
+            "focus": "深度案例复盘偏商业逻辑与量化 ROI（文字与指标主导）；视觉作品集跨页把 70% 面积让给作品画面本身。"
+          },
+          {
+            "target_id": "dp-profile-media-kit",
+            "reason": "两者都是个人/品牌对外展示单页",
+            "focus": "视觉作品集展示过往作品的审美与过程；媒体合作一页通聚焦受众数据、背书与商业合作报价包。"
+          },
+          {
+            "target_id": "dp-slide-device-mockup",
+            "reason": "两者都以界面/视觉作品为主体占 60% 以上画面",
+            "focus": "界面样机标注页强调功能热点编号（①②③）与交互价值解说；作品集跨页强调策展审美与角色成果元信息。"
+          }
+        ],
+        "pairs_with": [
+          "dp-profile-two-col-modern",
+          "dp-report-case-study",
+          "dp-slide-bento-grid"
+        ]
+      }
+    },
+    {
+      "id": "dp-profile-media-kit",
+      "name": "创作者/品牌合作一页通",
+      "aliases": [
+        "Creator Media Kit",
+        "Brand Press Sheet"
+      ],
+      "entity_type": "profile_portfolio",
+      "dimension": "profile",
+      "branch": "portfolio-kit",
+      "taxonomy_path": [
+        "简历与作品集",
+        "作品集与媒体包"
+      ],
+      "summary": "把个人/品牌定位、核心受众画像、渠道数据与合作方式浓缩在一页，用于商务洽谈与媒体背书。",
+      "distinguishing_features": [
+        "顶部品牌头图/简介 + 中部 3–4 项核心影响力数字（订阅数、打开率、受众构成）",
+        "下部左右分栏：左侧「合作品牌/代表作背书」，右侧「合作形式与联系入口」",
+        "兼具媒体专业质感与明确的商业转化路径"
+      ],
+      "production_use_cases": [
+        "独立创作者/播客/Newsletter 招商",
+        "KOL/讲师媒体资料包",
+        "早期创业品牌 Press Kit"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "balanced",
+        "structure": "modular_grid",
+        "visual_ratio": "balanced",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-profile-media-kit",
+      "ai_invocation": {
+        "prompt": "Design a single-page A4 Creator / Brand Media Kit: top editorial bio header with positioning tagline; a high-contrast 4-column audience metrics bar (Reach, Engagement, Demographics, Avg Views); lower 2-column grid pairing Past Collaborations/Testimonials on the left with Sponsorship Packages & Direct Contact CTA on the right.",
+        "negative_guardrails": "禁止缺少受众画像与真实互动率指标；禁止把合作方式写得含糊不清。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait",
+          "core_modules": "Bio + 4 KPIs + Proof + Packages/CTA",
+          "tone": "Editorial commercial credibility",
+          "page_limit": "Strict 1 page"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-profile-visual-portfolio",
+            "reason": "两者都是个人/品牌对外展示单页",
+            "focus": "视觉作品集展示过往作品的审美与过程；媒体合作一页通聚焦受众数据、背书与商业合作报价包。"
+          },
+          {
+            "target_id": "dp-slide-team-grid",
+            "reason": "两者都用于展示人物/团队背书",
+            "focus": "团队矩阵页是 16:9 演讲中展示 3–4 位核心成员阵容；媒体合作一页通是竖版 A4 面向商业招商的受众数据与报价单。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-kpi-hero",
+          "dp-slide-quote-cta",
+          "dp-news-editorial-digest"
         ]
       }
     },
@@ -2657,12 +2767,468 @@
             "target_id": "dp-formal-invoice-quote",
             "reason": "两者都涉及项目范围与报价金额",
             "focus": "提案封面页只给高层级范围与估算区间用于前期说服；商业报价单/发票列出精确分项单价、税率与银行收款细则用于结算。"
+          },
+          {
+            "target_id": "dp-formal-sow-deliverables",
+            "reason": "两者都围绕项目范围、周期与费用展开",
+            "focus": "商业提案封面页用于售前赢单与高层摘要说服；SOW 工作说明书用于签约落地，精确到逐项验收标准与变更单条款。"
           }
         ],
         "pairs_with": [
           "dp-formal-invoice-quote",
           "dp-profile-media-kit",
           "dp-report-case-study"
+        ]
+      }
+    },
+    {
+      "id": "dp-profile-exec-bio",
+      "name": "高管与讲者一页简介卡",
+      "aliases": [
+        "Executive & Speaker Bio Sheet",
+        "Leadership One-Sheet"
+      ],
+      "entity_type": "profile_portfolio",
+      "dimension": "profile",
+      "branch": "resume-cv",
+      "taxonomy_path": [
+        "简历与作品集",
+        "职业履历与学术 CV"
+      ],
+      "summary": "面向峰会主办方、董事会与媒体的第三人称人物简介单页，用肖像、权威叙事、演讲议题与荣誉背书快速建立公信力。",
+      "distinguishing_features": [
+        "左 34% 展示高质感人物肖像、现任头衔、常驻城市与代表机构背书标签",
+        "右 66% 采用流畅的第三人称传记式短文（区别于简历的条目堆砌）+「核心演讲/咨询议题」3 条列表",
+        "底部附媒体引用短介（50 字版）与官方联系渠道，方便活动方直接复制使用"
+      ],
+      "production_use_cases": [
+        "行业峰会主旨演讲嘉宾资料",
+        "董事会成员/顾问人物档案",
+        "作者与专家对外官方简介页"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "sparse",
+        "structure": "multi_col",
+        "visual_ratio": "balanced",
+        "reading_mode": "deep_read"
+      },
+      "asset_ref": "specimen-dp-profile-exec-bio",
+      "ai_invocation": {
+        "prompt": "Design an editorial A4 Executive & Speaker Bio Sheet: left 34% column holds a refined portrait frame, bold Name, Title, Affiliation, and key credential badges; right 66% column presents a polished 2-paragraph third-person narrative biography, a 'Signature Speaking Topics' bullet block, and a concise media/booking contact footer.",
+        "negative_guardrails": "禁止写成逐年罗列工作细节的求职简历；禁止使用第一人称口语化表述。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait (1 page)",
+          "split_ratio": "34% Portrait & Credentials / 66% Bio & Topics",
+          "voice": "Third-person authoritative narrative",
+          "bonus_block": "Signature topics + booking contact"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-profile-two-col-modern",
+            "reason": "两者都是左窄右宽的个人介绍单页",
+            "focus": "双栏现代简历面向求职筛选（按工作经历倒序罗列 STAR 战绩）；高管/讲者简介卡面向峰会与媒体，采用第三人称叙事传记与演讲议题。"
+          },
+          {
+            "target_id": "dp-slide-team-grid",
+            "reason": "两者都用于展示核心人物肖像与履历背书",
+            "focus": "团队矩阵页是 16:9 演讲中同时展示 3–4 位成员的精简卡片；高管简介卡是竖版 A4 聚焦单一专家的完整传记与媒体约稿单页。"
+          }
+        ],
+        "pairs_with": [
+          "dp-profile-media-kit",
+          "dp-slide-team-grid",
+          "dp-news-event-agenda"
+        ]
+      }
+    },
+    {
+      "id": "dp-news-editorial-digest",
+      "name": "杂志感邮件简报",
+      "aliases": [
+        "Editorial Newsletter Digest",
+        "Substack / Magazine Email"
+      ],
+      "entity_type": "newsletter_collateral",
+      "dimension": "newsletter",
+      "branch": "digital-digest",
+      "taxonomy_path": [
+        "信息通讯与说明单页",
+        "数字通讯与长图"
+      ],
+      "summary": "适配 600–680px 单栏邮件视口的深度通讯版式，以报头、头条深读与分隔精选块维持高打开阅读率。",
+      "distinguishing_features": [
+        "固定 600–680px 居中单栏容器，确保桌面与手机邮件客户端零错位",
+        "顶部报头（刊名 + 期号 + 日期）+ 1 篇头条深度短文 + 2–3 条次级快讯卡",
+        "清晰的水平分隔线与节制的单色行动按钮，拒绝电商促销式闪烁弹窗感"
+      ],
+      "production_use_cases": [
+        "个人/机构每周深度 Newsletter",
+        "公司内部高管月度通讯",
+        "社区会员精选季刊"
+      ],
+      "facets": {
+        "aspect": "scroll_fluid",
+        "density": "balanced",
+        "structure": "single_col",
+        "visual_ratio": "balanced",
+        "reading_mode": "deep_read"
+      },
+      "asset_ref": "specimen-dp-news-editorial-digest",
+      "ai_invocation": {
+        "prompt": "Design a 640px centered single-column Editorial Newsletter Digest: crisp newspaper-style masthead (Publication Name, Issue #, Date), one Hero Feature Story with a serif headline, subtle lead graphic, and 2 concise paragraphs, followed by hairline-separated 'Quick Signals' mini-items and a clean footer.",
+        "negative_guardrails": "禁止做成超过 680px 宽的多栏复杂表格（移动端邮件会崩溃）；禁止满屏按钮轰炸。",
+        "parameters": {
+          "max_width": "600–680px centered",
+          "structure": "Masthead + 1 Hero + 2–3 Briefs",
+          "typography": "Serif headline + 15–16px readable body",
+          "email_safe": "Single-column fluid"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-news-curated-links",
+            "reason": "两者都是 640px 邮件通讯版式",
+            "focus": "杂志感简报以 1 篇深度头条为主角；精选清单周刊以 5–10 条同构短评链接流为核心，追求 2 分钟速览。"
+          },
+          {
+            "target_id": "dp-news-mobile-longcard",
+            "reason": "两者都用于轻量化知识传播",
+            "focus": "邮件简报面向邮箱收件箱的 640px 流畅文字阅读；移动端知识长图面向 390px 手机社交转发，强依赖大字号与序号卡片。"
+          },
+          {
+            "target_id": "dp-formal-press-release",
+            "reason": "两者都以新闻/资讯文章形态对外传播",
+            "focus": "新闻稿遵循通讯社倒金字塔客观公关格式供记者摘编；杂志感邮件简报面向订阅读者，采用 640px 报头与多条快讯分层。"
+          }
+        ],
+        "pairs_with": [
+          "dp-news-curated-links",
+          "dp-report-tufte-sidenote",
+          "dp-profile-media-kit"
+        ]
+      }
+    },
+    {
+      "id": "dp-news-curated-links",
+      "name": "精选清单式周刊",
+      "aliases": [
+        "Curated Link-List Newsletter",
+        "Digest Roundup"
+      ],
+      "entity_type": "newsletter_collateral",
+      "dimension": "newsletter",
+      "branch": "digital-digest",
+      "taxonomy_path": [
+        "信息通讯与说明单页",
+        "数字通讯与长图"
+      ],
+      "summary": "以分类标签 + 高信息密度条目流，每周精选 5–10 条工具、文章或行业信号，专为 2 分钟速览设计。",
+      "distinguishing_features": [
+        "每条精选严格同构：[分类胶囊] 加粗标题链接 → 1–2 句编辑点评（Why it matters）→ 来源耗时",
+        "弱化大图干扰，把空间留给清晰的条目标题与编辑筛选理由",
+        "适合高频更新的行业情报、AI 工具周报与技术雷达"
+      ],
+      "production_use_cases": [
+        "AI/技术行业情报周报",
+        "团队每周必读信息聚合",
+        "工具与资源精选导航刊"
+      ],
+      "facets": {
+        "aspect": "scroll_fluid",
+        "density": "dense",
+        "structure": "single_col",
+        "visual_ratio": "text_led",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-news-curated-links",
+      "ai_invocation": {
+        "prompt": "Design a 640px single-column Curated Link-List Newsletter: compact issue header with reading-time estimate, grouped into 2–3 clear thematic categories. Each entry uses a uniform scannable pattern: small category tag, bold clickable title, 1–2 sentence editorial 'Why it matters' note, and muted source/domain metadata.",
+        "negative_guardrails": "禁止只丢裸链接不写筛选点评；禁止每条长度差异过大破坏扫读节奏。",
+        "parameters": {
+          "max_width": "600–680px",
+          "items_per_issue": "5–10 curated links",
+          "entry_pattern": "Tag + Bold Title + 2-line Takeaway + Source",
+          "reading_time": "2–3 min scan"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-news-editorial-digest",
+            "reason": "两者都是 640px 邮件通讯版式",
+            "focus": "杂志感简报以 1 篇深度头条为主角；精选清单周刊以 5–10 条同构短评链接流为核心，追求 2 分钟速览。"
+          },
+          {
+            "target_id": "dp-news-changelog-release",
+            "reason": "两者都是按条排列的高密度更新信息流",
+            "focus": "精选清单周刊聚合外部多来源资讯并附编辑点评；版本更新日志聚焦单一产品的内部演进，按版本号与 NEW/IMPROVED/FIXED 归类。"
+          }
+        ],
+        "pairs_with": [
+          "dp-news-editorial-digest",
+          "dp-news-changelog-release",
+          "dp-brief-cheatsheet-grid"
+        ]
+      }
+    },
+    {
+      "id": "dp-news-mobile-longcard",
+      "name": "移动端知识长图卡片",
+      "aliases": [
+        "Mobile Long-Form Card",
+        "Vertical Share Graphic"
+      ],
+      "entity_type": "newsletter_collateral",
+      "dimension": "newsletter",
+      "branch": "digital-digest",
+      "taxonomy_path": [
+        "信息通讯与说明单页",
+        "数字通讯与长图"
+      ],
+      "summary": "专为手机竖屏（390px 基准）阅读与社交转发优化的卡片化长图，大字号、强序号、模块化分节。",
+      "distinguishing_features": [
+        "窄幅竖屏比例（9:16 延展），正文强制大字号（等效 ≥16px）与宽行距（1.65）",
+        "顶部醒目封面头卡 + 中部带大号序号（01/02/03）的独立圆角知识卡片 + 底部来源水印条",
+        "单屏内确保至少完整呈现 1 个知识点，便于截屏或长图保存"
+      ],
+      "production_use_cases": [
+        "微信/即刻/小红书干货知识长图",
+        "播客/演讲精华一图总结",
+        "产品使用技巧移动端分享卡"
+      ],
+      "facets": {
+        "aspect": "scroll_fluid",
+        "density": "balanced",
+        "structure": "single_col",
+        "visual_ratio": "balanced",
+        "reading_mode": "glance"
+      },
+      "asset_ref": "specimen-dp-news-mobile-longcard",
+      "ai_invocation": {
+        "prompt": "Design a Mobile Vertical Knowledge Long-Card (390px base width, 2x/3x export): bold high-contrast top title header, followed by a vertical stack of crisp numbered insight cards (01–04) with large readable typography (16px+ equivalent), generous card padding, key phrase highlighting, and a clean bottom source attribution strip.",
+        "negative_guardrails": "禁止把 A4 电脑排版直接缩小塞进手机图导致字小如蚁；禁止每张卡片超过 80 字。",
+        "parameters": {
+          "base_width": "390px (export @2x/3x)",
+          "body_size": "16–18px equivalent",
+          "card_limit": "≤ 80 chars per card",
+          "footer": "Author / Source handle"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-news-editorial-digest",
+            "reason": "两者都用于轻量化知识传播",
+            "focus": "邮件简报面向邮箱收件箱的 640px 流畅文字阅读；移动端知识长图面向 390px 手机社交转发，强依赖大字号与序号卡片。"
+          },
+          {
+            "target_id": "dp-news-social-carousel",
+            "reason": "两者都是面向手机端的干货视觉分享",
+            "focus": "移动端知识长图是一张纵向连贯长图（适合一次性保存）；社媒滑屏卡片拆为 1:1/4:5 多帧横滑，首帧强依赖封面钩子。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-three-pillar",
+          "dp-news-sop-checklist",
+          "dp-news-editorial-digest"
+        ]
+      }
+    },
+    {
+      "id": "dp-news-changelog-release",
+      "name": "产品版本更新日志页",
+      "aliases": [
+        "Release Notes / Changelog",
+        "Product Update Page"
+      ],
+      "entity_type": "newsletter_collateral",
+      "dimension": "newsletter",
+      "branch": "collateral-guide",
+      "taxonomy_path": [
+        "信息通讯与说明单页",
+        "版本日志与执行单"
+      ],
+      "summary": "以时间倒序版本号为左轴、语义变更徽章（New / Improved / Fixed）为索引的清晰产品演进记录。",
+      "distinguishing_features": [
+        "左侧固定版本号与发布日期（如 v2.4 · 2026-12），右侧为当期变更详情流",
+        "使用统一色彩编码的语义标签：`NEW`（新功能）、`IMPROVED`（优化）、`FIXED`（修复）",
+        "重大版本顶部配 1 张功能示意图或动图槽位，兼具产品营销与用户透明沟通价值"
+      ],
+      "production_use_cases": [
+        "SaaS 产品公开 Changelog 页",
+        "开源项目 Release Notes",
+        "App 版本更新内部公告"
+      ],
+      "facets": {
+        "aspect": "scroll_fluid",
+        "density": "balanced",
+        "structure": "multi_col",
+        "visual_ratio": "balanced",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-news-changelog-release",
+      "ai_invocation": {
+        "prompt": "Design a clean Product Changelog / Release Notes layout: left 22% sticky column showing monospace version pill (v2.4.0) and release date; right 78% content column with a headline summary, optional compact feature preview frame, and grouped change bullets prefixed with color-coded semantic badges (NEW, IMPROVED, FIXED).",
+        "negative_guardrails": "禁止直接贴 Git 原始 commit 日志给终端用户看；禁止不区分新功能与 Bug 修复。",
+        "parameters": {
+          "aspect_ratio": "Fluid Web / Email",
+          "split_ratio": "22% Version Rail / 78% Notes",
+          "semantic_badges": "NEW / IMPROVED / FIXED",
+          "order": "Reverse chronological"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-report-api-handbook",
+            "reason": "两者都是软件工程与产品文档",
+            "focus": "三栏技术手册按知识体系常驻检索；更新日志按版本号时间倒序记录每次增量变化（New/Improved/Fixed）。"
+          },
+          {
+            "target_id": "dp-news-curated-links",
+            "reason": "两者都是按条排列的高密度更新信息流",
+            "focus": "精选清单周刊聚合外部多来源资讯并附编辑点评；版本更新日志聚焦单一产品的内部演进，按版本号与 NEW/IMPROVED/FIXED 归类。"
+          }
+        ],
+        "pairs_with": [
+          "dp-report-api-handbook",
+          "dp-news-curated-links",
+          "dp-brief-project-status"
+        ]
+      }
+    },
+    {
+      "id": "dp-news-event-agenda",
+      "name": "峰会活动日程单页",
+      "aliases": [
+        "Event Schedule & Speaker Sheet",
+        "Workshop Agenda"
+      ],
+      "entity_type": "newsletter_collateral",
+      "dimension": "newsletter",
+      "branch": "collateral-guide",
+      "taxonomy_path": [
+        "信息通讯与说明单页",
+        "版本日志与执行单"
+      ],
+      "summary": "以精确等宽时间轴串联活动时段、议题、讲者与场地，兼顾线上预览与现场打印查阅。",
+      "distinguishing_features": [
+        "顶部活动主视觉信息条（时间、地点/线上入口、核心主题）",
+        "主体采用严格对齐的「等宽时间段列（09:30–10:15）+ 议题/讲者列 + 会场/形式标签」",
+        "茶歇、午餐与分组讨论用浅色横带区分，避免参会者看花眼"
+      ],
+      "production_use_cases": [
+        "行业峰会与沙龙日程单",
+        "企业战略工作坊议程表",
+        "线下课程/训练营时间表"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "balanced",
+        "structure": "multi_col",
+        "visual_ratio": "text_led",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-news-event-agenda",
+      "ai_invocation": {
+        "prompt": "Design a single-page A4 Event Agenda & Speaker Sheet: crisp top event banner with Date, Venue, and Track info; main chronological schedule table with a tabular monospace time column (22%), bold session title + speaker name/role (63%), and room/format tag (15%), using subtle shaded bands to distinguish breaks and networking.",
+        "negative_guardrails": "禁止时间格式不统一（如混用 9:30 与 09:30）；禁止遗漏茶歇与场地指引。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait / Mobile",
+          "time_format": "24h tabular monospace (HH:MM)",
+          "columns": "22% Time / 63% Session / 15% Track",
+          "breaks": "Subtle shaded divider rows"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-slide-timeline-roadmap",
+            "reason": "两者都围绕时间顺序组织内容",
+            "focus": "路线图面向中长期跨月/季度战略里程碑；活动日程单页精确到小时分钟（HH:MM）并标注讲者与场地。"
+          },
+          {
+            "target_id": "dp-news-trifold-brochure",
+            "reason": "两者都是线下峰会与活动现场常用印刷物料",
+            "focus": "活动日程单页以 24 小时等宽时间轴精准导航议程与会场；三折页宣传单以三等分物理折面介绍品牌故事、展品与导览。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-timeline-roadmap",
+          "dp-news-sop-checklist",
+          "dp-profile-media-kit"
+        ]
+      }
+    },
+    {
+      "id": "dp-news-sop-checklist",
+      "name": "标准作业核对清单",
+      "aliases": [
+        "SOP & Action Checklist",
+        "Operational Runbook Sheet"
+      ],
+      "entity_type": "newsletter_collateral",
+      "dimension": "newsletter",
+      "branch": "collateral-guide",
+      "taxonomy_path": [
+        "信息通讯与说明单页",
+        "版本日志与执行单"
+      ],
+      "summary": "将复杂流程拆解为可逐项勾选的动作步骤与警示检查点，最大限度降低人为遗漏与执行偏差。",
+      "distinguishing_features": [
+        "顶部含流程编号、适用角色、预计耗时与生效版本，明确责任归属",
+        "按阶段分组，每条动作前置实体勾选框（☐）+ 动词开头的唯一明确指令 + 预期验收结果",
+        "关键不可逆步骤使用红色/琥珀色警示框（CRITICAL CHECK）强制停顿确认"
+      ],
+      "production_use_cases": [
+        "上线发布与回滚核对清单",
+        "内容制作/拍摄前检查表",
+        "新人入职与客户交付 SOP"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "balanced",
+        "structure": "single_col",
+        "visual_ratio": "text_led",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-news-sop-checklist",
+      "ai_invocation": {
+        "prompt": "Design an A4 Standard Operating Procedure (SOP) & Action Checklist: structured document control header (SOP ID, Owner, Est. Time, Version); 3 phased checklist sections where every item has a crisp printable checkbox, a verb-led actionable step, and an expected verification result, plus a highlighted 'Critical Gate Check' warning callout before irreversible steps.",
+        "negative_guardrails": "禁止把 3 个动作揉进同一个勾选框；禁止缺少可验证的完成标准。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait",
+          "item_format": "Checkbox + Verb-led Action + Verify",
+          "critical_gate": "Accent warning callout box",
+          "header_meta": "SOP ID / Owner / Version"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-slide-process-funnel",
+            "reason": "两者都描述操作步骤流程",
+            "focus": "流程漏斗页用于汇报宏观链路与瓶颈；SOP 核对清单用于一线执行者逐条打勾防遗漏。"
+          },
+          {
+            "target_id": "dp-brief-postmortem-rca",
+            "reason": "两者都是工程与运营团队的可靠性文档",
+            "focus": "SOP 核对清单用于事前按步骤打勾防出错；故障复盘单用于事后无指责溯源并沉淀防复发改进项。"
+          },
+          {
+            "target_id": "dp-formal-policy-memo",
+            "reason": "两者都用于规范组织内部行为",
+            "focus": "企业制度定义“必须遵守的红线与违规处理”（治理规则层）；SOP 核对清单定义“具体操作时一步步怎么打勾执行”（作业执行层）。"
+          }
+        ],
+        "pairs_with": [
+          "dp-slide-process-funnel",
+          "dp-brief-project-status",
+          "dp-brief-cheatsheet-grid"
         ]
       }
     },
@@ -2715,6 +3281,11 @@
             "target_id": "dp-news-mobile-longcard",
             "reason": "两者都是面向手机端的干货视觉分享",
             "focus": "移动端知识长图是一张纵向连贯长图（适合一次性保存）；社媒滑屏卡片拆为 1:1/4:5 多帧横滑，首帧强依赖封面钩子。"
+          },
+          {
+            "target_id": "dp-slide-three-pillar",
+            "reason": "两者都将观点拆解为精炼的短句卡片",
+            "focus": "社媒滑屏卡片是 1:1/4:5 竖屏单点连续翻页（首帧强钩子、末帧收藏 CTA）；三支柱页是 16:9 宽屏同屏并列展示三项框架。"
           }
         ],
         "pairs_with": [
@@ -2773,6 +3344,11 @@
             "target_id": "dp-brief-product-datasheet",
             "reason": "两者都用于展会与线下产品宣传",
             "focus": "三折页受物理折痕约束分 3 个叙事面板，偏品牌故事与导览；规格单页以精密双栏参数表为主，偏工程选型核对。"
+          },
+          {
+            "target_id": "dp-news-event-agenda",
+            "reason": "两者都是线下峰会与活动现场常用印刷物料",
+            "focus": "活动日程单页以 24 小时等宽时间轴精准导航议程与会场；三折页宣传单以三等分物理折面介绍品牌故事、展品与导览。"
           }
         ],
         "pairs_with": [
@@ -2831,6 +3407,11 @@
             "target_id": "dp-brief-project-status",
             "reason": "两者都是项目推进过程中的同步记录",
             "focus": "会议纪要围绕单次会议沉淀“已拍板决议 + 具体行动项”；RAG 状态周报按周期汇总整体进度灯与跨周风险。"
+          },
+          {
+            "target_id": "dp-brief-postmortem-rca",
+            "reason": "两者都包含事件记录与底部带责任人的行动项表",
+            "focus": "会议纪要记录常规例会的决议与分工；故障复盘单聚焦异常事故，强制包含 SEV 定级、分钟级时间线与 5-Why 根因分析。"
           }
         ],
         "pairs_with": [
@@ -2889,6 +3470,16 @@
             "target_id": "dp-brief-exec-memo",
             "reason": "两者都是单栏纯文字正式沟通文档",
             "focus": "正式公函/求职信遵循对外信函礼仪（信头、称谓、宽边距与签名区）；高管备忘录采用对内 TO/FROM 眉栏与顶部高亮结论框。"
+          },
+          {
+            "target_id": "dp-formal-press-release",
+            "reason": "两者都是单栏纯文字的对外正式公文",
+            "focus": "正式公函面向特定单一收件人（含称谓与落款签章）；新闻通稿面向公众媒体，强制包含 IMMEDIATE RELEASE、电头、高管引语与 Boilerplate。"
+          },
+          {
+            "target_id": "dp-formal-certificate-award",
+            "reason": "两者都是代表官方机构出具的庄重书面凭证",
+            "focus": "正式公函为竖版单栏信件格式用于书面沟通或推荐；证书聘书为横版居中对称礼序版式，配双层装饰框、印章与防伪编号。"
           }
         ],
         "pairs_with": [
@@ -3010,12 +3601,274 @@
             "target_id": "dp-formal-invoice-quote",
             "reason": "两者都是商业交易中的正式法定/财务文档",
             "focus": "报价单/发票聚焦分项金额、税率与收款路径（表格数字主导）；条款协议聚焦权利义务、多级编号条文与双方签署页（条文主导）。"
+          },
+          {
+            "target_id": "dp-formal-policy-memo",
+            "reason": "两者都采用严谨的多级编号条文排版",
+            "focus": "条款协议约束外部甲乙双方的法律权利义务（带双方签署区）；企业制度公告面向内部员工治理，带受控版本号与修订历史审计表。"
+          },
+          {
+            "target_id": "dp-formal-sow-deliverables",
+            "reason": "两者都是商业签约中的正式法律/交付文本",
+            "focus": "主协议（MSA）规定通用法律条款、知识产权与争议解决；工作说明书（SOW）作为具体项目附件锁定交付物、验收标准与分期付款里程碑。"
           }
         ],
         "pairs_with": [
           "dp-formal-invoice-quote",
           "dp-formal-business-letter",
           "dp-profile-proposal-cover"
+        ]
+      }
+    },
+    {
+      "id": "dp-formal-press-release",
+      "name": "官方新闻稿与媒体通稿",
+      "aliases": [
+        "Official Press Release",
+        "Media Announcement Sheet"
+      ],
+      "entity_type": "formal_document",
+      "dimension": "formal-docs",
+      "branch": "meetings-correspondence",
+      "taxonomy_path": [
+        "正式商务单据与函件",
+        "会议与正式函件"
+      ],
+      "summary": "遵循国际新闻通讯社（PR Newswire / AP）标准格式的正式发布文档，确保记者可直接摘编核心事实与高管引语。",
+      "distinguishing_features": [
+        "顶部醒目「FOR IMMEDIATE RELEASE」发布指令 + 媒体联系人与发布日期栏",
+        "主标题 + 一句事实副标题 + 标准电头（城市，日期 —）起笔的倒金字塔正文与高管引语段",
+        "文末必配「关于我们（Boilerplate）」标准机构介绍与居中结束符 `###`"
+      ],
+      "production_use_cases": [
+        "新品发布与融资官宣新闻稿",
+        "重大战略合作媒体通稿",
+        "企业里程碑与奖项官方声明"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "balanced",
+        "structure": "single_col",
+        "visual_ratio": "text_led",
+        "reading_mode": "deep_read"
+      },
+      "asset_ref": "specimen-dp-formal-press-release",
+      "ai_invocation": {
+        "prompt": "Design an AP/PR Newswire-standard Official Press Release on A4: top 'FOR IMMEDIATE RELEASE' banner and Media Contact block; bold factual headline and concise subhead; inverted-pyramid body opening with a bold Dateline (CITY, Date —), incorporating one attributed executive quote; concluding with an 'About [Organization]' boilerplate section and centered '###' end mark.",
+        "negative_guardrails": "禁止写成充满感叹号的软文广告；禁止省略电头日期、媒体联系方式或文末 Boilerplate。",
+        "parameters": {
+          "aspect_ratio": "A4 / US Letter (1–2 pages)",
+          "header": "FOR IMMEDIATE RELEASE + Media Contact",
+          "structure": "Dateline → Lead → Quote → Boilerplate → ###",
+          "tone": "Objective third-person journalistic"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-formal-business-letter",
+            "reason": "两者都是单栏纯文字的对外正式公文",
+            "focus": "正式公函面向特定单一收件人（含称谓与落款签章）；新闻通稿面向公众媒体，强制包含 IMMEDIATE RELEASE、电头、高管引语与 Boilerplate。"
+          },
+          {
+            "target_id": "dp-news-editorial-digest",
+            "reason": "两者都以新闻/资讯文章形态对外传播",
+            "focus": "新闻稿遵循通讯社倒金字塔客观公关格式供记者摘编；杂志感邮件简报面向订阅读者，采用 640px 报头与多条快讯分层。"
+          }
+        ],
+        "pairs_with": [
+          "dp-profile-media-kit",
+          "dp-formal-business-letter",
+          "dp-news-editorial-digest"
+        ]
+      }
+    },
+    {
+      "id": "dp-formal-policy-memo",
+      "name": "企业制度与合规公告",
+      "aliases": [
+        "Corporate Policy & Compliance Memo",
+        "Governance Standard"
+      ],
+      "entity_type": "formal_document",
+      "dimension": "formal-docs",
+      "branch": "meetings-correspondence",
+      "taxonomy_path": [
+        "正式商务单据与函件",
+        "会议与正式函件"
+      ],
+      "summary": "具备完整文档受控元信息、适用范围、编号条文与修订记录表的正式内部治理与合规制度版式。",
+      "distinguishing_features": [
+        "顶部受控元信息网格（制度编号 POL-ID、版本号、生效日期、审批部门、复审周期）",
+        "按「1. 目的与适用范围 → 2. 核心规则条文 → 3. 例外与违规处理」分级编号，关键禁令用左色条提示框突出",
+        "底部附「版本修订历史表（Revision History）」确保合规审计可追溯"
+      ],
+      "production_use_cases": [
+        "信息安全与 AI 使用规范制度",
+        "员工手册与行政财务报销制度",
+        "ISO / SOC2 合规政策归档"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "dense",
+        "structure": "single_col",
+        "visual_ratio": "text_led",
+        "reading_mode": "deep_read"
+      },
+      "asset_ref": "specimen-dp-formal-policy-memo",
+      "ai_invocation": {
+        "prompt": "Design a formal A4 Corporate Policy & Compliance Document: top Document Control Table (Policy ID, Version, Effective Date, Owner, Next Review); clearly numbered governance sections (1. Purpose & Scope, 2. Policy Directives, 3. Exceptions & Enforcement) with an accented 'Mandatory Compliance' callout box; concluding with a compact Revision History audit table.",
+        "negative_guardrails": "禁止缺少生效日期、版本号与适用人群范围；禁止使用模棱两可的口语替代明确“必须/禁止”条文。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait",
+          "control_header": "Policy ID / Version / Effective Date / Owner",
+          "sections": "Purpose, Scope, Directives, Enforcement",
+          "audit_trail": "Revision History table required"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-formal-contract-clauses",
+            "reason": "两者都采用严谨的多级编号条文排版",
+            "focus": "条款协议约束外部甲乙双方的法律权利义务（带双方签署区）；企业制度公告面向内部员工治理，带受控版本号与修订历史审计表。"
+          },
+          {
+            "target_id": "dp-news-sop-checklist",
+            "reason": "两者都用于规范组织内部行为",
+            "focus": "企业制度定义“必须遵守的红线与违规处理”（治理规则层）；SOP 核对清单定义“具体操作时一步步怎么打勾执行”（作业执行层）。"
+          }
+        ],
+        "pairs_with": [
+          "dp-news-sop-checklist",
+          "dp-formal-contract-clauses",
+          "dp-formal-meeting-minutes"
+        ]
+      }
+    },
+    {
+      "id": "dp-formal-sow-deliverables",
+      "name": "工作说明书与里程碑交付单",
+      "aliases": [
+        "Statement of Work (SOW)",
+        "Project Deliverables Schedule"
+      ],
+      "entity_type": "formal_document",
+      "dimension": "formal-docs",
+      "branch": "commercial-legal",
+      "taxonomy_path": [
+        "正式商务单据与函件",
+        "商业单据与条款"
+      ],
+      "summary": "衔接商业提案与主协议的关键执行合同附件，将交付物清单、验收标准、里程碑付款表与变更机制精确落盘。",
+      "distinguishing_features": [
+        "顶部关联主协议编号（Ref MSA）与项目名称、甲乙双方项目经理信息",
+        "核心主体为「交付物与验收标准表（Deliverable | Acceptance Criteria | Target Date）」+「分期付款里程碑表」",
+        "显式单列「范围外事项（Out of Scope）与变更单机制（Change Order）」，并配双栏签字确认区"
+      ],
+      "production_use_cases": [
+        "软件定制与设计外包项目 SOW",
+        "企业咨询服务交付范围附件",
+        "跨公司联合研发里程碑确认单"
+      ],
+      "facets": {
+        "aspect": "portrait_a4",
+        "density": "dense",
+        "structure": "modular_grid",
+        "visual_ratio": "text_led",
+        "reading_mode": "scan"
+      },
+      "asset_ref": "specimen-dp-formal-sow-deliverables",
+      "ai_invocation": {
+        "prompt": "Design a formal A4 Statement of Work (SOW) layout: top engagement reference header linking to the Master Agreement; concise Project Scope & Out-of-Scope boundary box; structured Deliverables & Acceptance Criteria table; Payment Milestones schedule with percentage and amount columns; Change Request clause and symmetrical 2-column approval signature block.",
+        "negative_guardrails": "禁止只写抽象交付物名称而不写客观可验收标准（Acceptance Criteria）；禁止省略范围外排除项。",
+        "parameters": {
+          "aspect_ratio": "A4 Portrait",
+          "core_tables": "Deliverables/Acceptance + Payment Milestones",
+          "scope_guard": "Explicit Out-of-Scope & Change Order",
+          "signoff": "2-column authorized signature block"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-formal-contract-clauses",
+            "reason": "两者都是商业签约中的正式法律/交付文本",
+            "focus": "主协议（MSA）规定通用法律条款、知识产权与争议解决；工作说明书（SOW）作为具体项目附件锁定交付物、验收标准与分期付款里程碑。"
+          },
+          {
+            "target_id": "dp-profile-proposal-cover",
+            "reason": "两者都围绕项目范围、周期与费用展开",
+            "focus": "商业提案封面页用于售前赢单与高层摘要说服；SOW 工作说明书用于签约落地，精确到逐项验收标准与变更单条款。"
+          }
+        ],
+        "pairs_with": [
+          "dp-profile-proposal-cover",
+          "dp-formal-contract-clauses",
+          "dp-formal-invoice-quote"
+        ]
+      }
+    },
+    {
+      "id": "dp-formal-certificate-award",
+      "name": "正式证书与授权聘书",
+      "aliases": [
+        "Official Certificate & Credential",
+        "Award / Appointment Sheet"
+      ],
+      "entity_type": "formal_document",
+      "dimension": "formal-docs",
+      "branch": "commercial-legal",
+      "taxonomy_path": [
+        "正式商务单据与函件",
+        "商业单据与条款"
+      ],
+      "summary": "居中对称礼序构图的横版正式凭证，以双层细线装饰框、受奖人视觉焦点、官方印章与防伪编号传递庄重仪式感。",
+      "distinguishing_features": [
+        "横版对称画幅，外框采用经典双层细线或角饰边框（Double Hairline Frame）建立礼仪边界",
+        "纵向严格居中对齐：颁发机构徽标 → 证书大标题 → 受奖人/被授权人超大衬线姓名 → 授予事由",
+        "底部三段均衡分布：左/右双签字横线（职务与日期）+ 中央官方徽章/钢印位 + 底部防伪验证编号"
+      ],
+      "production_use_cases": [
+        "专业认证与结业证书",
+        "专家顾问/讲师官方聘书",
+        "年度优秀员工/合作伙伴荣誉奖状"
+      ],
+      "facets": {
+        "aspect": "landscape_print",
+        "density": "sparse",
+        "structure": "single_col",
+        "visual_ratio": "visual_led",
+        "reading_mode": "glance"
+      },
+      "asset_ref": "specimen-dp-formal-certificate-award",
+      "ai_invocation": {
+        "prompt": "Design a refined landscape A4 Official Certificate & Credential layout: classic double-hairline architectural border on warm archival ivory paper; centered symmetrical hierarchy with issuing institution crest, uppercase 'CERTIFICATE OF ACHIEVEMENT' title, oversized serif recipient name accented by a subtle rule, concise citation statement, and a balanced bottom row with two signature lines flanking a central embossed seal emblem and verifiable credential ID.",
+        "negative_guardrails": "禁止使用廉价花哨彩带剪贴画或过多字体混排；禁止省略颁发日期与可验证编号。",
+        "parameters": {
+          "aspect_ratio": "A4 Landscape (297x210mm)",
+          "alignment": "Strict vertical center symmetry",
+          "frame": "Double hairline + corner accents",
+          "verification": "Seal emblem + Credential ID + Dual signatures"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "dp-formal-business-letter",
+            "reason": "两者都是代表官方机构出具的庄重书面凭证",
+            "focus": "正式公函为竖版单栏信件格式用于书面沟通或推荐；证书聘书为横版居中对称礼序版式，配双层装饰框、印章与防伪编号。"
+          },
+          {
+            "target_id": "dp-report-exam-worksheet",
+            "reason": "两者常出现在教育培训与专业认证闭环中",
+            "focus": "测评卷用于考核前期的题目作答与评分记录；正式证书用于考核通过后的荣誉授予与资格背书凭证。"
+          }
+        ],
+        "pairs_with": [
+          "dp-formal-business-letter",
+          "dp-profile-exec-bio",
+          "dp-report-exam-worksheet"
         ]
       }
     }

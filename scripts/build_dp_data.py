@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Builds galleries/document-and-presentation/items.json and assets-manifest.json
-with 49 canonical document & presentation layout archetypes across 6 dimensions,
-auto-symmetrized bidirectional contrasts_with relations, verified pairs_with links,
-and production AI prompts.
+Builds galleries/document-and-presentation/items.json, assets-manifest.json,
+and updates contract.json with 60 canonical document & presentation layout
+archetypes across 6 dimensions (v3.0), auto-symmetrized bidirectional
+contrasts_with >= 2, verified pairs_with links, and production AI prompts.
 """
 import json
 from pathlib import Path
@@ -13,6 +13,10 @@ from v2_dp_additions import (
     V2_EXTRA_BRANCHES,
     V2_EXTRA_DIM_META,
     V2_NEW_ITEMS,
+)
+from v3_dp_additions import (
+    V3_CONTRAST_PAIRS,
+    V3_NEW_ITEMS,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -859,8 +863,13 @@ def main():
     for dim_id, extra_branches in V2_EXTRA_BRANCHES.items():
         dim_meta[dim_id][2].update(extra_branches)
 
-    all_raw_items = list(RAW_ITEMS) + list(V2_NEW_ITEMS)
-    all_contrast_pairs = list(CONTRAST_PAIRS) + list(V2_CONTRAST_PAIRS)
+    all_raw_items = list(RAW_ITEMS) + list(V2_NEW_ITEMS) + list(V3_NEW_ITEMS)
+    all_contrast_pairs = list(CONTRAST_PAIRS) + list(V2_CONTRAST_PAIRS) + list(V3_CONTRAST_PAIRS)
+
+    # Keep items cleanly grouped by dimension order
+    dim_order = ["slide", "one-pager", "long-form", "profile", "newsletter", "formal-docs"]
+    dim_rank = {d: idx for idx, d in enumerate(dim_order)}
+    all_raw_items.sort(key=lambda x: dim_rank[x["dimension"]])
 
     built_items = []
     manifest_assets = []
@@ -904,9 +913,14 @@ def main():
 
     built_map = {x["id"]: x for x in built_items}
 
-    # Apply symmetric contrasts_with
+    # Apply symmetric contrasts_with (deduplicated)
+    seen_pairs = set()
     for a, b, reason, focus in all_contrast_pairs:
         assert a in built_map and b in built_map, f"Bad contrast pair: {a}, {b}"
+        key = tuple(sorted((a, b)))
+        if key in seen_pairs:
+            continue
+        seen_pairs.add(key)
         built_map[a]["relations"]["contrasts_with"].append({
             "target_id": b,
             "reason": reason,
@@ -918,20 +932,42 @@ def main():
             "focus": focus,
         })
 
-    # Verify every item has at least 1 contrast
-    for x in built_items:
-        assert len(x["relations"]["contrasts_with"]) >= 1, f"{x['id']} missing contrasts_with"
+    # Verify every item has at least 2 contrasts
+    low = [x["id"] for x in built_items if len(x["relations"]["contrasts_with"]) < 2]
+    assert not low, f"Items with <2 contrasts_with: {low}"
+
+    # Update contract.json cleanly to v3.0.0
+    contract_path = DP_DIR / "contract.json"
+    contract = json.loads(contract_path.read_text(encoding="utf-8"))
+    contract["version"] = "3.0.0"
+    contract["delivery_status"] = "complete"
+    contract["delivery_note"] = (
+        f"v3.0 完整交付：覆盖 6 大知识交付物本体共 {len(built_items)} 条本地实时可感知版式原型（全图谱双向对照度 >= 2、零 pairs_with 孤立项），"
+        "配 7 套零警告多页流编排预设、结构/节奏校验与一键透视栏格标注层。"
+    )
+    contract.setdefault("scope", {})["explicit_exclusions"] = [
+        "底层视觉风格、配色系统、单字族字体与光影质感（归入模块 01 视觉美学）",
+        "文体语态、修辞手法与文本写作风格标本（归入模块 03 语言与文风）",
+        "可交互 Web/App 组件与前端状态规范（归入模块 05 界面与交互）",
+        "统计图表视觉编码与数据叙事体系（归入模块 06 信息可视化）",
+    ]
+    contract["coverage_checklist"] = [x["id"] for x in built_items]
+    contract_path.write_text(
+        json.dumps(contract, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
 
     DP_DIR.mkdir(parents=True, exist_ok=True)
     (DP_DIR / "items.json").write_text(
-        json.dumps({"gallery_id": "document-and-presentation", "version": "2.0.0", "items": built_items}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"gallery_id": "document-and-presentation", "version": "3.0.0", "items": built_items}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     (DP_DIR / "assets-manifest.json").write_text(
-        json.dumps({"gallery_id": "document-and-presentation", "version": "2.0.0", "assets": manifest_assets}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"gallery_id": "document-and-presentation", "version": "3.0.0", "assets": manifest_assets}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"[BUILD DP] Generated {len(built_items)} items and {len(manifest_assets)} ready assets in {DP_DIR.relative_to(ROOT)}")
+    c_lens = [len(x["relations"]["contrasts_with"]) for x in built_items]
+    print(f"[BUILD DP v3.0] Generated {len(built_items)} items (contrasts min={min(c_lens)}, avg={sum(c_lens)/len(c_lens):.2f}) in {DP_DIR.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
