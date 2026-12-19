@@ -90,10 +90,10 @@
       ],
       "status": "active",
       "entry": "./video-and-animation/index.html",
-      "item_count": 54,
-      "ready_count": 54,
+      "item_count": 60,
+      "ready_count": 60,
       "delivery_level": "complete",
-      "summary": "v2.0 五大正交影像与动效本体、54 条 16:9 实时可播放动态样本（100% 完整交付），新增 POV/斜俯视、移焦/FPV 穿越、交叉剪辑/分屏、慢进快出/错峰连锁与纸艺定格/UI 演播，支持 6 套五维导演分镜配方。"
+      "summary": "v3.0 五大正交影像与动效本体、60 条 16:9 实时可播放动态样本（100% 完整交付），新增双人关系中景、极速甩镜摇移、遮挡隐藏剪辑（伪一镜到底）、重力回弹物理、数据叙事动态图表与 3D 软材质粘土产品动效，全量对照 >= 2、零搭配孤岛，支持 8 套零冲突五维导演分镜配方。"
     },
     {
       "id": "ui-and-interaction",

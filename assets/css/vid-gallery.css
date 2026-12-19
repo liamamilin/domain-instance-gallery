@@ -431,6 +431,87 @@
   100% { transform: scaleY(0.2); opacity: 0; }
 }
 
+/* ==================== v3.0 New Specimen Keyframes ==================== */
+.va-whip-pan-strip {
+  animation: vid-whip-pan-k calc(2.8s * var(--vid-speed)) cubic-bezier(0.82, 0, 0.18, 1) infinite;
+}
+@keyframes vid-whip-pan-k {
+  0%, 34% { transform: translateX(0px); filter: blur(0px); }
+  45% { transform: translateX(-160px); filter: blur(4px); }
+  54%, 86% { transform: translateX(-320px); filter: blur(0px); }
+  94% { transform: translateX(-160px); filter: blur(4px); }
+  100% { transform: translateX(0px); filter: blur(0px); }
+}
+
+.va-invis-pillar {
+  animation: vid-invis-pillar-k calc(3.2s * var(--vid-speed)) linear infinite;
+}
+@keyframes vid-invis-pillar-k {
+  0%, 30% { transform: translateX(340px); }
+  50% { transform: translateX(90px); }
+  70%, 100% { transform: translateX(-160px); }
+}
+.va-invis-b {
+  animation: vid-hard-b-k calc(3.2s * var(--vid-speed)) steps(1, end) infinite;
+}
+
+.va-phys-bounce-ball {
+  animation: vid-bounce-k calc(2.4s * var(--vid-speed)) linear infinite;
+}
+@keyframes vid-bounce-k {
+  0% { transform: translateY(-86px); animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
+  34% { transform: translateY(0px); animation-timing-function: cubic-bezier(0, 0.55, 0.45, 1); }
+  52% { transform: translateY(-42px); animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
+  68% { transform: translateY(0px); animation-timing-function: cubic-bezier(0, 0.55, 0.45, 1); }
+  78% { transform: translateY(-16px); animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
+  86% { transform: translateY(0px); animation-timing-function: cubic-bezier(0, 0.55, 0.45, 1); }
+  91% { transform: translateY(-5px); animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45); }
+  95%, 100% { transform: translateY(0px); }
+}
+
+.va-bar-grow-1, .va-bar-grow-2, .va-bar-grow-3, .va-bar-grow-4, .va-bar-grow-5 {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+.va-bar-grow-1 { animation: vid-bar-k calc(3.2s * var(--vid-speed)) cubic-bezier(0.16, 1, 0.3, 1) calc(0.0s * var(--vid-speed)) infinite; }
+.va-bar-grow-2 { animation: vid-bar-k calc(3.2s * var(--vid-speed)) cubic-bezier(0.16, 1, 0.3, 1) calc(0.10s * var(--vid-speed)) infinite; }
+.va-bar-grow-3 { animation: vid-bar-k calc(3.2s * var(--vid-speed)) cubic-bezier(0.16, 1, 0.3, 1) calc(0.20s * var(--vid-speed)) infinite; }
+.va-bar-grow-4 { animation: vid-bar-k calc(3.2s * var(--vid-speed)) cubic-bezier(0.16, 1, 0.3, 1) calc(0.30s * var(--vid-speed)) infinite; }
+.va-bar-grow-5 { animation: vid-bar-k calc(3.2s * var(--vid-speed)) cubic-bezier(0.16, 1, 0.3, 1) calc(0.42s * var(--vid-speed)) infinite; }
+@keyframes vid-bar-k {
+  0%, 8% { transform: scaleY(0.04); opacity: 0.3; }
+  38%, 84% { transform: scaleY(1); opacity: 1; }
+  96%, 100% { transform: scaleY(0.04); opacity: 0.3; }
+}
+
+.va-clay-float-a {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vid-clay-a-k calc(3.4s * var(--vid-speed)) ease-in-out infinite;
+}
+.va-clay-float-b {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vid-clay-b-k calc(3.4s * var(--vid-speed)) ease-in-out infinite;
+}
+.va-clay-shadow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vid-clay-s-k calc(3.4s * var(--vid-speed)) ease-in-out infinite;
+}
+@keyframes vid-clay-a-k {
+  0%, 100% { transform: translateY(0px) rotate(-2deg); }
+  50% { transform: translateY(-10px) rotate(3deg); }
+}
+@keyframes vid-clay-b-k {
+  0%, 100% { transform: translateY(4px) rotate(4deg); }
+  50% { transform: translateY(-8px) rotate(-4deg); }
+}
+@keyframes vid-clay-s-k {
+  0%, 100% { transform: scaleX(1); opacity: 0.24; }
+  50% { transform: scaleX(0.82); opacity: 0.14; }
+}
+
 /* 5-Slot Director's Shot Recipe Composer */
 .vid-slot-grid {
   display: flex;

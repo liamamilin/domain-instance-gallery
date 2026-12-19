@@ -1,6 +1,6 @@
 {
   "gallery_id": "video-and-animation",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "assets": [
     {
       "asset_ref": "specimen-vid-shot-ews",
@@ -63,6 +63,16 @@
       "focus_note": "极限局部微距 + 毫米级景深 + 短促视觉重音"
     },
     {
+      "asset_ref": "specimen-vid-shot-two-shot",
+      "item_id": "vid-shot-two-shot",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-shot-two-shot",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "双主体平权同框 + 同步捕捉互动与倾听反应"
+    },
+    {
       "asset_ref": "specimen-vid-shot-low-angle",
       "item_id": "vid-shot-low-angle",
       "media_type": "animated-svg-motion",
@@ -101,6 +111,26 @@
       "renderer": "assets/js/vid-specimens.js#specimen-vid-shot-dutch",
       "license": "CC0-1.0 (Original code-generated live motion specimen)",
       "focus_note": "15°–22° 刻意轴向倾斜 + 打破水平重力平衡"
+    },
+    {
+      "asset_ref": "specimen-vid-shot-pov",
+      "item_id": "vid-shot-pov",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-shot-pov",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "人眼等高广角 + 底部前景双手代入第一人称"
+    },
+    {
+      "asset_ref": "specimen-vid-shot-high-angle",
+      "item_id": "vid-shot-high-angle",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-shot-high-angle",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "30°–45° 斜向俯视 + 保留三维立面与桌面空间"
     },
     {
       "asset_ref": "specimen-vid-cam-static",
@@ -153,6 +183,26 @@
       "focus_note": "定点上下纵摇 + 揭示纵向高度与气场"
     },
     {
+      "asset_ref": "specimen-vid-cam-rack-focus",
+      "item_id": "vid-cam-rack-focus",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-cam-rack-focus",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "机身静止 + 浅景深焦平面前后平滑切换"
+    },
+    {
+      "asset_ref": "specimen-vid-cam-whip-pan",
+      "item_id": "vid-cam-whip-pan",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-cam-whip-pan",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "单镜高速甩摇 + 水平动态模糊条纹 + 干脆刹停"
+    },
+    {
       "asset_ref": "specimen-vid-cam-truck",
       "item_id": "vid-cam-truck",
       "media_type": "animated-svg-motion",
@@ -201,36 +251,6 @@
       "renderer": "assets/js/vid-specimens.js#specimen-vid-cam-handheld",
       "license": "CC0-1.0 (Original code-generated live motion specimen)",
       "focus_note": "低频有机呼吸微晃 + 纪实临场真实感"
-    },
-    {
-      "asset_ref": "specimen-vid-shot-pov",
-      "item_id": "vid-shot-pov",
-      "media_type": "animated-svg-motion",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/vid-specimens.js#specimen-vid-shot-pov",
-      "license": "CC0-1.0 (Original code-generated live motion specimen)",
-      "focus_note": "人眼等高广角 + 底部前景双手代入第一人称"
-    },
-    {
-      "asset_ref": "specimen-vid-shot-high-angle",
-      "item_id": "vid-shot-high-angle",
-      "media_type": "animated-svg-motion",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/vid-specimens.js#specimen-vid-shot-high-angle",
-      "license": "CC0-1.0 (Original code-generated live motion specimen)",
-      "focus_note": "30°–45° 斜向俯视 + 保留三维立面与桌面空间"
-    },
-    {
-      "asset_ref": "specimen-vid-cam-rack-focus",
-      "item_id": "vid-cam-rack-focus",
-      "media_type": "animated-svg-motion",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/vid-specimens.js#specimen-vid-cam-rack-focus",
-      "license": "CC0-1.0 (Original code-generated live motion specimen)",
-      "focus_note": "机身静止 + 浅景深焦平面前后平滑切换"
     },
     {
       "asset_ref": "specimen-vid-cam-fpv",
@@ -293,6 +313,26 @@
       "focus_note": "极静↔极噪 1 帧极端反差 + 戏剧重击"
     },
     {
+      "asset_ref": "specimen-vid-edit-cross-cut",
+      "item_id": "vid-edit-cross-cut",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-edit-cross-cut",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "A/B 双线交替加速切镜 + 并行悬念张力"
+    },
+    {
+      "asset_ref": "specimen-vid-edit-invisible-cut",
+      "item_id": "vid-edit-invisible-cut",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-edit-invisible-cut",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "前景遮挡全屏扫过 + 同速连贯藏切缝成一镜到底"
+    },
+    {
       "asset_ref": "specimen-vid-edit-dissolve",
       "item_id": "vid-edit-dissolve",
       "media_type": "animated-svg-motion",
@@ -331,6 +371,16 @@
       "renderer": "assets/js/vid-specimens.js#specimen-vid-edit-speed-ramp",
       "license": "CC0-1.0 (Original code-generated live motion specimen)",
       "focus_note": "慢放高光 → 贝塞尔骤然加速 → 优雅减速定格"
+    },
+    {
+      "asset_ref": "specimen-vid-edit-split-screen",
+      "item_id": "vid-edit-split-screen",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-edit-split-screen",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "16:9 分屏同步播放 + 零时间差直观对照"
     },
     {
       "asset_ref": "specimen-vid-phys-linear",
@@ -403,6 +453,36 @@
       "focus_note": "8–12fps 离散阶梯跳帧 + 手作定格质感"
     },
     {
+      "asset_ref": "specimen-vid-phys-ease-in",
+      "item_id": "vid-phys-ease-in",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-phys-ease-in",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "蓄力慢起 + 末段骤然加速离场 + 退幕专用"
+    },
+    {
+      "asset_ref": "specimen-vid-phys-stagger",
+      "item_id": "vid-phys-stagger",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-phys-stagger",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "40–80ms 依次接力波浪入场 + 引导视线扫读"
+    },
+    {
+      "asset_ref": "specimen-vid-phys-bounce",
+      "item_id": "vid-phys-bounce",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-phys-bounce",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "重力加速下落 + 硬边界尖角折返 + 能量逐次衰减"
+    },
+    {
       "asset_ref": "specimen-vid-style-swiss-editorial",
       "item_id": "vid-style-swiss-editorial",
       "media_type": "animated-svg-motion",
@@ -441,6 +521,26 @@
       "renderer": "assets/js/vid-specimens.js#specimen-vid-style-isometric-explode",
       "license": "CC0-1.0 (Original code-generated live motion specimen)",
       "focus_note": "30° 精密轴测投影 + Z 轴分层悬浮拆解与合拢"
+    },
+    {
+      "asset_ref": "specimen-vid-style-ui-motion",
+      "item_id": "vid-style-ui-motion",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-style-ui-motion",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "精简高亮界面卡片 + 光标微交互因果链演播"
+    },
+    {
+      "asset_ref": "specimen-vid-style-data-story-motion",
+      "item_id": "vid-style-data-story-motion",
+      "media_type": "animated-svg-motion",
+      "source_type": "code_native_specimen",
+      "status": "ready",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-style-data-story-motion",
+      "license": "CC0-1.0 (Original code-generated live motion specimen)",
+      "focus_note": "分步入场动态图表 + 焦点高亮带 + 等宽数字叙事"
     },
     {
       "asset_ref": "specimen-vid-style-parallax-25d",
@@ -483,46 +583,6 @@
       "focus_note": "RGB 通道错位 + 水平扫描撕裂 + 短促赛博重音"
     },
     {
-      "asset_ref": "specimen-vid-edit-cross-cut",
-      "item_id": "vid-edit-cross-cut",
-      "media_type": "animated-svg-motion",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/vid-specimens.js#specimen-vid-edit-cross-cut",
-      "license": "CC0-1.0 (Original code-generated live motion specimen)",
-      "focus_note": "A/B 双线交替加速切镜 + 并行悬念张力"
-    },
-    {
-      "asset_ref": "specimen-vid-edit-split-screen",
-      "item_id": "vid-edit-split-screen",
-      "media_type": "animated-svg-motion",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/vid-specimens.js#specimen-vid-edit-split-screen",
-      "license": "CC0-1.0 (Original code-generated live motion specimen)",
-      "focus_note": "16:9 分屏同步播放 + 零时间差直观对照"
-    },
-    {
-      "asset_ref": "specimen-vid-phys-ease-in",
-      "item_id": "vid-phys-ease-in",
-      "media_type": "animated-svg-motion",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/vid-specimens.js#specimen-vid-phys-ease-in",
-      "license": "CC0-1.0 (Original code-generated live motion specimen)",
-      "focus_note": "蓄力慢起 + 末段骤然加速离场 + 退幕专用"
-    },
-    {
-      "asset_ref": "specimen-vid-phys-stagger",
-      "item_id": "vid-phys-stagger",
-      "media_type": "animated-svg-motion",
-      "source_type": "code_native_specimen",
-      "status": "ready",
-      "renderer": "assets/js/vid-specimens.js#specimen-vid-phys-stagger",
-      "license": "CC0-1.0 (Original code-generated live motion specimen)",
-      "focus_note": "40–80ms 依次接力波浪入场 + 引导视线扫读"
-    },
-    {
       "asset_ref": "specimen-vid-style-stop-motion",
       "item_id": "vid-style-stop-motion",
       "media_type": "animated-svg-motion",
@@ -533,14 +593,14 @@
       "focus_note": "剪纸白边投影 + 低帧率实体位移 + 手作温度"
     },
     {
-      "asset_ref": "specimen-vid-style-ui-motion",
-      "item_id": "vid-style-ui-motion",
+      "asset_ref": "specimen-vid-style-3d-clay-product",
+      "item_id": "vid-style-3d-clay-product",
       "media_type": "animated-svg-motion",
       "source_type": "code_native_specimen",
       "status": "ready",
-      "renderer": "assets/js/vid-specimens.js#specimen-vid-style-ui-motion",
+      "renderer": "assets/js/vid-specimens.js#specimen-vid-style-3d-clay-product",
       "license": "CC0-1.0 (Original code-generated live motion specimen)",
-      "focus_note": "精简高亮界面卡片 + 光标微交互因果链演播"
+      "focus_note": "圆润倒角哑光 3D 体积 + 棚拍柔光全局光照 + 丝滑悬浮"
     }
   ]
 }

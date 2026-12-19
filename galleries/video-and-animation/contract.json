@@ -1,9 +1,9 @@
 {
   "gallery_id": "video-and-animation",
   "name": "影像与动画图鉴",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "delivery_status": "complete",
-  "delivery_note": "完整交付（v2.0）：覆盖 5 大正交影像与动效本体、9 个子分支、54 条规范实例（100% 本地实时可播放 16:9 动态样本 + 技术辅助透视层 + 倍速控制 + 6 套五维导演分镜配方）。",
+  "delivery_note": "完整交付（v3.0）：覆盖 5 大正交影像与动效本体、9 个子分支、60 条规范实例（100% 本地实时可播放 16:9 动态样本 + 技术辅助透视层 + 倍速控制 + 全量 ≥2 双向易混对照 + 8 套零冲突五维导演分镜配方）。",
   "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表动画节奏的艺术表现力或特定 AI 视频模型在真实生成中的画面一致性已通过人工验收。",
   "scope": {
     "core_object": "面向 AI 视频生成、代码动效与导演分镜的可感知、实时可播放、可对照、可组合、可调用的影像与动画原型。",
@@ -32,8 +32,14 @@
       "name": "景别与机位视角",
       "entity_type": "shot_framing",
       "branches": [
-        { "id": "shot-scale", "name": "景别尺度" },
-        { "id": "camera-angle", "name": "机位视角" }
+        {
+          "id": "shot-scale",
+          "name": "景别尺度"
+        },
+        {
+          "id": "camera-angle",
+          "name": "机位视角"
+        }
       ]
     },
     {
@@ -42,8 +48,14 @@
       "name": "运镜与机位运动",
       "entity_type": "camera_movement",
       "branches": [
-        { "id": "axis-motion", "name": "推拉摇移基础" },
-        { "id": "spatial-motion", "name": "空间位移高级" }
+        {
+          "id": "axis-motion",
+          "name": "推拉摇移基础"
+        },
+        {
+          "id": "spatial-motion",
+          "name": "空间位移高级"
+        }
       ]
     },
     {
@@ -52,8 +64,14 @@
       "name": "剪辑语法与转场",
       "entity_type": "editing_transition",
       "branches": [
-        { "id": "narrative-cuts", "name": "叙事剪辑切法" },
-        { "id": "optical-transitions", "name": "视觉与变速转场" }
+        {
+          "id": "narrative-cuts",
+          "name": "叙事剪辑切法"
+        },
+        {
+          "id": "optical-transitions",
+          "name": "视觉与变速转场"
+        }
       ]
     },
     {
@@ -62,7 +80,10 @@
       "name": "运动曲线与物理缓动",
       "entity_type": "motion_physics",
       "branches": [
-        { "id": "easing-curves", "name": "时间缓动与物理弹性" }
+        {
+          "id": "easing-curves",
+          "name": "时间缓动与物理弹性"
+        }
       ]
     },
     {
@@ -71,8 +92,14 @@
       "name": "动态视觉与动画风格",
       "entity_type": "animation_style",
       "branches": [
-        { "id": "graphic-motion", "name": "平面与信息动效" },
-        { "id": "expressive-motion", "name": "质感与空间动画" }
+        {
+          "id": "graphic-motion",
+          "name": "平面与信息动效"
+        },
+        {
+          "id": "expressive-motion",
+          "name": "质感与空间动画"
+        }
       ]
     }
   ],
@@ -125,6 +152,7 @@
     "vid-shot-mcu",
     "vid-shot-cu",
     "vid-shot-ecu",
+    "vid-shot-two-shot",
     "vid-shot-low-angle",
     "vid-shot-birds-eye",
     "vid-shot-ots",
@@ -137,6 +165,7 @@
     "vid-cam-pan",
     "vid-cam-tilt",
     "vid-cam-rack-focus",
+    "vid-cam-whip-pan",
     "vid-cam-truck",
     "vid-cam-orbit",
     "vid-cam-crane",
@@ -149,29 +178,33 @@
     "vid-edit-jump-cut",
     "vid-edit-smash-cut",
     "vid-edit-cross-cut",
+    "vid-edit-invisible-cut",
     "vid-edit-dissolve",
     "vid-edit-dip-black",
     "vid-edit-whip-wipe",
     "vid-edit-speed-ramp",
     "vid-edit-split-screen",
     "vid-phys-linear",
-    "vid-phys-ease-in",
     "vid-phys-ease-out",
     "vid-phys-ease-in-out",
     "vid-phys-spring",
     "vid-phys-anticipation",
     "vid-phys-squash-stretch",
     "vid-phys-stepped-12fps",
+    "vid-phys-ease-in",
     "vid-phys-stagger",
+    "vid-phys-bounce",
     "vid-style-swiss-editorial",
     "vid-style-kinetic-type",
     "vid-style-line-infographic",
     "vid-style-isometric-explode",
     "vid-style-ui-motion",
+    "vid-style-data-story-motion",
     "vid-style-parallax-25d",
     "vid-style-cel-frame",
     "vid-style-liquid-morph",
     "vid-style-glitch-analog",
-    "vid-style-stop-motion"
+    "vid-style-stop-motion",
+    "vid-style-3d-clay-product"
   ]
 }

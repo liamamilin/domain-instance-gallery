@@ -1,6 +1,6 @@
 {
   "gallery_id": "video-and-animation",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "items": [
     {
       "id": "vid-shot-ews",
@@ -186,6 +186,11 @@
             "target_id": "vid-shot-ots",
             "reason": "两者都是双人对话与访谈的常用景别",
             "focus": "中景客观平视展示单人或双人；过肩镜头把前景人物肩背框入画面一侧，拉出强烈前后景纵深与沉浸式旁听感。"
+          },
+          {
+            "target_id": "vid-shot-two-shot",
+            "reason": "同属腰部以上的中景尺度，但画内主体数量与空间调度意图不同",
+            "focus": "标准中景聚焦单人居中表达与手势操作；双人关系中景强调左右双主体之间的空间张力与实时互动反应。"
           }
         ],
         "pairs_with": [
@@ -384,6 +389,70 @@
       }
     },
     {
+      "id": "vid-shot-two-shot",
+      "name": "双人关系中景",
+      "aliases": [
+        "Two-Shot",
+        "Dialogue Two-Shot",
+        "关系双人镜"
+      ],
+      "entity_type": "shot_framing",
+      "dimension": "shot",
+      "branch": "shot-scale",
+      "taxonomy_path": [
+        "景别与机位视角",
+        "景别尺度"
+      ],
+      "summary": "在同一画幅内平等纳入两位主体，借左右站位、肢体距离与视线交汇直接呈现双方互动关系与权力平衡。",
+      "distinguishing_features": [
+        "两名角色（或人与大型核心产品）分居画面左右三分线，均保持清晰面部与手势可读性",
+        "无需频繁正反打切镜即可同步捕捉说话者与倾听者的即时微反应，建立平权对话场域",
+        "35–50mm 中焦段兼顾空间完整度与人物亲和度，是播客对谈、访谈与双人剧情的基准关系镜"
+      ],
+      "production_use_cases": [
+        "双人视频播客与创始人对谈主镜头",
+        "剧情片双人互动、默契或对峙关系交代",
+        "产品共创演示与双人教学协作场景"
+      ],
+      "facets": {
+        "pace": "measured",
+        "energy": "focused",
+        "spatial_depth": "layered_25d",
+        "production_mode": "camera_ai_video",
+        "scenario_fit": "explainer_edu"
+      },
+      "asset_ref": "specimen-vid-shot-two-shot",
+      "ai_invocation": {
+        "prompt": "Balanced conversational two-shot (MS), 40mm lens: two subjects framed waist-up on opposing left and right rule-of-thirds lines facing slightly toward each other, equal visual weight, clear eye contact and hand gestures, clean studio depth of field (f/3.2), steady eye-level horizon.",
+        "negative_guardrails": "禁止把其中一人严重虚化或挤到画框边缘（那是过肩镜头 OTS）；禁止两人站位过散导致中间出现巨大空洞。",
+        "parameters": {
+          "focal_length": "35–50mm",
+          "composition": "Balanced left/right thirds",
+          "aperture": "f/2.8–f/4 (both subjects sharp)",
+          "role": "Relationship & simultaneous reaction"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-shot-ots",
+            "reason": "同为双人对话常用镜头，但视角偏置与前景遮挡结构不同",
+            "focus": "双人关系中景让双方平权清晰同框；过肩镜头以一人虚化肩背作前景框景，将主观重心强烈偏向对面说话者。"
+          },
+          {
+            "target_id": "vid-shot-ms",
+            "reason": "同属腰部以上的中景尺度，但画内主体数量与空间调度意图不同",
+            "focus": "标准中景聚焦单人居中表达与手势操作；双人关系中景强调左右双主体之间的空间张力与实时互动反应。"
+          }
+        ],
+        "pairs_with": [
+          "vid-shot-ots",
+          "vid-edit-jl-cut",
+          "vid-cam-static"
+        ]
+      }
+    },
+    {
       "id": "vid-shot-low-angle",
       "name": "仰拍英雄视角",
       "aliases": [
@@ -571,6 +640,11 @@
             "target_id": "vid-shot-pov",
             "reason": "两者都强调从角色所在位置出发的临场观看视角",
             "focus": "过肩镜头仍属第三人称旁观（画面可见前景角色肩背）；第一人称 POV 直接取代角色双眼，仅从底缘伸出双手。"
+          },
+          {
+            "target_id": "vid-shot-two-shot",
+            "reason": "同为双人对话常用镜头，但视角偏置与前景遮挡结构不同",
+            "focus": "双人关系中景让双方平权清晰同框；过肩镜头以一人虚化肩背作前景框景，将主观重心强烈偏向对面说话者。"
           }
         ],
         "pairs_with": [
@@ -639,6 +713,130 @@
           "vid-cam-handheld",
           "vid-edit-smash-cut",
           "vid-style-glitch-analog"
+        ]
+      }
+    },
+    {
+      "id": "vid-shot-pov",
+      "name": "第一人称主观视角",
+      "aliases": [
+        "First-Person POV Shot",
+        "Subjective Eyes View"
+      ],
+      "entity_type": "shot_framing",
+      "dimension": "shot",
+      "branch": "camera-angle",
+      "taxonomy_path": [
+        "景别与机位视角",
+        "机位视角"
+      ],
+      "summary": "摄影机直接充当角色的眼睛，画面底部伸出双手或道具，让观众零距离代入操作、开箱、探索或沉浸式体验。",
+      "distinguishing_features": [
+        "机位与人物眼高完全重合，前景下缘常出现伸出的双手、方向盘或手持设备",
+        "广角焦段（16–28mm）模拟真实人眼余光视野，代入感远强于第三人称旁观",
+        "常与轻微头部转动或自然呼吸感结合，是开箱、Vlog、游戏与 AI 视频高频机位"
+      ],
+      "production_use_cases": [
+        "硬件开箱与产品上手实操演示",
+        "第一人称沉浸 Vlog 与探店",
+        "AI 视频穿越/驾驶/游戏视角生成"
+      ],
+      "facets": {
+        "pace": "energetic",
+        "energy": "focused",
+        "spatial_depth": "cinematic_3d",
+        "production_mode": "camera_ai_video",
+        "scenario_fit": "cinema_social"
+      },
+      "asset_ref": "specimen-vid-shot-pov",
+      "ai_invocation": {
+        "prompt": "Immersive first-person POV shot, 24mm wide-angle lens at exact human eye level: camera serves directly as the protagonist's eyes with natural hands entering from the bottom foreground interacting with the hero object, realistic peripheral depth and authentic presence.",
+        "negative_guardrails": "禁止画面中出现主角自己的后脑勺或肩膀（那是过肩镜头 OTS，不是第一人称 POV）。",
+        "parameters": {
+          "lens": "16–28mm wide human FOV",
+          "foreground": "Hands / tools from bottom edge",
+          "immersion": "Direct 1st-person"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-shot-ots",
+            "reason": "两者都强调从角色所在位置出发的临场观看视角",
+            "focus": "过肩镜头仍属第三人称旁观（画面可见前景角色肩背）；第一人称 POV 直接取代角色双眼，仅从底缘伸出双手。"
+          },
+          {
+            "target_id": "vid-cam-handheld",
+            "reason": "两者都常带有强烈的临场呼吸感与第一线现场感",
+            "focus": "第一人称 POV 定义的是“主观机位视角归属”；手持呼吸晃动定义的是“机位运动质感”，可用于任何第三人称景别。"
+          }
+        ],
+        "pairs_with": [
+          "vid-cam-handheld",
+          "vid-cam-fpv",
+          "vid-edit-jump-cut"
+        ]
+      }
+    },
+    {
+      "id": "vid-shot-high-angle",
+      "name": "高角度俯视",
+      "aliases": [
+        "High-Angle Shot (30°–45°)",
+        "Elevated Desk / Vulnerability View"
+      ],
+      "entity_type": "shot_framing",
+      "dimension": "shot",
+      "branch": "camera-angle",
+      "taxonomy_path": [
+        "景别与机位视角",
+        "机位视角"
+      ],
+      "summary": "机位抬高至主体上方以 30°–45° 斜向下俯视，既能营造人物弱小孤立的叙事氛围，也是桌面评测与多屏演示的黄金角度。",
+      "distinguishing_features": [
+        "俯角落在 30°–45° 之间，保留明确三维空间透视与地面/桌面延展感（不同于 90° 纯平面俯拍）",
+        "拍人时削弱压迫感、凸显脆弱/渺小或客观观察；拍桌面产品时能同时看清屏幕正立面与键盘平面",
+        "与低角度仰拍（Low-Angle）构成最经典的权力与空间对称关系"
+      ],
+      "production_use_cases": [
+        "桌面数码/笔记本/多屏工作流评测",
+        "剧情片人物陷入困境或被俯视的心理表达",
+        "建筑中庭与空间人流斜俯览"
+      ],
+      "facets": {
+        "pace": "measured",
+        "energy": "focused",
+        "spatial_depth": "cinematic_3d",
+        "production_mode": "hybrid",
+        "scenario_fit": "product_brand"
+      },
+      "asset_ref": "specimen-vid-shot-high-angle",
+      "ai_invocation": {
+        "prompt": "Elevated high-angle shot tilted downward at 38 degrees: camera positioned above eye level looking diagonally down onto the subject and surrounding workspace surface, preserving crisp three-dimensional depth and clear tabletop layout without flattening into a 90-degree overhead.",
+        "negative_guardrails": "禁止抬高到垂直 90° 失去立面透视（那是上帝视角俯拍）；避免仰拍混入。",
+        "parameters": {
+          "tilt": "-30° to -45° downward",
+          "depth": "3D angled perspective",
+          "use": "Desk demos & vulnerability"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-shot-low-angle",
+            "reason": "两者都是通过机位高度倾斜来编码心理权力的视角",
+            "focus": "仰拍由下向上赋予主体英雄威压感；高角度俯视以 30°–45° 斜向下看，削弱压迫感、凸显人物弱势或清晰交代桌面布局。"
+          },
+          {
+            "target_id": "vid-shot-birds-eye",
+            "reason": "两者都是高于主体的俯视机位",
+            "focus": "高角度俯视保持 30°–45° 斜角，保留三维立面与透视深度；上帝俯拍垂直 90° 正下方取景，彻底拍平为平面几何秩序。"
+          }
+        ],
+        "pairs_with": [
+          "vid-cam-rack-focus",
+          "vid-style-ui-motion",
+          "vid-edit-split-screen"
         ]
       }
     },
@@ -881,6 +1079,11 @@
             "target_id": "vid-cam-tilt",
             "reason": "两者都是固定三脚架上的云台旋转运镜",
             "focus": "横摇沿水平轴（Yaw）扫视开阔横向空间；纵摇沿垂直轴（Pitch）上下揭示高大建筑、人物亮相或纵向高度。"
+          },
+          {
+            "target_id": "vid-cam-whip-pan",
+            "reason": "同为云台水平绕轴旋转，但角速度与动态模糊程度完全相反",
+            "focus": "水平横摇以克制匀速展示连续空间或平缓转视线；极速甩镜在 4–7 帧内拉出强烈水平模糊条纹，制造突发重音与高能节拍。"
           }
         ],
         "pairs_with": [
@@ -949,6 +1152,136 @@
           "vid-shot-low-angle",
           "vid-cam-crane",
           "vid-phys-ease-in-out"
+        ]
+      }
+    },
+    {
+      "id": "vid-cam-rack-focus",
+      "name": "移焦 / 焦点切换",
+      "aliases": [
+        "Rack Focus",
+        "Focus Pull Depth Shift"
+      ],
+      "entity_type": "camera_movement",
+      "dimension": "camera",
+      "branch": "axis-motion",
+      "taxonomy_path": [
+        "运镜与机位运动",
+        "推拉摇移基础"
+      ],
+      "summary": "机位完全不动，仅旋转对焦环将清晰焦平面从前景平滑拉向后景（或反之），不切镜就能强制引导观众转移视线焦点。",
+      "distinguishing_features": [
+        "机身零位移，靠大光圈浅景深（f/1.4–f/2.8）的焦平面前后切换完成“隐形剪辑”",
+        "在单一镜头内建立两个主体之间的因果、悬念或前后呼应关系",
+        "过渡时长通常 0.6–1.5 秒，焦点落定干脆利落不来回拉风箱"
+      ],
+      "production_use_cases": [
+        "前景产品细节移焦至后景人物反应",
+        "双人对话不切镜转移视觉重心",
+        "SaaS/硬件镜头从手部操作移焦至屏幕反馈"
+      ],
+      "facets": {
+        "pace": "calm",
+        "energy": "focused",
+        "spatial_depth": "cinematic_3d",
+        "production_mode": "camera_ai_video",
+        "scenario_fit": "product_brand"
+      },
+      "asset_ref": "specimen-vid-cam-rack-focus",
+      "ai_invocation": {
+        "prompt": "Cinematic rack focus pull on a locked tripod, 85mm lens at f/1.8: begins with razor-sharp focus on a close foreground object while the background is creamy bokeh, then smoothly shifts the focal plane over 1.0 second to bring the midground subject into crisp focus as the foreground melts out.",
+        "negative_guardrails": "禁止伴随不必要的机位推拉或焦点来回呼吸搜索（focus hunting）。",
+        "parameters": {
+          "camera_motion": "Locked (optical focus shift only)",
+          "aperture": "f/1.4–f/2.8 shallow DOF",
+          "duration": "0.6–1.5s"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-cam-static",
+            "reason": "两者都把摄影机稳稳锁死在三脚架上不发生物理位移",
+            "focus": "固定机位保持焦点恒定、靠画内动势叙事；移焦刻意在浅景深前后景之间平滑切换焦点，不切镜即完成视线强制转移。"
+          },
+          {
+            "target_id": "vid-shot-ecu",
+            "reason": "两者都高度依赖大光圈极浅景深来剥离视觉焦点",
+            "focus": "大特写靠物理微距放大单一局部细节；移焦保留前后两层完整对象，核心在于焦点从 A 滑向 B 的时间过程。"
+          }
+        ],
+        "pairs_with": [
+          "vid-shot-high-angle",
+          "vid-shot-ots",
+          "vid-phys-ease-in-out"
+        ]
+      }
+    },
+    {
+      "id": "vid-cam-whip-pan",
+      "name": "极速甩镜摇移",
+      "aliases": [
+        "Whip Pan",
+        "Swish Pan",
+        "高速甩摇"
+      ],
+      "entity_type": "camera_movement",
+      "dimension": "camera",
+      "branch": "axis-motion",
+      "taxonomy_path": [
+        "运镜与机位运动",
+        "推拉摇移基础"
+      ],
+      "summary": "在单镜头内部瞬间高速甩动云台，利用剧烈横向动态模糊把视线从对象 A 猛然抛向对象 B，制造爆发式喜剧或高能节拍。",
+      "distinguishing_features": [
+        "甩动耗时极短（约 120–220ms / 4–7 帧），中间帧完全拉成方向性水平动态模糊条纹",
+        "属于单镜头内连续完成的物理/AI 运镜动作，落地刹停干脆利落（常配轻微过冲稳住）",
+        "与慢速水平横摇的沉稳观察截然相反，专用于制造突发转折、节奏重音与高能串联"
+      ],
+      "production_use_cases": [
+        "快节奏商业广告与多场景串联节拍",
+        "喜剧反转、惊讶反应与信息突袭镜头",
+        "AI 视频高能连贯运镜（Kling / Runway / Veo）"
+      ],
+      "facets": {
+        "pace": "energetic",
+        "energy": "dramatic",
+        "spatial_depth": "layered_25d",
+        "production_mode": "camera_ai_video",
+        "scenario_fit": "cinema_social"
+      },
+      "asset_ref": "specimen-vid-cam-whip-pan",
+      "ai_invocation": {
+        "prompt": "High-energy whip pan (swish pan) camera move within one continuous shot: camera holds cleanly on Subject A, then snaps violently sideways in 6 frames creating heavy horizontal directional motion blur streaks before locking crisply onto Subject B with a taut micro-settle.",
+        "negative_guardrails": "禁止匀速慢摇（必须有明显高速动态模糊条纹）；禁止落地后持续左右晃动停不稳。",
+        "parameters": {
+          "duration": "120–220ms (4–7 frames blur)",
+          "motion_blur": "Heavy directional horizontal streaks",
+          "settle": "Crisp snap-stop on Subject B"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-cam-pan",
+            "reason": "同为云台水平绕轴旋转，但角速度与动态模糊程度完全相反",
+            "focus": "水平横摇以克制匀速展示连续空间或平缓转视线；极速甩镜在 4–7 帧内拉出强烈水平模糊条纹，制造突发重音与高能节拍。"
+          },
+          {
+            "target_id": "vid-edit-whip-wipe",
+            "reason": "视觉上都出现横向高速模糊，但前者是单镜实拍运镜、后者是后期双镜转场",
+            "focus": "极速甩镜在同一个连续镜头内从 A 甩到 B；甩镜遮罩转场则是将两段不同时空素材在高速模糊峰值处拼接转场。"
+          },
+          {
+            "target_id": "vid-cam-fpv",
+            "reason": "同属高肾上腺素高速运镜，但自由度与空间位移本质不同",
+            "focus": "极速甩镜在定点绕垂直轴做单次高速横甩；FPV 穿越机在三维空间高速前冲俯冲并伴随压弯滚转穿越障碍。"
+          }
+        ],
+        "pairs_with": [
+          "vid-edit-invisible-cut",
+          "vid-edit-speed-ramp",
+          "vid-style-kinetic-type"
         ]
       }
     },
@@ -1282,192 +1615,6 @@
       }
     },
     {
-      "id": "vid-shot-pov",
-      "name": "第一人称主观视角",
-      "aliases": [
-        "First-Person POV Shot",
-        "Subjective Eyes View"
-      ],
-      "entity_type": "shot_framing",
-      "dimension": "shot",
-      "branch": "camera-angle",
-      "taxonomy_path": [
-        "景别与机位视角",
-        "机位视角"
-      ],
-      "summary": "摄影机直接充当角色的眼睛，画面底部伸出双手或道具，让观众零距离代入操作、开箱、探索或沉浸式体验。",
-      "distinguishing_features": [
-        "机位与人物眼高完全重合，前景下缘常出现伸出的双手、方向盘或手持设备",
-        "广角焦段（16–28mm）模拟真实人眼余光视野，代入感远强于第三人称旁观",
-        "常与轻微头部转动或自然呼吸感结合，是开箱、Vlog、游戏与 AI 视频高频机位"
-      ],
-      "production_use_cases": [
-        "硬件开箱与产品上手实操演示",
-        "第一人称沉浸 Vlog 与探店",
-        "AI 视频穿越/驾驶/游戏视角生成"
-      ],
-      "facets": {
-        "pace": "energetic",
-        "energy": "focused",
-        "spatial_depth": "cinematic_3d",
-        "production_mode": "camera_ai_video",
-        "scenario_fit": "cinema_social"
-      },
-      "asset_ref": "specimen-vid-shot-pov",
-      "ai_invocation": {
-        "prompt": "Immersive first-person POV shot, 24mm wide-angle lens at exact human eye level: camera serves directly as the protagonist's eyes with natural hands entering from the bottom foreground interacting with the hero object, realistic peripheral depth and authentic presence.",
-        "negative_guardrails": "禁止画面中出现主角自己的后脑勺或肩膀（那是过肩镜头 OTS，不是第一人称 POV）。",
-        "parameters": {
-          "lens": "16–28mm wide human FOV",
-          "foreground": "Hands / tools from bottom edge",
-          "immersion": "Direct 1st-person"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "vid-shot-ots",
-            "reason": "两者都强调从角色所在位置出发的临场观看视角",
-            "focus": "过肩镜头仍属第三人称旁观（画面可见前景角色肩背）；第一人称 POV 直接取代角色双眼，仅从底缘伸出双手。"
-          },
-          {
-            "target_id": "vid-cam-handheld",
-            "reason": "两者都常带有强烈的临场呼吸感与第一线现场感",
-            "focus": "第一人称 POV 定义的是“主观机位视角归属”；手持呼吸晃动定义的是“机位运动质感”，可用于任何第三人称景别。"
-          }
-        ],
-        "pairs_with": [
-          "vid-cam-handheld",
-          "vid-cam-fpv",
-          "vid-edit-jump-cut"
-        ]
-      }
-    },
-    {
-      "id": "vid-shot-high-angle",
-      "name": "高角度俯视",
-      "aliases": [
-        "High-Angle Shot (30°–45°)",
-        "Elevated Desk / Vulnerability View"
-      ],
-      "entity_type": "shot_framing",
-      "dimension": "shot",
-      "branch": "camera-angle",
-      "taxonomy_path": [
-        "景别与机位视角",
-        "机位视角"
-      ],
-      "summary": "机位抬高至主体上方以 30°–45° 斜向下俯视，既能营造人物弱小孤立的叙事氛围，也是桌面评测与多屏演示的黄金角度。",
-      "distinguishing_features": [
-        "俯角落在 30°–45° 之间，保留明确三维空间透视与地面/桌面延展感（不同于 90° 纯平面俯拍）",
-        "拍人时削弱压迫感、凸显脆弱/渺小或客观观察；拍桌面产品时能同时看清屏幕正立面与键盘平面",
-        "与低角度仰拍（Low-Angle）构成最经典的权力与空间对称关系"
-      ],
-      "production_use_cases": [
-        "桌面数码/笔记本/多屏工作流评测",
-        "剧情片人物陷入困境或被俯视的心理表达",
-        "建筑中庭与空间人流斜俯览"
-      ],
-      "facets": {
-        "pace": "measured",
-        "energy": "focused",
-        "spatial_depth": "cinematic_3d",
-        "production_mode": "hybrid",
-        "scenario_fit": "product_brand"
-      },
-      "asset_ref": "specimen-vid-shot-high-angle",
-      "ai_invocation": {
-        "prompt": "Elevated high-angle shot tilted downward at 38 degrees: camera positioned above eye level looking diagonally down onto the subject and surrounding workspace surface, preserving crisp three-dimensional depth and clear tabletop layout without flattening into a 90-degree overhead.",
-        "negative_guardrails": "禁止抬高到垂直 90° 失去立面透视（那是上帝视角俯拍）；避免仰拍混入。",
-        "parameters": {
-          "tilt": "-30° to -45° downward",
-          "depth": "3D angled perspective",
-          "use": "Desk demos & vulnerability"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "vid-shot-low-angle",
-            "reason": "两者都是通过机位高度倾斜来编码心理权力的视角",
-            "focus": "仰拍由下向上赋予主体英雄威压感；高角度俯视以 30°–45° 斜向下看，削弱压迫感、凸显人物弱势或清晰交代桌面布局。"
-          },
-          {
-            "target_id": "vid-shot-birds-eye",
-            "reason": "两者都是高于主体的俯视机位",
-            "focus": "高角度俯视保持 30°–45° 斜角，保留三维立面与透视深度；上帝俯拍垂直 90° 正下方取景，彻底拍平为平面几何秩序。"
-          }
-        ],
-        "pairs_with": [
-          "vid-cam-rack-focus",
-          "vid-style-ui-motion",
-          "vid-edit-split-screen"
-        ]
-      }
-    },
-    {
-      "id": "vid-cam-rack-focus",
-      "name": "移焦 / 焦点切换",
-      "aliases": [
-        "Rack Focus",
-        "Focus Pull Depth Shift"
-      ],
-      "entity_type": "camera_movement",
-      "dimension": "camera",
-      "branch": "axis-motion",
-      "taxonomy_path": [
-        "运镜与机位运动",
-        "推拉摇移基础"
-      ],
-      "summary": "机位完全不动，仅旋转对焦环将清晰焦平面从前景平滑拉向后景（或反之），不切镜就能强制引导观众转移视线焦点。",
-      "distinguishing_features": [
-        "机身零位移，靠大光圈浅景深（f/1.4–f/2.8）的焦平面前后切换完成“隐形剪辑”",
-        "在单一镜头内建立两个主体之间的因果、悬念或前后呼应关系",
-        "过渡时长通常 0.6–1.5 秒，焦点落定干脆利落不来回拉风箱"
-      ],
-      "production_use_cases": [
-        "前景产品细节移焦至后景人物反应",
-        "双人对话不切镜转移视觉重心",
-        "SaaS/硬件镜头从手部操作移焦至屏幕反馈"
-      ],
-      "facets": {
-        "pace": "calm",
-        "energy": "focused",
-        "spatial_depth": "cinematic_3d",
-        "production_mode": "camera_ai_video",
-        "scenario_fit": "product_brand"
-      },
-      "asset_ref": "specimen-vid-cam-rack-focus",
-      "ai_invocation": {
-        "prompt": "Cinematic rack focus pull on a locked tripod, 85mm lens at f/1.8: begins with razor-sharp focus on a close foreground object while the background is creamy bokeh, then smoothly shifts the focal plane over 1.0 second to bring the midground subject into crisp focus as the foreground melts out.",
-        "negative_guardrails": "禁止伴随不必要的机位推拉或焦点来回呼吸搜索（focus hunting）。",
-        "parameters": {
-          "camera_motion": "Locked (optical focus shift only)",
-          "aperture": "f/1.4–f/2.8 shallow DOF",
-          "duration": "0.6–1.5s"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "vid-cam-static",
-            "reason": "两者都把摄影机稳稳锁死在三脚架上不发生物理位移",
-            "focus": "固定机位保持焦点恒定、靠画内动势叙事；移焦刻意在浅景深前后景之间平滑切换焦点，不切镜即完成视线强制转移。"
-          },
-          {
-            "target_id": "vid-shot-ecu",
-            "reason": "两者都高度依赖大光圈极浅景深来剥离视觉焦点",
-            "focus": "大特写靠物理微距放大单一局部细节；移焦保留前后两层完整对象，核心在于焦点从 A 滑向 B 的时间过程。"
-          }
-        ],
-        "pairs_with": [
-          "vid-shot-high-angle",
-          "vid-shot-ots",
-          "vid-phys-ease-in-out"
-        ]
-      }
-    },
-    {
       "id": "vid-cam-fpv",
       "name": "FPV 第一人称穿越",
       "aliases": [
@@ -1520,6 +1667,11 @@
             "target_id": "vid-cam-truck",
             "reason": "两者都能在前中后景之间制造极强的三维空间穿梭感",
             "focus": "横移跟拍沿平稳直线轨道侧面掠过，节奏可控克制；FPV 穿越沿 Z 轴高速前冲并伴随自由滚转，肾上腺素冲击力极强。"
+          },
+          {
+            "target_id": "vid-cam-whip-pan",
+            "reason": "同属高肾上腺素高速运镜，但自由度与空间位移本质不同",
+            "focus": "极速甩镜在定点绕垂直轴做单次高速横甩；FPV 穿越机在三维空间高速前冲俯冲并伴随压弯滚转穿越障碍。"
           }
         ],
         "pairs_with": [
@@ -1592,6 +1744,11 @@
             "target_id": "vid-edit-dip-black",
             "reason": "两者都用于明确结束上一场景并开启下一场景",
             "focus": "标准硬切零停顿直连，保持紧凑叙事流；黑场呼吸转场刻意插入 0.3–1 秒纯黑留白，作为大章节的心理句号。"
+          },
+          {
+            "target_id": "vid-edit-invisible-cut",
+            "reason": "同为叙事剪辑衔接，但对“剪辑缝隙是否可见”采取截然相反的美学策略",
+            "focus": "硬切坦然暴露零帧切换并靠构图/节奏建立清晰分镜感；遮挡隐藏剪辑借前景扫屏彻底藏起切点，营造连贯一镜到底幻觉。"
           }
         ],
         "pairs_with": [
@@ -1715,6 +1872,11 @@
             "target_id": "vid-style-liquid-morph",
             "reason": "两者都能实现从物体 A 到物体 B 的神奇形态转换",
             "focus": "匹配剪辑通过 1 帧精准剪辑实现视觉联想（两物体各自独立）；流体形变通过连续矢量/液态过程把 A 物理融化成 B。"
+          },
+          {
+            "target_id": "vid-edit-invisible-cut",
+            "reason": "都能实现极高流畅度的跨镜衔接，但衔接机制一个是物理遮挡、一个是图形隐喻",
+            "focus": "遮挡隐藏剪辑靠前景实体扫过镜头缝合同一连续运动；匹配剪辑保留显性切点，靠相似几何形状或动作惯性完成跨时空呼应。"
           }
         ],
         "pairs_with": [
@@ -1844,6 +2006,132 @@
           "vid-shot-cu",
           "vid-cam-dolly-zoom",
           "vid-shot-dutch"
+        ]
+      }
+    },
+    {
+      "id": "vid-edit-cross-cut",
+      "name": "交叉剪辑 / 平行蒙太奇",
+      "aliases": [
+        "Cross-Cutting",
+        "Parallel Montage Editing"
+      ],
+      "entity_type": "editing_transition",
+      "dimension": "editing",
+      "branch": "narrative-cuts",
+      "taxonomy_path": [
+        "剪辑语法与转场",
+        "叙事剪辑切法"
+      ],
+      "summary": "在两条或多条同时发生的独立线索（场景 A ↔ 场景 B）之间交替切镜并逐步加快切换频率，高效制造紧迫悬念或因果对照。",
+      "distinguishing_features": [
+        "两地并行叙事（如：台上演讲 ↔ 后台抢修、用户操作 ↔ 后端算力飙升），靠交替节奏暗示同时性",
+        "越接近高潮单镜时长越短（4s → 2s → 0.8s），生理层面持续拉高紧张度",
+        "两条线索必须有清晰色彩或环境区分，确保快速交替时观众绝不混淆空间"
+      ],
+      "production_use_cases": [
+        "悬疑剧情与最后倒计时营救/发布",
+        "产品前台体验与底层工程并行的对比片",
+        "多角色多地同步推进的品牌故事"
+      ],
+      "facets": {
+        "pace": "energetic",
+        "energy": "dramatic",
+        "spatial_depth": "layered_25d",
+        "production_mode": "hybrid",
+        "scenario_fit": "cinema_social"
+      },
+      "asset_ref": "specimen-vid-edit-cross-cut",
+      "ai_invocation": {
+        "prompt": "Parallel Cross-Cutting montage between Timeline A (cool blue tone) and Timeline B (warm amber tone): alternate sharply between two simultaneous events with progressively shortening shot durations to escalate narrative tension toward a unified climax.",
+        "negative_guardrails": "禁止两条线索色调与构图过于雷同导致观众分不清正在切回哪一侧。",
+        "parameters": {
+          "structure": "A1 → B1 → A2 → B2 (accelerating)",
+          "distinction": "Clear color/location contrast",
+          "effect": "Rising parallel suspense"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-edit-jl-cut",
+            "reason": "两者都常用于把两个不同场景紧密编织在一起",
+            "focus": "J/L-Cut 解决单次转场的声画丝滑衔接；交叉剪辑持续在 A/B 两条同时发生的线索间加速来回切镜，制造悬念高潮。"
+          },
+          {
+            "target_id": "vid-edit-split-screen",
+            "reason": "两者都用于呈现同一时间发生的两条线索或对比关系",
+            "focus": "交叉剪辑在时间轴上轮流交替呈现 A 与 B；分屏对比把 A 与 B 放进同一画框并排同步播放，实现零时间差直观对照。"
+          }
+        ],
+        "pairs_with": [
+          "vid-edit-hard-cut",
+          "vid-edit-smash-cut",
+          "vid-edit-split-screen"
+        ]
+      }
+    },
+    {
+      "id": "vid-edit-invisible-cut",
+      "name": "遮挡隐藏剪辑 / 伪一镜到底",
+      "aliases": [
+        "Invisible Cut",
+        "Hidden Cut",
+        "Wipe-by-Object Oner",
+        "伪一镜到底"
+      ],
+      "entity_type": "editing_transition",
+      "dimension": "editing",
+      "branch": "narrative-cuts",
+      "taxonomy_path": [
+        "剪辑语法与转场",
+        "叙事剪辑切法"
+      ],
+      "summary": "借前景柱子、行人、门框或纯黑阴影扫过全屏的瞬间藏入剪辑点，将多段独立拍摄或 AI 短片无缝缝合为连贯“一镜到底”。",
+      "distinguishing_features": [
+        "剪辑缝隙被物理前景遮挡物（Foreground Wipe）或同向甩镜模糊完全吞没，观众察觉不到切点",
+        "前后镜头必须在运动方向、角速度与色温曝光上保持连续，才能维持空间不中断的错觉",
+        "也是把 5–10 秒 AI 视频生成片段无痕拼接成 30 秒以上长镜头的核心工业技法"
+      ],
+      "production_use_cases": [
+        "品牌创意片与电影级伪一镜到底长镜头",
+        "多段 AI 视频短片无缝串联成连续空间穿行",
+        "跨时间/跨服装的魔术式丝滑换场"
+      ],
+      "facets": {
+        "pace": "energetic",
+        "energy": "focused",
+        "spatial_depth": "cinematic_3d",
+        "production_mode": "hybrid",
+        "scenario_fit": "product_brand"
+      },
+      "asset_ref": "specimen-vid-edit-invisible-cut",
+      "ai_invocation": {
+        "prompt": "Seamless invisible hidden cut (wipe-by-object oner): camera tracks continuously sideways as a dark vertical foreground pillar sweeps completely across the lens for 4 frames, seamlessly hiding the edit point so Scene A emerges directly into Scene B with identical lateral velocity and matched color grading.",
+        "negative_guardrails": "禁止前景遮挡前后运镜速度或方向突变；禁止遮挡物未完全覆盖画面就硬切露出破绽。",
+        "parameters": {
+          "mask_window": "3–6 frames full foreground occlusion",
+          "continuity": "Matched camera velocity & direction",
+          "use_case": "Stitching multi-clip oners & AI clips"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-edit-hard-cut",
+            "reason": "同为叙事剪辑衔接，但对“剪辑缝隙是否可见”采取截然相反的美学策略",
+            "focus": "硬切坦然暴露零帧切换并靠构图/节奏建立清晰分镜感；遮挡隐藏剪辑借前景扫屏彻底藏起切点，营造连贯一镜到底幻觉。"
+          },
+          {
+            "target_id": "vid-edit-match-cut",
+            "reason": "都能实现极高流畅度的跨镜衔接，但衔接机制一个是物理遮挡、一个是图形隐喻",
+            "focus": "遮挡隐藏剪辑靠前景实体扫过镜头缝合同一连续运动；匹配剪辑保留显性切点，靠相似几何形状或动作惯性完成跨时空呼应。"
+          }
+        ],
+        "pairs_with": [
+          "vid-cam-truck",
+          "vid-cam-whip-pan",
+          "vid-cam-fpv"
         ]
       }
     },
@@ -2024,6 +2312,11 @@
             "target_id": "vid-edit-speed-ramp",
             "reason": "两者都是现代商业片与短片的高动能提速转场",
             "focus": "甩镜遮罩跨越两个完全不同的镜头机位；变速曲线常在单一连贯镜头内部完成“慢→极速→慢”的丝滑时间重映射。"
+          },
+          {
+            "target_id": "vid-cam-whip-pan",
+            "reason": "视觉上都出现横向高速模糊，但前者是单镜实拍运镜、后者是后期双镜转场",
+            "focus": "极速甩镜在同一个连续镜头内从 A 甩到 B；甩镜遮罩转场则是将两段不同时空素材在高速模糊峰值处拼接转场。"
           }
         ],
         "pairs_with": [
@@ -2092,6 +2385,68 @@
           "vid-edit-whip-wipe",
           "vid-shot-ecu",
           "vid-phys-ease-in-out"
+        ]
+      }
+    },
+    {
+      "id": "vid-edit-split-screen",
+      "name": "分屏同步对比",
+      "aliases": [
+        "Split-Screen Layout",
+        "Synchronized Multi-Frame Edit"
+      ],
+      "entity_type": "editing_transition",
+      "dimension": "editing",
+      "branch": "optical-transitions",
+      "taxonomy_path": [
+        "剪辑语法与转场",
+        "视觉与变速转场"
+      ],
+      "summary": "将 16:9 画幅以清晰分割线切分为左右（或三联）独立画格同步播放，让观众在同一瞬间直观比对前后差异、双视角或人机协同。",
+      "distinguishing_features": [
+        "零时间差同步呈现对比关系（Before/After、传统方案 vs AI 方案、双地人物通话）",
+        "通过 2px 清晰分割线与对齐基线保持版面秩序，避免多个画格互相抢夺注意力",
+        "适合在评测、产品演播和双线叙事中把“先后回忆”压缩成“一眼看穿”"
+      ],
+      "production_use_cases": [
+        "软件/AI 工具前后效率与画质同步评测",
+        "双视角操作演示（手部操作 + 屏幕界面）",
+        "品牌双线并行对照创意短片"
+      ],
+      "facets": {
+        "pace": "measured",
+        "energy": "focused",
+        "spatial_depth": "flat_2d",
+        "production_mode": "hybrid",
+        "scenario_fit": "product_brand"
+      },
+      "asset_ref": "specimen-vid-edit-split-screen",
+      "ai_invocation": {
+        "prompt": "Clean synchronized Split-Screen edit dividing the 16:9 frame into two crisp 50/50 side-by-side panels separated by a sharp 2px divider: play Before vs. After (or two simultaneous perspectives) in exact temporal lock with matching horizon lines and minimal corner labels.",
+        "negative_guardrails": "禁止同时堆砌超过 4 个动态画格造成信息过载；两侧核心主体应尽量错开视觉重心。",
+        "parameters": {
+          "layout": "50/50 vertical split or 3-panel",
+          "sync": "Frame-locked simultaneous playback",
+          "divider": "Crisp 2px hairline"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-edit-cross-cut",
+            "reason": "两者都用于呈现同一时间发生的两条线索或对比关系",
+            "focus": "交叉剪辑在时间轴上轮流交替呈现 A 与 B；分屏对比把 A 与 B 放进同一画框并排同步播放，实现零时间差直观对照。"
+          },
+          {
+            "target_id": "vid-edit-dissolve",
+            "reason": "两者都能在同一个画面瞬间同时看到两个镜头的影像",
+            "focus": "叠化是两个画面半透明重叠交融以表达时间流逝；分屏对比用清晰分割线保持两侧完全独立锐利，服务于理性对比与双视角。"
+          }
+        ],
+        "pairs_with": [
+          "vid-style-ui-motion",
+          "vid-shot-high-angle",
+          "vid-style-swiss-editorial"
         ]
       }
     },
@@ -2344,6 +2699,11 @@
             "target_id": "vid-phys-anticipation",
             "reason": "两者都让原本生硬的图形运动充满物理真实感",
             "focus": "弹性回弹把能量表现在“终点过冲”处；预备动作把力量表现在“起点反向蓄力”处，先预告动势再爆发。"
+          },
+          {
+            "target_id": "vid-phys-bounce",
+            "reason": "两者都带有来回往复的物理余震，但核心数学曲线与边界形态不同",
+            "focus": "弹簧过冲是平滑对称的正弦阻尼振荡（可越过目标点）；重力回弹撞击硬质地面后速度瞬时折返形成尖角，能量逐次衰减。"
           }
         ],
         "pairs_with": [
@@ -2473,6 +2833,11 @@
             "target_id": "vid-style-liquid-morph",
             "reason": "两者都包含明显的弹性形态变化",
             "focus": "挤压拉伸围绕刚性/弹性物体的速度与撞击保持原轮廓特征；流体形变允许轮廓彻底融化重组为全新的形状。"
+          },
+          {
+            "target_id": "vid-phys-bounce",
+            "reason": "常在同一弹跳动画中共现，但分别负责刚体轨迹与软体形变两个正交层面",
+            "focus": "重力回弹定义刚体高度与速度衰减曲线；挤压与拉伸定义软体受压/拉长时的体积守恒形变（W×H≈1）。"
           }
         ],
         "pairs_with": [
@@ -2550,6 +2915,193 @@
       }
     },
     {
+      "id": "vid-phys-ease-in",
+      "name": "慢进快出加速",
+      "aliases": [
+        "Expo Ease-In Acceleration",
+        "cubic-bezier(0.7, 0, 0.84, 0)"
+      ],
+      "entity_type": "motion_physics",
+      "dimension": "physics",
+      "branch": "easing-curves",
+      "taxonomy_path": [
+        "运动曲线与物理缓动",
+        "时间缓动与物理弹性"
+      ],
+      "summary": "起步缓慢蓄力随后骤然加速冲出画外，完整模拟重力自由落体、火箭发射与界面元素干脆利落离场的物理加速感。",
+      "distinguishing_features": [
+        "与快进慢停（Ease-Out）严格镜像相反：前 60% 时间温和启动，后 40% 时间急速冲刺离场",
+        "专门用于元素“退场/关闭/飞出画外”或坠落、起飞等受持续加速力驱动的动作",
+        "把元素干净利落地“甩出视野”，绝不在离开屏幕时拖泥带水减速"
+      ],
+      "production_use_cases": [
+        "弹窗/抽屉/标题条干脆离场退幕",
+        "重力坠落、抛射起飞与加速冲刺动效",
+        "转场前将旧场景元素快速清场"
+      ],
+      "facets": {
+        "pace": "energetic",
+        "energy": "focused",
+        "spatial_depth": "flat_2d",
+        "production_mode": "motion_2d",
+        "scenario_fit": "product_brand"
+      },
+      "asset_ref": "specimen-vid-phys-ease-in",
+      "ai_invocation": {
+        "prompt": "Animate with Exponential Ease-In acceleration (cubic-bezier(0.7, 0, 0.84, 0)): slow deliberate lift-off from rest that rapidly builds velocity into a crisp high-speed exit off-screen, ideal for dismissals, drops, and launches.",
+        "negative_guardrails": "禁止把 Ease-In 用于元素进入画面停稳（会像撞墙一样在终点突然刹死）。",
+        "parameters": {
+          "css_curve": "cubic-bezier(0.7, 0, 0.84, 0)",
+          "best_for": "Exits, dismissals, gravity drops",
+          "stop": "Off-screen exit"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-phys-ease-out",
+            "reason": "两者都是单端极端变速的指数贝塞尔曲线",
+            "focus": "快进慢停（Ease-Out）适合元素飞入画面并优雅刹停；慢进快出（Ease-In）适合元素蓄力加速并干脆甩出画外离场。"
+          },
+          {
+            "target_id": "vid-phys-ease-in-out",
+            "reason": "两者起步阶段都带有柔和的惯性加速过程",
+            "focus": "慢进快出在末段持续加速直到冲出画外；S 型缓入缓出在后半段对称减速，确保画内元素平稳停靠在目标位置。"
+          }
+        ],
+        "pairs_with": [
+          "vid-phys-ease-out",
+          "vid-edit-whip-wipe",
+          "vid-style-kinetic-type"
+        ]
+      }
+    },
+    {
+      "id": "vid-phys-stagger",
+      "name": "错峰连锁入场",
+      "aliases": [
+        "Stagger Cascade",
+        "Sequential Offset Choreography"
+      ],
+      "entity_type": "motion_physics",
+      "dimension": "physics",
+      "branch": "easing-curves",
+      "taxonomy_path": [
+        "运动曲线与物理缓动",
+        "时间缓动与物理弹性"
+      ],
+      "summary": "让一组同级卡片、数据条或字符按 40–80ms 的微小时间差依次接力启动，把枯燥的“集体同步弹出”转化为如多米诺骨牌般优雅的波浪节奏。",
+      "distinguishing_features": [
+        "单个元素仍使用 Ease-Out 曲线，但相邻元素之间设置恒定 40–80ms 延迟偏移（Stagger Delay）",
+        "自然引导视线从第一项流畅扫读到最后一项，极大降低多元素同时出现的视觉拥堵感",
+        "总序列耗时控制在 600ms 以内，避免元素太多时后排等待过久显得拖沓"
+      ],
+      "production_use_cases": [
+        "多列数据卡片、排行榜与目录列表入场",
+        "UI 仪表盘模块波浪式点亮",
+        "瑞士风信息图多节点依次展开"
+      ],
+      "facets": {
+        "pace": "measured",
+        "energy": "focused",
+        "spatial_depth": "flat_2d",
+        "production_mode": "motion_2d",
+        "scenario_fit": "product_brand"
+      },
+      "asset_ref": "specimen-vid-phys-stagger",
+      "ai_invocation": {
+        "prompt": "Choreograph with Sequential Stagger Cascade: trigger sibling cards/bars one after another at a crisp 55ms stagger offset, each gliding in on expo ease-out so the group sweeps smoothly across the frame like a controlled visual wave within 500ms total.",
+        "negative_guardrails": "禁止单步延迟超过 150ms 导致整组动画拖沓冗长；禁止无序随机乱跳破坏阅读动线。",
+        "parameters": {
+          "offset": "40–80ms per sibling",
+          "cap_total": "≤ 600ms total cascade",
+          "base_curve": "Expo ease-out"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-phys-anticipation",
+            "reason": "两者都通过错开不同元素的起动时间来制造精致节奏感",
+            "focus": "预备与跟随用于单个主体的前后动作衔接与惯性拖尾；错峰连锁用于一组并列兄弟元素按 40–80ms 波浪式接力入场。"
+          },
+          {
+            "target_id": "vid-style-ui-motion",
+            "reason": "两者在现代软件与数据演播视频中几乎形影不离",
+            "focus": "错峰连锁是底层多体时间编排规律（可用于任何图形或字幕）；UI 演播是包含光标交互、卡片层级与数字反馈的完整风格体系。"
+          }
+        ],
+        "pairs_with": [
+          "vid-style-ui-motion",
+          "vid-style-swiss-editorial",
+          "vid-phys-ease-out"
+        ]
+      }
+    },
+    {
+      "id": "vid-phys-bounce",
+      "name": "重力回弹物理",
+      "aliases": [
+        "Gravity Bounce",
+        "Damped Floor Bounce",
+        "重力落地弹跳"
+      ],
+      "entity_type": "motion_physics",
+      "dimension": "physics",
+      "branch": "easing-curves",
+      "taxonomy_path": [
+        "运动曲线与物理缓动",
+        "时间缓动与物理弹性"
+      ],
+      "summary": "模拟刚体受重力加速坠落、撞击硬质边界后瞬时折返并逐次衰减的抛物线弹跳，带来干脆清脆的物理落地反馈。",
+      "distinguishing_features": [
+        "下落段遵循二次方重力加速，撞击地面瞬间速度符号突变（折角尖点），而非弹簧的正弦平滑过冲",
+        "每次弹起高度按恢复系数递减（如 100% → 42% → 16% → 0%），节奏由宽变密直至静止",
+        "适合徽章落位、卡片掉入槽位、通知弹窗与游戏化物理掉落反馈"
+      ],
+      "production_use_cases": [
+        "徽章/标签/图标掉落到地面的真实重力反馈",
+        "移动端游戏化奖励弹窗与轻快营销动效",
+        "物理引擎演示与刚体碰撞教学动效"
+      ],
+      "facets": {
+        "pace": "energetic",
+        "energy": "focused",
+        "spatial_depth": "flat_2d",
+        "production_mode": "motion_2d",
+        "scenario_fit": "product_brand"
+      },
+      "asset_ref": "specimen-vid-phys-bounce",
+      "ai_invocation": {
+        "prompt": "Realistic damped gravity bounce physics animation: rigid object accelerates downward under gravity, strikes a solid floor plane with a crisp directional velocity reversal, and executes 3 progressively smaller parabolic rebounds (45% -> 18% -> 5% height) before settling firmly at rest.",
+        "negative_guardrails": "禁止用柔和正弦上下漂浮替代硬边界碰撞折角；禁止弹跳次数超过 4 次显得拖沓烦躁。",
+        "parameters": {
+          "rebound_decay": "100% → 42% → 16% → 0%",
+          "contact_curve": "Sharp velocity cusp at floor",
+          "duration": "650–950ms total settle"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-phys-spring",
+            "reason": "两者都带有来回往复的物理余震，但核心数学曲线与边界形态不同",
+            "focus": "弹簧过冲是平滑对称的正弦阻尼振荡（可越过目标点）；重力回弹撞击硬质地面后速度瞬时折返形成尖角，能量逐次衰减。"
+          },
+          {
+            "target_id": "vid-phys-squash-stretch",
+            "reason": "常在同一弹跳动画中共现，但分别负责刚体轨迹与软体形变两个正交层面",
+            "focus": "重力回弹定义刚体高度与速度衰减曲线；挤压与拉伸定义软体受压/拉长时的体积守恒形变（W×H≈1）。"
+          }
+        ],
+        "pairs_with": [
+          "vid-style-3d-clay-product",
+          "vid-style-ui-motion",
+          "vid-phys-squash-stretch"
+        ]
+      }
+    },
+    {
       "id": "vid-style-swiss-editorial",
       "name": "瑞士极简编辑动效",
       "aliases": [
@@ -2612,6 +3164,11 @@
             "target_id": "vid-style-cel-frame",
             "reason": "两者在平面动画中都拥有极高辨识度且不靠 3D 炫技",
             "focus": "手绘逐帧抽帧靠 12fps 线条微颤与纸纹传递温暖手作人情味；瑞士编辑动效靠绝对精密网格与 60fps 阻尼滑入传递现代理性。"
+          },
+          {
+            "target_id": "vid-style-data-story-motion",
+            "reason": "两者都强调网格秩序与高可读性，但承载的内容重心不同",
+            "focus": "极简瑞士编辑风以大字号排版层级、细线分割与文字裁切动效为主角；数据叙事动态图表以量化统计图形与数值变化为主角。"
           }
         ],
         "pairs_with": [
@@ -2736,6 +3293,11 @@
             "target_id": "vid-style-isometric-explode",
             "reason": "两者都用于讲清复杂系统、架构与机制原理",
             "focus": "线条生长动画停留在 2D 平面（流程/曲线/指标）；等距轴测拆解引入 30° 伪三维 Z 轴空间，专攻多层堆栈与硬件内部结构。"
+          },
+          {
+            "target_id": "vid-style-data-story-motion",
+            "reason": "同属信息类平面动效，但信息结构与视觉主角差异明显",
+            "focus": "路径描边信息图以单一矢量线条渐进勾勒流程或示意轮廓；数据叙事动态图表以坐标系、动态柱/折线、高亮带与等宽数字为核心主角。"
           }
         ],
         "pairs_with": [
@@ -2803,12 +3365,142 @@
             "target_id": "vid-style-parallax-25d",
             "reason": "两者都在平面素材上构建出明显的 2.5D 立体层次",
             "focus": "等距轴测拆解采用精密 30° 矢量工程图垂直分离；2.5D 视差把照片或插画切分为前中后景横向漂移，偏纪录片与叙事氛围。"
+          },
+          {
+            "target_id": "vid-style-3d-clay-product",
+            "reason": "同为立体空间产品动效，但光照材质与表达目的截然不同",
+            "focus": "等轴爆炸图侧重 30° 正交投影与工程层级拆解；3D 软材质粘土动效侧重圆润倒角、柔和全局光照与温润可触的品牌质感。"
           }
         ],
         "pairs_with": [
           "vid-phys-ease-in-out",
           "vid-phys-spring",
           "vid-cam-orbit"
+        ]
+      }
+    },
+    {
+      "id": "vid-style-ui-motion",
+      "name": "UI 与数据产品演播",
+      "aliases": [
+        "UI / SaaS Product Showcase",
+        "Interactive Interface Motion"
+      ],
+      "entity_type": "animation_style",
+      "dimension": "style",
+      "branch": "graphic-motion",
+      "taxonomy_path": [
+        "动态视觉与动画风格",
+        "平面与信息动效"
+      ],
+      "summary": "聚焦数字产品界面本身：模拟精准光标轨迹、点击微涟漪、模块错峰展开与数字指标跳动，专为 SaaS 与软件发布会打造的现代演播风格。",
+      "distinguishing_features": [
+        "抽象掉杂乱浏览器边框，只放大展示核心功能卡片、清晰光标交互与即时状态反馈",
+        "严格遵循“光标移动 → 悬停高亮 → 点击按压 → 模块展开”的真实交互因果链",
+        "搭配干净阴影层级与错峰连锁（Stagger），让复杂软件价值在 5 秒内清晰可感"
+      ],
+      "production_use_cases": [
+        "SaaS / AI 工具新品发布片与官网首屏视频",
+        "App 新功能更新宣发短片",
+        "投资人路演产品工作流动态演示"
+      ],
+      "facets": {
+        "pace": "measured",
+        "energy": "focused",
+        "spatial_depth": "layered_25d",
+        "production_mode": "motion_2d",
+        "scenario_fit": "product_brand"
+      },
+      "asset_ref": "specimen-vid-style-ui-motion",
+      "ai_invocation": {
+        "prompt": "Polished SaaS UI & Product Motion showcase: clean elevated interface cards on a subtle dark/light studio canvas, smooth cursor gliding onto a primary action button with tactile click compression, triggering staggered metric cards and chart updates with crisp expo ease-out timing.",
+        "negative_guardrails": "禁止直接塞入密密麻麻看不清字的真实 1080p 录屏（必须提炼放大核心交互组件）。",
+        "parameters": {
+          "focus": "Hero UI card + cursor micro-interaction",
+          "chain": "Hover → Click → Staggered Reveal",
+          "clarity": "Simplified legible UI"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-phys-stagger",
+            "reason": "两者在现代软件与数据演播视频中几乎形影不离",
+            "focus": "错峰连锁是底层多体时间编排规律（可用于任何图形或字幕）；UI 演播是包含光标交互、卡片层级与数字反馈的完整风格体系。"
+          },
+          {
+            "target_id": "vid-style-swiss-editorial",
+            "reason": "两者都追求高度克制、干净利落的现代信息表达",
+            "focus": "瑞士编辑动效偏向纸媒杂志网格与编辑级排版；UI 产品演播围绕真实软件交互、光标触发与高光界面卡片构建体验感。"
+          }
+        ],
+        "pairs_with": [
+          "vid-phys-stagger",
+          "vid-edit-split-screen",
+          "vid-shot-high-angle"
+        ]
+      }
+    },
+    {
+      "id": "vid-style-data-story-motion",
+      "name": "数据叙事动态图表",
+      "aliases": [
+        "Data Storytelling Motion",
+        "Animated Chart Narrative",
+        "动态数据叙事"
+      ],
+      "entity_type": "animation_style",
+      "dimension": "style",
+      "branch": "graphic-motion",
+      "taxonomy_path": [
+        "动态视觉与动画风格",
+        "平面与信息动效"
+      ],
+      "summary": "以动态柱状图、趋势折线、高亮区间与同步跳动数字为核心主角，配合口播节奏逐层揭示量化对比与结论。",
+      "distinguishing_features": [
+        "坐标轴、刻度线、数据系列与高亮标注框按阅读顺序分步入场，避免整张图表一次性砸屏",
+        "核心数据列用高对比强调色拉出，非焦点系列主动降饱和退后，一眼锁定结论阈值",
+        "常伴随清晰等宽数字滚动计数与简洁注释箭头，是财报解读、数据新闻与 B 站科普的主力视觉样式"
+      ],
+      "production_use_cases": [
+        "财报解读、宏观经济与数据新闻视频（Vox / WSJ 风格）",
+        "年度报告与增长复盘动态数据短片",
+        "产品性能跑分与量化对比演示"
+      ],
+      "facets": {
+        "pace": "measured",
+        "energy": "focused",
+        "spatial_depth": "flat_2d",
+        "production_mode": "motion_2d",
+        "scenario_fit": "explainer_edu"
+      },
+      "asset_ref": "specimen-vid-style-data-story-motion",
+      "ai_invocation": {
+        "prompt": "Editorial data storytelling motion graphics (Vox / FT style): clean coordinate grid establishing first, followed by staggered animated bars and a crisp highlight callout band isolating the key +184% inflection point, tabular monospace counter readout, muted slate background series with one vivid accent series, smooth expo ease-out.",
+        "negative_guardrails": "禁止所有图表元素同时炸开导致观众不知看哪；禁止过度 3D 透视旋转扭曲数值比例可读性。",
+        "parameters": {
+          "hierarchy": "Axes → Baseline series → Highlight callout",
+          "typography": "Tabular monospace numerals",
+          "easing": "Staggered Expo Ease-Out"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "vid-style-line-infographic",
+            "reason": "同属信息类平面动效，但信息结构与视觉主角差异明显",
+            "focus": "路径描边信息图以单一矢量线条渐进勾勒流程或示意轮廓；数据叙事动态图表以坐标系、动态柱/折线、高亮带与等宽数字为核心主角。"
+          },
+          {
+            "target_id": "vid-style-swiss-editorial",
+            "reason": "两者都强调网格秩序与高可读性，但承载的内容重心不同",
+            "focus": "极简瑞士编辑风以大字号排版层级、细线分割与文字裁切动效为主角；数据叙事动态图表以量化统计图形与数值变化为主角。"
+          }
+        ],
+        "pairs_with": [
+          "vid-phys-stagger",
+          "vid-cam-static",
+          "vid-edit-jl-cut"
         ]
       }
     },
@@ -3070,254 +3762,6 @@
       }
     },
     {
-      "id": "vid-edit-cross-cut",
-      "name": "交叉剪辑 / 平行蒙太奇",
-      "aliases": [
-        "Cross-Cutting",
-        "Parallel Montage Editing"
-      ],
-      "entity_type": "editing_transition",
-      "dimension": "editing",
-      "branch": "narrative-cuts",
-      "taxonomy_path": [
-        "剪辑语法与转场",
-        "叙事剪辑切法"
-      ],
-      "summary": "在两条或多条同时发生的独立线索（场景 A ↔ 场景 B）之间交替切镜并逐步加快切换频率，高效制造紧迫悬念或因果对照。",
-      "distinguishing_features": [
-        "两地并行叙事（如：台上演讲 ↔ 后台抢修、用户操作 ↔ 后端算力飙升），靠交替节奏暗示同时性",
-        "越接近高潮单镜时长越短（4s → 2s → 0.8s），生理层面持续拉高紧张度",
-        "两条线索必须有清晰色彩或环境区分，确保快速交替时观众绝不混淆空间"
-      ],
-      "production_use_cases": [
-        "悬疑剧情与最后倒计时营救/发布",
-        "产品前台体验与底层工程并行的对比片",
-        "多角色多地同步推进的品牌故事"
-      ],
-      "facets": {
-        "pace": "energetic",
-        "energy": "dramatic",
-        "spatial_depth": "layered_25d",
-        "production_mode": "hybrid",
-        "scenario_fit": "cinema_social"
-      },
-      "asset_ref": "specimen-vid-edit-cross-cut",
-      "ai_invocation": {
-        "prompt": "Parallel Cross-Cutting montage between Timeline A (cool blue tone) and Timeline B (warm amber tone): alternate sharply between two simultaneous events with progressively shortening shot durations to escalate narrative tension toward a unified climax.",
-        "negative_guardrails": "禁止两条线索色调与构图过于雷同导致观众分不清正在切回哪一侧。",
-        "parameters": {
-          "structure": "A1 → B1 → A2 → B2 (accelerating)",
-          "distinction": "Clear color/location contrast",
-          "effect": "Rising parallel suspense"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "vid-edit-jl-cut",
-            "reason": "两者都常用于把两个不同场景紧密编织在一起",
-            "focus": "J/L-Cut 解决单次转场的声画丝滑衔接；交叉剪辑持续在 A/B 两条同时发生的线索间加速来回切镜，制造悬念高潮。"
-          },
-          {
-            "target_id": "vid-edit-split-screen",
-            "reason": "两者都用于呈现同一时间发生的两条线索或对比关系",
-            "focus": "交叉剪辑在时间轴上轮流交替呈现 A 与 B；分屏对比把 A 与 B 放进同一画框并排同步播放，实现零时间差直观对照。"
-          }
-        ],
-        "pairs_with": [
-          "vid-edit-hard-cut",
-          "vid-edit-smash-cut",
-          "vid-edit-split-screen"
-        ]
-      }
-    },
-    {
-      "id": "vid-edit-split-screen",
-      "name": "分屏同步对比",
-      "aliases": [
-        "Split-Screen Layout",
-        "Synchronized Multi-Frame Edit"
-      ],
-      "entity_type": "editing_transition",
-      "dimension": "editing",
-      "branch": "optical-transitions",
-      "taxonomy_path": [
-        "剪辑语法与转场",
-        "视觉与变速转场"
-      ],
-      "summary": "将 16:9 画幅以清晰分割线切分为左右（或三联）独立画格同步播放，让观众在同一瞬间直观比对前后差异、双视角或人机协同。",
-      "distinguishing_features": [
-        "零时间差同步呈现对比关系（Before/After、传统方案 vs AI 方案、双地人物通话）",
-        "通过 2px 清晰分割线与对齐基线保持版面秩序，避免多个画格互相抢夺注意力",
-        "适合在评测、产品演播和双线叙事中把“先后回忆”压缩成“一眼看穿”"
-      ],
-      "production_use_cases": [
-        "软件/AI 工具前后效率与画质同步评测",
-        "双视角操作演示（手部操作 + 屏幕界面）",
-        "品牌双线并行对照创意短片"
-      ],
-      "facets": {
-        "pace": "measured",
-        "energy": "focused",
-        "spatial_depth": "flat_2d",
-        "production_mode": "hybrid",
-        "scenario_fit": "product_brand"
-      },
-      "asset_ref": "specimen-vid-edit-split-screen",
-      "ai_invocation": {
-        "prompt": "Clean synchronized Split-Screen edit dividing the 16:9 frame into two crisp 50/50 side-by-side panels separated by a sharp 2px divider: play Before vs. After (or two simultaneous perspectives) in exact temporal lock with matching horizon lines and minimal corner labels.",
-        "negative_guardrails": "禁止同时堆砌超过 4 个动态画格造成信息过载；两侧核心主体应尽量错开视觉重心。",
-        "parameters": {
-          "layout": "50/50 vertical split or 3-panel",
-          "sync": "Frame-locked simultaneous playback",
-          "divider": "Crisp 2px hairline"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "vid-edit-cross-cut",
-            "reason": "两者都用于呈现同一时间发生的两条线索或对比关系",
-            "focus": "交叉剪辑在时间轴上轮流交替呈现 A 与 B；分屏对比把 A 与 B 放进同一画框并排同步播放，实现零时间差直观对照。"
-          },
-          {
-            "target_id": "vid-edit-dissolve",
-            "reason": "两者都能在同一个画面瞬间同时看到两个镜头的影像",
-            "focus": "叠化是两个画面半透明重叠交融以表达时间流逝；分屏对比用清晰分割线保持两侧完全独立锐利，服务于理性对比与双视角。"
-          }
-        ],
-        "pairs_with": [
-          "vid-style-ui-motion",
-          "vid-shot-high-angle",
-          "vid-style-swiss-editorial"
-        ]
-      }
-    },
-    {
-      "id": "vid-phys-ease-in",
-      "name": "慢进快出加速",
-      "aliases": [
-        "Expo Ease-In Acceleration",
-        "cubic-bezier(0.7, 0, 0.84, 0)"
-      ],
-      "entity_type": "motion_physics",
-      "dimension": "physics",
-      "branch": "easing-curves",
-      "taxonomy_path": [
-        "运动曲线与物理缓动",
-        "时间缓动与物理弹性"
-      ],
-      "summary": "起步缓慢蓄力随后骤然加速冲出画外，完整模拟重力自由落体、火箭发射与界面元素干脆利落离场的物理加速感。",
-      "distinguishing_features": [
-        "与快进慢停（Ease-Out）严格镜像相反：前 60% 时间温和启动，后 40% 时间急速冲刺离场",
-        "专门用于元素“退场/关闭/飞出画外”或坠落、起飞等受持续加速力驱动的动作",
-        "把元素干净利落地“甩出视野”，绝不在离开屏幕时拖泥带水减速"
-      ],
-      "production_use_cases": [
-        "弹窗/抽屉/标题条干脆离场退幕",
-        "重力坠落、抛射起飞与加速冲刺动效",
-        "转场前将旧场景元素快速清场"
-      ],
-      "facets": {
-        "pace": "energetic",
-        "energy": "focused",
-        "spatial_depth": "flat_2d",
-        "production_mode": "motion_2d",
-        "scenario_fit": "product_brand"
-      },
-      "asset_ref": "specimen-vid-phys-ease-in",
-      "ai_invocation": {
-        "prompt": "Animate with Exponential Ease-In acceleration (cubic-bezier(0.7, 0, 0.84, 0)): slow deliberate lift-off from rest that rapidly builds velocity into a crisp high-speed exit off-screen, ideal for dismissals, drops, and launches.",
-        "negative_guardrails": "禁止把 Ease-In 用于元素进入画面停稳（会像撞墙一样在终点突然刹死）。",
-        "parameters": {
-          "css_curve": "cubic-bezier(0.7, 0, 0.84, 0)",
-          "best_for": "Exits, dismissals, gravity drops",
-          "stop": "Off-screen exit"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "vid-phys-ease-out",
-            "reason": "两者都是单端极端变速的指数贝塞尔曲线",
-            "focus": "快进慢停（Ease-Out）适合元素飞入画面并优雅刹停；慢进快出（Ease-In）适合元素蓄力加速并干脆甩出画外离场。"
-          },
-          {
-            "target_id": "vid-phys-ease-in-out",
-            "reason": "两者起步阶段都带有柔和的惯性加速过程",
-            "focus": "慢进快出在末段持续加速直到冲出画外；S 型缓入缓出在后半段对称减速，确保画内元素平稳停靠在目标位置。"
-          }
-        ],
-        "pairs_with": [
-          "vid-phys-ease-out",
-          "vid-edit-whip-wipe",
-          "vid-style-kinetic-type"
-        ]
-      }
-    },
-    {
-      "id": "vid-phys-stagger",
-      "name": "错峰连锁入场",
-      "aliases": [
-        "Stagger Cascade",
-        "Sequential Offset Choreography"
-      ],
-      "entity_type": "motion_physics",
-      "dimension": "physics",
-      "branch": "easing-curves",
-      "taxonomy_path": [
-        "运动曲线与物理缓动",
-        "时间缓动与物理弹性"
-      ],
-      "summary": "让一组同级卡片、数据条或字符按 40–80ms 的微小时间差依次接力启动，把枯燥的“集体同步弹出”转化为如多米诺骨牌般优雅的波浪节奏。",
-      "distinguishing_features": [
-        "单个元素仍使用 Ease-Out 曲线，但相邻元素之间设置恒定 40–80ms 延迟偏移（Stagger Delay）",
-        "自然引导视线从第一项流畅扫读到最后一项，极大降低多元素同时出现的视觉拥堵感",
-        "总序列耗时控制在 600ms 以内，避免元素太多时后排等待过久显得拖沓"
-      ],
-      "production_use_cases": [
-        "多列数据卡片、排行榜与目录列表入场",
-        "UI 仪表盘模块波浪式点亮",
-        "瑞士风信息图多节点依次展开"
-      ],
-      "facets": {
-        "pace": "measured",
-        "energy": "focused",
-        "spatial_depth": "flat_2d",
-        "production_mode": "motion_2d",
-        "scenario_fit": "product_brand"
-      },
-      "asset_ref": "specimen-vid-phys-stagger",
-      "ai_invocation": {
-        "prompt": "Choreograph with Sequential Stagger Cascade: trigger sibling cards/bars one after another at a crisp 55ms stagger offset, each gliding in on expo ease-out so the group sweeps smoothly across the frame like a controlled visual wave within 500ms total.",
-        "negative_guardrails": "禁止单步延迟超过 150ms 导致整组动画拖沓冗长；禁止无序随机乱跳破坏阅读动线。",
-        "parameters": {
-          "offset": "40–80ms per sibling",
-          "cap_total": "≤ 600ms total cascade",
-          "base_curve": "Expo ease-out"
-        }
-      },
-      "relations": {
-        "contrasts_with": [
-          {
-            "target_id": "vid-phys-anticipation",
-            "reason": "两者都通过错开不同元素的起动时间来制造精致节奏感",
-            "focus": "预备与跟随用于单个主体的前后动作衔接与惯性拖尾；错峰连锁用于一组并列兄弟元素按 40–80ms 波浪式接力入场。"
-          },
-          {
-            "target_id": "vid-style-ui-motion",
-            "reason": "两者在现代软件与数据演播视频中几乎形影不离",
-            "focus": "错峰连锁是底层多体时间编排规律（可用于任何图形或字幕）；UI 演播是包含光标交互、卡片层级与数字反馈的完整风格体系。"
-          }
-        ],
-        "pairs_with": [
-          "vid-style-ui-motion",
-          "vid-style-swiss-editorial",
-          "vid-phys-ease-out"
-        ]
-      }
-    },
-    {
       "id": "vid-style-stop-motion",
       "name": "纸艺拼贴 / 定格动画",
       "aliases": [
@@ -3370,6 +3814,11 @@
             "target_id": "vid-phys-stepped-12fps",
             "reason": "两者都呈现出标志性的离散跳帧定格节奏",
             "focus": "抽帧阶梯定格是纯时间维度的采样物理规律；纸艺拼贴定格则是包含剪纸材质、实体投影与桌面拼贴美学的完整动画风格。"
+          },
+          {
+            "target_id": "vid-style-3d-clay-product",
+            "reason": "两者都具有极强的手作/实体触感魅力，但帧率哲学与制作媒介相反",
+            "focus": "定格剪纸刻意降帧至 8–12fps 突出手工跳跃感与纸张毛边；3D 软材质产品动效采用 60fps 丝滑 CG 渲染与柔光悬浮。"
           }
         ],
         "pairs_with": [
@@ -3380,64 +3829,65 @@
       }
     },
     {
-      "id": "vid-style-ui-motion",
-      "name": "UI 与数据产品演播",
+      "id": "vid-style-3d-clay-product",
+      "name": "3D 软材质与粘土产品动效",
       "aliases": [
-        "UI / SaaS Product Showcase",
-        "Interactive Interface Motion"
+        "3D Clay & Soft-Render Motion",
+        "Matte 3D Product Motion",
+        "哑光3D产品动效"
       ],
       "entity_type": "animation_style",
       "dimension": "style",
-      "branch": "graphic-motion",
+      "branch": "expressive-motion",
       "taxonomy_path": [
         "动态视觉与动画风格",
-        "平面与信息动效"
+        "质感与空间动画"
       ],
-      "summary": "聚焦数字产品界面本身：模拟精准光标轨迹、点击微涟漪、模块错峰展开与数字指标跳动，专为 SaaS 与软件发布会打造的现代演播风格。",
+      "summary": "采用圆润倒角、哑光软陶/磨砂塑料质感与柔和全局光照的 3D 体积动画，在丝滑微浮与旋转中传达现代科技亲和力。",
       "distinguishing_features": [
-        "抽象掉杂乱浏览器边框，只放大展示核心功能卡片、清晰光标交互与即时状态反馈",
-        "严格遵循“光标移动 → 悬停高亮 → 点击按压 → 模块展开”的真实交互因果链",
-        "搭配干净阴影层级与错峰连锁（Stagger），让复杂软件价值在 5 秒内清晰可感"
+        "所有几何体均带柔和圆角与高雅哑光漫反射（Soft Matte / Clay GI），彻底规避生硬金属锯齿感",
+        "三点棚拍柔光配合柔和环境光遮蔽（AO）与轮廓高光，物体漂浮或组合时有温润可触的实体分量",
+        "60fps 丝滑流体/缓动运动，广泛应用于 AI 产品首页、品牌抽象概念片与当代硬件/SaaS 宣发"
       ],
       "production_use_cases": [
-        "SaaS / AI 工具新品发布片与官网首屏视频",
-        "App 新功能更新宣发短片",
-        "投资人路演产品工作流动态演示"
+        "AI 与 SaaS 品牌首页 Hero 3D 概念动效",
+        "消费电子与智能硬件温润质感展示片",
+        "抽象技术概念（云端、加密、协作）的可爱实体化演绎"
       ],
       "facets": {
-        "pace": "measured",
+        "pace": "calm",
         "energy": "focused",
-        "spatial_depth": "layered_25d",
-        "production_mode": "motion_2d",
+        "spatial_depth": "cinematic_3d",
+        "production_mode": "hybrid",
         "scenario_fit": "product_brand"
       },
-      "asset_ref": "specimen-vid-style-ui-motion",
+      "asset_ref": "specimen-vid-style-3d-clay-product",
       "ai_invocation": {
-        "prompt": "Polished SaaS UI & Product Motion showcase: clean elevated interface cards on a subtle dark/light studio canvas, smooth cursor gliding onto a primary action button with tactile click compression, triggering staggered metric cards and chart updates with crisp expo ease-out timing.",
-        "negative_guardrails": "禁止直接塞入密密麻麻看不清字的真实 1080p 录屏（必须提炼放大核心交互组件）。",
+        "prompt": "Tactile 3D clay and matte soft-render product motion (Blender / Cinema 4D Octane aesthetic): smooth beveled geometric forms in pastel matte ceramic and frosted glass floating gracefully with soft global illumination, subtle ambient occlusion shadows, warm studio rim lighting, silky 60fps ease-in-out levitation.",
+        "negative_guardrails": "禁止出现廉价高饱和塑料反光或杂乱硬阴影；禁止使用 10fps 抽帧破坏丝滑 3D 渲染质感。",
         "parameters": {
-          "focus": "Hero UI card + cursor micro-interaction",
-          "chain": "Hover → Click → Staggered Reveal",
-          "clarity": "Simplified legible UI"
+          "material": "Soft matte clay / frosted translucent",
+          "lighting": "Soft studio GI + subtle rim highlight",
+          "frame_rate": "60fps silky smooth"
         }
       },
       "relations": {
         "contrasts_with": [
           {
-            "target_id": "vid-phys-stagger",
-            "reason": "两者在现代软件与数据演播视频中几乎形影不离",
-            "focus": "错峰连锁是底层多体时间编排规律（可用于任何图形或字幕）；UI 演播是包含光标交互、卡片层级与数字反馈的完整风格体系。"
+            "target_id": "vid-style-isometric-explode",
+            "reason": "同为立体空间产品动效，但光照材质与表达目的截然不同",
+            "focus": "等轴爆炸图侧重 30° 正交投影与工程层级拆解；3D 软材质粘土动效侧重圆润倒角、柔和全局光照与温润可触的品牌质感。"
           },
           {
-            "target_id": "vid-style-swiss-editorial",
-            "reason": "两者都追求高度克制、干净利落的现代信息表达",
-            "focus": "瑞士编辑动效偏向纸媒杂志网格与编辑级排版；UI 产品演播围绕真实软件交互、光标触发与高光界面卡片构建体验感。"
+            "target_id": "vid-style-stop-motion",
+            "reason": "两者都具有极强的手作/实体触感魅力，但帧率哲学与制作媒介相反",
+            "focus": "定格剪纸刻意降帧至 8–12fps 突出手工跳跃感与纸张毛边；3D 软材质产品动效采用 60fps 丝滑 CG 渲染与柔光悬浮。"
           }
         ],
         "pairs_with": [
-          "vid-phys-stagger",
-          "vid-edit-split-screen",
-          "vid-shot-high-angle"
+          "vid-phys-ease-in-out",
+          "vid-cam-orbit",
+          "vid-phys-bounce"
         ]
       }
     }

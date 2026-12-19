@@ -64,6 +64,26 @@
         style: 'vid-style-ui-motion',
       },
     },
+    'data-journalism': {
+      label: '数据新闻与财报解说',
+      slots: {
+        shot: 'vid-shot-ms',
+        camera: 'vid-cam-static',
+        editing: 'vid-edit-jl-cut',
+        physics: 'vid-phys-stagger',
+        style: 'vid-style-data-story-motion',
+      },
+    },
+    'oner-brand-film': {
+      label: '一镜到底品牌创意片',
+      slots: {
+        shot: 'vid-shot-two-shot',
+        camera: 'vid-cam-whip-pan',
+        editing: 'vid-edit-invisible-cut',
+        physics: 'vid-phys-ease-in-out',
+        style: 'vid-style-3d-clay-product',
+      },
+    },
   };
 
   const SPEED_MULTIPLIERS = {
@@ -682,13 +702,21 @@
       warnings.push('「故障艺术/模拟信号」属于高能高频干扰风格，与舒缓的「叠化/黑场淡入淡出」节奏背离，建议改用硬切、跳切或暴力突切。');
     }
 
+    if (style === 'vid-style-data-story-motion' && (camera === 'vid-cam-handheld' || camera === 'vid-cam-fpv' || camera === 'vid-cam-whip-pan')) {
+      warnings.push('「数据叙事动态图表」需要稳定清晰的坐标轴与数值阅读窗口，叠加高剧烈运镜（手持/FPV/极速甩镜）会干扰读数，建议改用固定机位或缓推镜头。');
+    }
+
+    if (editing === 'vid-edit-invisible-cut' && camera === 'vid-cam-static') {
+      warnings.push('「遮挡隐藏剪辑（伪一镜到底）」依赖机位持续运动或前景扫屏来掩盖切缝，搭配「固定机位」无法形成自然遮挡过渡，建议改用横移跟拍、极速甩镜或推镜。');
+    }
+
     return warnings;
   }
 
   function buildMasterPrompt(recipeObj = state.recipe) {
     const filled = SLOT_ORDER.map((k) => ({ dim: k, item: recipeObj[k] ? state.itemById.get(recipeObj[k]) : null })).filter((x) => x.item);
     if (filled.length === 0) {
-      return '// 请在左侧卡片点击「+ 配方」或选用顶部 5 套导演分镜预设，系统将自动合成可直接投喂 AI 视频模型或动效代码的五维总控分镜指令。';
+      return '// 请在左侧卡片点击「+ 配方」或选用顶部 8 套导演分镜预设，系统将自动合成可直接投喂 AI 视频模型或动效代码的五维总控分镜指令。';
     }
 
     const warnings = analyzeRecipe(recipeObj);

@@ -1,4 +1,4 @@
-/* Video & Animation Gallery — 44 Live Animated 16:9 Viewfinder Specimens */
+/* Video & Animation Gallery — 60 Live Animated 16:9 Viewfinder Specimens (v3.0) */
 (function () {
   'use strict';
 
@@ -780,6 +780,120 @@
         </g>`,
         'UI / SAAS PRODUCT MOTION',
         `<text x="64" y="166" fill="#38BDF8" font-size="8" font-family="ui-monospace,monospace">CURSOR → CLICK → CARD REVEAL</text>`
+      ),
+
+    // ==================== v3.0 NEW LIVE SPECIMENS (6) ====================
+    'specimen-vid-shot-two-shot': () =>
+      frame(
+        `${studioHorizon(144)}
+        ${studioFigure(104, 126, 1.38, 'va-breathe')}
+        ${studioFigure(216, 126, 1.38, 'va-breathe')}
+        <path d="M126,76 Q160,64 194,76" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.7"/>`,
+        'TWO-SHOT · 40mm DIALOGUE',
+        `<line x1="104" y1="24" x2="104" y2="164" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3 2"/>
+        <line x1="216" y1="24" x2="216" y2="164" stroke="#38BDF8" stroke-width="1" stroke-dasharray="3 2"/>
+        <text x="122" y="48" fill="#38BDF8" font-size="8" font-family="ui-monospace,monospace">EQUAL THIRDS</text>`
+      ),
+
+    'specimen-vid-cam-whip-pan': () =>
+      frame(
+        `<clipPath id="whipPanClip"><rect x="20" y="26" width="280" height="118" rx="4"/></clipPath>
+        <rect x="20" y="26" width="280" height="118" rx="4" fill="#0B0E14" stroke="#334155" stroke-width="1"/>
+        <g clip-path="url(#whipPanClip)">
+          <g class="va-whip-pan-strip">
+            <rect x="20" y="26" width="280" height="118" fill="#1E3A5F"/>
+            ${studioFigure(160, 100, 0.78)}
+            <text x="34" y="46" fill="#93C5FD" font-size="9.5" font-family="ui-monospace,monospace" font-weight="700">BEAT A</text>
+            <line x1="300" y1="56" x2="340" y2="56" stroke="#E2E8F0" stroke-width="3" opacity="0.7"/>
+            <line x1="300" y1="86" x2="340" y2="86" stroke="#F59E0B" stroke-width="4" opacity="0.85"/>
+            <line x1="300" y1="116" x2="340" y2="116" stroke="#38BDF8" stroke-width="3" opacity="0.7"/>
+            <rect x="340" y="26" width="280" height="118" fill="#451A03"/>
+            <rect x="446" y="58" width="68" height="58" rx="8" fill="#F59E0B"/>
+            <text x="354" y="46" fill="#FCD34D" font-size="9.5" font-family="ui-monospace,monospace" font-weight="700">BEAT B (LOCK)</text>
+          </g>
+        </g>`,
+        'WHIP PAN · 6F BLUR',
+        `<path d="M76,158 L244,158 M234,152 L244,158 L234,164" fill="none" stroke="#F59E0B" stroke-width="1.5"/>
+        <text x="108" y="154" fill="#F59E0B" font-size="8" font-family="ui-monospace,monospace">120–220ms SWISH</text>`
+      ),
+
+    'specimen-vid-edit-invisible-cut': () =>
+      frame(
+        `<clipPath id="invisClip"><rect x="30" y="30" width="260" height="96" rx="4"/></clipPath>
+        <g clip-path="url(#invisClip)">
+          <rect x="30" y="30" width="260" height="96" fill="#1E3A5F"/>
+          <circle cx="116" cy="78" r="22" fill="#93C5FD"/>
+          <text x="42" y="48" fill="#93C5FD" font-size="9" font-family="ui-monospace,monospace" font-weight="700">CLIP A · CORRIDOR</text>
+          <g class="va-invis-b">
+            <rect x="30" y="30" width="260" height="96" fill="#064E3B"/>
+            <rect x="184" y="56" width="54" height="44" rx="6" fill="#34D399"/>
+            <text x="42" y="48" fill="#A7F3D0" font-size="9" font-family="ui-monospace,monospace" font-weight="700">CLIP B · STUDIO</text>
+          </g>
+          <rect x="0" y="26" width="76" height="104" fill="#090B0F" class="va-invis-pillar"/>
+        </g>
+        ${cutTimeline('CLIP A', 'HIDDEN CUT → B', 130, 0)}`,
+        'INVISIBLE CUT · ONER',
+        `<text x="82" y="131" fill="#34D399" font-size="8" font-family="ui-monospace,monospace">FG PILLAR MASKS SEAM</text>`
+      ),
+
+    'specimen-vid-phys-bounce': () =>
+      frame(
+        `<line x1="40" y1="146" x2="280" y2="146" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="124" cy="132" r="14" fill="#F59E0B" class="va-phys-bounce-ball"/>
+        <g transform="translate(212,26)">
+          <rect x="0" y="0" width="80" height="56" rx="4" fill="#0B0D11" stroke="#334155" stroke-width="0.9"/>
+          <line x1="10" y1="44" x2="70" y2="44" stroke="#334155" stroke-width="0.8"/>
+          <line x1="10" y1="44" x2="10" y2="10" stroke="#334155" stroke-width="0.8"/>
+          <path d="M10,12 Q24,12 30,44 Q38,24 46,44 Q52,34 58,44 Q62,40 66,44" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+          <text x="10" y="52" fill="#94A3B8" font-size="6.5" font-family="ui-monospace,monospace">gravity decay</text>
+        </g>`,
+        'GRAVITY BOUNCE · DECAY',
+        `<text x="40" y="164" fill="#F59E0B" font-size="8" font-family="ui-monospace,monospace">100% → 42% → 16% → 0% FLOOR CUSP</text>`
+      ),
+
+    'specimen-vid-style-data-story-motion': () =>
+      frame(
+        `<line x1="44" y1="138" x2="278" y2="138" stroke="#475569" stroke-width="1.2"/>
+        <line x1="44" y1="104" x2="278" y2="104" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
+        <line x1="44" y1="70" x2="278" y2="70" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
+        <rect x="216" y="34" width="54" height="104" rx="3" fill="#F59E0B" opacity="0.12"/>
+        <rect x="58" y="108" width="28" height="30" rx="2" fill="#475569" class="va-bar-grow-1"/>
+        <rect x="100" y="96" width="28" height="42" rx="2" fill="#475569" class="va-bar-grow-2"/>
+        <rect x="142" y="88" width="28" height="50" rx="2" fill="#64748B" class="va-bar-grow-3"/>
+        <rect x="184" y="76" width="28" height="62" rx="2" fill="#38BDF8" class="va-bar-grow-4"/>
+        <rect x="228" y="46" width="30" height="92" rx="2" fill="#F59E0B" class="va-bar-grow-5"/>
+        <text x="222" y="42" fill="#FCD34D" font-size="9.5" font-family="ui-monospace,monospace" font-weight="800">+184%</text>
+        <text x="60" y="150" fill="#94A3B8" font-size="7" font-family="ui-monospace,monospace">22   23   24   25   26</text>`,
+        'DATA STORY · VOX MOTION',
+        `<text x="46" y="46" fill="#38BDF8" font-size="8" font-family="ui-monospace,monospace">STAGGERED BARS + CALLOUT</text>`
+      ),
+
+    'specimen-vid-style-3d-clay-product': () =>
+      frame(
+        `<defs>
+          <radialGradient id="claySphere" cx="34%" cy="28%" r="68%">
+            <stop offset="0%" stop-color="#FFF7ED"/>
+            <stop offset="55%" stop-color="#FB923C"/>
+            <stop offset="100%" stop-color="#C2410C"/>
+          </radialGradient>
+          <radialGradient id="clayPill" cx="30%" cy="25%" r="72%">
+            <stop offset="0%" stop-color="#F0F9FF"/>
+            <stop offset="58%" stop-color="#7DD3FC"/>
+            <stop offset="100%" stop-color="#0284C7"/>
+          </radialGradient>
+        </defs>
+        <rect x="0" y="0" width="320" height="180" fill="#EDE9E3"/>
+        <ellipse cx="160" cy="146" rx="64" ry="11" fill="#1C1917" class="va-clay-shadow"/>
+        <g class="va-clay-float-b">
+          <rect x="156" y="52" width="76" height="46" rx="23" fill="url(#clayPill)"/>
+        </g>
+        <g class="va-clay-float-a">
+          <circle cx="136" cy="96" r="36" fill="url(#claySphere)"/>
+          <circle cx="124" cy="82" r="9" fill="#FFFFFF" opacity="0.38"/>
+        </g>`,
+        '3D CLAY · SOFT GI 60FPS',
+        `<text x="78" y="164" fill="#9A3412" font-size="8" font-family="ui-monospace,monospace">MATTE GI + SOFT AO SHADOW</text>`,
+        '#EDE9E3'
       ),
   };
 
