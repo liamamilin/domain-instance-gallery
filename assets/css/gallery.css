@@ -1705,3 +1705,22 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* v3.0 Real raster specimen rendering */
+.specimen-raster-wrap {
+  width: 100%;
+  height: 100%;
+  min-height: 174px;
+  overflow: hidden;
+  background: #0F172A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.specimen-raster-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

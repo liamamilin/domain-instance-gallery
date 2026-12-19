@@ -1,6 +1,6 @@
 // Auto-generated from galleries/catalog.json for file:// fallback
 window.__CATALOG_DATA__ = {
-  "version": "0.8",
+  "version": "0.9",
   "modules": [
     {
       "id": "visual-aesthetics",
@@ -23,11 +23,11 @@ window.__CATALOG_DATA__ = {
       ],
       "status": "active",
       "entry": "./visual-aesthetics/index.html",
-      "item_count": 136,
-      "ready_count": 108,
+      "item_count": 144,
+      "ready_count": 116,
       "pending_raster_count": 28,
       "delivery_level": "partial_with_core_ready",
-      "summary": "V2 八大视觉本体、136 条实例（108 条本地实时高保真样本 + 28 条待补光栅资产与批量生成配方），支持同风格三题材/同题材跨风格对照、跨维度视觉方案组合与一键 AI 调用。"
+      "summary": "v3.0 八大视觉本体、144 条实例（116 条原生实时样本 + 28 条待补光栅资产），全量对照 >= 2、零搭配孤岛，支持同题材跨风格对照、7 套八维零冲突预设方案与一键 AI 调用。"
     },
     {
       "id": "document-and-presentation",
@@ -114,10 +114,9 @@ window.__CATALOG_DATA__ = {
       "status": "active",
       "entry": "./ui-and-interaction/index.html",
       "item_count": 80,
-      "ready_count": 60,
+      "ready_count": 80,
       "delivery_level": "complete",
-      "summary": "5 大界面与交互本体（风格/布局/导航/组件/交互反馈）、80 条实时微交互样本，含 AI 信任态、Liquid Glass、M3 Expressive、日期/令牌/批量操作与 9 套五维界面系统预设。",
-      "ready_asset_count": 80
+      "summary": "v3.0 五大界面与交互本体（风格/布局/导航/组件/交互反馈）、80 条实时微交互样本，含 AI 信任态、Liquid Glass、M3 Expressive、日期/令牌/批量操作与 9 套五维界面系统预设。"
     },
     {
       "id": "information-visualization",

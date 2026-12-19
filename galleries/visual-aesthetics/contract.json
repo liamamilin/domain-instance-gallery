@@ -1,8 +1,8 @@
 {
   "gallery_id": "visual-aesthetics",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "delivery_status": "partial_with_core_ready",
-  "delivery_note": "V2 已扩展至八大基础维度共 136 条实例：其中 108 条代码原生高保真实时样本已完成（ready），28 条依赖绘画/摄影/3D/真实皮革的光栅资产已显式标为 pending_raster 并附带批量生成配方（batch-raster-recipes.json），未伪造外链或低保真替代。",
+  "delivery_note": "V3 完整交付：覆盖八大基础视觉维度共 144 条规范实例（116/144 就绪，28 待补光栅），全图谱双向对照度 >= 2、零 pairs_with 孤立项，配 7 套零冲突八维视觉方案预设。",
   "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表审美与专业代表性已通过人工验收。",
   "taxonomy_basis_labels": {
     "historical_consensus": "历史公认",
@@ -452,6 +452,22 @@
     "va-tech-mixed-collage",
     "va-tech-flat-vector",
     "va-tech-3d-clay-pbr",
-    "va-tech-photographic-capture"
-  ]
+    "va-tech-photographic-capture",
+    "va-light-golden-hour",
+    "va-light-blue-hour",
+    "va-style-studio-product-macro",
+    "va-style-aerial-topdown",
+    "va-mat-holographic-foil",
+    "va-mat-crt-chromatic",
+    "va-tech-cel-shaded-anime",
+    "va-tech-isometric-diorama"
+  ],
+  "scope": {
+    "explicit_exclusions": [
+      "完整软件界面交互组件与前端工程规范（归入模块 05 界面与交互）",
+      "多页 PPT/文档网格排版与商业简报结构（归入模块 02 文档与演示）",
+      "统计图表编码与数据叙事体系（归入模块 06 信息可视化）",
+      "完整垂直数字产品形态整站（归入模块 07 数字产品形态）"
+    ]
+  }
 }

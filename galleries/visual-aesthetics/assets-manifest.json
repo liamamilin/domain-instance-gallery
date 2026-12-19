@@ -1,8 +1,8 @@
 {
   "gallery_id": "visual-aesthetics",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "delivery_status": "partial_with_core_ready",
-  "ready_count": 108,
+  "ready_count": 116,
   "pending_raster_count": 28,
   "assets": [
     {
@@ -1486,6 +1486,86 @@
       ],
       "recipe_id": "recipe-va-tech-photographic-capture",
       "reason": "该条目高度依赖真实绘画笔触、光学景深、3D 光追或复杂微观皮纹，严禁以低保真 SVG 占位图冒充真实样本；已提供可直接投喂生图模型的完整配方。"
+    },
+    {
+      "asset_ref": "specimen-va-light-golden-hour",
+      "item_id": "va-light-golden-hour",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-golden-hour')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-light-blue-hour",
+      "item_id": "va-light-blue-hour",
+      "dimension": "lighting",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-light-blue-hour')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-style-studio-product-macro",
+      "item_id": "va-style-studio-product-macro",
+      "dimension": "style",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-studio-product-macro')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-style-aerial-topdown",
+      "item_id": "va-style-aerial-topdown",
+      "dimension": "style",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": true,
+      "generator": "VisualSpecimens.render('specimen-va-style-aerial-topdown')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-holographic-foil",
+      "item_id": "va-mat-holographic-foil",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-holographic-foil')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-mat-crt-chromatic",
+      "item_id": "va-mat-crt-chromatic",
+      "dimension": "material",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-mat-crt-chromatic')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-cel-shaded-anime",
+      "item_id": "va-tech-cel-shaded-anime",
+      "dimension": "technique",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-tech-cel-shaded-anime')",
+      "license": "Original procedural asset (MIT, repository native)"
+    },
+    {
+      "asset_ref": "specimen-va-tech-isometric-diorama",
+      "item_id": "va-tech-isometric-diorama",
+      "dimension": "technique",
+      "status": "ready",
+      "medium": "inline_svg_css",
+      "supports_subjects": false,
+      "generator": "VisualSpecimens.render('specimen-va-tech-isometric-diorama')",
+      "license": "Original procedural asset (MIT, repository native)"
     }
   ]
 }

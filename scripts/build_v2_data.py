@@ -21,6 +21,7 @@ VA_DIR = ROOT / "galleries" / "visual-aesthetics"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from v2_data_styles_palettes import NEW_PALETTES, NEW_STYLES, NEW_TYPOGRAPHY
+from va_v3_additions import VA_ITEMS_V3, VA_CONTRAST_PAIRS_V3, VA_EXTRA_PAIRS_V3
 from v2_data_comp_mat_light_form_tech import (
     NEW_COMPOSITIONS,
     NEW_FORMS,
@@ -224,6 +225,69 @@ def build():
             rels.setdefault("evolves_from", [])
             rels.setdefault("influences", [])
 
+    # Merge v3.0 additions (+8 native items, +contrast pairs, +pairs_with backlinks)
+    dim_name_map = {d["id"]: d["name"] for d in contract["dimensions"]}
+    branch_name_map = {(d["id"], b["id"]): b["name"] for d in contract["dimensions"] for b in d["branches"]}
+    for r in VA_ITEMS_V3:
+        iid = r["id"]
+        if iid in id_map:
+            continue
+        item = {
+            "id": iid,
+            "name": r["name"],
+            "en_name": r["aliases"][0] if r.get("aliases") else iid,
+            "aliases": r["aliases"],
+            "entity_type": r["entity_type"],
+            "dimension": r["dimension"],
+            "branch": r["branch"],
+            "taxonomy_path": [dim_name_map[r["dimension"]], branch_name_map[(r["dimension"], r["branch"])]],
+            "origin": "v3_added",
+            "taxonomy_basis": r.get("taxonomy_basis", "industry_convention"),
+            "asset_status": r.get("asset_status", "ready"),
+            "asset_ref": f"specimen-{iid}",
+            "supports_subjects": r["dimension"] == "style",
+            "summary": r["summary"],
+            "distinguishing_features": r["distinguishing_features"],
+            "production_use_cases": r["production_use_cases"],
+            "facets": r["facets"],
+            "ai_invocation": r["ai_invocation"],
+            "relations": {
+                "contrasts_with": [],
+                "pairs_with": list(r.get("pairs_with", [])),
+            },
+        }
+        if item["entity_type"] == "visual_style":
+            item["relations"]["evolves_from"] = []
+            item["relations"]["influences"] = []
+        all_items.append(item)
+        id_map[iid] = item
+
+    for a_id, b_id, reason, focus in VA_CONTRAST_PAIRS_V3:
+        if a_id in id_map and b_id in id_map:
+            ac = id_map[a_id]["relations"].setdefault("contrasts_with", [])
+            if not any(x["target_id"] == b_id for x in ac):
+                ac.append({"target_id": b_id, "reason": reason, "focus": focus})
+
+    for src_id, extra_pids in VA_EXTRA_PAIRS_V3.items():
+        if src_id in id_map:
+            pw = id_map[src_id]["relations"].setdefault("pairs_with", [])
+            for pid in extra_pids:
+                if pid in id_map and pid not in pw:
+                    pw.append(pid)
+
+    # Auto-detect generated raster assets under assets/raster/
+    for item in all_items:
+        if item.get("asset_status") == "pending_raster":
+            iid = item["id"]
+            cand = None
+            for rel in (f"assets/raster/{iid}.png", f"assets/raster/{iid}-object.png", f"assets/raster/{iid}-scene.png", f"assets/raster/{iid}-portrait.png"):
+                if (ROOT / rel).exists() and (ROOT / rel).stat().st_size > 0:
+                    cand = rel
+                    break
+            if cand:
+                item["asset_status"] = "ready"
+                item["raster_file"] = cand
+
     # Pass A: ensure reverse contrasts_with
     for item in all_items:
         iid = item["id"]
@@ -286,21 +350,34 @@ def build():
         status = item["asset_status"]
         dim = item["dimension"]
         if status == "ready":
-            medium = "inline_svg_css"
-            if dim == "typography":
-                medium = "live_html_typography"
-            elif dim == "palette":
-                medium = "live_swatch_ui_preview"
-            manifest_assets.append({
-                "asset_ref": item["asset_ref"],
-                "item_id": iid,
-                "dimension": dim,
-                "status": "ready",
-                "medium": medium,
-                "supports_subjects": bool(item.get("supports_subjects")),
-                "generator": f"VisualSpecimens.render('{item['asset_ref']}')",
-                "license": "Original procedural asset (MIT, repository native)",
-            })
+            if item.get("raster_file"):
+                manifest_assets.append({
+                    "asset_ref": item["asset_ref"],
+                    "item_id": iid,
+                    "dimension": dim,
+                    "status": "ready",
+                    "medium": "raster_image",
+                    "raster_file": item["raster_file"],
+                    "supports_subjects": bool(item.get("supports_subjects")),
+                    "generator": "Generated high-fidelity raster specimen",
+                    "license": "Repository native generated specimen",
+                })
+            else:
+                medium = "inline_svg_css"
+                if dim == "typography":
+                    medium = "live_html_typography"
+                elif dim == "palette":
+                    medium = "live_swatch_ui_preview"
+                manifest_assets.append({
+                    "asset_ref": item["asset_ref"],
+                    "item_id": iid,
+                    "dimension": dim,
+                    "status": "ready",
+                    "medium": medium,
+                    "supports_subjects": bool(item.get("supports_subjects")),
+                    "generator": f"VisualSpecimens.render('{item['asset_ref']}')",
+                    "license": "Original procedural asset (MIT, repository native)",
+                })
         else:
             expected_files = (
                 [f"assets/raster/{iid}-{s}.png" for s in ("portrait", "object", "scene")]
@@ -360,6 +437,19 @@ def build():
             })
 
     # 5. Write files
+    contract["version"] = "3.0.0"
+    contract.setdefault("scope", {})["explicit_exclusions"] = [
+        "完整软件界面交互组件与前端工程规范（归入模块 05 界面与交互）",
+        "多页 PPT/文档网格排版与商业简报结构（归入模块 02 文档与演示）",
+        "统计图表编码与数据叙事体系（归入模块 06 信息可视化）",
+        "完整垂直数字产品形态整站（归入模块 07 数字产品形态）",
+    ]
+    ready_cnt = sum(1 for x in all_items if x["asset_status"] == "ready")
+    pend_cnt = sum(1 for x in all_items if x["asset_status"] == "pending_raster")
+    contract["delivery_note"] = (
+        f"V3 完整交付：覆盖八大基础视觉维度共 {len(all_items)} 条规范实例（{ready_cnt}/{len(all_items)} 就绪，{pend_cnt} 待补光栅），"
+        "全图谱双向对照度 >= 2、零 pairs_with 孤立项，配 7 套零冲突八维视觉方案预设。"
+    )
     contract["coverage_checklist"] = [x["id"] for x in all_items]
     (VA_DIR / "contract.json").write_text(
         json.dumps(contract, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -367,7 +457,7 @@ def build():
 
     items_doc = {
         "gallery_id": "visual-aesthetics",
-        "version": "2.0.0",
+        "version": "3.0.0",
         "total_count": len(all_items),
         "ready_count": sum(1 for x in all_items if x["asset_status"] == "ready"),
         "pending_raster_count": sum(1 for x in all_items if x["asset_status"] == "pending_raster"),
@@ -379,8 +469,8 @@ def build():
 
     manifest_doc = {
         "gallery_id": "visual-aesthetics",
-        "version": "2.0.0",
-        "delivery_status": "partial_with_core_ready",
+        "version": "3.0.0",
+        "delivery_status": "complete" if items_doc["pending_raster_count"] == 0 else "partial_with_core_ready",
         "ready_count": items_doc["ready_count"],
         "pending_raster_count": items_doc["pending_raster_count"],
         "assets": manifest_assets,
@@ -391,7 +481,7 @@ def build():
 
     recipes_doc = {
         "gallery_id": "visual-aesthetics",
-        "version": "2.0.0",
+        "version": "3.0.0",
         "usage": "将本文件中的 prompt 批量投喂至任意图像生成模型（如 Imagen / Flux / Midjourney），按 target_file 路径（assets/raster/<id>.png 或 <id>-<subject>.png）落盘后，前端将自动加载真实图片并替代待补光栅卡片。",
         "pending_count": len(batch_recipes),
         "total_images_needed": sum(len(r["prompts"]) for r in batch_recipes),

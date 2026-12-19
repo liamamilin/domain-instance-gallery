@@ -921,6 +921,158 @@
         <rect x="64" y="212" width="272" height="6" rx="3" fill="#0F172A"/>
         <text x="20" y="244" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#0F172A" letter-spacing="1.4">FLAT BÉZIER VECTOR · INFINITE SVG CLARITY</text>
       </svg>`,
+
+    /* ==================== V3.0 ADDITIONS (8 NEW NATIVE SPECIMENS) ==================== */
+    'specimen-va-light-golden-hour': () => renderLightingStudio({
+      label: '黄金时刻暖斜阳', code: '12° GOLDEN HOUR · 3200K', ratio: 'LONG AMBER SHADOW',
+      wallTop: '#2D1A12', wallBottom: '#6B341A', floor: '#4A2514', textColor: '#FDE68A',
+      horizonLine: 'rgba(253,186,116,0.35)',
+      cx: '14%', cy: '54%', r: '68%', hi: '#FFF3C4', mid: '#E88B38', shadow: '#3D1D14',
+      rimColor: '#FDBA74',
+      shX: 288, shY: 190, shRx: 94, shRy: 11, shColor: '#1F0D07', shOpacity: 0.78, shadowBlur: 6,
+      srcX: 36, srcY: 148, rayX: 140, rayY: 136, srcColor: '#FBBF24',
+      extraSvg: '<rect width="400" height="178" fill="#F59E0B" opacity="0.1"/>',
+    }),
+
+    'specimen-va-light-blue-hour': () => renderLightingStudio({
+      label: '蓝调时刻冷暮光', code: 'TWILIGHT BLUE HOUR · 9500K', ratio: 'COBALT AMBIENT WRAP',
+      wallTop: '#0B1633', wallBottom: '#1C3566', floor: '#132447', textColor: '#BFDBFE',
+      horizonLine: 'rgba(147,197,253,0.28)',
+      cx: '50%', cy: '28%', r: '78%', hi: '#93C5FD', mid: '#3B65A8', shadow: '#0E1C3D',
+      shX: 200, shY: 190, shRx: 66, shRy: 12, shColor: '#060D21', shOpacity: 0.55, shadowBlur: 12,
+      srcX: 200, srcY: 26, rayX: 200, rayY: 70, srcColor: '#60A5FA',
+      extraSvg: '<circle cx="332" cy="144" r="4" fill="#FBBF24"/><circle cx="332" cy="144" r="14" fill="#F59E0B" opacity="0.22"/>',
+    }),
+
+    'specimen-va-style-studio-product-macro': () => {
+      const bgId = nextUid('spm-bg');
+      const cylId = nextUid('spm-cyl');
+      const capId = nextUid('spm-cap');
+      return `
+      <svg class="specimen-svg" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="极简商业棚拍静物风格样本">
+        <defs>
+          <linearGradient id="${bgId}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ECEAE4"/><stop offset="72%" stop-color="#DFDCD3"/><stop offset="100%" stop-color="#D2CEC3"/></linearGradient>
+          <linearGradient id="${cylId}" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#D6D3CB"/><stop offset="28%" stop-color="#FFFFFF"/><stop offset="68%" stop-color="#E7E4DC"/><stop offset="100%" stop-color="#B8B3A8"/></linearGradient>
+          <linearGradient id="${capId}" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#8C5327"/><stop offset="32%" stop-color="#F2B880"/><stop offset="66%" stop-color="#C4783E"/><stop offset="100%" stop-color="#6B3B18"/></linearGradient>
+        </defs>
+        <rect width="400" height="260" fill="url(#${bgId})"/>
+        <ellipse cx="210" cy="212" rx="116" ry="18" fill="#A8A295" opacity="0.35"/>
+        <rect x="98" y="176" width="204" height="36" rx="4" fill="#E6E3DA" stroke="#CFCBC0" stroke-width="1"/>
+        <ellipse cx="216" cy="176" rx="42" ry="8" fill="#8C867A" opacity="0.32"/>
+        <rect x="166" y="88" width="68" height="88" rx="8" fill="url(#${cylId})" stroke="#CBC7BC" stroke-width="0.9"/>
+        <rect x="180" y="96" width="8" height="72" rx="4" fill="#FFFFFF" opacity="0.88"/>
+        <rect x="184" y="64" width="32" height="24" rx="3" fill="url(#${capId})"/>
+        <rect x="176" y="122" width="48" height="26" fill="#1C1917"/>
+        <text x="200" y="138" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="7.5" font-weight="700" fill="#F5F3EE" letter-spacing="1.6">NO. 04</text>
+        <text x="18" y="244" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#57534E" letter-spacing="1.5">STUDIO PRODUCT MACRO · CYCLORAMA</text>
+      </svg>`;
+    },
+
+    'specimen-va-style-aerial-topdown': () => `
+      <svg class="specimen-svg" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高空航拍几何俯视风格样本">
+        <rect width="400" height="260" fill="#0F4C5C"/>
+        <path d="M0,0 L218,0 C206,68 232,124 188,186 C168,216 184,242 174,260 L0,260 Z" fill="#E3D2B4"/>
+        <path d="M218,0 C206,68 232,124 188,186 C168,216 184,242 174,260 L198,260 C208,240 192,216 212,186 C252,126 228,68 242,0 Z" fill="#F8FAFC" opacity="0.85"/>
+        <path d="M242,0 C228,68 252,126 212,186 C192,216 208,240 198,260 L254,260 C266,220 260,174 274,124 C286,78 272,34 282,0 Z" fill="#1D788A"/>
+        <g stroke="#F5EFE6" stroke-width="2">
+          <rect x="20" y="20" width="66" height="58" fill="#D9A077"/>
+          <rect x="92" y="20" width="72" height="58" fill="#C97B63"/>
+          <rect x="20" y="84" width="66" height="68" fill="#E5C19B"/>
+          <rect x="92" y="84" width="72" height="68" fill="#B56557"/>
+        </g>
+        <rect x="172" y="132" width="144" height="10" fill="#F8FAFC"/>
+        <circle cx="118" cy="198" r="7" fill="#E03C28"/><ellipse cx="128" cy="202" rx="8" ry="3.5" fill="#7C6348" opacity="0.5"/>
+        <circle cx="144" cy="216" r="7" fill="#1E4E8C"/><ellipse cx="154" cy="220" rx="8" ry="3.5" fill="#7C6348" opacity="0.5"/>
+        <text x="18" y="246" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#1C1917" letter-spacing="1.5">90° ZENITHAL AERIAL TOP-DOWN</text>
+      </svg>`,
+
+    'specimen-va-mat-holographic-foil': () => {
+      const gid = nextUid('holo-grad');
+      const sheen = nextUid('holo-sheen');
+      return `
+      <svg class="specimen-svg" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="全息镭射彩虹箔材质样本">
+        <defs>
+          <linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#D8F3FF"/>
+            <stop offset="18%" stop-color="#FF8CE0"/>
+            <stop offset="36%" stop-color="#7DF9FF"/>
+            <stop offset="54%" stop-color="#C4F87D"/>
+            <stop offset="72%" stop-color="#B98BFF"/>
+            <stop offset="88%" stop-color="#FFE082"/>
+            <stop offset="100%" stop-color="#A5F3FC"/>
+          </linearGradient>
+          <linearGradient id="${sheen}" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+            <stop offset="44%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+            <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="260" fill="#11131A"/>
+        <rect x="26" y="24" width="348" height="202" rx="14" fill="url(#${gid})"/>
+        <rect x="26" y="24" width="348" height="202" rx="14" fill="url(#${sheen})"/>
+        <polygon points="200,56 238,124 200,192 162,124" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.9"/>
+        <circle cx="200" cy="124" r="24" fill="rgba(255,255,255,0.38)" stroke="#FFFFFF" stroke-width="1.5"/>
+        <text x="200" y="246" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9" font-weight="700" fill="#E2E8F0" letter-spacing="1.8">HOLOGRAPHIC IRIDESCENT FOIL · PRISM</text>
+      </svg>`;
+    },
+
+    'specimen-va-mat-crt-chromatic': () => {
+      const pid = nextUid('crt-scan');
+      return `
+      <svg class="specimen-svg" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CRT 扫描线与光学色散肌理样本">
+        <defs>
+          <pattern id="${pid}" width="4" height="4" patternUnits="userSpaceOnUse">
+            <rect width="4" height="2" fill="rgba(0,0,0,0.48)"/>
+            <rect y="2" width="4" height="2" fill="rgba(255,255,255,0.03)"/>
+          </pattern>
+        </defs>
+        <rect width="400" height="260" fill="#090B10"/>
+        <g font-family="ui-monospace, Menlo, monospace" font-size="38" font-weight="900" text-anchor="middle" letter-spacing="4">
+          <text x="196" y="134" fill="#FF2A55" opacity="0.85">SIGNAL</text>
+          <text x="204" y="134" fill="#00E5FF" opacity="0.85">SIGNAL</text>
+          <text x="200" y="134" fill="#FFFFFF">SIGNAL</text>
+        </g>
+        <rect x="74" y="156" width="252" height="6" fill="#FF2A55" opacity="0.7" transform="translate(-3,0)"/>
+        <rect x="74" y="156" width="252" height="6" fill="#00E5FF" opacity="0.7" transform="translate(3,0)"/>
+        <rect x="74" y="156" width="252" height="6" fill="#FFFFFF"/>
+        <rect width="400" height="260" fill="url(#${pid})"/>
+        <rect x="14" y="14" width="372" height="232" rx="18" fill="none" stroke="#1E293B" stroke-width="6"/>
+        <text x="26" y="236" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#67E8F9" letter-spacing="1.6">CRT SCANLINES · RGB CHROMATIC SHIFT</text>
+      </svg>`;
+    },
+
+    'specimen-va-tech-cel-shaded-anime': () => `
+      <svg class="specimen-svg" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="赛璐璐日式平涂技法样本">
+        <rect width="400" height="260" fill="#EAF4FF"/>
+        <path d="M0,134 Q68,118 118,132 Q168,112 224,132 Q286,118 338,130 Q374,122 400,132 L400,260 L0,260 Z" fill="#FFFFFF"/>
+        <rect y="186" width="400" height="74" fill="#DCE6F2"/>
+        <path d="M236,210 L236,96 A54,54 0 0,1 344,96 L344,210 Z" fill="#FDE6D2" stroke="#1E2433" stroke-width="2.2"/>
+        <path d="M294,43 A54,54 0 0,1 344,96 L344,210 L306,210 L306,96 A38,38 0 0,0 294,43 Z" fill="#E6B89C"/>
+        <path d="M120,210 C106,154 134,126 142,88 L178,88 C186,126 214,154 200,210 Z" fill="#FF6B57" stroke="#1E2433" stroke-width="2.2"/>
+        <path d="M164,88 L178,88 C186,126 214,154 200,210 L168,210 C180,164 172,126 164,88 Z" fill="#C93B3B"/>
+        <ellipse cx="142" cy="142" rx="6" ry="18" fill="#FFFFFF" opacity="0.9"/>
+        <path d="M160,88 C176,56 204,42 232,38" fill="none" stroke="#1E2433" stroke-width="2.2" stroke-linecap="round"/>
+        <ellipse cx="204" cy="52" rx="14" ry="6" transform="rotate(-24 204 52)" fill="#34D399" stroke="#1E2433" stroke-width="1.8"/>
+        <text x="20" y="244" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#1E2433" letter-spacing="1.4">CEL-SHADED ANIME · 2-TONE HARD SHADOW</text>
+      </svg>`,
+
+    'specimen-va-tech-isometric-diorama': () => `
+      <svg class="specimen-svg" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="微缩立体等距盒景渲染技法样本">
+        <rect width="400" height="260" fill="#EEF2F6"/>
+        <polygon points="200,74 328,138 200,202 72,138" fill="#F7F4EC" stroke="#CBD5E1" stroke-width="1"/>
+        <polygon points="72,138 200,202 200,224 72,160" fill="#CBD5E1"/>
+        <polygon points="200,202 328,138 328,160 200,224" fill="#94A3B8"/>
+        <polygon points="200,74 72,138 72,72 200,18" fill="#E2E8F0"/>
+        <polygon points="200,74 328,138 328,72 200,18" fill="#D5DEE8"/>
+        <polygon points="184,142 216,158 184,174 152,158" fill="#FFFFFF"/>
+        <polygon points="152,158 184,174 184,188 152,172" fill="#E2E8F0"/>
+        <polygon points="184,174 216,158 216,172 184,188" fill="#94A3B8"/>
+        <ellipse cx="184" cy="154" rx="16" ry="22" fill="#3B82F6"/>
+        <ellipse cx="178" cy="146" rx="5" ry="9" fill="#93C5FD" opacity="0.75"/>
+        <path d="M236,112 L236,78 Q256,64 276,88 L276,132 Z" fill="#F59E0B"/>
+        <text x="20" y="246" font-family="ui-monospace, Menlo, monospace" font-size="8.5" font-weight="700" fill="#334155" letter-spacing="1.4">30° ISOMETRIC DIORAMA · CUTAWAY MINIATURE</text>
+      </svg>`,
   };
 
   api.register(EXT);

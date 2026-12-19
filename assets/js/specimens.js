@@ -1117,6 +1117,11 @@
       Object.assign(RENDERERS, map);
     },
     render(assetRef, mode = 'card', opts = {}) {
+      if (opts && opts.item && opts.item.raster_file) {
+        const alt = escapeHtml(opts.item.name || assetRef);
+        const src = escapeHtml('../' + opts.item.raster_file);
+        return `<div class="specimen-raster-wrap"><img class="specimen-raster-img" src="${src}" alt="${alt}" loading="lazy" /></div>`;
+      }
       const fn = RENDERERS[assetRef];
       if (!fn) {
         if (opts && opts.item && opts.item.asset_status === 'pending_raster') {

@@ -14,6 +14,100 @@
     scene: '环境/场景',
   };
 
+  const VA_PRESETS = {
+    'swiss-editorial': {
+      label: '瑞士编辑海报',
+      slots: {
+        style: 'va-style-swiss-international',
+        palette: 'va-palette-swiss-vermilion',
+        typography: 'va-type-grotesk-swiss',
+        composition: 'va-comp-swiss-modular-grid',
+        material: 'va-mat-archival-paper',
+        lighting: 'va-light-front-flat',
+        form: 'va-form-geometric-pure',
+        technique: 'va-tech-flat-vector',
+      },
+    },
+    'wabi-sabi-zen': {
+      label: '日式侘寂留白',
+      slots: {
+        style: 'va-style-japanese-ma',
+        palette: 'va-palette-morandi-muted',
+        typography: 'va-type-editorial-serif',
+        composition: 'va-comp-negative-space',
+        material: 'va-mat-woven-fabric',
+        lighting: 'va-light-soft-diffused',
+        form: 'va-form-organic-biomorphic',
+        technique: 'va-tech-ink-wash',
+      },
+    },
+    'cyber-neon-night': {
+      label: '赛博霓虹暗夜',
+      slots: {
+        style: 'va-style-cyberpunk',
+        palette: 'va-palette-cyber-acid',
+        typography: 'va-type-mono-technical',
+        composition: 'va-comp-leading-lines',
+        material: 'va-mat-crt-chromatic',
+        lighting: 'va-light-dual-multicolor',
+        form: 'va-form-straight-orthogonal',
+        technique: 'va-tech-photographic-capture',
+      },
+    },
+    'luxury-studio-macro': {
+      label: '高定商业棚拍',
+      slots: {
+        style: 'va-style-studio-product-macro',
+        palette: 'va-palette-obsidian-amber',
+        typography: 'va-type-editorial-serif',
+        composition: 'va-comp-central-symmetry',
+        material: 'va-mat-brushed-metal',
+        lighting: 'va-light-rembrandt',
+        form: 'va-form-geometric-pure',
+        technique: 'va-tech-photographic-capture',
+      },
+    },
+    'risograph-zine': {
+      label: '孔版独立画册',
+      slots: {
+        style: 'va-style-risograph-editorial',
+        palette: 'va-palette-bauhaus-primary',
+        typography: 'va-type-condensed-poster',
+        composition: 'va-comp-asymmetric-balance',
+        material: 'va-mat-risograph-halftone',
+        lighting: 'va-light-soft-diffused',
+        form: 'va-form-organic-biomorphic',
+        technique: 'va-tech-screenprint',
+      },
+    },
+    'isometric-diorama': {
+      label: '微缩等距盒景',
+      slots: {
+        style: 'va-style-isometric-technical',
+        palette: 'va-palette-macaron-pastel',
+        typography: 'va-type-humanist-warm',
+        composition: 'va-comp-rule-of-thirds',
+        material: 'va-mat-matte-clay',
+        lighting: 'va-light-soft-diffused',
+        form: 'va-form-geometric-pure',
+        technique: 'va-tech-isometric-diorama',
+      },
+    },
+    'golden-film-cinema': {
+      label: '黄金时刻胶片',
+      slots: {
+        style: 'va-style-film-analog',
+        palette: 'va-palette-terracotta-earth',
+        typography: 'va-type-editorial-serif',
+        composition: 'va-comp-golden-ratio',
+        material: 'va-mat-film-grain',
+        lighting: 'va-light-golden-hour',
+        form: 'va-form-curve-wave',
+        technique: 'va-tech-photographic-capture',
+      },
+    },
+  };
+
   const state = {
     contract: null,
     items: [],
@@ -1047,6 +1141,17 @@
         toggleSchemeItem(target.dataset.toggleScheme);
         return;
       }
+      if (target.dataset.vaPreset) {
+        const preset = VA_PRESETS[target.dataset.vaPreset];
+        if (preset) {
+          state.composerSlots = { ...preset.slots };
+          updateComposerButton();
+          renderGrid();
+          openComposerModal();
+          showToast(`已加载预设方案「${preset.label}」(8/8)`);
+        }
+        return;
+      }
       if (target.dataset.quickCompare) {
         const ids = target.dataset.quickCompare.split(',').filter(Boolean);
         state.compareIds = Array.from(new Set(ids)).slice(0, 4);
@@ -1166,6 +1271,7 @@
 
   /* ==================== Expose Helpers for Verification ==================== */
   window.__VA_APP_API__ = {
+    VA_PRESETS,
     detectSchemeConflicts,
     buildMasterPrompt,
     getState: () => state,

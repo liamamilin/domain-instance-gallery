@@ -1,8 +1,8 @@
 {
   "gallery_id": "visual-aesthetics",
-  "version": "2.0.0",
-  "total_count": 136,
-  "ready_count": 108,
+  "version": "3.0.0",
+  "total_count": 144,
+  "ready_count": 116,
   "pending_raster_count": 28,
   "items": [
     {
@@ -65,7 +65,9 @@
         "pairs_with": [
           "va-comp-triangular-pyramid",
           "va-light-soft-diffused",
-          "va-tech-oil-impasto"
+          "va-tech-oil-impasto",
+          "va-comp-golden-ratio",
+          "va-tech-pencil-sketch"
         ]
       },
       "entity_type": "visual_style",
@@ -128,6 +130,11 @@
             "target_id": "va-style-rococo",
             "reason": "洛可可紧随巴洛克发展而来，都富装饰性",
             "focus": "巴洛克深沉庄重、暗调强对比；洛可可轻盈明快、粉彩高调、曲线纤巧俏皮。"
+          },
+          {
+            "target_id": "va-style-neoclassicism",
+            "reason": "两者同属欧洲古典学院派艺术巅峰，均具备极高写实功底",
+            "focus": "巴洛克以斜向动势、剧烈明暗对照与华丽张力煽动情绪；新古典主义反其道而行，追求大理石雕塑般的冷静对称、清晰轮廓与克制理性秩序。"
           }
         ],
         "evolves_from": [
@@ -271,6 +278,11 @@
             "target_id": "va-style-renaissance",
             "reason": "同宗古希腊罗马人文传统",
             "focus": "新古典主义更冷峻锐利、平滑如雕塑；文艺复兴更温润柔和、带晕涂空气感。"
+          },
+          {
+            "target_id": "va-style-baroque",
+            "reason": "两者同属欧洲古典学院派艺术巅峰，均具备极高写实功底",
+            "focus": "巴洛克以斜向动势、剧烈明暗对照与华丽张力煽动情绪；新古典主义反其道而行，追求大理石雕塑般的冷静对称、清晰轮廓与克制理性秩序。"
           }
         ],
         "evolves_from": [
@@ -338,6 +350,11 @@
             "target_id": "va-style-post-impressionism",
             "reason": "历史紧密衔接，都使用可见油画笔触与明亮色彩",
             "focus": "印象主义追求瞬时客观光影闪烁、轮廓消融；后印象主义恢复清晰结构轮廓、强化主观情感色彩与旋涡/几何笔触。"
+          },
+          {
+            "target_id": "va-style-expressionism",
+            "reason": "两者都打破学院派光滑写实，以奔放可见笔触重塑现代绘画",
+            "focus": "印象主义忠实捕捉户外瞬息自然光色，情绪明亮轻盈；表现主义将画笔转向内心焦虑与冲突，采用扭曲形体与强烈撞色宣泄主观情绪。"
           }
         ],
         "evolves_from": [
@@ -483,6 +500,11 @@
             "target_id": "va-style-post-impressionism",
             "reason": "同以主观色彩和强烈笔触著称",
             "focus": "表现主义刻意扭曲透视与锐角变形制造心理冲击；后印象主义整体更重画面韵律与自然造型结构。"
+          },
+          {
+            "target_id": "va-style-impressionism",
+            "reason": "两者都打破学院派光滑写实，以奔放可见笔触重塑现代绘画",
+            "focus": "印象主义忠实捕捉户外瞬息自然光色，情绪明亮轻盈；表现主义将画笔转向内心焦虑与冲突，采用扭曲形体与强烈撞色宣泄主观情绪。"
           }
         ],
         "evolves_from": [
@@ -551,6 +573,11 @@
             "target_id": "va-style-constructivism",
             "reason": "都以几何切面和平面重构为语言",
             "focus": "立体主义解构具象物体（人物/吉他/静物）的多视角切面；构成主义面向工业宣传海报，以纯抽象红黑几何与斜排大字为核心。"
+          },
+          {
+            "target_id": "va-style-bauhaus-geometric",
+            "reason": "两者都将自然物象拆解为高度理性的几何切面与直线结构",
+            "focus": "立体主义在同一画布上拼贴同一对象的多角度碎片，探索空间解构；包豪斯以功能主义与三原色基本形服务现代工业与平面设计。"
           }
         ],
         "evolves_from": [
@@ -621,6 +648,11 @@
             "target_id": "va-style-vaporwave",
             "reason": "都常出现悬浮雕像、空旷网格或超现实拼贴元素",
             "focus": "超现实主义以写实绘画质感与诗意逻辑悖论为核心；蒸汽波以 90s 低保真数字粉青色、Windows 窗口与消费怀旧拼贴为核心。"
+          },
+          {
+            "target_id": "va-style-pop-art",
+            "reason": "两者都通过拼贴日常物象与打破常规语境制造强烈视觉惊奇",
+            "focus": "超现实主义以精密写实技法在梦境荒原中并置潜意识隐喻，氛围诡谲神秘；波普艺术以高饱和网点与重复图像放大消费符号，直白幽默。"
           }
         ],
         "evolves_from": [],
@@ -693,6 +725,11 @@
             "target_id": "va-style-risograph-editorial",
             "reason": "都使用网点与有限高饱和印刷色",
             "focus": "波普艺术线条粗黑锐利、饱和度极高、带商业漫画张力；孔版印刷边缘柔和错位、无粗黑漫画框、带独立书展手作温度。"
+          },
+          {
+            "target_id": "va-style-surrealism",
+            "reason": "两者都通过拼贴日常物象与打破常规语境制造强烈视觉惊奇",
+            "focus": "超现实主义以精密写实技法在梦境荒原中并置潜意识隐喻，氛围诡谲神秘；波普艺术以高饱和网点与重复图像放大消费符号，直白幽默。"
           }
         ],
         "evolves_from": [],
@@ -702,7 +739,8 @@
         "pairs_with": [
           "va-palette-bauhaus-primary",
           "va-tech-screenprint",
-          "va-type-condensed-poster"
+          "va-type-condensed-poster",
+          "va-tech-cel-shaded-anime"
         ]
       },
       "entity_type": "visual_style",
@@ -782,7 +820,10 @@
         "pairs_with": [
           "va-palette-editorial-paper",
           "va-comp-negative-space",
-          "va-mat-archival-paper"
+          "va-mat-archival-paper",
+          "va-type-generous-whitespace",
+          "va-mat-natural-wood",
+          "va-mat-woven-fabric"
         ]
       },
       "asset_ref": "specimen-va-style-japanese-ma",
@@ -980,6 +1021,11 @@
             "target_id": "va-style-gongbi-aesthetic",
             "reason": "同用天然矿物颜料与传统线描",
             "focus": "敦煌壁画热烈饱满、带风化泥壁斑驳与西域飞动感；工笔清雅克制、落在细腻丝绢之上。"
+          },
+          {
+            "target_id": "va-style-ukiyo-e",
+            "reason": "两者都是东方传统绘画体系中色彩浓郁、线条极具装饰性的巅峰范式",
+            "focus": "敦煌壁画依托矿物石青石绿与土红泥壁呈现飞天飘带与岁月底蕴；浮世绘依托木版套印黑线与大面积平涂色块定格江户市井与风景瞬间。"
           }
         ],
         "evolves_from": [],
@@ -1045,6 +1091,11 @@
             "target_id": "va-style-art-nouveau",
             "reason": "浮世绘深刻影响了新艺术运动，二者都重平面线描装饰",
             "focus": "浮世绘是江户木刻套印、普鲁士蓝与大胆留白裁切；新艺术运动是欧洲鞭梢藤蔓曲线、彩色玻璃感与女性花草边框。"
+          },
+          {
+            "target_id": "va-style-dunhuang",
+            "reason": "两者都是东方传统绘画体系中色彩浓郁、线条极具装饰性的巅峰范式",
+            "focus": "敦煌壁画依托矿物石青石绿与土红泥壁呈现飞天飘带与岁月底蕴；浮世绘依托木版套印黑线与大面积平涂色块定格江户市井与风景瞬间。"
           }
         ],
         "evolves_from": [],
@@ -1126,6 +1177,11 @@
             "target_id": "va-style-japanese-ma",
             "reason": "都极度克制并高度依赖留白",
             "focus": "瑞士风的留白由数学网格切割出理性秩序；日式留白的「间」强调节奏呼吸与柔和低对比情绪。"
+          },
+          {
+            "target_id": "va-style-op-art-kinetic",
+            "reason": "两者都高度依赖精确数学网格与极简高对比黑白几何构成",
+            "focus": "瑞士国际主义以网格服务信息清晰阅读与理性层级；欧普艺术故意利用高频黑白周期图形诱发视网膜震颤与视错觉动势。"
           }
         ],
         "evolves_from": [
@@ -1138,7 +1194,10 @@
         "pairs_with": [
           "va-palette-swiss-vermilion",
           "va-type-grotesk-swiss",
-          "va-comp-swiss-modular-grid"
+          "va-comp-swiss-modular-grid",
+          "va-comp-asymmetric-balance",
+          "va-type-dense-info",
+          "va-type-cjk-heiti"
         ]
       },
       "asset_ref": "specimen-va-style-swiss-international",
@@ -1208,6 +1267,11 @@
             "focus": "包豪斯追求形体平衡与三原色构图；欧普艺术通过高频黑白重复阵列故意制造视网膜震颤错觉。"
           },
           {
+            "target_id": "va-style-cubism",
+            "reason": "两者都将自然物象拆解为高度理性的几何切面与直线结构",
+            "focus": "立体主义在同一画布上拼贴同一对象的多角度碎片，探索空间解构；包豪斯以功能主义与三原色基本形服务现代工业与平面设计。"
+          },
+          {
             "target_id": "va-style-constructivism",
             "reason": "同为 1920s 前卫几何现代主义",
             "focus": "构成主义偏向锐利红黑楔形、强烈斜向动员感与黑白剪影；包豪斯偏向红黄蓝三原色均衡构成与教学实验感。"
@@ -1224,7 +1288,9 @@
         "pairs_with": [
           "va-palette-bauhaus-primary",
           "va-type-grotesk-swiss",
-          "va-comp-diagonal-tension"
+          "va-comp-diagonal-tension",
+          "va-palette-tetradic",
+          "va-form-parametric-wave"
         ]
       },
       "asset_ref": "specimen-va-style-bauhaus-geometric",
@@ -1619,7 +1685,9 @@
         "pairs_with": [
           "va-form-curve-wave",
           "va-comp-framing",
-          "va-palette-botanical-sage"
+          "va-palette-botanical-sage",
+          "va-type-script-handwritten",
+          "va-form-continuous-monoline"
         ]
       },
       "entity_type": "visual_style",
@@ -1827,6 +1895,11 @@
             "target_id": "va-style-bauhaus-geometric",
             "reason": "同样完全由纯几何形体构成画面",
             "focus": "欧普艺术依赖密集周期重复制造视错觉动感；包豪斯依赖少量大块原色几何形成静态建筑平衡。"
+          },
+          {
+            "target_id": "va-style-swiss-international",
+            "reason": "两者都高度依赖精确数学网格与极简高对比黑白几何构成",
+            "focus": "瑞士国际主义以网格服务信息清晰阅读与理性层级；欧普艺术故意利用高频黑白周期图形诱发视网膜震颤与视错觉动势。"
           }
         ],
         "evolves_from": [
@@ -1836,7 +1909,9 @@
         "pairs_with": [
           "va-comp-central-symmetry",
           "va-type-grotesk-swiss",
-          "va-palette-swiss-vermilion"
+          "va-palette-swiss-vermilion",
+          "va-form-fractal-recursive",
+          "va-form-tessellation"
         ]
       },
       "asset_ref": "specimen-va-style-op-art-kinetic",
@@ -1913,7 +1988,8 @@
         "pairs_with": [
           "va-palette-cyber-acid",
           "va-comp-central-symmetry",
-          "va-type-condensed-poster"
+          "va-type-condensed-poster",
+          "va-mat-crt-chromatic"
         ]
       },
       "asset_ref": "specimen-va-style-synthwave-grid",
@@ -1980,7 +2056,8 @@
         "pairs_with": [
           "va-mat-mirror-chrome",
           "va-form-fluid-metaball",
-          "va-palette-cyber-acid"
+          "va-palette-cyber-acid",
+          "va-mat-holographic-foil"
         ]
       },
       "entity_type": "visual_style",
@@ -2193,6 +2270,11 @@
             "target_id": "va-style-scientific-illustration",
             "reason": "同属高度精确的信息图解插画",
             "focus": "科学博物插画采用手绘点画/水彩表现有机自然对象；等距技术矢量采用 30° 几何矢量表现现代工程与数字系统。"
+          },
+          {
+            "target_id": "va-tech-isometric-diorama",
+            "reason": "两者都严格遵循 30° 等距轴测投影几何视角",
+            "focus": "等距技术矢量属于二维平面矢量线条与平涂色块，轻盈适合技术架构图；微缩等距盒景是三维全局光照渲染，具备真实柔和投影、倒角高光与玩具级微缩质感。"
           }
         ],
         "evolves_from": [],
@@ -2200,7 +2282,8 @@
         "pairs_with": [
           "va-palette-nordic-mist",
           "va-type-mono-technical",
-          "va-comp-swiss-modular-grid"
+          "va-comp-swiss-modular-grid",
+          "va-tech-isometric-diorama"
         ]
       },
       "asset_ref": "specimen-va-style-isometric-technical",
@@ -2339,7 +2422,9 @@
         "pairs_with": [
           "va-tech-flat-vector",
           "va-palette-terracotta-earth",
-          "va-comp-rule-of-thirds"
+          "va-comp-rule-of-thirds",
+          "va-type-magazine-spread",
+          "va-palette-split-complementary"
         ]
       },
       "entity_type": "visual_style",
@@ -2479,7 +2564,8 @@
         "pairs_with": [
           "va-tech-stippling-pointillism",
           "va-tech-watercolor",
-          "va-type-editorial-serif"
+          "va-type-editorial-serif",
+          "va-tech-copperplate-engraving"
         ]
       },
       "entity_type": "visual_style",
@@ -2542,6 +2628,11 @@
             "target_id": "va-style-cinematic-teal-orange",
             "reason": "同为高质感摄影/影像视觉语言",
             "focus": "胶片视觉自然日常、低干预、带颗粒温度；电影感青橙叙事经过精密调色与宽银幕布光控制，戏剧化更强。"
+          },
+          {
+            "target_id": "va-style-studio-product-macro",
+            "reason": "两者都是高真实度的摄影视觉语言",
+            "focus": "35mm 胶片摄影强调生活现场感、随机银盐颗粒与轻微色彩偏移；极简商业棚拍静物追求零杂物无影棚、精准柔光箱高光带与极致工业锐度。"
           }
         ],
         "evolves_from": [],
@@ -2551,7 +2642,10 @@
         "pairs_with": [
           "va-mat-film-grain",
           "va-light-soft-diffused",
-          "va-tech-photographic-capture"
+          "va-tech-photographic-capture",
+          "va-light-golden-hour",
+          "va-light-butterfly-paramount",
+          "va-palette-monochromatic"
         ]
       },
       "entity_type": "visual_style",
@@ -2609,6 +2703,16 @@
             "target_id": "va-style-film-analog",
             "reason": "同源于 35mm 胶片摄影文化",
             "focus": "黑白纪实剥离色彩直击光影与瞬间力量；彩色胶片靠温和色偏传递日常氛围与怀旧温度。"
+          },
+          {
+            "target_id": "va-style-cinematic-teal-orange",
+            "reason": "两者都是以镜头语言为核心的叙事性摄影视觉范式",
+            "focus": "黑白纪实彻底抽离色彩，仅靠灰阶反差、抓拍瞬间与粗糙颗粒直指真实情绪；电影感青橙叙事以宽银幕构图与刻意调色的冷暖互补营造戏剧大片感。"
+          },
+          {
+            "target_id": "va-style-aerial-topdown",
+            "reason": "两者都以真实纪实摄影为媒介捕捉客观世界",
+            "focus": "黑白纪实摄影深入街头平视人物瞬间，依靠灰度反差传达人文叙事；高空航拍俯视抽离个体细节，以垂直几何色块与长影表达宏观空间秩序。"
           }
         ],
         "evolves_from": [],
@@ -2674,6 +2778,11 @@
             "target_id": "va-style-film-analog",
             "reason": "同为追求胶片质感的摄影美学",
             "focus": "电影感强调宽银幕构图、精密冷暖互补调色与戏剧布光；日常胶片风更松弛自然、低戏剧干预。"
+          },
+          {
+            "target_id": "va-style-bw-documentary",
+            "reason": "两者都是以镜头语言为核心的叙事性摄影视觉范式",
+            "focus": "黑白纪实彻底抽离色彩，仅靠灰阶反差、抓拍瞬间与粗糙颗粒直指真实情绪；电影感青橙叙事以宽银幕构图与刻意调色的冷暖互补营造戏剧大片感。"
           }
         ],
         "evolves_from": [
@@ -2683,7 +2792,9 @@
         "pairs_with": [
           "va-palette-warm-cool-contrast",
           "va-light-backlight-rim",
-          "va-comp-layering-perspective"
+          "va-comp-layering-perspective",
+          "va-light-blue-hour",
+          "va-light-top-overhead"
         ]
       },
       "entity_type": "visual_style",
@@ -2819,6 +2930,11 @@
             "target_id": "va-palette-complementary",
             "reason": "色轮关系光谱的两个极端",
             "focus": "单色系极度克制统一；互补色横跨 180° 对立色相制造强烈视觉撞击。"
+          },
+          {
+            "target_id": "va-palette-achromatic-mono",
+            "reason": "两者都刻意放弃多色相撞色，依靠明度阶梯构建秩序",
+            "focus": "黑白灰无彩色阶完全零色相、零饱和度，纯粹靠明暗与材质说话；单色系明度阶梯围绕单一主色相展开深浅层次，仍保留明确品牌色情绪。"
           }
         ],
         "pairs_with": [
@@ -2953,6 +3069,11 @@
             "target_id": "va-palette-split-complementary",
             "reason": "同属对立对比系配色法则",
             "focus": "互补色是 1 对 1 正面硬碰硬，冲击力最强；分裂互补把对立色拆成左右两支邻近色，张力更柔和优雅、更易驾驭。"
+          },
+          {
+            "target_id": "va-palette-warm-cool-contrast",
+            "reason": "两者都通过强烈色相对立制造高视觉冲击与画面焦点",
+            "focus": "互补色严格取色轮 180° 正对面两色（如红绿/紫黄）；冷暖温度对比聚焦冷色相区与暖色相区的面积温度对抗（如冰蓝与暖琥珀），更易调出高级电影感。"
           }
         ],
         "pairs_with": [
@@ -3020,6 +3141,11 @@
             "target_id": "va-palette-analogous",
             "reason": "同为三色和谐结构",
             "focus": "分裂互补跨色轮对立端（含冷暖撞击）；类似色全在同一侧（柔和无冲突）。"
+          },
+          {
+            "target_id": "va-palette-tetradic",
+            "reason": "两者都是兼顾丰富色彩变化与整体平衡的多色轮搭配方案",
+            "focus": "分裂互补以 1 主色 + 2 邻近辅色为主，主次分明易掌控；四角色矩形配色含两组互补色共 4 色，视觉丰富度更高但必须严格限定 1 主色面积占比防花哨。"
           }
         ],
         "pairs_with": [
@@ -3082,6 +3208,11 @@
             "target_id": "va-palette-bauhaus-primary",
             "reason": "同为多色相高区分度几何色板",
             "focus": "四角色覆盖双互补 4 个色相适合多分类图表与系统；包豪斯三原严格锁定红黄蓝 3 支原色并带强烈现代主义海报印记。"
+          },
+          {
+            "target_id": "va-palette-split-complementary",
+            "reason": "两者都是兼顾丰富色彩变化与整体平衡的多色轮搭配方案",
+            "focus": "分裂互补以 1 主色 + 2 邻近辅色为主，主次分明易掌控；四角色矩形配色含两组互补色共 4 色，视觉丰富度更高但必须严格限定 1 主色面积占比防花哨。"
           }
         ],
         "pairs_with": [
@@ -3144,6 +3275,11 @@
             "target_id": "va-palette-obsidian-amber",
             "reason": "同为深底配暖琥珀金的高质感暗色方案",
             "focus": "冷暖对比把暗部明确推向冷石油青蓝，制造强戏剧温差；黑曜石琥珀暗部保持中性炭黑，更偏沉稳硬件/奢华感。"
+          },
+          {
+            "target_id": "va-palette-complementary",
+            "reason": "两者都通过强烈色相对立制造高视觉冲击与画面焦点",
+            "focus": "互补色严格取色轮 180° 正对面两色（如红绿/紫黄）；冷暖温度对比聚焦冷色相区与暖色相区的面积温度对抗（如冰蓝与暖琥珀），更易调出高级电影感。"
           }
         ],
         "pairs_with": [
@@ -3424,6 +3560,11 @@
             "target_id": "va-palette-obsidian-amber",
             "reason": "同为深色模式配色方案",
             "focus": "荧光酸色暗夜偏冷、高能、前沿张扬；黑曜石琥珀偏暖、沉稳、克制奢华。"
+          },
+          {
+            "target_id": "va-palette-jewel-tones",
+            "reason": "两者都以深暗底色托举高饱和亮色，视觉张力极强",
+            "focus": "荧光酸色暗夜使用霓虹青、荧光绿与电光品红，锋利叛逆偏赛博潮玩；宝石浓郁深彩使用祖母绿、蓝宝石与酒红，醇厚典雅偏奢华艺术。"
           }
         ],
         "pairs_with": [
@@ -3483,6 +3624,11 @@
             "target_id": "va-palette-swiss-vermilion",
             "reason": "同为极简黑白主导系统",
             "focus": "黑白灰彻底无彩色（零色相）；瑞士朱红保留一支高纯度朱红作为核心信号锚点。"
+          },
+          {
+            "target_id": "va-palette-monochromatic",
+            "reason": "两者都刻意放弃多色相撞色，依靠明度阶梯构建秩序",
+            "focus": "黑白灰无彩色阶完全零色相、零饱和度，纯粹靠明暗与材质说话；单色系明度阶梯围绕单一主色相展开深浅层次，仍保留明确品牌色情绪。"
           }
         ],
         "pairs_with": [
@@ -3695,6 +3841,11 @@
             "target_id": "va-palette-morandi-muted",
             "reason": "都呈现低饱和柔和感",
             "focus": "莫兰迪涵盖粉/蓝/绿/褐多支灰调色相；鼠尾草植物系聚焦单一绿灰与奶油白的自然清润。"
+          },
+          {
+            "target_id": "va-palette-macaron-pastel",
+            "reason": "两者都是明度偏高、视觉柔和无攻击性的友好配色体系",
+            "focus": "马卡龙粉彩高明度清甜多色（粉/薄荷/鹅黄），偏甜美轻快与年轻消费；鼠尾草植物色偏低饱和自然灰绿与暖米，气质沉静有机。"
           }
         ],
         "pairs_with": [
@@ -3822,6 +3973,11 @@
             "target_id": "va-palette-morandi-muted",
             "reason": "同属浅柔和多色盘",
             "focus": "马卡龙靠掺白提亮、清甜明快；莫兰迪靠掺灰降纯、沉静内敛。"
+          },
+          {
+            "target_id": "va-palette-botanical-sage",
+            "reason": "两者都是明度偏高、视觉柔和无攻击性的友好配色体系",
+            "focus": "马卡龙粉彩高明度清甜多色（粉/薄荷/鹅黄），偏甜美轻快与年轻消费；鼠尾草植物色偏低饱和自然灰绿与暖米，气质沉静有机。"
           }
         ],
         "pairs_with": [
@@ -3884,6 +4040,11 @@
             "target_id": "va-palette-obsidian-amber",
             "reason": "同属深底高端奢华色系",
             "focus": "宝石色系同时调度绿/蓝/红浓郁彩度，华丽丰盈；黑曜石琥珀几乎纯黑底配单一暖金，极度冷静克制。"
+          },
+          {
+            "target_id": "va-palette-cyber-acid",
+            "reason": "两者都以深暗底色托举高饱和亮色，视觉张力极强",
+            "focus": "荧光酸色暗夜使用霓虹青、荧光绿与电光品红，锋利叛逆偏赛博潮玩；宝石浓郁深彩使用祖母绿、蓝宝石与酒红，醇厚典雅偏奢华艺术。"
           }
         ],
         "pairs_with": [
@@ -4031,6 +4192,16 @@
             "target_id": "va-type-condensed-poster",
             "reason": "同为强力无衬线展示体系",
             "focus": "瑞士无衬线字宽标准、理性均衡；窄体海报系横向极度压缩、纵向顶天立地、情绪更具张力。"
+          },
+          {
+            "target_id": "va-type-humanist-warm",
+            "reason": "两者都是现代界面与长文阅读中广泛使用的无衬线字族体系",
+            "focus": "瑞士新无衬线笔画均匀、字怀闭合紧凑，冷静客观如工具仪器；人文无衬线保留手写笔势与微弱粗细变化、字怀开阔，长时间阅读更亲和舒缓。"
+          },
+          {
+            "target_id": "va-type-cjk-heiti",
+            "reason": "两者同属现代主义无衬线字体体系，强调几何整洁与屏幕高可读性",
+            "focus": "瑞士无衬线针对拉丁字母比例与字偶间距优化，轻快利落；中文黑体需在方块字内平衡极高笔画密度与均匀灰度，重心与字面率控制完全不同。"
           }
         ],
         "pairs_with": [
@@ -4098,6 +4269,11 @@
             "target_id": "va-type-script-handwritten",
             "reason": "分别代表「极致手作感性」与「极致机械理性」两极",
             "focus": "手写字系连笔有机、富个人温度；等宽技术字系等距机械、精准客观。"
+          },
+          {
+            "target_id": "va-type-dense-info",
+            "reason": "两者都是工程文档、参数表与专业仪表盘高频采用的理性排版",
+            "focus": "等宽技术规格体系聚焦字体等宽对齐特性（数字/代码列整齐）；高密度信息规格版式是整页网格架构，通过紧凑行距、细线分割与多栏标签最大化单屏信息容量。"
           }
         ],
         "pairs_with": [
@@ -4160,6 +4336,11 @@
             "target_id": "va-type-editorial-serif",
             "reason": "同为注重舒适阅读的长文排版体系",
             "focus": "人文温暖系亲切日常、低锐度；编辑衬线高笔画反差、更具时尚/经典纸媒的距离感与仪式感。"
+          },
+          {
+            "target_id": "va-type-grotesk-swiss",
+            "reason": "两者都是现代界面与长文阅读中广泛使用的无衬线字族体系",
+            "focus": "瑞士新无衬线笔画均匀、字怀闭合紧凑，冷静客观如工具仪器；人文无衬线保留手写笔势与微弱粗细变化、字怀开阔，长时间阅读更亲和舒缓。"
           }
         ],
         "pairs_with": [
@@ -4222,6 +4403,11 @@
             "target_id": "va-type-grotesk-swiss",
             "reason": "同样依赖无衬线大字制造视觉主导力",
             "focus": "窄体海报系靠纵向压迫与高密度文字墙制造戏剧张力；瑞士无衬线字宽舒展、留白克制、偏理性客观。"
+          },
+          {
+            "target_id": "va-type-generous-whitespace",
+            "reason": "两者都常用于品牌主视觉首屏与海报大标题宣言",
+            "focus": "窄体海报冲击通过极高纵横比压缩字宽把大字撑满整行，气势咄咄逼人；大留白宣言版式让字号克制居中、四周保留 70%+ 呼吸留白，以静制动。"
           }
         ],
         "pairs_with": [
@@ -4281,6 +4467,11 @@
             "target_id": "va-type-mono-technical",
             "reason": "分别代表「极致手作感性」与「极致机械理性」两极",
             "focus": "手写字系连笔有机、富个人温度；等宽技术字系等距机械、精准客观。"
+          },
+          {
+            "target_id": "va-type-cjk-kaiti-calligraphy",
+            "reason": "两者都保留真实手写笔触、提按连笔与强烈人情温度",
+            "focus": "西文手写与笔刷字系自由随性，常用于潮流签名、咖啡烘焙与情感标语；中文楷体与书法扎根毛笔中锋提按与间架法度，兼具典籍风雅与文化仪式感。"
           }
         ],
         "pairs_with": [
@@ -4346,6 +4537,11 @@
             "target_id": "va-type-editorial-serif",
             "reason": "标题层面都以衬线体定调，初看非常接近",
             "focus": "混排体系正文与交互控件全面改用无衬线以服务数字界面；纯编辑衬线连正文也保持衬线，更偏传统纸媒。"
+          },
+          {
+            "target_id": "va-type-cjk-heiti",
+            "reason": "两者都是现代数字产品与品牌官网中极为常用的排版方案",
+            "focus": "纯中文黑体现代体系通篇无衬线，高效统一、科技工具感强；衬线标题+无衬线正文混排用标题衬线建立文化格调，再用正文无衬线保障屏幕清晰度。"
           }
         ],
         "pairs_with": [
@@ -4410,6 +4606,11 @@
             "target_id": "va-type-cjk-kaiti-calligraphy",
             "reason": "同属具文化底蕴的中文传统书体",
             "focus": "宋体源于雕版印刷、结构工整端庄适合作正文；楷体书法保留毛笔手写倾斜与笔意，更适合引文、标题与题跋。"
+          },
+          {
+            "target_id": "va-type-cjk-vertical",
+            "reason": "两者都常用来营造典籍、诗集与东方人文书卷气",
+            "focus": "中文宋体典籍体系指横细竖粗带三角装饰的字体骨架，横排竖排皆宜；中文传统竖排是一种阅读动线与版式架构（自上而下、从右至左），强仪式感但长屏阅读效率低于横排。"
           }
         ],
         "pairs_with": [
@@ -4472,6 +4673,16 @@
             "target_id": "va-type-cjk-songti",
             "reason": "中文排版最核心的两种基础字族",
             "focus": "黑体等粗锐利、偏现代屏显与界面效率；宋体横细竖粗、偏典雅人文与书刊阅读。"
+          },
+          {
+            "target_id": "va-type-grotesk-swiss",
+            "reason": "两者同属现代主义无衬线字体体系，强调几何整洁与屏幕高可读性",
+            "focus": "瑞士无衬线针对拉丁字母比例与字偶间距优化，轻快利落；中文黑体需在方块字内平衡极高笔画密度与均匀灰度，重心与字面率控制完全不同。"
+          },
+          {
+            "target_id": "va-type-serif-sans-pair",
+            "reason": "两者都是现代数字产品与品牌官网中极为常用的排版方案",
+            "focus": "纯中文黑体现代体系通篇无衬线，高效统一、科技工具感强；衬线标题+无衬线正文混排用标题衬线建立文化格调，再用正文无衬线保障屏幕清晰度。"
           }
         ],
         "pairs_with": [
@@ -4534,6 +4745,11 @@
             "target_id": "va-type-cjk-songti",
             "reason": "同具中国古典书卷气",
             "focus": "楷体带明显毛笔手写倾角与笔意，适合诗意标题/引文；宋体工整印刷化，适合大段严肃正文。"
+          },
+          {
+            "target_id": "va-type-script-handwritten",
+            "reason": "两者都保留真实手写笔触、提按连笔与强烈人情温度",
+            "focus": "西文手写与笔刷字系自由随性，常用于潮流签名、咖啡烘焙与情感标语；中文楷体与书法扎根毛笔中锋提按与间架法度，兼具典籍风雅与文化仪式感。"
           }
         ],
         "pairs_with": [
@@ -4596,6 +4812,11 @@
             "target_id": "va-type-magazine-spread",
             "reason": "分别代表东方传统纵排与西方现代多栏横排的经典版式",
             "focus": "竖排版式纵向流动、静谧克制、适合短诗与文化海报；杂志多栏横向分栏、节奏明快、适合长篇现代图文报道。"
+          },
+          {
+            "target_id": "va-type-cjk-songti",
+            "reason": "两者都常用来营造典籍、诗集与东方人文书卷气",
+            "focus": "中文宋体典籍体系指横细竖粗带三角装饰的字体骨架，横排竖排皆宜；中文传统竖排是一种阅读动线与版式架构（自上而下、从右至左），强仪式感但长屏阅读效率低于横排。"
           }
         ],
         "pairs_with": [
@@ -4725,6 +4946,11 @@
             "target_id": "va-type-generous-whitespace",
             "reason": "信息密度光谱的绝对两极",
             "focus": "高密度版式追求单屏最大信息吞吐与快速扫描；大留白版式追求极致减法与停顿聚焦。"
+          },
+          {
+            "target_id": "va-type-mono-technical",
+            "reason": "两者都是工程文档、参数表与专业仪表盘高频采用的理性排版",
+            "focus": "等宽技术规格体系聚焦字体等宽对齐特性（数字/代码列整齐）；高密度信息规格版式是整页网格架构，通过紧凑行距、细线分割与多栏标签最大化单屏信息容量。"
           }
         ],
         "pairs_with": [
@@ -4792,6 +5018,11 @@
             "target_id": "va-type-magazine-spread",
             "reason": "同属编辑排版家族",
             "focus": "大留白版式极少元素、单流聚焦；杂志多栏信息丰盈、多栏穿插。"
+          },
+          {
+            "target_id": "va-type-condensed-poster",
+            "reason": "两者都常用于品牌主视觉首屏与海报大标题宣言",
+            "focus": "窄体海报冲击通过极高纵横比压缩字宽把大字撑满整行，气势咄咄逼人；大留白宣言版式让字号克制居中、四周保留 70%+ 呼吸留白，以静制动。"
           }
         ],
         "pairs_with": [
@@ -4867,6 +5098,11 @@
             "target_id": "va-comp-golden-ratio",
             "reason": "最常被并提的两大黄金比例近似构图",
             "focus": "黄金螺旋呈曲线卷入、焦点更靠内且带流动引导；三分法是直线 3×3 网格，操作更直白利落。"
+          },
+          {
+            "target_id": "va-comp-asymmetric-balance",
+            "reason": "两者都主动打破中轴对称，在偏移布局中寻找生动视觉平衡",
+            "focus": "三分法通过将单一主体落位九宫格交点实现稳妥偏移；非对称力学平衡依靠“大面积轻元素 vs 小面积重元素”的视觉杠杆配重，更具现代设计张力。"
           }
         ],
         "pairs_with": [
@@ -5011,6 +5247,16 @@
             "target_id": "va-comp-asymmetric-balance",
             "reason": "平衡构图的两种根本对立范式",
             "focus": "非对称平衡靠异质元素配重，灵动现代；中轴对称靠左右镜像，庄重静态。"
+          },
+          {
+            "target_id": "va-comp-triangular-pyramid",
+            "reason": "两者都是赋予画面极高庄重感、权威感与稳固结构的经典构图",
+            "focus": "中轴对称左右完全镜像，仪式感与冷峻秩序最强；三角形稳定构图依靠宽阔底座与向上收敛顶点建立重心沉稳的古典金字塔安全感，内部元素无需严格镜像。"
+          },
+          {
+            "target_id": "va-comp-radial-burst",
+            "reason": "两者都将视觉核心牢牢锁定在画面正中央形成强聚焦",
+            "focus": "中轴对称呈静态左右均衡，沉稳端庄；放射式汇聚构图让所有线条、光束或元素向中心高速冲刺或向外爆发，充满动势与速度冲击。"
           }
         ],
         "pairs_with": [
@@ -5069,6 +5315,11 @@
             "target_id": "va-comp-rule-of-thirds",
             "reason": "最常被并提的两大黄金比例近似构图",
             "focus": "黄金螺旋呈曲线卷入、焦点更靠内且带流动引导；三分法是直线 3×3 网格，操作更直白利落。"
+          },
+          {
+            "target_id": "va-comp-s-curve",
+            "reason": "两者都通过优美的自然曲线路径优雅引导观众视线游走",
+            "focus": "黄金比例螺旋遵循严格 1:1.618 斐波那契对数螺线，最终锁定单一视觉焦核；S 形流动构图通过蜿蜒道路或河流把视线从前景平滑引向深远背景。"
           }
         ],
         "pairs_with": [
@@ -5130,6 +5381,11 @@
             "target_id": "va-comp-central-symmetry",
             "reason": "平衡构图的两种根本对立范式",
             "focus": "非对称平衡靠异质元素配重，灵动现代；中轴对称靠左右镜像，庄重静态。"
+          },
+          {
+            "target_id": "va-comp-rule-of-thirds",
+            "reason": "两者都主动打破中轴对称，在偏移布局中寻找生动视觉平衡",
+            "focus": "三分法通过将单一主体落位九宫格交点实现稳妥偏移；非对称力学平衡依靠“大面积轻元素 vs 小面积重元素”的视觉杠杆配重，更具现代设计张力。"
           }
         ],
         "pairs_with": [
@@ -5258,6 +5514,11 @@
             "target_id": "va-comp-diagonal-tension",
             "reason": "都依赖斜线引导视线",
             "focus": "三角形左右双斜边闭合稳固、重心沉稳；单对角线开放斜切、制造冲刺与不稳定动势。"
+          },
+          {
+            "target_id": "va-comp-central-symmetry",
+            "reason": "两者都是赋予画面极高庄重感、权威感与稳固结构的经典构图",
+            "focus": "中轴对称左右完全镜像，仪式感与冷峻秩序最强；三角形稳定构图依靠宽阔底座与向上收敛顶点建立重心沉稳的古典金字塔安全感，内部元素无需严格镜像。"
           }
         ],
         "pairs_with": [
@@ -5319,6 +5580,11 @@
             "target_id": "va-comp-leading-lines",
             "reason": "同属视线路径引导型构图",
             "focus": "S 形构图以柔和弯曲延展优雅韵律；引导线构图多用笔直汇聚射线制造强烈纵深速度感。"
+          },
+          {
+            "target_id": "va-comp-golden-ratio",
+            "reason": "两者都通过优美的自然曲线路径优雅引导观众视线游走",
+            "focus": "黄金比例螺旋遵循严格 1:1.618 斐波那契对数螺线，最终锁定单一视觉焦核；S 形流动构图通过蜿蜒道路或河流把视线从前景平滑引向深远背景。"
           }
         ],
         "pairs_with": [
@@ -5380,6 +5646,11 @@
             "target_id": "va-comp-leading-lines",
             "reason": "都通过汇聚线条锁定单一焦点",
             "focus": "放射构图 360° 四面八方辐射爆发；引导线通常从底边/两侧单向延伸深入透视灭点。"
+          },
+          {
+            "target_id": "va-comp-central-symmetry",
+            "reason": "两者都将视觉核心牢牢锁定在画面正中央形成强聚焦",
+            "focus": "中轴对称呈静态左右均衡，沉稳端庄；放射式汇聚构图让所有线条、光束或元素向中心高速冲刺或向外爆发，充满动势与速度冲击。"
           }
         ],
         "pairs_with": [
@@ -5446,6 +5717,16 @@
             "target_id": "va-comp-radial-burst",
             "reason": "同用多线指向焦点",
             "focus": "引导线依托三维空间透视单向深入；放射构图呈平面 360° 全向辐射。"
+          },
+          {
+            "target_id": "va-comp-repetition-rhythm",
+            "reason": "两者都依靠几何秩序在画面中建立清晰的方向感与视觉节律",
+            "focus": "引导线纵深依靠透视汇聚线把目光迅速拉向远方焦点；重复与节奏构图依靠同类形态的等距/渐变排列制造韵律感，并在唯一“打破重复的异质点”处形成焦点。"
+          },
+          {
+            "target_id": "va-comp-layering-perspective",
+            "reason": "两者都是在二维平面上制造强烈三维纵深空间感的核心构图",
+            "focus": "引导线纵深依靠线性透视把视线沿明确轨迹拉入深处；前中后景层叠依靠前景虚化遮挡、中景清晰主体与远景大气透视分层拉开空间距离。"
           }
         ],
         "pairs_with": [
@@ -5507,12 +5788,18 @@
             "target_id": "va-comp-swiss-modular-grid",
             "reason": "都呈现高度秩序化的网格重复感",
             "focus": "重复节奏强调同类单元的韵律阵列与单点破格；瑞士模块化网格强调不同类型图文块的跨格拼装。"
+          },
+          {
+            "target_id": "va-comp-leading-lines",
+            "reason": "两者都依靠几何秩序在画面中建立清晰的方向感与视觉节律",
+            "focus": "引导线纵深依靠透视汇聚线把目光迅速拉向远方焦点；重复与节奏构图依靠同类形态的等距/渐变排列制造韵律感，并在唯一“打破重复的异质点”处形成焦点。"
           }
         ],
         "pairs_with": [
           "va-form-repeating-motif",
           "va-style-op-art-kinetic",
-          "va-palette-swiss-vermilion"
+          "va-palette-swiss-vermilion",
+          "va-style-aerial-topdown"
         ]
       },
       "entity_type": "composition_space",
@@ -5572,6 +5859,11 @@
             "target_id": "va-comp-swiss-modular-grid",
             "reason": "同为现代极简审美最常选用的两种版式路线",
             "focus": "负空间聚焦靠极致减法突出单一主角；瑞士模块化网格靠严密分栏高效组织多项信息。"
+          },
+          {
+            "target_id": "va-comp-framing",
+            "reason": "两者都是通过“做减法或加遮挡”强迫视线集中到唯一主体的高级构图",
+            "focus": "大面积负空间依靠 70%+ 纯净留白孤立主体，空灵极简；框架式套景依靠前景门窗、拱廊或树枝形成天然画框围合主体，增加窥视纵深感。"
           }
         ],
         "pairs_with": [
@@ -5630,6 +5922,11 @@
             "target_id": "va-comp-layering-perspective",
             "reason": "都通过前景元素建立三维纵深",
             "focus": "框架构图用闭合或半闭合外框包裹主角（画中画聚焦）；层叠透视用多片开放前后景物重叠拉远空间。"
+          },
+          {
+            "target_id": "va-comp-negative-space",
+            "reason": "两者都是通过“做减法或加遮挡”强迫视线集中到唯一主体的高级构图",
+            "focus": "大面积负空间依靠 70%+ 纯净留白孤立主体，空灵极简；框架式套景依靠前景门窗、拱廊或树枝形成天然画框围合主体，增加窥视纵深感。"
           }
         ],
         "pairs_with": [
@@ -5691,6 +5988,11 @@
             "target_id": "va-comp-framing",
             "reason": "同属利用前景制造空间纵深",
             "focus": "层叠透视靠多层开放错落与空气明度退远拉深全景；框架构图靠闭合门窗外框集中锁焦。"
+          },
+          {
+            "target_id": "va-comp-leading-lines",
+            "reason": "两者都是在二维平面上制造强烈三维纵深空间感的核心构图",
+            "focus": "引导线纵深依靠线性透视把视线沿明确轨迹拉入深处；前中后景层叠依靠前景虚化遮挡、中景清晰主体与远景大气透视分层拉开空间距离。"
           }
         ],
         "pairs_with": [
@@ -5763,9 +6065,19 @@
             "focus": "典藏纸张暖白轻盈、纤维细腻有人文温度；清水混凝土冷灰粗粝、带孔洞与工业重量感。"
           },
           {
+            "target_id": "va-mat-natural-wood",
+            "reason": "两者都是源自植物纤维的温暖天然有机材质",
+            "focus": "粗纹典藏纸张轻盈哑光、带细腻纤维与手工毛边，偏印刷与文化书卷气；原木纹理材质厚重温润、带清晰年轮导管，偏建筑家居与器物手作感。"
+          },
+          {
             "target_id": "va-mat-woven-fabric",
             "reason": "同属暖米白哑光柔和底材",
             "focus": "亚麻布料具有明显的十字经纬编织网格方向性；典藏纸张是各向同性的随机纤维微粒。"
+          },
+          {
+            "target_id": "va-mat-metallic-foil",
+            "reason": "两者常在同一高端印品中搭档出现，形成极致的质感反差",
+            "focus": "粗纹典藏纸张完全吸光哑面、朴素克制；烫金金属箔局部高反光闪耀，仅需极小面积即可在哑光纸面上点亮奢华视觉锚点。"
           }
         ],
         "pairs_with": [
@@ -5825,6 +6137,11 @@
             "target_id": "va-mat-veined-stone",
             "reason": "同属自然建筑与器物本体材质",
             "focus": "原木温暖轻盈、带定向有机木纤维；石材冰凉沉重、带矿脉裂纹与冷峻硬度。"
+          },
+          {
+            "target_id": "va-mat-archival-paper",
+            "reason": "两者都是源自植物纤维的温暖天然有机材质",
+            "focus": "粗纹典藏纸张轻盈哑光、带细腻纤维与手工毛边，偏印刷与文化书卷气；原木纹理材质厚重温润、带清晰年轮导管，偏建筑家居与器物手作感。"
           }
         ],
         "pairs_with": [
@@ -6021,6 +6338,11 @@
             "target_id": "va-mat-woven-fabric",
             "reason": "同属亲肤柔软天然触感材质",
             "focus": "植鞣皮革致密厚实、呈有机皮纹与温润微光；亚麻布料透气松软、呈经纬网格与纯哑光。"
+          },
+          {
+            "target_id": "va-mat-matte-clay",
+            "reason": "两者都具备随触摸和使用越发迷人的温润大地系手作触感",
+            "focus": "素烧黏土与哑光陶瓷呈干爽微颗粒矿物粉质感、硬度高；植鞣皮革柔韧有弹性、带自然毛孔褶皱与温润油光包浆，偏复古奢华与随身器物。"
           }
         ],
         "pairs_with": [
@@ -6083,6 +6405,11 @@
             "target_id": "va-mat-matte-plastic",
             "reason": "同为高粗糙度柔和哑光曲面材质",
             "focus": "素烧黏土陶瓷带微细矿物砂感与自然手工厚重；哑光软触塑料绝对均匀平滑、带现代消费电子工业精度。"
+          },
+          {
+            "target_id": "va-mat-raw-leather",
+            "reason": "两者都具备随触摸和使用越发迷人的温润大地系手作触感",
+            "focus": "素烧黏土与哑光陶瓷呈干爽微颗粒矿物粉质感、硬度高；植鞣皮革柔韧有弹性、带自然毛孔褶皱与温润油光包浆，偏复古奢华与随身器物。"
           }
         ],
         "pairs_with": [
@@ -6148,6 +6475,11 @@
             "target_id": "va-mat-brushed-metal",
             "reason": "同属精密现代光学/工业表面材质",
             "focus": "磨砂毛玻璃半透明、轻盈通透、依赖背景透色；拉丝金属完全不透明、靠各向异性定向反光呈现厚重精密感。"
+          },
+          {
+            "target_id": "va-mat-mirror-chrome",
+            "reason": "两者都是现代工业与数字界面中极具辨识度的光学反射/折射材质",
+            "focus": "磨砂毛玻璃通过漫射模糊柔化背后色彩，轻盈通透；镜面液态镀铬完全不透明且呈高对比锐利环境镜像，冷冽锋利。"
           }
         ],
         "pairs_with": [
@@ -6230,7 +6562,8 @@
         "pairs_with": [
           "va-palette-obsidian-amber",
           "va-type-mono-technical",
-          "va-comp-central-symmetry"
+          "va-comp-central-symmetry",
+          "va-style-studio-product-macro"
         ]
       },
       "asset_ref": "specimen-va-mat-brushed-metal",
@@ -6297,6 +6630,11 @@
             "target_id": "va-mat-veined-stone",
             "reason": "同为冷灰硬质建筑石面",
             "focus": "大理石精致细腻带矿脉微光泽（典雅奢华）；清水混凝土粗粝多孔带浇筑模板缝（粗野工业）。"
+          },
+          {
+            "target_id": "va-mat-matte-plastic",
+            "reason": "两者都属于无高光反射的哑光现代工业材质",
+            "focus": "清水混凝土粗粝冷硬、带气孔与模板接缝，偏粗野建筑尺度；哑光软触塑料/橡胶细腻亲肤、倒角圆润，偏 Dieter Rams 式精密消费电子手感。"
           }
         ],
         "pairs_with": [
@@ -6355,6 +6693,16 @@
             "target_id": "va-mat-brushed-metal",
             "reason": "同属银灰金属材质家族",
             "focus": "镜面镀铬绝对光滑、映出清晰锐利环境高对比反光；拉丝金属带细密方向拉丝微纹，反光柔和拉散呈缎面质感。"
+          },
+          {
+            "target_id": "va-mat-frosted-glass",
+            "reason": "两者都是现代工业与数字界面中极具辨识度的光学反射/折射材质",
+            "focus": "磨砂毛玻璃通过漫射模糊柔化背后色彩，轻盈通透；镜面液态镀铬完全不透明且呈高对比锐利环境镜像，冷冽锋利。"
+          },
+          {
+            "target_id": "va-mat-holographic-foil",
+            "reason": "两者都具备高反射率的液态金属光泽与未来感",
+            "focus": "镜面液态镀铬忠实反射周围环境色彩与高对比明暗扭曲；全息镭射箔自带独立于环境的彩虹衍射光谱带，偏平面薄膜与包装装饰质感。"
           }
         ],
         "pairs_with": [
@@ -6416,6 +6764,11 @@
             "target_id": "va-mat-matte-clay",
             "reason": "同属柔和哑光表面",
             "focus": "哑光塑料均质平滑、带精确工业消费电子感；素烧黏土带细微矿物颗粒与手工器物温度。"
+          },
+          {
+            "target_id": "va-mat-raw-concrete",
+            "reason": "两者都属于无高光反射的哑光现代工业材质",
+            "focus": "清水混凝土粗粝冷硬、带气孔与模板接缝，偏粗野建筑尺度；哑光软触塑料/橡胶细腻亲肤、倒角圆润，偏 Dieter Rams 式精密消费电子手感。"
           }
         ],
         "pairs_with": [
@@ -6477,6 +6830,16 @@
             "target_id": "va-mat-brushed-metal",
             "reason": "同属带有定向光泽的金属表面",
             "focus": "烫金箔是局部压印在纸面上的暖金华贵工艺点缀；拉丝金属是整块冷银工业结构件表面。"
+          },
+          {
+            "target_id": "va-mat-archival-paper",
+            "reason": "两者常在同一高端印品中搭档出现，形成极致的质感反差",
+            "focus": "粗纹典藏纸张完全吸光哑面、朴素克制；烫金金属箔局部高反光闪耀，仅需极小面积即可在哑光纸面上点亮奢华视觉锚点。"
+          },
+          {
+            "target_id": "va-mat-holographic-foil",
+            "reason": "两者都属于高端印刷与包装中的金属反射烫印工艺肌理",
+            "focus": "传统烫金金属箔呈单一纯粹的金/银/铜单色镜面反光，气质典雅稳重；全息镭射箔通过微观光栅衍射折射出青紫金多光谱虹彩，气质潮流未来。"
           }
         ],
         "pairs_with": [
@@ -6547,6 +6910,11 @@
             "target_id": "va-mat-film-grain",
             "reason": "同属覆盖画面的颗粒印刷/光学肌理",
             "focus": "胶片颗粒细密有机、无规则排列、服务摄影真实感；孔版网点是规则粗网点阵列配专色叠印，服务平面印刷风格化。"
+          },
+          {
+            "target_id": "va-mat-crt-chromatic",
+            "reason": "两者都通过色彩通道轻微错位与规则纹理制造独特媒介风格",
+            "focus": "孔版网点叠印来自实体油墨滚筒套印偏位，呈纸面哑光网点；CRT 色散来自电子束与发光荧光粉，呈暗底自发光扫描线与红青光晕。"
           }
         ],
         "pairs_with": [
@@ -6605,6 +6973,11 @@
             "target_id": "va-mat-risograph-halftone",
             "reason": "同属覆盖画面的颗粒印刷/光学肌理",
             "focus": "胶片颗粒细密有机、无规则排列、服务摄影真实感；孔版网点是规则粗网点阵列配专色叠印，服务平面印刷风格化。"
+          },
+          {
+            "target_id": "va-mat-crt-chromatic",
+            "reason": "两者都是赋予数字画面复古物理媒介感的光学肌理层",
+            "focus": "35mm 银盐胶片颗粒呈随机有机颗粒分布，唤起暗房化学冲洗记忆；CRT 扫描线与色散呈规则水平磷光栅格与 RGB 边缘错位，唤起复古电子显像管记忆。"
           }
         ],
         "pairs_with": [
@@ -6671,6 +7044,16 @@
             "target_id": "va-light-backlight-rim",
             "reason": "光线方向完全相反（0° 正面 vs 180° 背后）",
             "focus": "正面光打亮主体正面、背景偏暗；逆光把主体压为暗剪影、仅勾勒发光边缘轮廓。"
+          },
+          {
+            "target_id": "va-light-top-overhead",
+            "reason": "两者都是方向性相对对称、常用于标准展示或戏剧氛围的单向光位",
+            "focus": "正面顺光正对镜头抹平阴影，干净讨喜适合商业清晰展示；顶光从正上方垂直打下，在眼窝与物体下方投下深重阴影，营造孤独、审讯或美术馆射灯感。"
+          },
+          {
+            "target_id": "va-light-butterfly-paramount",
+            "reason": "两者都位于主体正前方轴线上，擅长修饰人像与展示正面轮廓",
+            "focus": "正面顺光几乎彻底消除阴影、画面偏平；蝴蝶光将主光抬高至镜头正上方 45°，在鼻下与颧骨下方雕塑出精致蝶形影与立体轮廓，是好莱坞经典美颜布光。"
           }
         ],
         "pairs_with": [
@@ -6739,6 +7122,11 @@
             "focus": "分割光暗侧完全陷入阴影；伦勃朗光从斜前上方 45° 投射，在暗侧脸颊留下一块经典倒三角形亮斑。"
           },
           {
+            "target_id": "va-light-under-uplight",
+            "reason": "两者都是故意制造大面积阴影以强化悬疑或戏剧张力的极端布光",
+            "focus": "90° 侧光/分割光将主体精准切为明暗两半，凸显立体与内心双面性；底光违背自然太阳从上照下的本能认知，瞬间制造诡异、惊悚或篝火仰照的强烈戏剧感。"
+          },
+          {
             "target_id": "va-light-dual-multicolor",
             "reason": "同属强戏剧侧向布光",
             "focus": "双色凝胶光在左右两侧注入互补高饱和彩光，极具潮流未来感；常规侧光以单色白光+纯黑阴影塑造经典雕塑感。"
@@ -6803,6 +7191,11 @@
             "target_id": "va-light-front-flat",
             "reason": "光线入射角完全相反（背后 vs 正面）",
             "focus": "逆光轮廓光强调剪影与外沿发亮；正面光强调正面细节与色彩还原。"
+          },
+          {
+            "target_id": "va-light-golden-hour",
+            "reason": "两者都常利用低角度光源在主体边缘勾勒发光轮廓",
+            "focus": "逆光轮廓光强调光源位于主体正后方形成剪影与强高光边，不限色温；黄金时刻特指日出日落前后的暖金斜阳，兼顾正面柔暖受光与大气金雾。"
           }
         ],
         "pairs_with": [
@@ -6864,6 +7257,11 @@
             "target_id": "va-light-under-uplight",
             "reason": "垂直光轴上的完全倒置（正顶 vs 正底）",
             "focus": "顶光符合自然日光直觉，呈展陈庄重或沉思感；底光违背自然重力光向，瞬间制造诡异、惊悚或舞台反叛张力。"
+          },
+          {
+            "target_id": "va-light-front-flat",
+            "reason": "两者都是方向性相对对称、常用于标准展示或戏剧氛围的单向光位",
+            "focus": "正面顺光正对镜头抹平阴影，干净讨喜适合商业清晰展示；顶光从正上方垂直打下，在眼窝与物体下方投下深重阴影，营造孤独、审讯或美术馆射灯感。"
           }
         ],
         "pairs_with": [
@@ -6925,6 +7323,11 @@
             "target_id": "va-light-top-overhead",
             "reason": "垂直光向完全颠倒",
             "focus": "底光下亮上暗、违背自然直觉具强烈悬疑感；顶光上亮下暗、庄重聚光。"
+          },
+          {
+            "target_id": "va-light-side-split",
+            "reason": "两者都是故意制造大面积阴影以强化悬疑或戏剧张力的极端布光",
+            "focus": "90° 侧光/分割光将主体精准切为明暗两半，凸显立体与内心双面性；底光违背自然太阳从上照下的本能认知，瞬间制造诡异、惊悚或篝火仰照的强烈戏剧感。"
           }
         ],
         "pairs_with": [
@@ -6986,6 +7389,11 @@
             "target_id": "va-light-soft-diffused",
             "reason": "光质（硬 vs 柔）最根本的二元对照",
             "focus": "硬光阴影边缘如刀切般锐利、反差强烈图形化；柔光阴影边缘宽广羽化、过渡丝滑温柔。"
+          },
+          {
+            "target_id": "va-light-volumetric-godrays",
+            "reason": "两者都能在画面中投射出清晰可见的光影几何边界",
+            "focus": "硬光强调物体表面与地面上如刀切般锐利的深黑投影；体积光（丁达尔光束）强调光线穿过雾气、尘埃或窗格时在空气中显形的立体光柱，氛围神圣空灵。"
           }
         ],
         "pairs_with": [
@@ -7052,6 +7460,11 @@
             "target_id": "va-light-volumetric-godrays",
             "reason": "都带有温和空气氛围感",
             "focus": "体积光束具有清晰可见的定向光柱与暗部高反差；柔光漫射均匀包裹全空间，看不见独立光柱。"
+          },
+          {
+            "target_id": "va-light-high-key",
+            "reason": "两者都呈现出柔和明亮、阴影极浅的清新画面气质",
+            "focus": "柔光漫射指光源面积大、阴影边缘过渡柔顺（可用于亮场景也可用于暗场景）；高调明亮布光是整幅画面的曝光影调体系，90% 以上像素集中在高明度浅白区。"
           }
         ],
         "pairs_with": [
@@ -7113,6 +7526,11 @@
             "target_id": "va-light-soft-diffused",
             "reason": "都带有温和空气氛围感",
             "focus": "体积光束具有清晰可见的定向光柱与暗部高反差；柔光漫射均匀包裹全空间，看不见独立光柱。"
+          },
+          {
+            "target_id": "va-light-hard-harsh",
+            "reason": "两者都能在画面中投射出清晰可见的光影几何边界",
+            "focus": "硬光强调物体表面与地面上如刀切般锐利的深黑投影；体积光（丁达尔光束）强调光线穿过雾气、尘埃或窗格时在空气中显形的立体光柱，氛围神圣空灵。"
           }
         ],
         "pairs_with": [
@@ -7174,6 +7592,11 @@
             "target_id": "va-light-low-key-chiaroscuro",
             "reason": "影调明暗体系的两个绝对极端（高调 vs 低调）",
             "focus": "高调布光明亮通透、近乎无重影、清新乐观；低调布光深黑主导、仅留局部高光、深沉戏剧。"
+          },
+          {
+            "target_id": "va-light-soft-diffused",
+            "reason": "两者都呈现出柔和明亮、阴影极浅的清新画面气质",
+            "focus": "柔光漫射指光源面积大、阴影边缘过渡柔顺（可用于亮场景也可用于暗场景）；高调明亮布光是整幅画面的曝光影调体系，90% 以上像素集中在高明度浅白区。"
           }
         ],
         "pairs_with": [
@@ -7372,6 +7795,11 @@
             "target_id": "va-light-rembrandt",
             "reason": "人像摄影最经典的两大影棚灯位",
             "focus": "蝴蝶光正中对称、主打时尚精致与清透美颜；伦勃朗光侧偏 45°、主打深邃戏剧与油画质感。"
+          },
+          {
+            "target_id": "va-light-front-flat",
+            "reason": "两者都位于主体正前方轴线上，擅长修饰人像与展示正面轮廓",
+            "focus": "正面顺光几乎彻底消除阴影、画面偏平；蝴蝶光将主光抬高至镜头正上方 45°，在鼻下与颧骨下方雕塑出精致蝶形影与立体轮廓，是好莱坞经典美颜布光。"
           }
         ],
         "pairs_with": [
@@ -7433,6 +7861,11 @@
             "target_id": "va-light-side-split",
             "reason": "同属强戏剧侧向布光",
             "focus": "双色凝胶光在左右两侧注入互补高饱和彩光，极具潮流未来感；常规侧光以单色白光+纯黑阴影塑造经典雕塑感。"
+          },
+          {
+            "target_id": "va-light-blue-hour",
+            "reason": "两者都擅长在画面中制造戏剧性的冷暖双色光影反差",
+            "focus": "双色凝胶光是人造棚拍/舞台打出的高饱和红蓝/青品红人工硬色光；蓝调时刻是自然天光深蓝与现实暖色实用灯（路灯/窗灯）形成的克制自然反差。"
           }
         ],
         "pairs_with": [
@@ -7494,6 +7927,16 @@
             "target_id": "va-form-organic-biomorphic",
             "reason": "视觉形态最底层的二元光谱（几何 vs 有机）",
             "focus": "纯粹几何直尺圆规、理性锐利；有机生物形态不规则柔曲、充满自然生长生命力。"
+          },
+          {
+            "target_id": "va-form-origami-lowpoly",
+            "reason": "两者都由精准直线与硬朗棱面构成，充满理性秩序感",
+            "focus": "纯粹几何形态使用极简圆、方、三角等原始基本形，高度抽象克制；折纸与低多边形以密集三角面片切分出三维棱面明暗，更具立体雕塑与数字工艺感。"
+          },
+          {
+            "target_id": "va-form-tessellation",
+            "reason": "两者都依赖严谨数学几何法则组织画面空间",
+            "focus": "纯粹几何形态在留白画布上独立排布基本形；无缝镶嵌密铺（如埃舍尔/伊斯兰几何）要求图形边边咬合、零缝隙铺满整个平面，极致考验空间咬合巧思。"
           }
         ],
         "pairs_with": [
@@ -7687,6 +8130,11 @@
             "target_id": "va-form-fractal-recursive",
             "reason": "同属数学算法驱动的生成形态",
             "focus": "参数化形态强调连续平滑的曲面渐变插值；分形形态强调局部与整体自相似的树状/几何无限递归分支。"
+          },
+          {
+            "target_id": "va-form-curve-wave",
+            "reason": "两者都以流动平滑的曲线营造韵律感与现代优雅气息",
+            "focus": "柔和曲线与波浪线是自由单条或少量装饰线条；参数化渐变形体通过数学函数驱动数十条等距线或曲面连续步进扭转，呈现精密算法建筑与声波视觉。"
           }
         ],
         "pairs_with": [
@@ -7748,6 +8196,11 @@
             "target_id": "va-form-parametric-wave",
             "reason": "同属数学生成形态",
             "focus": "分形靠层级缩放自相似递归分支；参数化靠平行切片/线条的连续相位插值扭转。"
+          },
+          {
+            "target_id": "va-form-repeating-motif",
+            "reason": "两者都通过规则重复生成极具视觉吸引力的复杂图形",
+            "focus": "周期重复纹样以相同尺寸的单元等距平铺，节奏平稳可控；分形递归形态按自相似比例跨尺度无限嵌套缩放，充满数学神秘感与微观宇宙纵深。"
           }
         ],
         "pairs_with": [
@@ -7809,6 +8262,11 @@
             "target_id": "va-form-fluid-metaball",
             "reason": "立体造型的两个极端（绝对硬折面 vs 绝对软液态）",
             "focus": "折纸低多边形全由锐利平直三角折面构成；流体融球全由顺滑连续的液态曲面构成。"
+          },
+          {
+            "target_id": "va-form-geometric-pure",
+            "reason": "两者都由精准直线与硬朗棱面构成，充满理性秩序感",
+            "focus": "纯粹几何形态使用极简圆、方、三角等原始基本形，高度抽象克制；折纸与低多边形以密集三角面片切分出三维棱面明暗，更具立体雕塑与数字工艺感。"
           }
         ],
         "pairs_with": [
@@ -7870,6 +8328,11 @@
             "target_id": "va-form-curve-wave",
             "reason": "线条语法最基础的直曲对立",
             "focus": "直线正交刚硬理性、指向工程秩序；曲线波浪柔和流动、指向自然韵律。"
+          },
+          {
+            "target_id": "va-form-continuous-monoline",
+            "reason": "两者都以极简克制的线条语言构建高辨识度图形符号",
+            "focus": "直线与正交折线严格遵循 90°/45° 工业网格，冷静硬朗；一笔连续线描保持恒定线宽且起落不断笔，流畅灵动、充满巧思与现代品牌极简优雅。"
           }
         ],
         "pairs_with": [
@@ -7931,6 +8394,16 @@
             "target_id": "va-form-straight-orthogonal",
             "reason": "基础线条语言的直与曲对照",
             "focus": "曲线波浪柔和优雅、具流体韵律；直线正交硬朗克制、具机械秩序。"
+          },
+          {
+            "target_id": "va-form-parametric-wave",
+            "reason": "两者都以流动平滑的曲线营造韵律感与现代优雅气息",
+            "focus": "柔和曲线与波浪线是自由单条或少量装饰线条；参数化渐变形体通过数学函数驱动数十条等距线或曲面连续步进扭转，呈现精密算法建筑与声波视觉。"
+          },
+          {
+            "target_id": "va-form-variable-calligraphic",
+            "reason": "两者都富有流畅优美的动态曲线美感",
+            "focus": "柔和波浪线通常保持均匀线宽，偏柔和背景装饰；粗细变化动态线条通过起笔锋利、转折顿挫的宽窄对比直接传递书写力度与漫画/书法生命力。"
           }
         ],
         "pairs_with": [
@@ -7992,6 +8465,11 @@
             "target_id": "va-form-variable-calligraphic",
             "reason": "同属极简高表现力纯线条艺术",
             "focus": "一笔连续线描保持恒定等宽、强调不抬笔的连贯巧思；粗细变化线条靠提按顿挫的宽窄反差表现力量与笔锋。"
+          },
+          {
+            "target_id": "va-form-straight-orthogonal",
+            "reason": "两者都以极简克制的线条语言构建高辨识度图形符号",
+            "focus": "直线与正交折线严格遵循 90°/45° 工业网格，冷静硬朗；一笔连续线描保持恒定线宽且起落不断笔，流畅灵动、充满巧思与现代品牌极简优雅。"
           }
         ],
         "pairs_with": [
@@ -8053,6 +8531,11 @@
             "target_id": "va-form-continuous-monoline",
             "reason": "同属纯线条主导的极简表现",
             "focus": "粗细变化线条靠提按宽窄反差传递力量与笔意；一笔连续线描靠等宽不断笔传递理性诗意。"
+          },
+          {
+            "target_id": "va-form-curve-wave",
+            "reason": "两者都富有流畅优美的动态曲线美感",
+            "focus": "柔和波浪线通常保持均匀线宽，偏柔和背景装饰；粗细变化动态线条通过起笔锋利、转折顿挫的宽窄对比直接传递书写力度与漫画/书法生命力。"
           }
         ],
         "pairs_with": [
@@ -8114,6 +8597,11 @@
             "target_id": "va-form-tessellation",
             "reason": "同属可无限平铺的二维平面纹样，极易混为一谈",
             "focus": "周期重复纹样是独立图形单元隔空重复（留有底色间隙）；无缝镶嵌密铺是正负形严丝合缝咬合铺满整个平面、零空隙。"
+          },
+          {
+            "target_id": "va-form-fractal-recursive",
+            "reason": "两者都通过规则重复生成极具视觉吸引力的复杂图形",
+            "focus": "周期重复纹样以相同尺寸的单元等距平铺，节奏平稳可控；分形递归形态按自相似比例跨尺度无限嵌套缩放，充满数学神秘感与微观宇宙纵深。"
           }
         ],
         "pairs_with": [
@@ -8175,6 +8663,11 @@
             "target_id": "va-form-repeating-motif",
             "reason": "同属规律平铺纹样",
             "focus": "镶嵌密铺单元严丝合缝咬合铺满 100% 平面；周期重复纹样允许图形单元间保留底色间隙。"
+          },
+          {
+            "target_id": "va-form-geometric-pure",
+            "reason": "两者都依赖严谨数学几何法则组织画面空间",
+            "focus": "纯粹几何形态在留白画布上独立排布基本形；无缝镶嵌密铺（如埃舍尔/伊斯兰几何）要求图形边边咬合、零缝隙铺满整个平面，极致考验空间咬合巧思。"
           }
         ],
         "pairs_with": [
@@ -8236,6 +8729,11 @@
             "target_id": "va-tech-fine-line-ink",
             "reason": "同属单色手绘线条表现媒介",
             "focus": "素描排线有柔和灰阶颗粒与擦笔过渡，气质松弛草图化；精细钢笔线描墨黑锐利、全靠疏密交叉排线表达明暗，更精密锐利。"
+          },
+          {
+            "target_id": "va-tech-stippling-pointillism",
+            "reason": "两者都是单色手绘中通过微观笔触密度塑造立体明暗的素描技法",
+            "focus": "素描排线以平行与交叉直线段叠加灰度，流畅迅速、保留铅笔纸纹；点彩与针管点画彻底摒弃线条，仅靠成千上万枚圆点的疏密排列堆叠出极细腻的复古版画质感。"
           }
         ],
         "pairs_with": [
@@ -8302,6 +8800,11 @@
             "target_id": "va-tech-ink-wash",
             "reason": "同以水为媒介在纸面晕染",
             "focus": "水彩以多色透明矿/植物彩罩染为主，偏轻快清新；水墨以黑墨五色浓淡与飞白枯笔为主，偏东方写意气韵。"
+          },
+          {
+            "target_id": "va-tech-cel-shaded-anime",
+            "reason": "两者都常用于清透灵动的插画与动画美术表现",
+            "focus": "水彩湿画依赖水分自然晕染与柔和渗边；赛璐璐平涂强调锐利干净的硬边阴影切分与清透色相偏移，毫无水渍晕散。"
           }
         ],
         "pairs_with": [
@@ -8363,6 +8866,11 @@
             "target_id": "va-tech-gouache-acrylic",
             "reason": "同属可覆盖厚涂的浓郁绘画媒介",
             "focus": "油画厚涂带油润微光泽、慢干湿混过渡浑厚；水粉/哑光丙烯速干呈粉质纯哑光、色块更平整干爽。"
+          },
+          {
+            "target_id": "va-tech-ink-wash",
+            "reason": "两者都是高度依赖画材物理流变特性的大师级传统绘画技法",
+            "focus": "油画厚涂用刮刀和猪鬃笔堆砌出高耸立体颜料浮雕，厚重浓烈；水墨晕染让水与墨在宣纸纤维中自然渗透流淌，空灵轻逸、计白当黑。"
           }
         ],
         "pairs_with": [
@@ -8491,6 +8999,11 @@
             "target_id": "va-tech-watercolor",
             "reason": "同以水在纸面扩散晕染",
             "focus": "水墨重单色碳墨浓淡对比与枯笔飞白的速度张力；水彩重多色透明罩染与清新水痕。"
+          },
+          {
+            "target_id": "va-tech-oil-impasto",
+            "reason": "两者都是高度依赖画材物理流变特性的大师级传统绘画技法",
+            "focus": "油画厚涂用刮刀和猪鬃笔堆砌出高耸立体颜料浮雕，厚重浓烈；水墨晕染让水与墨在宣纸纤维中自然渗透流淌，空灵轻逸、计白当黑。"
           }
         ],
         "pairs_with": [
@@ -8557,6 +9070,11 @@
             "target_id": "va-tech-stippling-pointillism",
             "reason": "同属纯黑白针管笔高精密技法",
             "focus": "精细线描用连续交叉直线排线构建明暗；点彩用离散微小圆点密度构建细腻颗粒过渡。"
+          },
+          {
+            "target_id": "va-tech-copperplate-engraving",
+            "reason": "两者都以极致精密的细密线条刻画写实结构与复古博物细节",
+            "focus": "钢笔精细线描直接在纸面手绘排线，灵活自由；铜版雕刻蚀刻通过金属版凹槽压印出极具锐度的交叉网线与微妙压痕，自带百年典籍与钞票级精致权威感。"
           }
         ],
         "pairs_with": [
@@ -8618,6 +9136,11 @@
             "target_id": "va-tech-copperplate-engraving",
             "reason": "同属传统黑白版画技法，质感截然相反",
             "focus": "木刻版画粗犷厚重、大块纯黑配明显白刀痕；铜版蚀刻纤细如发丝、雕工极度精密典雅（如钞票纹路）。"
+          },
+          {
+            "target_id": "va-tech-screenprint",
+            "reason": "两者同属经典版画印刷技法，均以高度概括的强对比色块见长",
+            "focus": "木刻与麻胶版画依赖刻刀在硬板上留下的粗犷刀痕与黑白阳刻张力；丝网分色印刷依靠高饱和专色油墨层层叠印与锐利边缘，现代海报与波普感更强。"
           }
         ],
         "pairs_with": [
@@ -8679,6 +9202,11 @@
             "target_id": "va-tech-woodcut-linocut",
             "reason": "传统黑白版画中粗犷与精密的两极",
             "focus": "铜版雕刻纤细精密如钞票古籍；木刻版画粗犷豪放、刀味强烈。"
+          },
+          {
+            "target_id": "va-tech-fine-line-ink",
+            "reason": "两者都以极致精密的细密线条刻画写实结构与复古博物细节",
+            "focus": "钢笔精细线描直接在纸面手绘排线，灵活自由；铜版雕刻蚀刻通过金属版凹槽压印出极具锐度的交叉网线与微妙压痕，自带百年典籍与钞票级精致权威感。"
           }
         ],
         "pairs_with": [
@@ -8740,6 +9268,16 @@
             "target_id": "va-tech-flat-vector",
             "reason": "同样由锐利纯平色块构成画面",
             "focus": "丝网印刷强调分色套印叠色、哑光墨感与轻微手工错位；扁平矢量追求绝对像素级精确、零颗粒与屏幕纯洁度。"
+          },
+          {
+            "target_id": "va-tech-woodcut-linocut",
+            "reason": "两者同属经典版画印刷技法，均以高度概括的强对比色块见长",
+            "focus": "木刻与麻胶版画依赖刻刀在硬板上留下的粗犷刀痕与黑白阳刻张力；丝网分色印刷依靠高饱和专色油墨层层叠印与锐利边缘，现代海报与波普感更强。"
+          },
+          {
+            "target_id": "va-tech-mixed-collage",
+            "reason": "两者都常用于前卫杂志、音乐封面与独立出版物的实验视觉",
+            "focus": "丝网印刷画面平面统一、色彩由专色网版精准套印；剪贴拼贴把真实照片、旧报刊字条与撕纸边缘并置叠放并保留真实投影，荒诞且充满手作叛逆感。"
           }
         ],
         "pairs_with": [
@@ -8801,6 +9339,11 @@
             "target_id": "va-tech-fine-line-ink",
             "reason": "同为纯黑白高精密针管笔技法",
             "focus": "点彩完全由离散圆点疏密构成柔和雾感；精细线描由连续平行与交叉直线构成硬朗雕刻感。"
+          },
+          {
+            "target_id": "va-tech-pencil-sketch",
+            "reason": "两者都是单色手绘中通过微观笔触密度塑造立体明暗的素描技法",
+            "focus": "素描排线以平行与交叉直线段叠加灰度，流畅迅速、保留铅笔纸纹；点彩与针管点画彻底摒弃线条，仅靠成千上万枚圆点的疏密排列堆叠出极细腻的复古版画质感。"
           }
         ],
         "pairs_with": [
@@ -8862,6 +9405,11 @@
             "target_id": "va-tech-flat-vector",
             "reason": "同属高度平面化的图形构成技法",
             "focus": "剪贴拼贴强调异质材质碰撞、手撕边缘与纸片叠压投影；扁平矢量强调纯净无缝的纯数字几何色块。"
+          },
+          {
+            "target_id": "va-tech-screenprint",
+            "reason": "两者都常用于前卫杂志、音乐封面与独立出版物的实验视觉",
+            "focus": "丝网印刷画面平面统一、色彩由专色网版精准套印；剪贴拼贴把真实照片、旧报刊字条与撕纸边缘并置叠放并保留真实投影，荒诞且充满手作叛逆感。"
           }
         ],
         "pairs_with": [
@@ -8928,6 +9476,11 @@
             "target_id": "va-tech-mixed-collage",
             "reason": "同为平面图形组织技法",
             "focus": "扁平矢量统一纯粹；剪贴拼贴异质混搭、强调纸边厚度。"
+          },
+          {
+            "target_id": "va-tech-cel-shaded-anime",
+            "reason": "两者都采用清晰边界与极少色彩阶梯的扁平化上色方式",
+            "focus": "扁平矢量插画以几何贝塞尔色块为主、常弱化外轮廓线，偏现代商业图解；赛璐璐平涂保留精致彩色线稿与戏剧性 2–3 阶硬边光影切角，服务角色与情绪叙事。"
           }
         ],
         "pairs_with": [
@@ -8989,6 +9542,11 @@
             "target_id": "va-tech-photographic-capture",
             "reason": "高保真 PBR 三维渲染常与实拍照片难分彼此",
             "focus": "三维渲染拥有绝对受控的完美几何倒角、理想化无尘棚光与超现实微缩构图；光学摄影保留真实世界微小瑕疵、镜头呼吸与不可预测环境光。"
+          },
+          {
+            "target_id": "va-tech-isometric-diorama",
+            "reason": "两者都依托三维软件渲染具有触感的立体造型",
+            "focus": "3D 黏土/PBR 渲染泛指单体产品或抽象形体的材质光追表现；微缩立体等距盒景强调 30° 正交无畸变视角与悬浮方台剖面叙事，擅长一图讲清完整微缩生态。"
           }
         ],
         "pairs_with": [
@@ -9050,6 +9608,11 @@
             "target_id": "va-tech-3d-clay-pbr",
             "reason": "同属高度逼真的三维立体成像媒介",
             "focus": "光学摄影依托真实镜头景深与自然界微观不完美；三维渲染依托理想化几何模型与绝对可控的数字布光。"
+          },
+          {
+            "target_id": "va-style-studio-product-macro",
+            "reason": "两者都以真实光学镜头成像物理规律为核心基础",
+            "focus": "光学摄影表现技法涵盖景深、快门、焦外散景等通用摄影物理语言；极简商业棚拍静物是聚焦工业产品无影棚、精确控光与极简构图的特定商业摄影流派。"
           }
         ],
         "pairs_with": [
@@ -9066,6 +9629,551 @@
       ],
       "asset_ref": "specimen-va-tech-photographic-capture",
       "origin": "v2_added"
+    },
+    {
+      "id": "va-light-golden-hour",
+      "name": "黄金时刻暖斜阳",
+      "en_name": "Golden Hour",
+      "aliases": [
+        "Golden Hour",
+        "Magic Hour Warm Grazing Light"
+      ],
+      "entity_type": "lighting_shadow",
+      "dimension": "lighting",
+      "branch": "quality-atmosphere",
+      "taxonomy_path": [
+        "光影",
+        "光质与氛围"
+      ],
+      "origin": "v3_added",
+      "taxonomy_basis": "industry_convention",
+      "asset_status": "ready",
+      "asset_ref": "specimen-va-light-golden-hour",
+      "supports_subjects": false,
+      "summary": "日出后或日落前 30 分钟的低角度暖金斜射自然光：色温 2800K–3500K、拉长柔和投影、逆光边缘泛起琥珀色轮廓光，赋予人物、建筑与风景电影级温暖叙事氛围。",
+      "distinguishing_features": [
+        "太阳高度角极低（<12°），形成长而柔和的斜向投影与温暖高光过渡，零顶光生硬黑眼圈",
+        "暖琥珀主光（3000K）与天空浅冷青阴影自然形成微妙冷暖互补，画面自带胶片级通透感",
+        "发丝、树叶与玻璃边缘产生柔和暖金轮廓光（Rim Flare），情绪治愈且极具商业亲和力"
+      ],
+      "production_use_cases": [
+        "品牌生活方式广告、人像写真与旅行文旅主视觉",
+        "建筑外观黄昏渲染与汽车/户外产品情感大片",
+        "电影级暖调叙事封面与 AI 生图最常用自然光提示词"
+      ],
+      "facets": {
+        "contrast": "medium",
+        "density": "balanced",
+        "temperature": "warm",
+        "geometry": "organic",
+        "finish": "luminous"
+      },
+      "ai_invocation": {
+        "prompt": "Golden hour warm grazing sunlight: low-angle 3000K amber sun near the horizon casting long soft shadows, luminous golden rim light along silhouettes and edges, gentle warm atmospheric haze, natural filmic dynamic range, and subtle cool sky fill in shadow areas.",
+        "negative_guardrails": "禁止把整张画面刷成廉价橘黄色滤镜导致肤色发脏；高光保持暖金而暗部保留自然中性冷灰层次。",
+        "parameters": {
+          "color_temp": "2800K–3500K warm amber",
+          "sun_angle": "Low grazing (<12 deg)",
+          "shadows": "Long, soft-edged"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "va-light-blue-hour",
+            "reason": "两者都是摄影与电影中极具诗意辨识度的自然暮色光线",
+            "focus": "黄金时刻在日落前呈 3000K 暖金斜射光与拉长柔影，情绪温暖治愈；蓝调时刻在日落后呈 8000K 深钴蓝漫射天光，衬托室内暖灯形成沉静冷暖电影感。"
+          },
+          {
+            "target_id": "va-light-backlight-rim",
+            "reason": "两者都常利用低角度光源在主体边缘勾勒发光轮廓",
+            "focus": "逆光轮廓光强调光源位于主体正后方形成剪影与强高光边，不限色温；黄金时刻特指日出日落前后的暖金斜阳，兼顾正面柔暖受光与大气金雾。"
+          }
+        ],
+        "pairs_with": [
+          "va-style-film-analog",
+          "va-palette-terracotta-earth",
+          "va-comp-leading-lines"
+        ]
+      }
+    },
+    {
+      "id": "va-light-blue-hour",
+      "name": "蓝调时刻冷暮光",
+      "en_name": "Blue Hour",
+      "aliases": [
+        "Blue Hour",
+        "Twilight Ambient Cool Light"
+      ],
+      "entity_type": "lighting_shadow",
+      "dimension": "lighting",
+      "branch": "quality-atmosphere",
+      "taxonomy_path": [
+        "光影",
+        "光质与氛围"
+      ],
+      "origin": "v3_added",
+      "taxonomy_basis": "industry_convention",
+      "asset_status": "ready",
+      "asset_ref": "specimen-va-light-blue-hour",
+      "supports_subjects": false,
+      "summary": "日落后或日出前的短暂暮色漫射光（7000K–10000K）：天空呈深钴蓝与靛青色，与城市橱窗、路灯或室内 2700K 暖灯形成极具诗意与电影孤独感的冷暖双色平衡。",
+      "distinguishing_features": [
+        "无直射太阳硬影，整个环境浸润在均匀深邃的钴蓝/靛青漫射天光中，暗部仍有细腻层次",
+        "天然放大室内暖窗、霓虹招牌与车灯的琥珀色点光源，构成经典蓝橙电影对比",
+        "情绪沉静、克制、微带忧郁与高级感，适合夜景建筑、科技发布与都市电影感画面"
+      ],
+      "production_use_cases": [
+        "现代建筑夜景摄影、酒店与地产高端暮色外观图",
+        "都市电影感封面、科技硬件暗调发布海报",
+        "情绪人像、音乐专辑封面与沉浸式故事场景"
+      ],
+      "facets": {
+        "contrast": "medium",
+        "density": "balanced",
+        "temperature": "cool",
+        "geometry": "mixed",
+        "finish": "luminous"
+      },
+      "ai_invocation": {
+        "prompt": "Blue hour twilight ambient lighting: deep cobalt and indigo dusk sky (8000K cool diffuse light) with zero harsh sun shadows, balanced against glowing 2700K warm interior window lights and soft streetlamp pools, serene cinematic twilight atmosphere with crisp shadow detail.",
+        "negative_guardrails": "禁止把天空压成死黑一片（那就成了深夜而非蓝调时刻）；必须保留深靛蓝天空渐变与暖色人造光源的冷暖呼应。",
+        "parameters": {
+          "color_temp": "7500K–10000K cobalt sky",
+          "accent_light": "2700K warm practical lamps",
+          "mood": "Serene twilight"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "va-light-dual-multicolor",
+            "reason": "两者都擅长在画面中制造戏剧性的冷暖双色光影反差",
+            "focus": "双色凝胶光是人造棚拍/舞台打出的高饱和红蓝/青品红人工硬色光；蓝调时刻是自然天光深蓝与现实暖色实用灯（路灯/窗灯）形成的克制自然反差。"
+          },
+          {
+            "target_id": "va-light-golden-hour",
+            "reason": "两者都是摄影与电影中极具诗意辨识度的自然暮色光线",
+            "focus": "黄金时刻在日落前呈 3000K 暖金斜射光与拉长柔影，情绪温暖治愈；蓝调时刻在日落后呈 8000K 深钴蓝漫射天光，衬托室内暖灯形成沉静冷暖电影感。"
+          }
+        ],
+        "pairs_with": [
+          "va-palette-obsidian-amber",
+          "va-style-cinematic-teal-orange",
+          "va-comp-layering-perspective"
+        ]
+      }
+    },
+    {
+      "id": "va-style-studio-product-macro",
+      "name": "极简商业棚拍静物",
+      "en_name": "Minimal Studio Product Photography",
+      "aliases": [
+        "Minimal Studio Product Photography",
+        "Commercial Tabletop Macro"
+      ],
+      "entity_type": "visual_style",
+      "dimension": "style",
+      "branch": "photographic-visual",
+      "taxonomy_path": [
+        "视觉风格",
+        "摄影视觉"
+      ],
+      "origin": "v3_added",
+      "taxonomy_basis": "industry_convention",
+      "asset_status": "ready",
+      "asset_ref": "specimen-va-style-studio-product-macro",
+      "supports_subjects": true,
+      "summary": "以无缝柔光背景纸、精准控光高光带（Gradient Specular Strip）、干净接触阴影与微距材质锐度为核心的商业工业产品棚拍视觉（Apple / Dieter Rams / 旗舰硬件发布范式）。",
+      "distinguishing_features": [
+        "主体占据画面核心，背景为极简无缝渐变灰/纯白/深石墨无影棚，零杂乱环境道具干扰",
+        "金属倒角、玻璃曲面与磨砂外壳上呈现清晰可控的长条柔光箱高光反射，凸显精密工业公差",
+        "物体底部紧贴台面的深实接触阴影（Contact Shadow）配大范围柔和漫射环境影，真实稳重"
+      ],
+      "production_use_cases": [
+        "消费电子、腕表、香水、音频与智能硬件旗舰发布主视觉",
+        "高端电商品牌官网 Hero 图与工业设计作品集",
+        "需要极致材质可信度与高级克制感的商业广告"
+      ],
+      "facets": {
+        "contrast": "medium",
+        "density": "sparse",
+        "temperature": "neutral",
+        "geometry": "geometric",
+        "finish": "tactile"
+      },
+      "ai_invocation": {
+        "prompt": "Minimalist commercial studio product photography: hero industrial object centered on a seamless matte cyclorama backdrop, precision softbox gradient specular reflections along chamfered edges, crisp micro-texture sharpness, grounded soft contact shadow, clean zero-clutter luxury hardware aesthetic.",
+        "negative_guardrails": "禁止塞入无关花瓣/水花/廉价光效分散主体注意力；必须保留真实接触阴影防止产品像 P 上去的悬浮贴图。",
+        "parameters": {
+          "backdrop": "Seamless studio cyclorama",
+          "lighting": "Controlled strip softbox",
+          "focus": "Razor-sharp macro detail"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "va-style-film-analog",
+            "reason": "两者都是高真实度的摄影视觉语言",
+            "focus": "35mm 胶片摄影强调生活现场感、随机银盐颗粒与轻微色彩偏移；极简商业棚拍静物追求零杂物无影棚、精准柔光箱高光带与极致工业锐度。"
+          },
+          {
+            "target_id": "va-style-aerial-topdown",
+            "reason": "两者都通过极度克制的镜头控制把现实物体拍出设计感",
+            "focus": "商业棚拍静物以微距特写聚焦单一工业品的材质与倒角细节；高空航拍俯视以 90° 上帝视角把宏大地貌与城市压缩为抽象平面几何构图。"
+          },
+          {
+            "target_id": "va-tech-photographic-capture",
+            "reason": "两者都以真实光学镜头成像物理规律为核心基础",
+            "focus": "光学摄影表现技法涵盖景深、快门、焦外散景等通用摄影物理语言；极简商业棚拍静物是聚焦工业产品无影棚、精确控光与极简构图的特定商业摄影流派。"
+          }
+        ],
+        "pairs_with": [
+          "va-mat-brushed-metal",
+          "va-light-soft-diffused",
+          "va-comp-negative-space"
+        ],
+        "evolves_from": [],
+        "influences": []
+      }
+    },
+    {
+      "id": "va-style-aerial-topdown",
+      "name": "高空航拍几何俯视",
+      "en_name": "Aerial Drone Top-Down",
+      "aliases": [
+        "Aerial Drone Top-Down",
+        "90° Bird's-Eye Abstract Geometry"
+      ],
+      "entity_type": "visual_style",
+      "dimension": "style",
+      "branch": "photographic-visual",
+      "taxonomy_path": [
+        "视觉风格",
+        "摄影视觉"
+      ],
+      "origin": "v3_added",
+      "taxonomy_basis": "industry_convention",
+      "asset_status": "ready",
+      "asset_ref": "specimen-va-style-aerial-topdown",
+      "supports_subjects": true,
+      "summary": "以垂直 90° 上帝视角（Top-Down / Flat-Lay Drone）俯拍大地地貌、城市道路、海岸线或建筑群，将三维现实世界压缩为极具抽象美感与尺度震撼力的平面几何色块与肌理构图。",
+      "distinguishing_features": [
+        "镜头严格垂直向下（90° Nadir），消除地平线与天空，把现实地形转化为类现代抽象画的平面构成",
+        "利用道路、农田、海浪泡沫线与集装箱阵列形成强烈重复节奏、对角分割与自然色带对比",
+        "低角度斜阳在地面投下细长人影或树影，瞬间点明真实空间尺度与立体纵深"
+      ],
+      "production_use_cases": [
+        "品牌年度报告封面、ESG/地理气候专题与宏大叙事主视觉",
+        "城市规划、文旅目的地与科技基础设施宣传大图",
+        "高格调桌面壁纸、杂志跨页与抽象纹理背景"
+      ],
+      "facets": {
+        "contrast": "high",
+        "density": "balanced",
+        "temperature": "cool",
+        "geometry": "geometric",
+        "finish": "flat"
+      },
+      "ai_invocation": {
+        "prompt": "90-degree vertical top-down aerial drone photography: bird's-eye orthographic view transforming landscape/architecture/coastline into bold abstract geometric color blocks and rhythmic repeating lines, zero horizon, long crisp diagonal shadows revealing scale, high-resolution crisp natural texture.",
+        "negative_guardrails": "禁止拍成普通 45° 斜拍风景照（会失去上帝视角的平面抽象震撼力）；画面严禁出现地平线与天空。",
+        "parameters": {
+          "angle": "Strict 90° nadir top-down",
+          "composition": "Abstract flat-plane geometry",
+          "scale_cue": "Long cast shadows"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "va-style-bw-documentary",
+            "reason": "两者都以真实纪实摄影为媒介捕捉客观世界",
+            "focus": "黑白纪实摄影深入街头平视人物瞬间，依靠灰度反差传达人文叙事；高空航拍俯视抽离个体细节，以垂直几何色块与长影表达宏观空间秩序。"
+          },
+          {
+            "target_id": "va-style-studio-product-macro",
+            "reason": "两者都通过极度克制的镜头控制把现实物体拍出设计感",
+            "focus": "商业棚拍静物以微距特写聚焦单一工业品的材质与倒角细节；高空航拍俯视以 90° 上帝视角把宏大地貌与城市压缩为抽象平面几何构图。"
+          }
+        ],
+        "pairs_with": [
+          "va-comp-repetition-rhythm",
+          "va-comp-diagonal-tension",
+          "va-palette-nordic-mist"
+        ],
+        "evolves_from": [],
+        "influences": []
+      }
+    },
+    {
+      "id": "va-mat-holographic-foil",
+      "name": "全息镭射彩虹箔",
+      "en_name": "Holographic Iridescent Foil",
+      "aliases": [
+        "Holographic Iridescent Foil",
+        "Prismatic Metallic Film"
+      ],
+      "entity_type": "material_texture",
+      "dimension": "material",
+      "branch": "print-optical-grain",
+      "taxonomy_path": [
+        "材质与肌理",
+        "印刷与光学颗粒"
+      ],
+      "origin": "v3_added",
+      "taxonomy_basis": "industry_convention",
+      "asset_status": "ready",
+      "asset_ref": "specimen-va-mat-holographic-foil",
+      "supports_subjects": false,
+      "summary": "模拟微观光栅衍射膜与镭射烫印工艺的虹彩金属质感：随光线与视角流动在银白基底上折射出青蓝、粉紫、柠檬黄与薄荷绿的液态光谱高光，兼具防伪收藏感与潮流未来气质。",
+      "distinguishing_features": [
+        "以冷银/珠光白为底层反射基质，叠加斜向流动的窄带彩虹光谱（青→紫→粉→金）而非均匀涂色",
+        "常用于局部烫印徽章、限量卡片边框、实体黑胶封套或高光字体点缀，自带稀缺与数字未来辨识度",
+        "与纯色烫金箔（单色金属反光）不同，全息镭射在明暗转折处呈现多光谱色散渐变"
+      ],
+      "production_use_cases": [
+        "潮牌包装、限量实体卡片、音乐节海报与黑胶唱片封套",
+        "Web3 / AI 科技峰会视觉、会员身份勋章与数字藏品",
+        "Y2K 千禧未来风格与时尚美妆联名主视觉"
+      ],
+      "facets": {
+        "contrast": "high",
+        "density": "balanced",
+        "temperature": "cool",
+        "geometry": "mixed",
+        "finish": "luminous"
+      },
+      "ai_invocation": {
+        "prompt": "Holographic iridescent foil surface material: metallic silver-pearl diffraction film refracting crisp diagonal prismatic bands of cyan, magenta, violet, and pale gold with specular sheen and subtle micro-etched sheen texture, luxury collector-grade foil stamping finish.",
+        "negative_guardrails": "禁止做成低俗高饱和彩虹条纹背景铺满全屏导致文字无法阅读；镭射箔需保留银灰中性高光基底并控制使用面积。",
+        "parameters": {
+          "base": "Silver-pearl metallic film",
+          "spectrum": "Prismatic cyan/violet/gold",
+          "usage": "Accent foil / badges / edges"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "va-mat-metallic-foil",
+            "reason": "两者都属于高端印刷与包装中的金属反射烫印工艺肌理",
+            "focus": "传统烫金金属箔呈单一纯粹的金/银/铜单色镜面反光，气质典雅稳重；全息镭射箔通过微观光栅衍射折射出青紫金多光谱虹彩，气质潮流未来。"
+          },
+          {
+            "target_id": "va-mat-mirror-chrome",
+            "reason": "两者都具备高反射率的液态金属光泽与未来感",
+            "focus": "镜面液态镀铬忠实反射周围环境色彩与高对比明暗扭曲；全息镭射箔自带独立于环境的彩虹衍射光谱带，偏平面薄膜与包装装饰质感。"
+          }
+        ],
+        "pairs_with": [
+          "va-style-y2k-chrome",
+          "va-mat-mirror-chrome",
+          "va-palette-cyber-acid"
+        ]
+      }
+    },
+    {
+      "id": "va-mat-crt-chromatic",
+      "name": "CRT 扫描线与光学色散",
+      "en_name": "CRT Scanline & Chromatic Aberration",
+      "aliases": [
+        "CRT Scanline & Chromatic Aberration",
+        "Analog Signal Optical Grain"
+      ],
+      "entity_type": "material_texture",
+      "dimension": "material",
+      "branch": "print-optical-grain",
+      "taxonomy_path": [
+        "材质与肌理",
+        "印刷与光学颗粒"
+      ],
+      "origin": "v3_added",
+      "taxonomy_basis": "industry_convention",
+      "asset_status": "ready",
+      "asset_ref": "specimen-va-mat-crt-chromatic",
+      "supports_subjects": false,
+      "summary": "还原复古阴极射线管显示器与老式模拟信号光学的肌理层：均匀细腻的水平磷光扫描线、高光边缘 1–2px 红青 RGB 色散偏移（Chromatic Aberration）与微微泛光的屏幕辉光（Phosphor Bloom）。",
+      "distinguishing_features": [
+        "细腻的等距水平扫描线与隐约 RGB 亚像素磷光栅格，赋予纯数字画面强烈的硬件物理媒介感",
+        "高对比轮廓边缘出现克制的红/青通道错位色散与轻微暗角（Vignette），模拟老镜头或显像管边缘畸变",
+        "暗底上的亮色字符自带轻微磷光辉晕（Halation/Bloom），瞬间建立复古科幻、黑客终端或独立游戏氛围"
+      ],
+      "production_use_cases": [
+        "复古科幻电影片头、合成波音乐封面与像素/独立游戏界面",
+        "极客开发者视觉、赛博终端主题与实验艺术海报",
+        "营造模拟录像带（VHS）与旧显示器记忆感的怀旧视觉"
+      ],
+      "facets": {
+        "contrast": "high",
+        "density": "dense",
+        "temperature": "cool",
+        "geometry": "geometric",
+        "finish": "luminous"
+      },
+      "ai_invocation": {
+        "prompt": "CRT scanline and optical chromatic aberration texture overlay: fine horizontal phosphor scanlines, subtle 1–2px red/cyan RGB channel edge fringing, gentle phosphor bloom around bright highlights, and faint curved-glass vignette evoking vintage analog monitors.",
+        "negative_guardrails": "禁止把色散错位拉得超过 5px 或把扫描线调得过黑导致画面像故障坏屏无法辨认主体；保持克制光学质感。",
+        "parameters": {
+          "scanlines": "Fine horizontal 2–3px pitch",
+          "aberration": "1–2px RGB edge split",
+          "glow": "Subtle phosphor halation"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "va-mat-film-grain",
+            "reason": "两者都是赋予数字画面复古物理媒介感的光学肌理层",
+            "focus": "35mm 银盐胶片颗粒呈随机有机颗粒分布，唤起暗房化学冲洗记忆；CRT 扫描线与色散呈规则水平磷光栅格与 RGB 边缘错位，唤起复古电子显像管记忆。"
+          },
+          {
+            "target_id": "va-mat-risograph-halftone",
+            "reason": "两者都通过色彩通道轻微错位与规则纹理制造独特媒介风格",
+            "focus": "孔版网点叠印来自实体油墨滚筒套印偏位，呈纸面哑光网点；CRT 色散来自电子束与发光荧光粉，呈暗底自发光扫描线与红青光晕。"
+          }
+        ],
+        "pairs_with": [
+          "va-style-synthwave-grid",
+          "va-style-pixel-16bit",
+          "va-style-cyberpunk"
+        ]
+      }
+    },
+    {
+      "id": "va-tech-cel-shaded-anime",
+      "name": "赛璐璐日式平涂技法",
+      "en_name": "Cel-Shaded Anime Flat-Light",
+      "aliases": [
+        "Cel-Shaded Anime Flat-Light",
+        "Hard-Edge 2-Tone Anime Rendering"
+      ],
+      "entity_type": "rendering_technique",
+      "dimension": "technique",
+      "branch": "digital-3d-photo",
+      "taxonomy_path": [
+        "图像表现技法",
+        "数字、三维与摄影"
+      ],
+      "origin": "v3_added",
+      "taxonomy_basis": "industry_convention",
+      "asset_status": "ready",
+      "asset_ref": "specimen-va-tech-cel-shaded-anime",
+      "supports_subjects": false,
+      "summary": "源自传统手绘赛璐璐动画片的硬边分层上色技法：清晰纤细的轮廓线、2–3 阶锐利切分的明暗色块（无模糊软笔刷渐变）、高饱和清透天空与戏剧性高光边缘切角。",
+      "distinguishing_features": [
+        "明暗交界线采用利落硬边切分（Hard Shadow Cutoff），仅用受光面、暗部色与边缘高光 3 层塑造立体感",
+        "轮廓线精致均匀且在逆光处融入彩色线稿（Colored Lineart），画面比美式粗黑描边更轻盈通透",
+        "暗部阴影绝不混黑变脏，而是偏向冷紫/钴蓝/群青等高纯度环境反射色，色彩极具空气感"
+      ],
+      "production_use_cases": [
+        "日式二次元动画分镜、轻小说封面与游戏角色立绘",
+        "青年向科技/消费品牌联名插画与独立游戏美术（Persona / 新海诚光影系）",
+        "需要极强情绪感染力与角色辨识度的故事插画"
+      ],
+      "facets": {
+        "contrast": "high",
+        "density": "balanced",
+        "temperature": "cool",
+        "geometry": "mixed",
+        "finish": "flat"
+      },
+      "ai_invocation": {
+        "prompt": "Japanese cel-shaded anime rendering technique: crisp clean colored lineart, sharp hard-edge two-tone shadow cutoffs without muddy soft airbrush gradients, cool violet-blue shadow tints, luminous crisp rim highlights, and airy translucent sky light.",
+        "negative_guardrails": "禁止用脏灰软笔刷过度涂抹明暗过渡（会变成油腻半厚涂而非赛璐璐）；阴影色必须保持清透色相偏移而非加黑。",
+        "parameters": {
+          "shading": "2–3 step hard-edge cel cut",
+          "lineart": "Fine clean colored lines",
+          "shadow_tint": "Cool blue/violet shift"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "va-tech-flat-vector",
+            "reason": "两者都采用清晰边界与极少色彩阶梯的扁平化上色方式",
+            "focus": "扁平矢量插画以几何贝塞尔色块为主、常弱化外轮廓线，偏现代商业图解；赛璐璐平涂保留精致彩色线稿与戏剧性 2–3 阶硬边光影切角，服务角色与情绪叙事。"
+          },
+          {
+            "target_id": "va-tech-watercolor",
+            "reason": "两者都常用于清透灵动的插画与动画美术表现",
+            "focus": "水彩湿画依赖水分自然晕染与柔和渗边；赛璐璐平涂强调锐利干净的硬边阴影切分与清透色相偏移，毫无水渍晕散。"
+          }
+        ],
+        "pairs_with": [
+          "va-light-golden-hour",
+          "va-palette-warm-cool-contrast",
+          "va-form-variable-calligraphic"
+        ]
+      }
+    },
+    {
+      "id": "va-tech-isometric-diorama",
+      "name": "微缩立体等距盒景渲染",
+      "en_name": "Isometric 3D Miniature Diorama",
+      "aliases": [
+        "Isometric 3D Miniature Diorama",
+        "Cutaway Toy-Scale 3D Render"
+      ],
+      "entity_type": "rendering_technique",
+      "dimension": "technique",
+      "branch": "digital-3d-photo",
+      "taxonomy_path": [
+        "图像表现技法",
+        "数字、三维与摄影"
+      ],
+      "origin": "v3_added",
+      "taxonomy_basis": "industry_convention",
+      "asset_status": "ready",
+      "asset_ref": "specimen-va-tech-isometric-diorama",
+      "supports_subjects": false,
+      "summary": "将房间、城市街区、工厂流程或产品生态压缩在一块悬浮方台/剖面盒中的等距 3D 微缩场景渲染：30° 正交无透视畸变视角、玩具级微圆角体块、柔光全局照明与细腻小物件叙事。",
+      "distinguishing_features": [
+        "采用严格等距正交相机（无近大远小畸变），场景切片整齐悬浮于纯色背景中央，像可把玩的微缩建筑模型",
+        "所有硬边缘带 2–4% 柔和倒角（Bevel）捕获细微高光，搭配柔和全局光（GI）与环境光遮蔽（AO）",
+        "擅长用一帧画面完整讲清一个多步骤空间故事或产品生态全貌，趣味性与信息密度兼得"
+      ],
+      "production_use_cases": [
+        "科技产品官网功能生态图、SaaS 场景插画与年度总结页",
+        "游戏地图关卡预览、盲盒/潮玩微缩场景与城市文旅插画",
+        "复杂业务流程、供应链或智慧园区的一图读懂立体图解"
+      ],
+      "facets": {
+        "contrast": "medium",
+        "density": "dense",
+        "temperature": "warm",
+        "geometry": "geometric",
+        "finish": "tactile"
+      },
+      "ai_invocation": {
+        "prompt": "Isometric 3D miniature diorama rendering: floating square cutaway room/scene tile viewed from strict 30-degree orthographic isometric camera, soft beveled toy-scale geometry, warm global illumination with soft ambient occlusion shadows, matte clay-and-plastic tactile shaders on a clean solid background.",
+        "negative_guardrails": "禁止使用广角强透视破坏等距盒景的工整积木感；边缘避免锋利零倒角导致廉价低模塑料感。",
+        "parameters": {
+          "camera": "Orthographic 30° isometric",
+          "base": "Floating cutaway square tile",
+          "shading": "Soft GI + AO + beveled edges"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "va-tech-3d-clay-pbr",
+            "reason": "两者都依托三维软件渲染具有触感的立体造型",
+            "focus": "3D 黏土/PBR 渲染泛指单体产品或抽象形体的材质光追表现；微缩立体等距盒景强调 30° 正交无畸变视角与悬浮方台剖面叙事，擅长一图讲清完整微缩生态。"
+          },
+          {
+            "target_id": "va-style-isometric-technical",
+            "reason": "两者都严格遵循 30° 等距轴测投影几何视角",
+            "focus": "等距技术矢量属于二维平面矢量线条与平涂色块，轻盈适合技术架构图；微缩等距盒景是三维全局光照渲染，具备真实柔和投影、倒角高光与玩具级微缩质感。"
+          }
+        ],
+        "pairs_with": [
+          "va-style-isometric-technical",
+          "va-mat-matte-clay",
+          "va-light-soft-diffused"
+        ]
+      }
     }
   ]
 }

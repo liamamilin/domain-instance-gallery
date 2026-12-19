@@ -1,6 +1,6 @@
 {
   "gallery_id": "visual-aesthetics",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "usage": "将本文件中的 prompt 批量投喂至任意图像生成模型（如 Imagen / Flux / Midjourney），按 target_file 路径（assets/raster/<id>.png 或 <id>-<subject>.png）落盘后，前端将自动加载真实图片并替代待补光栅卡片。",
   "pending_count": 28,
   "total_images_needed": 66,
