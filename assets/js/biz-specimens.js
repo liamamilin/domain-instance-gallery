@@ -37,7 +37,11 @@
     `;
   }
 
+  let svgUid = 0;
+
   function flywheelSvg(nodes, centerTop, centerSub, accent = '#1D4ED8', soft = '#DBEAFE') {
+    const uid = ++svgUid;
+    const mid = `biz-arr-${uid}`;
     const pos = [
       [160, 26],
       [256, 76],
@@ -47,15 +51,15 @@
     return `
       <svg class="biz-svg" viewBox="0 0 320 148" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <marker id="biz-arr-${accent.slice(1)}" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <marker id="${mid}" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
             <path d="M0,1 L7,4 L0,7 Z" fill="${accent}"/>
           </marker>
         </defs>
         <ellipse cx="160" cy="76" rx="92" ry="46" fill="none" stroke="${soft}" stroke-width="8"/>
-        <path d="M202,34 A92,46 0 0,1 248,62" fill="none" stroke="${accent}" stroke-width="2" marker-end="url(#biz-arr-${accent.slice(1)})"/>
-        <path d="M244,94 A92,46 0 0,1 200,118" fill="none" stroke="${accent}" stroke-width="2" marker-end="url(#biz-arr-${accent.slice(1)})"/>
-        <path d="M118,118 A92,46 0 0,1 72,90" fill="none" stroke="${accent}" stroke-width="2" marker-end="url(#biz-arr-${accent.slice(1)})"/>
-        <path d="M76,58 A92,46 0 0,1 120,34" fill="none" stroke="${accent}" stroke-width="2" marker-end="url(#biz-arr-${accent.slice(1)})"/>
+        <path d="M202,34 A92,46 0 0,1 248,62" fill="none" stroke="${accent}" stroke-width="2" marker-end="url(#${mid})"/>
+        <path d="M244,94 A92,46 0 0,1 200,118" fill="none" stroke="${accent}" stroke-width="2" marker-end="url(#${mid})"/>
+        <path d="M118,118 A92,46 0 0,1 72,90" fill="none" stroke="${accent}" stroke-width="2" marker-end="url(#${mid})"/>
+        <path d="M76,58 A92,46 0 0,1 120,34" fill="none" stroke="${accent}" stroke-width="2" marker-end="url(#${mid})"/>
         <rect x="118" y="56" width="84" height="40" rx="6" fill="${soft}" stroke="${accent}" stroke-width="1"/>
         <text x="160" y="73" text-anchor="middle" font-size="10.5" font-weight="800" fill="${accent}">${esc(centerTop)}</text>
         <text x="160" y="87" text-anchor="middle" font-size="8" font-weight="600" fill="#334155">${esc(centerSub)}</text>
@@ -73,6 +77,8 @@
   }
 
   function flowChainSvg(steps, subLabel, accent = '#1D4ED8', soft = '#DBEAFE') {
+    const uid = ++svgUid;
+    const mid = `biz-ch-${uid}`;
     const n = steps.length;
     const w = n === 3 ? 86 : 66;
     const gap = n === 3 ? 16 : 10;
@@ -81,7 +87,7 @@
     return `
       <svg class="biz-svg" viewBox="0 0 320 148" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <marker id="biz-ch-${accent.slice(1)}" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <marker id="${mid}" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
             <path d="M0,1 L7,4 L0,7 Z" fill="${accent}"/>
           </marker>
         </defs>
@@ -96,7 +102,7 @@
               <text x="${x + w / 2}" y="83" text-anchor="middle" font-size="7.2" fill="#64748B">${esc(st.s || '')}</text>
               ${
                 !isLast
-                  ? `<line x1="${x + w + 2}" y1="62" x2="${x + w + gap - 3}" y2="62" stroke="${accent}" stroke-width="1.6" marker-end="url(#biz-ch-${accent.slice(1)})"/>`
+                  ? `<line x1="${x + w + 2}" y1="62" x2="${x + w + gap - 3}" y2="62" stroke="${accent}" stroke-width="1.6" marker-end="url(#${mid})"/>`
                   : ''
               }
             `;

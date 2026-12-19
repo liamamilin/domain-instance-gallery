@@ -352,7 +352,7 @@ BIZ_ITEMS_PART2 = [
             "negative_guardrails": "禁止靠承诺“日更 3000 字”透支主理人精力；一旦内容质量注水，次年续费率会断崖式跌破 30%。",
             "parameters": {"math": "1,000 True Fans × Annual Fee", "margin": "90%+ zero marginal copy cost"},
         },
-        "pairs_with": ["biz-prc-paywall-metered", "biz-act-annual-lock", "biz-prc-decoy-pricing"],
+        "pairs_with": ["biz-prc-paywall-metered", "biz-act-annual-lock", "biz-mod-cohort-course", "biz-prc-decoy-pricing"],
         "focus_note": "免费旗帜内容建信任，年费会员沉淀高毛利稀缺洞察与筛选力",
         "risk_note": "反模式预警：陷入高频凑字数更新透支主理人，会导致次年续费率雪崩。",
     },

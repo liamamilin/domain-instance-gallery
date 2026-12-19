@@ -2802,6 +2802,7 @@
         "pairs_with": [
           "biz-prc-paywall-metered",
           "biz-act-annual-lock",
+          "biz-mod-cohort-course",
           "biz-prc-decoy-pricing"
         ]
       },

@@ -18,7 +18,7 @@
   const STUDIO_PRESETS = {
     'ai-saas-launch': {
       label: 'AI SaaS 全栈产品启动包',
-      desc: '瑞士极简视觉 + UX 微文案 + SaaS 界面 + 产物工作台',
+      desc: '瑞士极简 + SaaS 界面 + 产物工作台 + 混合额度定价',
       projectTitle: 'AI SaaS 全栈产品 MVP 蓝图',
       ids: [
         'va-style-swiss-international',
@@ -28,6 +28,7 @@
         'ui-style-minimal-saas',
         'viz-cmp-bullet',
         'dpf-ai-chat-artifact',
+        'biz-prc-hybrid-credit',
       ],
     },
     'exec-strategy-deck': {
@@ -71,7 +72,7 @@
     },
     'data-growth-ops': {
       label: '数据增长与 AI FinOps 套件',
-      desc: '模块化网格 + 坦诚直给 + 高密工作台 + 成本与灰度',
+      desc: '模块化网格 + 高密工作台 + 成本治理 + AI 毛利护栏',
       projectTitle: 'AI 成本治理与灰度发布运维台',
       ids: [
         'va-comp-swiss-modular-grid',
@@ -80,6 +81,7 @@
         'viz-cmp-forecast-band',
         'dpf-ana-cost-finops',
         'dpf-wfl-feature-flags',
+        'biz-eco-gross-margin-ai',
       ],
     },
     'personal-ai-learning': {
@@ -274,7 +276,22 @@
       );
     }
 
-    // 6. Instruction dilution when stack exceeds 10 items
+    // 6. Module 08 commercial anti-pattern red flag or LTD + AI compute clash
+    const bizAnti = items.filter((it) => it._moduleId === 'business-and-growth' && it.branch === 'anti-patterns');
+    if (bizAnti.length > 0) {
+      warnings.push(
+        `跨模块商业反模式红牌：项目栈中包含了商业排雷反模式（${bizAnti.map((x) => x.name).join(' / ')}），请移除后再生成正式项目 Brief。`
+      );
+    }
+    const hasLtd = idSet.has('biz-prc-lifetime-ltd');
+    const hasHeavyAi = items.some((it) => it._moduleId === 'digital-product-forms' && it.dimension === 'ai-agent');
+    if (hasLtd && hasHeavyAi) {
+      warnings.push(
+        '跨模块毛利冲突：为 AI 智能体类高算力产品采用「早鸟买断制（LTD）」极易引发负毛利负债，建议改为「基础订阅 + 额度包混合制」或强制 BYOK。'
+      );
+    }
+
+    // 7. Instruction dilution when stack exceeds 10 items
     if (items.length > 10) {
       warnings.push(
         `指令稀释提醒：当前跨模块已选 ${items.length} 条规范，单次喂给 AI 容易触发注意力分散，建议收敛至 5–8 条核心锚点。`

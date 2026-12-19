@@ -50,6 +50,7 @@ python3 -m http.server 8080
 - [界面与交互领域确界与覆盖契约](docs/ui-and-interaction-contract.md)
 - [信息可视化领域确界与覆盖契约](docs/information-visualization-contract.md)
 - [数字产品形态领域确界与覆盖契约](docs/digital-product-forms-contract.md)
-- [七大模块目录](galleries/catalog.json)
+- [商业模式、定价与增长飞轮领域确界与覆盖契约](docs/business-and-growth-contract.md)
+- [八大模块目录](galleries/catalog.json)
 - [视觉美学数据与资产清单](galleries/visual-aesthetics/items.json)
 - [待补光栅批量生成配方](galleries/visual-aesthetics/batch-raster-recipes.json)
