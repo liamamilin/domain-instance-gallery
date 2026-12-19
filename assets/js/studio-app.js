@@ -13,12 +13,13 @@
     { id: 'information-visualization', globalKey: '__VIZ_GALLERY_DATA__', entry: '../information-visualization/index.html' },
     { id: 'digital-product-forms', globalKey: '__DPF_GALLERY_DATA__', entry: '../digital-product-forms/index.html' },
     { id: 'business-and-growth', globalKey: '__BIZ_GALLERY_DATA__', entry: '../business-and-growth/index.html' },
+    { id: 'experimentation-and-evidence', globalKey: '__EXP_GALLERY_DATA__', entry: '../experimentation-and-evidence/index.html' },
   ];
 
   const STUDIO_PRESETS = {
     'ai-saas-launch': {
       label: 'AI SaaS 全栈产品启动包',
-      desc: '瑞士极简 + SaaS 界面 + 产物工作台 + 混合额度定价',
+      desc: '瑞士极简 + SaaS 界面 + 产物工作台 + 混合额度定价 + OEC 护栏',
       projectTitle: 'AI SaaS 全栈产品 MVP 蓝图',
       ids: [
         'va-style-swiss-international',
@@ -29,6 +30,7 @@
         'viz-cmp-bullet',
         'dpf-ai-chat-artifact',
         'biz-prc-hybrid-credit',
+        'exp-met-oec-guardrail',
       ],
     },
     'exec-strategy-deck': {
@@ -72,7 +74,7 @@
     },
     'data-growth-ops': {
       label: '数据增长与 AI FinOps 套件',
-      desc: '模块化网格 + 高密工作台 + 成本治理 + AI 毛利护栏',
+      desc: '模块化网格 + 高密工作台 + 成本治理 + AI 毛利护栏 + CUPED 降噪',
       projectTitle: 'AI 成本治理与灰度发布运维台',
       ids: [
         'va-comp-swiss-modular-grid',
@@ -82,6 +84,7 @@
         'dpf-ana-cost-finops',
         'dpf-wfl-feature-flags',
         'biz-eco-gross-margin-ai',
+        'exp-onl-cuped-variance',
       ],
     },
     'personal-ai-learning': {
@@ -291,7 +294,21 @@
       );
     }
 
-    // 7. Instruction dilution when stack exceeds 10 items
+    // 7. Module 09 statistical trap red flag & two-sided marketplace spillover clash
+    const expTraps = items.filter((it) => it._moduleId === 'experimentation-and-evidence' && it.dimension === 'biases-traps');
+    if (expTraps.length > 0) {
+      warnings.push(
+        `跨模块统计陷阱红牌：项目栈中包含了统计排雷陷阱（${expTraps.map((x) => x.name).join(' / ')}），请移除后再生成正式项目 Brief。`
+      );
+    }
+    const hasMarketplace = idSet.has('biz-mod-two-sided-market') || idSet.has('biz-mod-managed-market');
+    if (hasMarketplace && idSet.has('exp-onl-ab-classic')) {
+      warnings.push(
+        '跨模块串扰冲突：为「双边撮合/托管平台」直接采用按用户分流的「经典随机 A/B 实验」会破坏 SUTVA 独立性假设并产生供需串扰，建议改用「时间切片反转实验（Switchback）」或「地理聚类分流」。'
+      );
+    }
+
+    // 8. Instruction dilution when stack exceeds 10 items
     if (items.length > 10) {
       warnings.push(
         `指令稀释提醒：当前跨模块已选 ${items.length} 条规范，单次喂给 AI 容易触发注意力分散，建议收敛至 5–8 条核心锚点。`

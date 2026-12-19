@@ -1,0 +1,487 @@
+{
+  "gallery_id": "experimentation-and-evidence",
+  "version": "3.0.0",
+  "asset_count": 60,
+  "assets": [
+    {
+      "asset_ref": "specimen-exp-onl-ab-classic",
+      "item_id": "exp-onl-ab-classic",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：样本量不足致假阴性、中途偷窥 p 值致假阳性飙升、或双边网络串扰违背独立性。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-multivariate",
+      "item_id": "exp-onl-multivariate",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：因子过多切碎流量导致统计功效崩塌，或未做多重检验校正把噪声当交互效应。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-stratified",
+      "item_id": "exp-onl-stratified",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：分层过细导致每层仅剩 1–2 个样本，或误用实验后变量分层引入对撞偏差。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-cluster-geo",
+      "item_id": "exp-onl-cluster-geo",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：误按用户数而非聚类数计算标准误（严重伪显著），或跨城流动仍造成边界串扰。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-switchback",
+      "item_id": "exp-onl-switchback",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：效应存在跨时间片长期遗留（Carryover），或未剔除切换窗口内的在途订单污染。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-cuped-variance",
+      "item_id": "exp-onl-cuped-variance",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：协变量混入实验后数据破坏无偏性，或纯新客场景无历史基线可利用。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-canary-rollout",
+      "item_id": "exp-onl-canary-rollout",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：把不同放量比例（1% 与 50%）的跨天数据直接合并聚合，触发辛普森悖论翻转方向。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-holdout-longterm",
+      "item_id": "exp-onl-holdout-longterm",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：留出组因未获关键 Bug 修复而自然流失，或跨期过长导致旧代码维护失真。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-mab-bandit",
+      "item_id": "exp-onl-mab-bandit",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：核心指标反馈延迟过长（如月留存），或把动态倾斜后的原始均值当成无偏因果效应。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-sequential-test",
+      "item_id": "exp-onl-sequential-test",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：虽然避免了统计偷窥膨胀，但若第 1–2 天即停机仍会漏掉工作日/周末周期与新奇衰减。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-aa-sanity",
+      "item_id": "exp-onl-aa-sanity",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：只做过一次 A/A 就一劳永逸，忽略后续新埋点、机器人流量或客户端异步加载引入的 SRM。"
+    },
+    {
+      "asset_ref": "specimen-exp-onl-interleaving",
+      "item_id": "exp-onl-interleaving",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：只测出点击偏好却漏掉“高点击低转化/标题党”伤害，未接后续 A/B 测绝对业务收益。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-did",
+      "item_id": "exp-cau-did",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：干预前两组走势本就不平行（违背平行趋势），或实验组同期叠加了其他独有活动干扰。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-synth-control",
+      "item_id": "exp-cau-synth-control",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：供体池被溢出污染、事前拟合差，或被干预单元体量处于供体池凸包之外。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-rdd",
+      "item_id": "exp-cau-rdd",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：用户可精准刷分/凑单越过阈值导致两侧人群失衡，或将门槛局域效应错误外推至全盘。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-iv-instrument",
+      "item_id": "exp-cau-iv-instrument",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：工具变量违反排他性（直接影响了结果），或拉动率太弱（F < 10）导致估计剧烈失真。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-its-time",
+      "item_id": "exp-cau-its-time",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：干预同期发生大盘/节假日/竞品外部事件，或未校正时间序列自相关导致假显著。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-dag-backdoor",
+      "item_id": "exp-cau-dag-backdoor",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：图中遗漏了关键未观测混淆因子（Unmeasured Confounder），导致后门路径并未真正阻断。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-psm-matching",
+      "item_id": "exp-cau-psm-matching",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：存在未观测到的内在意愿混淆因子，或两组倾向得分几乎不重叠导致强行外推。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-cohort-analysis",
+      "item_id": "exp-cau-cohort-analysis",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：混入渠道结构变化误当产品改进，或拿未跑满周期的右删失新批次直接做同比。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-uplift-hte",
+      "item_id": "exp-cau-uplift-hte",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：事后随意切分几十个维度寻找偶然显著子群（数据挖矿），在复现实验中立刻归零。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-mmm-media",
+      "item_id": "exp-cau-mmm-media",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：多渠道在旺季同步加投造成严重多重共线性，且缺乏地理增粉实验先验校准。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-placebo-test",
+      "item_id": "exp-cau-placebo-test",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：挑选了其实会受间接溢出影响的伪负对照指标，或未报告失败的安慰剂结果。"
+    },
+    {
+      "asset_ref": "specimen-exp-cau-meta-synthesis",
+      "item_id": "exp-cau-meta-synthesis",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：纳入研究存在严重发表偏倚（失败实验未公开）或混入低质量有偏研究污染汇总均值。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-think-aloud",
+      "item_id": "exp-qul-think-aloud",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：招募了非目标用户（如同事亲友）、主持人忍不住给提示，或把可用性当成付费意愿。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-five-second",
+      "item_id": "exp-qul-five-second",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：测试前剧透产品背景破坏陌生感，或拿首屏印象代替深层工作流可用性验证。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-tree-card-sort",
+      "item_id": "exp-qul-tree-card-sort",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：树形测试任务文案泄露了精确菜单原词，造成虚假的 95% 高直达率。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-diary-study",
+      "item_id": "exp-qul-diary-study",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：打卡提醒过于频繁人为制造了假活跃（霍桑效应），或中途退组导致幸存者偏差。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-contextual-inquiry",
+      "item_id": "exp-qul-contextual-inquiry",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：只看 1–2 个极端特例就过度定制，或观察者不断打断引导破坏真实工作流。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-session-replay",
+      "item_id": "exp-qul-session-replay",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：只挑极端报错录像以偏概全，或未做前端 PII 脱敏引发严重隐私合规事故。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-mom-test",
+      "item_id": "exp-qul-mom-test",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：忍不住提前推销点子诱发礼貌性赞美，或只访谈了熟人/同行而非真实付费决策人。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-fake-door",
+      "item_id": "exp-qul-fake-door",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：仅测出“标题党点击好奇心”而非长期复购价值，或频繁假门引发老用户信任反噬。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-wizard-of-oz",
+      "item_id": "exp-qul-wizard-of-oz",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：幕后人工质量远超后续真实算法上限（过度承诺），导致自动化上线后体验断崖下跌。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-van-westendorp",
+      "item_id": "exp-qul-van-westendorp",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：问卷仅测口头意愿存在假设偏差（Hypothetical Bias），且全新无参照品类受访者无心理锚点。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-kano-survey",
+      "item_id": "exp-qul-kano-survey",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：功能描述抽象难懂或题量过大引发答题疲劳，导致大量需求错误堆积在“无差异型”。"
+    },
+    {
+      "asset_ref": "specimen-exp-qul-pre-mortem",
+      "item_id": "exp-qul-pre-mortem",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：事前未真正落盘锁死成功/放弃标准，看到不利数据后又临时找借口修改评估口径。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-power-mde",
+      "item_id": "exp-met-power-mde",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：低估真实指标方差（如忽视集群相关性或长尾分布）导致严重低估所需样本量。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-frequentist-ci",
+      "item_id": "exp-met-frequentist-ci",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：将 p 值误读为“B 胜出概率”、将不显著误读为“零伤害”，或中途反复偷窥破坏 I 类错误率。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-bayesian-prob",
+      "item_id": "exp-met-bayesian-prob",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：人为挑选过于乐观的主观先验操纵后验，或用平坦先验频繁偷看提前停机导致高错误率。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-multiple-fdr",
+      "item_id": "exp-met-multiple-fdr",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：只对最终写进报告的 3 个指标做校正，却隐藏了后台其实筛选过 50 个候选指标的事实。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-nonparametric",
+      "item_id": "exp-met-nonparametric",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：重抽样粒度错配（按曝光行而非按用户/城市整块重抽），导致置信区间人为过窄。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-sensitivity-bounds",
+      "item_id": "exp-met-sensitivity-bounds",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：只报告点估计而隐瞒极低的稳健性阈值，或未考虑多个中等未观测混淆因子叠加效应。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-oec-guardrail",
+      "item_id": "exp-met-oec-guardrail",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：缺少用户体验/性能护栏导致“指标涨、产品烂”，或事后临时把亮绿灯的次级指标改称为 OEC。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-proxy-surrogate",
+      "item_id": "exp-met-proxy-surrogate",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：代理指标仅基于观测相关而非因果传导，被团队刻意刷高后与真实长期留存彻底脱钩。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-ratio-delta",
+      "item_id": "exp-met-ratio-delta",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：误用分母级朴素二项方差公式忽略同一用户的多次重复相关性，造成大规模伪显著。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-trimmed-winsor",
+      "item_id": "exp-met-trimmed-winsor",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：事后临时挑选截断阈值操控显著性，或在专攻超级大客户的改版中误把核心收益截断。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-novelty-primacy",
+      "item_id": "exp-met-novelty-primacy",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：只跑 3–5 天就结项，把短暂的好奇点击当成永久增长，或把老用户适应阵痛误杀。"
+    },
+    {
+      "asset_ref": "specimen-exp-met-evidence-pyramid",
+      "item_id": "exp-met-evidence-pyramid",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "失效条件：机械教条化唯 RCT 论导致小步迭代瘫痪，或把存在严重执行漏洞的烂 RCT 排在严谨准实验之上。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-simpson",
+      "item_id": "exp-trp-simpson",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：隐藏权重比例差异导致“所有子组均 B > A，合并全局反变 A > B”，直接误导上线/回滚方向。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-survivorship",
+      "item_id": "exp-trp-survivorship",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：只看见存活样本而缺失阵亡/流失分母，将“存活后的结果”误当成“致胜原因”。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-selection-bias",
+      "item_id": "exp-trp-selection-bias",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：自愿入组或事后按活跃度筛选破坏基线等价性，把“高意向人群自带属性”错算成功劳。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-confounding",
+      "item_id": "exp-trp-confounding",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：隐藏第三变量同时驱动 X 与 Y，造成强烈伪相关，实际改动 X 时结果毫无反应。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-collider-bias",
+      "item_id": "exp-trp-collider-bias",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：筛选或控制了由双因共同导致的对撞变量（尤其是实验后变量），凭空打开虚假负相关。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-regression-mean",
+      "item_id": "exp-trp-regression-mean",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：专挑极端低谷样本干预且无对照组，把随机波动的自然向均值回弹错当成干预神效。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-peeking",
+      "item_id": "exp-trp-peeking",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：反复偷窥并在偶然 p < 0.05 时提前停机，真实假阳性率从 5% 飙升至 25%–40%+。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-p-hacking",
+      "item_id": "exp-trp-p-hacking",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：事后多维穷举切片与改口径把随机噪声强行拷打出 p < 0.05，复现率趋近于零。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-srm-mismatch",
+      "item_id": "exp-trp-srm-mismatch",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：实际分流比例显著偏离预设配置，说明存在丢日志/崩溃流失等非随机缺损，整场实验作废。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-sutva-spillover",
+      "item_id": "exp-trp-sutva-spillover",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：实验组与对照组争夺共享供给或社交传染，造成“A/B 相对大涨、全量上线归零”的蚕食错觉。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-goodhart",
+      "item_id": "exp-trp-goodhart",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：单一指标被当成靶心疯狂优化或刷高后，与真实长期用户价值彻底脱钩甚至背道而驰。"
+    },
+    {
+      "asset_ref": "specimen-exp-trp-base-rate",
+      "item_id": "exp-trp-base-rate",
+      "media_type": "svg_html_evidence",
+      "status": "ready",
+      "renderer": "ExpSpecimens.render",
+      "focus_note": "结论失效机制：忽略极低的先验真效应比率，导致在“显著绿灯”或“检测阳性”结果中假阳性反占大头。"
+    }
+  ]
+}

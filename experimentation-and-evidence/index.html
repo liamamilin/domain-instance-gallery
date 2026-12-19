@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>实验设计与因果证据图鉴 · Experimentation &amp; Evidence Patterns</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/gallery.css" />
+  <link rel="stylesheet" href="../assets/css/exp-gallery.css" />
+</head>
+<body>
+  <header class="va-topbar">
+    <div class="va-topbar-inner">
+      <div class="va-brand">
+        <a class="va-back" href="../index.html">← 全部模块</a>
+        <div class="va-title-group">
+          <h1>实验设计与因果证据图鉴</h1>
+          <p>Experimentation &amp; Evidence Patterns · 五大正交实验与因果证据本体 · 实验组 vs 对照组分布 SVG → 样本量功效动态试算 → 结论失效条件透视 → 五维验证方案组合器</p>
+        </div>
+      </div>
+
+      <div class="va-search-wrap">
+        <input
+          id="search-input"
+          class="va-search-input"
+          type="search"
+          placeholder="搜索实验方法、因果设计与统计陷阱（如 CUPED / 双重差分 / 妈妈测试 / 辛普森悖论 / 偷窥 p 值 / SRM）..."
+          autocomplete="off"
+        />
+        <button id="search-clear" class="va-search-clear" type="button" aria-label="清空搜索">×</button>
+      </div>
+
+      <div class="va-top-actions">
+        <span class="badge badge-active" id="delivery-badge">完整交付 · 60 验证范式</span>
+        <button id="open-recipe-top" class="btn-primary" type="button">五维验证方案 (0/5)</button>
+        <button id="open-compare-top" class="btn-outline" type="button">并列对比 (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="va-layout">
+    <aside class="va-sidebar" aria-label="实验与因果证据本体导航与切面筛选">
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>五大实验与证据本体</span>
+          <button id="reset-nav" class="sidebar-reset" type="button">全部</button>
+        </div>
+        <div id="nav-tree" class="nav-tree"></div>
+      </section>
+
+      <section class="sidebar-panel">
+        <div class="sidebar-heading">
+          <span>受控证据切面（可叠加）</span>
+          <button id="reset-facets" class="sidebar-reset" type="button">重置</button>
+        </div>
+        <div id="facet-filters"></div>
+      </section>
+    </aside>
+
+    <main class="va-main">
+      <div class="va-v2-toolbar" aria-label="样本量功效试算、结论失效透视与验证方案预设栏">
+        <div class="toolbar-group">
+          <span class="toolbar-label">样本量功效试算</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg" data-sample-tier="small">小样本 n=200</button>
+            <button type="button" class="pill-seg is-active" data-sample-tier="medium">标准 n=5k</button>
+            <button type="button" class="pill-seg" data-sample-tier="large">大样本 n=50k</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">失效条件透视层</span>
+          <div class="pill-seg-group">
+            <button type="button" class="pill-seg is-active" data-risk-overlay="off">实验分布图</button>
+            <button type="button" class="pill-seg" data-risk-overlay="on">结论在什么条件下会失效</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <span class="toolbar-label">验证方案预设</span>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-exp-preset="saas-ab-ship">高流量改版上线</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-exp-preset="zero-to-one-probe">0→1 需求冷启</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-exp-preset="marketplace-dispatch">双边市场抗串扰</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-exp-preset="pricing-launch">定价变更因果</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-exp-preset="ranking-algo-loop">搜索/推荐排序</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-exp-preset="policy-retro-audit">事后因果复盘</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-exp-preset="b2b-low-traffic">B2B 小流量降噪</button>
+          <button type="button" class="btn-outline" style="padding:4px 9px;font-size:11.5px;" data-exp-preset="retention-holdout">长期留存防刷数</button>
+        </div>
+      </div>
+
+      <div class="va-status-bar">
+        <div id="result-meta" class="va-result-meta">正在加载实验设计与因果证据实时样本...</div>
+        <div id="active-chips" class="active-chips"></div>
+      </div>
+      <div id="item-grid" class="va-grid"></div>
+    </main>
+  </div>
+
+  <footer class="va-footer-note">
+    <span id="footer-delivery"></span>
+    <span id="footer-boundary"></span>
+  </footer>
+
+  <div id="detail-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="实验与因果证据实例详情">
+    <div id="detail-modal" class="detail-modal"></div>
+  </div>
+
+  <div id="compare-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="实时并列对比">
+    <div id="compare-modal" class="compare-modal"></div>
+  </div>
+
+  <div id="recipe-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="五维实验与证据验证方案组合器">
+    <div id="recipe-modal" class="composer-modal"></div>
+  </div>
+
+  <div id="compare-dock" class="compare-dock" aria-live="polite">
+    <span style="font-size:12px;font-weight:700;white-space:nowrap;">已选对比</span>
+    <div id="compare-dock-chips" class="compare-dock-chips"></div>
+    <button id="compare-launch" class="btn-accent" type="button">并列对比</button>
+    <button id="compare-clear" class="dock-chip" type="button">清空</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../galleries/experimentation-and-evidence/data-bundle.js"></script>
+  <script src="../assets/js/exp-specimens.js"></script>
+  <script src="../assets/js/exp-app.js"></script>
+</body>
+</html>

@@ -182,6 +182,27 @@ window.__CATALOG_DATA__ = {
       "ready_count": 60,
       "delivery_level": "complete",
       "summary": "v3.0 五大正交商业增长本体、60 条实时杠杆响应样本（每维度 12 条，100% 完整交付），含微缩定价表、增长飞轮 SVG、留存微笑曲线与 6 大商业反模式排雷样本，全量对照 >= 2、零搭配孤岛，支持 0.7x/1.0x/1.4x 杠杆试算、暗黑诱导与死亡螺旋预警透视及 8 套零冲突五维商业配方预设。"
+    },
+    {
+      "id": "experimentation-and-evidence",
+      "name": "实验设计与因果证据",
+      "examples": [
+        "在线控制实验",
+        "准实验与因果推断",
+        "定性发现与原型探针",
+        "指标体系与统计推断",
+        "统计陷阱与认知偏差"
+      ],
+      "media": [
+        "svg",
+        "interactive"
+      ],
+      "status": "active",
+      "entry": "./experimentation-and-evidence/index.html",
+      "item_count": 60,
+      "ready_count": 60,
+      "delivery_level": "complete",
+      "summary": "v3.0 五大正交实验与因果证据本体、60 条实时实验组 vs 对照组分布与因果 SVG 样本（每维度 12 条，100% 完整交付），覆盖 A/B、CUPED、Switchback、DID、合成控制、妈妈测试与 12 大统计陷阱排雷，全量对照 >= 2、零搭配孤岛，支持小/标准/大样本量功效试算、结论失效条件透视层及 8 套零冲突五维验证方案预设。"
     }
   ]
 };

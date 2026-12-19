@@ -1,0 +1,206 @@
+{
+  "gallery_id": "experimentation-and-evidence",
+  "version": "3.0.0",
+  "name": "实验设计与因果证据图鉴",
+  "english_name": "Experimentation & Evidence Patterns",
+  "delivery_status": "complete",
+  "delivery_note": "v3.0 完整交付 · 五大正交实验与因果证据本体、60 条实时实验组/对照组分布与诊断样本（100% 就绪），支持小/中/大样本功效动态试算、结论失效条件透视层与五维验证方案组合器。",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体业务实验的随机化日志、统计功效参数或医学/政策因果结论已通过专业统计师复核。",
+  "entity_types": {
+    "online_experiment": "在线随机实验",
+    "causal_design": "准实验与因果推断",
+    "qualitative_method": "质性研究与原型探针",
+    "inference_framework": "统计推断与指标体系",
+    "statistical_trap": "统计陷阱与结论失效"
+  },
+  "taxonomy_basis_labels": {
+    "evidence_mechanism": "按证据生成机制、因果识别假设与失效边界正交分类"
+  },
+  "dimensions": [
+    {
+      "id": "online-experiments",
+      "order": 1,
+      "name": "在线随机实验与分流",
+      "entity_type": "online_experiment",
+      "branches": [
+        {
+          "id": "randomization",
+          "name": "随机化与降方差架构"
+        },
+        {
+          "id": "rollout-adaptive",
+          "name": "灰度、序贯与自适应分配"
+        }
+      ]
+    },
+    {
+      "id": "quasi-causal",
+      "order": 2,
+      "name": "准实验与观测因果推断",
+      "entity_type": "causal_design",
+      "branches": [
+        {
+          "id": "panel-natural",
+          "name": "面板对照与自然实验"
+        },
+        {
+          "id": "matching-cohort",
+          "name": "匹配、队列与归因合成"
+        }
+      ]
+    },
+    {
+      "id": "qualitative-discovery",
+      "order": 3,
+      "name": "质性验证与原型探针",
+      "entity_type": "qualitative_method",
+      "branches": [
+        {
+          "id": "usability-behavior",
+          "name": "行为观察与可用性验证"
+        },
+        {
+          "id": "demand-pricing-probe",
+          "name": "需求探针与认知深访"
+        }
+      ]
+    },
+    {
+      "id": "metrics-inference",
+      "order": 4,
+      "name": "指标体系与统计推断",
+      "entity_type": "inference_framework",
+      "branches": [
+        {
+          "id": "power-decision",
+          "name": "统计功效与推断框架"
+        },
+        {
+          "id": "metric-architecture",
+          "name": "实验指标架构与护栏"
+        }
+      ]
+    },
+    {
+      "id": "biases-traps",
+      "order": 5,
+      "name": "统计陷阱与结论失效",
+      "entity_type": "statistical_trap",
+      "branches": [
+        {
+          "id": "sampling-causal-bias",
+          "name": "抽样、混淆与因果谬误"
+        },
+        {
+          "id": "inference-execution-trap",
+          "name": "推断滥用与执行失真"
+        }
+      ]
+    }
+  ],
+  "facets": {
+    "causal_strength": {
+      "label": "因果识别强度",
+      "values": {
+        "gold_rct": "金标准随机因果",
+        "quasi_observational": "准实验/强假设因果",
+        "exploratory_signal": "探索性/机制洞察",
+        "anti_pattern_trap": "失效陷阱/伪显著"
+      }
+    },
+    "sample_requirement": {
+      "label": "样本量门槛",
+      "values": {
+        "micro_qual": "极小样本（5–30 人）",
+        "mid_cohort": "中等样本（百–千级）",
+        "large_traffic": "大流量（万级+）"
+      }
+    },
+    "decision_stage": {
+      "label": "适用验证阶段",
+      "values": {
+        "problem_discovery": "需求探索与冷启",
+        "ship_decision": "上线发布与优化",
+        "retrospective_audit": "事后复盘与排雷"
+      }
+    },
+    "primary_output": {
+      "label": "核心产出形式",
+      "values": {
+        "ate_ci": "因果效应与置信区间",
+        "behavior_insight": "行为机制与摩擦诊断",
+        "validity_guard": "指标护栏与排雷准则"
+      }
+    },
+    "failure_risk": {
+      "label": "误用失效风险",
+      "values": {
+        "low_robust": "稳健低风险",
+        "medium_assumption": "依赖前提假设",
+        "high_mislead": "高危易误导决策"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "exp-onl-ab-classic",
+    "exp-onl-multivariate",
+    "exp-onl-stratified",
+    "exp-onl-cluster-geo",
+    "exp-onl-switchback",
+    "exp-onl-cuped-variance",
+    "exp-onl-canary-rollout",
+    "exp-onl-holdout-longterm",
+    "exp-onl-mab-bandit",
+    "exp-onl-sequential-test",
+    "exp-onl-aa-sanity",
+    "exp-onl-interleaving",
+    "exp-cau-did",
+    "exp-cau-synth-control",
+    "exp-cau-rdd",
+    "exp-cau-iv-instrument",
+    "exp-cau-its-time",
+    "exp-cau-dag-backdoor",
+    "exp-cau-psm-matching",
+    "exp-cau-cohort-analysis",
+    "exp-cau-uplift-hte",
+    "exp-cau-mmm-media",
+    "exp-cau-placebo-test",
+    "exp-cau-meta-synthesis",
+    "exp-qul-think-aloud",
+    "exp-qul-five-second",
+    "exp-qul-tree-card-sort",
+    "exp-qul-diary-study",
+    "exp-qul-contextual-inquiry",
+    "exp-qul-session-replay",
+    "exp-qul-mom-test",
+    "exp-qul-fake-door",
+    "exp-qul-wizard-of-oz",
+    "exp-qul-van-westendorp",
+    "exp-qul-kano-survey",
+    "exp-qul-pre-mortem",
+    "exp-met-power-mde",
+    "exp-met-frequentist-ci",
+    "exp-met-bayesian-prob",
+    "exp-met-multiple-fdr",
+    "exp-met-nonparametric",
+    "exp-met-sensitivity-bounds",
+    "exp-met-oec-guardrail",
+    "exp-met-proxy-surrogate",
+    "exp-met-ratio-delta",
+    "exp-met-trimmed-winsor",
+    "exp-met-novelty-primacy",
+    "exp-met-evidence-pyramid",
+    "exp-trp-simpson",
+    "exp-trp-survivorship",
+    "exp-trp-selection-bias",
+    "exp-trp-confounding",
+    "exp-trp-collider-bias",
+    "exp-trp-regression-mean",
+    "exp-trp-peeking",
+    "exp-trp-p-hacking",
+    "exp-trp-srm-mismatch",
+    "exp-trp-sutva-spillover",
+    "exp-trp-goodhart",
+    "exp-trp-base-rate"
+  ]
+}
