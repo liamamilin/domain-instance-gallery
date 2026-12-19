@@ -1,4 +1,4 @@
-/* Digital Product Forms Gallery — 50 Live Miniature HTML/CSS Interactive Product Prototypes */
+/* Digital Product Forms Gallery — 65 Live Miniature HTML/CSS Interactive Product Prototypes (v3.0) */
 (function () {
   'use strict';
 
@@ -1472,6 +1472,139 @@
           <div class="dpf-card dpf-between">
             <div><strong>每小时异常账单哨兵</strong><div class="dpf-sub">最近 5 次：✓ 静默 静默 静默 ✓</div></div>
             <span class="dpf-pill is-amber">Gate</span>
+          </div>
+        </div>
+        `
+      ),
+
+    /* ==================== v3.0 ADDITIONS (+5 -> 65) ==================== */
+    'specimen-dpf-cre-schema-designer': () =>
+      win(
+        'Schema / app.prisma',
+        'DDL Sync',
+        'is-violet',
+        'TABLES & FKs → ERD → LIVE DDL',
+        '状态流：画布建表定义主键外键基数 → 校验关系完整性 → 右侧实时同步 SQL/Prisma 定义',
+        `
+        <div class="dpf-main dpf-dot-grid" style="position:relative;flex:1.25;">
+          <svg viewBox="0 0 180 110" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;">
+            <path d="M74,38 C92,38 92,62 106,62" fill="none" stroke="#6366F1" stroke-width="1.8"/>
+            <text x="82" y="34" fill="#6366F1" font-size="8" font-weight="700">1:N</text>
+          </svg>
+          <div class="dpf-card" style="position:absolute;top:14px;left:6px;width:44%;border-color:#6366F1;background:#FFFFFF;">
+            <div style="font-weight:800;color:#4338CA;">users</div>
+            <div class="dpf-mono">🔑 id uuid</div>
+            <div class="dpf-mono">email text</div>
+          </div>
+          <div class="dpf-card" style="position:absolute;bottom:14px;right:6px;width:44%;border-color:#0D9488;background:#FFFFFF;">
+            <div style="font-weight:800;color:#0F766E;">orders</div>
+            <div class="dpf-mono">🔑 id uuid</div>
+            <div class="dpf-mono">🔗 user_id</div>
+          </div>
+        </div>
+        <div class="dpf-sidebar dpf-mono" style="width:36%;border-right:none;border-left:1px solid #E2E8F0;background:#0F172A;color:#CBD5E1;">
+          <div style="color:#38BDF8;font-weight:700;">SQL DDL</div>
+          <div>CREATE TABLE</div>
+          <div style="color:#34D399;">orders (</div>
+          <div> user_id FK</div>
+          <div style="color:#34D399;">);</div>
+        </div>
+        `
+      ),
+
+    'specimen-dpf-sim-roleplay-coach': () =>
+      win(
+        'Roleplay · 融资路演压力面',
+        'Rubric 84/100',
+        'is-amber',
+        'PERSONA PROBE → REPLY → RUBRIC DEBRIEF',
+        '状态流：对抗人设动态追问 → 用户自由作答 → 右侧量表逐条评分并高亮改写示范',
+        `
+        <div class="dpf-pane" style="background:#F8FAFC;">
+          <div class="dpf-between"><span class="dpf-pill is-amber">挑剔 VC</span><span class="dpf-mono dpf-sub">02:14</span></div>
+          <div class="dpf-bubble is-ai">你们 LTV/CAC 算上推理成本后还能成立吗？</div>
+          <div class="dpf-bubble is-user">开启缓存后单次降本 42%，毛利维持 71%。</div>
+        </div>
+        <div class="dpf-pane">
+          <div class="dpf-sub" style="font-weight:700;">RUBRIC 量表</div>
+          <div class="dpf-between"><span>数据实证</span><strong style="color:#0D9488;">92</strong></div>
+          <div class="dpf-bar"><div class="dpf-bar-fill" style="width:92%;background:#0D9488;"></div></div>
+          <div class="dpf-between"><span>抗压结构</span><strong style="color:#D97706;">76</strong></div>
+          <div class="dpf-bar"><div class="dpf-bar-fill" style="width:76%;background:#F59E0B;"></div></div>
+          <div class="dpf-sub" style="margin-top:auto;">建议补充竞品对比基准</div>
+        </div>
+        `
+      ),
+
+    'specimen-dpf-ana-cost-finops': () =>
+      win(
+        'FinOps · Token & Cloud Spend',
+        'Cache −38%',
+        'is-teal',
+        'ATTRIBUTION → BURN RATE → SAVINGS',
+        '状态流：按模型与租户归因单位调用成本 → 预测月末燃尽 → 推荐缓存/路由降本',
+        `
+        <div class="dpf-main">
+          <div class="dpf-between">
+            <div><div class="dpf-sub">本月已消耗 / 预算</div><div class="dpf-kpi">$14,820 <span class="dpf-sub">/ $20k</span></div></div>
+            <span class="dpf-pill is-teal">缓存省 $3.2k</span>
+          </div>
+          <div class="dpf-bar"><div class="dpf-bar-fill" style="width:74%;background:#2563EB;"></div></div>
+          <table class="dpf-table dpf-mono">
+            <thead><tr><th>Model/Route</th><th>$/1k</th><th>占比</th></tr></thead>
+            <tbody>
+              <tr><td>pro-reason</td><td>$4.20</td><td style="color:#E11D48;font-weight:700;">58%</td></tr>
+              <tr><td>flash-chat</td><td>$0.35</td><td style="color:#0D9488;">24%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        `
+      ),
+
+    'specimen-dpf-wfl-feature-flags': () =>
+      win(
+        'Flags · Prod Rollout',
+        'Kill-Switch',
+        'is-rose',
+        'TARGETING → ROLLOUT % → KILL-SWITCH',
+        '状态流：配置人群定向与放量比例 → 实时下发客户端 SDK → 异常一键熔断回退',
+        `
+        <div class="dpf-main" style="gap:4px;">
+          <div class="dpf-card">
+            <div class="dpf-between"><strong>ai_v3_router</strong><span class="dpf-pill is-teal">● ON · 25%</span></div>
+            <div class="dpf-sub">规则：Beta 租户 + 25% 随机分桶</div>
+            <div class="dpf-slider" style="margin-top:3px;"><i style="left:25%;"></i></div>
+          </div>
+          <div class="dpf-card dpf-between" style="background:#FFF1F2;border-color:#FDA4AF;">
+            <div><strong style="color:#BE123C;">紧急熔断门禁</strong><div class="dpf-sub">审计：@lin 5m 前调至 25%</div></div>
+            <span class="dpf-btn is-rose">Kill</span>
+          </div>
+        </div>
+        `
+      ),
+
+    'specimen-dpf-ai-memory-graph': () =>
+      win(
+        'Memory Vault · Context',
+        '3.2k / 128k',
+        'is-violet',
+        'EXTRACT → AUDIT/PIN → CONTEXT BUDGET',
+        '状态流：透明审查长期记忆与来源 → 用户编辑/锁定或遗忘 → 实时管控注入 Token 预算',
+        `
+        <div class="dpf-main" style="gap:4px;">
+          <div class="dpf-between dpf-sub"><span>上下文预算：System 1.1k · Memory 0.9k · RAG 1.2k</span></div>
+          <div style="display:flex;height:6px;border-radius:99px;overflow:hidden;gap:1px;">
+            <span style="width:30%;background:#6366F1;"></span>
+            <span style="width:28%;background:#0D9488;"></span>
+            <span style="width:42%;background:#F59E0B;"></span>
+          </div>
+          <div class="dpf-card dpf-between">
+            <div><strong>偏好：中文直给、零客套</strong><div class="dpf-sub">来源：12-18 对话 · 全局生效</div></div>
+            <span class="dpf-pill is-teal">📌 已锁定</span>
+          </div>
+          <div class="dpf-card dpf-between">
+            <div><strong>项目：domain-instance-gallery</strong><div class="dpf-sub">7 模块 v3.0 · 可编辑</div></div>
+            <span class="dpf-chip">遗忘</span>
           </div>
         </div>
         `

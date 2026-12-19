@@ -1,7 +1,7 @@
 {
   "gallery_id": "digital-product-forms",
-  "version": "2.0.0",
-  "asset_count": 60,
+  "version": "3.0.0",
+  "asset_count": 65,
   "assets": [
     {
       "asset_ref": "specimen-dpf-cre-block-editor",
@@ -44,6 +44,14 @@
       "focus_note": "上方监视器 + 下方多轨片段 + 播放头毫秒级联动"
     },
     {
+      "asset_ref": "specimen-dpf-cre-outliner-graph",
+      "item_id": "dpf-cre-outliner-graph",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "无限缩进大纲聚焦 + `[[双链]]` 自动反链 + 局部图谱"
+    },
+    {
       "asset_ref": "specimen-dpf-cre-vector-canvas",
       "item_id": "dpf-cre-vector-canvas",
       "media_type": "html_prototype",
@@ -82,6 +90,22 @@
       "status": "ready",
       "renderer": "DPFSpecimens.render",
       "focus_note": "文件树 + 多标签源码 + 底部终端 + 命令面板"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-page-builder",
+      "item_id": "dpf-cre-page-builder",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "三端断点实时切换 + 语义区块流式排布 + 一键上线"
+    },
+    {
+      "asset_ref": "specimen-dpf-cre-schema-designer",
+      "item_id": "dpf-cre-schema-designer",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "实体表卡片 + 外键基数连线 + SQL/Prisma 实时双向同步"
     },
     {
       "asset_ref": "specimen-dpf-sim-whatif-calculator",
@@ -124,6 +148,14 @@
       "focus_note": "离散状态快照可回退 + 伪代码行与数据结构三方同步"
     },
     {
+      "asset_ref": "specimen-dpf-sim-scenario-planner",
+      "item_id": "dpf-sim-scenario-planner",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "基准+多情景假设覆写 + 叠加预测曲线 + 安全边际预警"
+    },
+    {
       "asset_ref": "specimen-dpf-sim-explorable-explanation",
       "item_id": "dpf-sim-explorable-explanation",
       "media_type": "html_prototype",
@@ -162,6 +194,22 @@
       "status": "ready",
       "renderer": "DPFSpecimens.render",
       "focus_note": "一屏一题加权测评 + 终点多维画像报告 + 定制行动建议"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-practice-drill",
+      "item_id": "dpf-sim-practice-drill",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "高频单题输出 + 毫秒级自动判题解析 + 错题回流训练"
+    },
+    {
+      "asset_ref": "specimen-dpf-sim-roleplay-coach",
+      "item_id": "dpf-sim-roleplay-coach",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "对抗人设追问 + 实时 Rubric 量表 + 逐句复盘改写"
     },
     {
       "asset_ref": "specimen-dpf-ana-exec-dashboard",
@@ -204,6 +252,22 @@
       "focus_note": "查询直方图 + 级别过滤 + Span 耗时瀑布树 + JSON 载荷"
     },
     {
+      "asset_ref": "specimen-dpf-ana-product-analytics",
+      "item_id": "dpf-ana-product-analytics",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "步骤转化漏斗定量定位 + 会话回放定性复现 UX 卡点"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-cost-finops",
+      "item_id": "dpf-ana-cost-finops",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "按模型/租户成本归因 + 预算燃尽预测 + 缓存节省建议"
+    },
+    {
       "asset_ref": "specimen-dpf-ana-faceted-directory",
       "item_id": "dpf-ana-faceted-directory",
       "media_type": "html_prototype",
@@ -242,6 +306,14 @@
       "status": "ready",
       "renderer": "DPFSpecimens.render",
       "focus_note": "多维可排天梯榜 + 行内得分条 + 评测版本/误差透明"
+    },
+    {
+      "asset_ref": "specimen-dpf-ana-curated-feed",
+      "item_id": "dpf-ana-curated-feed",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "多信源去重聚类 + 一句话要点简报 + 有限终点线防信息过载"
     },
     {
       "asset_ref": "specimen-dpf-wfl-project-tracker",
@@ -284,6 +356,22 @@
       "focus_note": "今日一键低摩擦打卡 + 连续天数 + 日历热力图长期正反馈"
     },
     {
+      "asset_ref": "specimen-dpf-wfl-service-desk",
+      "item_id": "dpf-wfl-service-desk",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "SLA 倒计时 + 对外回复/对内私密备注强隔离 + 客户透明进度"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-feature-flags",
+      "item_id": "dpf-wfl-feature-flags",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "人群定向规则 + 灰度百分比滑块 + 秒级熔断与审计"
+    },
+    {
       "asset_ref": "specimen-dpf-wfl-converter-utility",
       "item_id": "dpf-wfl-converter-utility",
       "media_type": "html_prototype",
@@ -322,6 +410,14 @@
       "status": "ready",
       "renderer": "DPFSpecimens.render",
       "focus_note": "稍后读收件箱 + 净化阅读划线 + 标签归档随时反哺创作"
+    },
+    {
+      "asset_ref": "specimen-dpf-wfl-config-vault",
+      "item_id": "dpf-wfl-config-vault",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "Dev/Staging/Prod 横向对齐 + 默认脱敏遮罩 + 变更审计"
     },
     {
       "asset_ref": "specimen-dpf-ai-chat-artifact",
@@ -364,6 +460,22 @@
       "focus_note": "左选一手源 + 中封闭溯源问答 + 右多形态笔记转化"
     },
     {
+      "asset_ref": "specimen-dpf-ai-media-canvas",
+      "item_id": "dpf-ai-media-canvas",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "参考图权重 + 涂抹蒙版局部重绘/外扩 + 历史变体胶片带"
+    },
+    {
+      "asset_ref": "specimen-dpf-ai-memory-graph",
+      "item_id": "dpf-ai-memory-graph",
+      "media_type": "html_prototype",
+      "status": "ready",
+      "renderer": "DPFSpecimens.render",
+      "focus_note": "可编辑长期记忆卡片 + 来源审计 + 上下文 Token 预算条"
+    },
+    {
       "asset_ref": "specimen-dpf-ai-autonomous-runner",
       "item_id": "dpf-ai-autonomous-runner",
       "media_type": "html_prototype",
@@ -402,78 +514,6 @@
       "status": "ready",
       "renderer": "DPFSpecimens.render",
       "focus_note": "批量变量 × 风格矩阵并行出图/出文 + 标星单格重摇打包"
-    },
-    {
-      "asset_ref": "specimen-dpf-cre-outliner-graph",
-      "item_id": "dpf-cre-outliner-graph",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "无限缩进大纲聚焦 + `[[双链]]` 自动反链 + 局部图谱"
-    },
-    {
-      "asset_ref": "specimen-dpf-cre-page-builder",
-      "item_id": "dpf-cre-page-builder",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "三端断点实时切换 + 语义区块流式排布 + 一键上线"
-    },
-    {
-      "asset_ref": "specimen-dpf-sim-scenario-planner",
-      "item_id": "dpf-sim-scenario-planner",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "基准+多情景假设覆写 + 叠加预测曲线 + 安全边际预警"
-    },
-    {
-      "asset_ref": "specimen-dpf-sim-practice-drill",
-      "item_id": "dpf-sim-practice-drill",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "高频单题输出 + 毫秒级自动判题解析 + 错题回流训练"
-    },
-    {
-      "asset_ref": "specimen-dpf-ana-product-analytics",
-      "item_id": "dpf-ana-product-analytics",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "步骤转化漏斗定量定位 + 会话回放定性复现 UX 卡点"
-    },
-    {
-      "asset_ref": "specimen-dpf-ana-curated-feed",
-      "item_id": "dpf-ana-curated-feed",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "多信源去重聚类 + 一句话要点简报 + 有限终点线防信息过载"
-    },
-    {
-      "asset_ref": "specimen-dpf-wfl-service-desk",
-      "item_id": "dpf-wfl-service-desk",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "SLA 倒计时 + 对外回复/对内私密备注强隔离 + 客户透明进度"
-    },
-    {
-      "asset_ref": "specimen-dpf-wfl-config-vault",
-      "item_id": "dpf-wfl-config-vault",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "Dev/Staging/Prod 横向对齐 + 默认脱敏遮罩 + 变更审计"
-    },
-    {
-      "asset_ref": "specimen-dpf-ai-media-canvas",
-      "item_id": "dpf-ai-media-canvas",
-      "media_type": "html_prototype",
-      "status": "ready",
-      "renderer": "DPFSpecimens.render",
-      "focus_note": "参考图权重 + 涂抹蒙版局部重绘/外扩 + 历史变体胶片带"
     },
     {
       "asset_ref": "specimen-dpf-ai-scheduled-agent",

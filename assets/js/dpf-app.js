@@ -74,6 +74,26 @@
         'ai-agent': 'dpf-ai-scheduled-agent',
       },
     },
+    'ai-finops-release': {
+      label: 'AI 成本治理与灰度发布',
+      slots: {
+        creation: 'dpf-cre-schema-designer',
+        simulation: 'dpf-sim-api-playground',
+        analytics: 'dpf-ana-cost-finops',
+        workflow: 'dpf-wfl-feature-flags',
+        'ai-agent': 'dpf-ai-eval-harness',
+      },
+    },
+    'personal-ai-coach': {
+      label: '个性化 AI 陪练与记忆空间',
+      slots: {
+        creation: 'dpf-cre-outliner-graph',
+        simulation: 'dpf-sim-roleplay-coach',
+        analytics: 'dpf-ana-curated-feed',
+        workflow: 'dpf-wfl-habit-tracker',
+        'ai-agent': 'dpf-ai-memory-graph',
+      },
+    },
   };
 
   const VIEW_LABELS = {
@@ -712,13 +732,23 @@
       warnings.push('「定时巡检后台智能体」依赖账号鉴权、持久化调度与通知通道，与主打零登录即用即走的「单任务格式转换工具」产品心智冲突，建议明确主定位或拆分入口。');
     }
 
+    // 9. Autonomous runner toggling production feature flags without human approval gate
+    if (workflow === 'dpf-wfl-feature-flags' && aiAgent === 'dpf-ai-autonomous-runner') {
+      warnings.push('允许全自动「自主任务执行体」直接操作生产环境的「灰度发布与特性开关」存在全量误放量或误熔断风险，建议改为「人机审批流（Human-in-the-Loop）」或仅开放只读诊断权限。');
+    }
+
+    // 10. Enterprise FinOps governance mixed with personal interview/pitch roleplay coaching
+    if (analytics === 'dpf-ana-cost-finops' && simulation === 'dpf-sim-roleplay-coach') {
+      warnings.push('「云与 Token 成本治理看板」面向工程/FinOps 团队，「交互式模拟面试与角色陪练台」面向个人职场/沟通训练，两者目标用户与核心使用场景差异过大，建议拆分为独立产品。');
+    }
+
     return warnings;
   }
 
   function buildMasterPrompt(recipeObj = state.recipe) {
     const filled = SLOT_ORDER.map((k) => ({ dim: k, item: recipeObj[k] ? state.itemById.get(recipeObj[k]) : null })).filter((x) => x.item);
     if (filled.length === 0) {
-      return '// 请在左侧卡片点击「+ 能力栈」或选用顶部 7 套产品套件预设，系统将自动合成可直接投喂 AI 架构师/代码生成器的五维产品 PRD 与架构总控指令。';
+      return '// 请在左侧卡片点击「+ 能力栈」或选用顶部 9 套产品套件预设，系统将自动合成可直接投喂 AI 架构师/代码生成器的五维产品 PRD 与架构总控指令。';
     }
 
     const warnings = analyzeRecipe(recipeObj);
