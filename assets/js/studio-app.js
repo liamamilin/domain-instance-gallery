@@ -15,6 +15,7 @@
     { id: 'business-and-growth', globalKey: '__BIZ_GALLERY_DATA__', entry: '../business-and-growth/index.html' },
     { id: 'experimentation-and-evidence', globalKey: '__EXP_GALLERY_DATA__', entry: '../experimentation-and-evidence/index.html' },
     { id: 'spatial-and-lighting', globalKey: '__SPA_GALLERY_DATA__', entry: '../spatial-and-lighting/index.html' },
+    { id: 'system-and-architecture', globalKey: '__SYS_GALLERY_DATA__', entry: '../system-and-architecture/index.html' },
   ];
 
   const STUDIO_PRESETS = {
@@ -32,6 +33,7 @@
         'dpf-ai-chat-artifact',
         'biz-prc-hybrid-credit',
         'exp-met-oec-guardrail',
+        'sys-ops-llm-gateway-router',
       ],
     },
     'exec-strategy-deck': {
@@ -87,6 +89,7 @@
         'dpf-wfl-feature-flags',
         'biz-eco-gross-margin-ai',
         'exp-onl-cuped-variance',
+        'sys-ops-finops-token-quota',
       ],
     },
     'personal-ai-learning': {
@@ -324,7 +327,22 @@
       );
     }
 
-    // 9. Instruction dilution when stack exceeds 10 items
+    // 9. Module 11 architecture anti-pattern red flag & solo micro-SaaS vs microservices mesh clash
+    const sysTraps = items.filter((it) => it._moduleId === 'system-and-architecture' && it.dimension === 'architecture-antipatterns');
+    if (sysTraps.length > 0) {
+      warnings.push(
+        `跨模块架构反模式红牌：项目栈中包含了系统架构排雷反模式（${sysTraps.map((x) => x.name).join(' / ')}），请移除后再生成正式项目 Brief。`
+      );
+    }
+    const hasHeavyMesh = idSet.has('sys-top-microservices-mesh') || idSet.has('sys-top-cell-based-arch');
+    const hasLeanBiz = idSet.has('biz-mod-productized-service') || idSet.has('biz-mod-media-membership');
+    if (hasHeavyMesh && hasLeanBiz) {
+      warnings.push(
+        '跨模块架构过载冲突：为「产品化服务 / 订阅内容会员」等轻量业务选用「微服务网格/单元化架构」会造成严重运维过载，建议架构层改用「模块化单体」或「无服务器事件函数」。'
+      );
+    }
+
+    // 10. Instruction dilution when stack exceeds 10 items
     if (items.length > 10) {
       warnings.push(
         `指令稀释提醒：当前跨模块已选 ${items.length} 条规范，单次喂给 AI 容易触发注意力分散，建议收敛至 5–8 条核心锚点。`

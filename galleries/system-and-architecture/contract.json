@@ -1,0 +1,202 @@
+{
+  "module_id": "system-and-architecture",
+  "name": "系统架构与工程模式",
+  "english_name": "System Architecture & Engineering Patterns",
+  "version": "3.0.0",
+  "delivery_status": "complete",
+  "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与拓扑渲染器映射完整，不代表具体生产系统在真实高并发流量下的 SLA 压测结果、安全渗透测试或云成本核算已通过审计复核。",
+  "entity_types": {
+    "topology_pattern": "拓扑边界与服务拆分",
+    "data_flow_pattern": "数据流、存储与一致性",
+    "resilience_pattern": "高可用、容错与流量治理",
+    "ops_ai_pattern": "AI 工程管线与可观测性",
+    "architecture_antipattern": "架构反模式与故障排雷"
+  },
+  "taxonomy_basis_labels": {
+    "structural_boundary": "按部署与模块边界划分",
+    "data_consistency": "按数据读写与一致性模型划分",
+    "fault_tolerance": "按容错与流量韧性机制划分",
+    "operational_pipeline": "按 AI 工程与可观测性运维划分",
+    "failure_antipattern": "按高频工程故障与架构反模式划分"
+  },
+  "dimensions": [
+    {
+      "id": "topology-boundaries",
+      "name": "拓扑边界与服务拆分",
+      "entity_type": "topology_pattern",
+      "description": "决定代码模块、进程边界与部署单元如何切分，平衡团队自治、延迟与运维复杂度。",
+      "branches": [
+        {
+          "id": "monolith-modular",
+          "name": "单体、模块化与本地优先"
+        },
+        {
+          "id": "distributed-services",
+          "name": "分布式、网关与边缘单元"
+        }
+      ]
+    },
+    {
+      "id": "data-storage-flow",
+      "name": "数据流、存储与一致性",
+      "entity_type": "data_flow_pattern",
+      "description": "决定状态如何写入、缓存、复制与跨服务传播，在吞吐、延迟与一致性之间做显式权衡。",
+      "branches": [
+        {
+          "id": "read-write-scaling",
+          "name": "读写扩展、缓存与索引"
+        },
+        {
+          "id": "event-consistency",
+          "name": "事件流、异步与分布式事务"
+        }
+      ]
+    },
+    {
+      "id": "resilience-traffic",
+      "name": "高可用、容错与流量治理",
+      "entity_type": "resilience_pattern",
+      "description": "在依赖抖动、突发洪峰与区域故障下守住系统可用性，防止局部异常演变为全局雪崩。",
+      "branches": [
+        {
+          "id": "protection-isolation",
+          "name": "熔断、隔离与幂等保护"
+        },
+        {
+          "id": "throttling-recovery",
+          "name": "限流、削峰与灰度容灾"
+        }
+      ]
+    },
+    {
+      "id": "ai-observability-ops",
+      "name": "AI 工程管线与可观测性",
+      "entity_type": "ops_ai_pattern",
+      "description": "覆盖大模型路由、语义缓存、智能体沙箱、评测飞轮与全链路可观测性、零信任及 FinOps 治理。",
+      "branches": [
+        {
+          "id": "llm-engineering",
+          "name": "AI 网关、缓存与评测工程"
+        },
+        {
+          "id": "observability-delivery",
+          "name": "可观测性、安全与配额治理"
+        }
+      ]
+    },
+    {
+      "id": "architecture-antipatterns",
+      "name": "架构反模式与故障排雷",
+      "entity_type": "architecture_antipattern",
+      "description": "反面教材与生产事故排雷图鉴：直观展示常见耦合、雪崩、热点与静默退化机制及其正确替代方案。",
+      "branches": [
+        {
+          "id": "structural-rot",
+          "name": "结构耦合与过早拆分"
+        },
+        {
+          "id": "runtime-cascade",
+          "name": "运行时雪崩、热点与退化"
+        }
+      ]
+    }
+  ],
+  "facets": {
+    "scale_tier": {
+      "label": "适用流量量级",
+      "values": {
+        "mvp_small": "中小规模 (<1k QPS)",
+        "growth_mid": "成长期高并发 (1k–50k QPS)",
+        "hyperscale": "超大规模 / 多区域 (50k+ QPS)",
+        "anti_pattern": "反模式（全量级避坑）"
+      }
+    },
+    "consistency_model": {
+      "label": "一致性 / 延迟特征",
+      "values": {
+        "strong_sync": "强一致 / 同步低延迟",
+        "eventual_async": "最终一致 / 异步解耦",
+        "resilience_guard": "韧性护栏 / 降级保护",
+        "hazard_mode": "故障放大 / 失效陷阱"
+      }
+    },
+    "ops_complexity": {
+      "label": "运维复杂度",
+      "values": {
+        "low": "低（单栈易维护）",
+        "medium": "中（需中间件/监控）",
+        "high": "高（需专职 SRE/平台团队）"
+      }
+    },
+    "risk_profile": {
+      "label": "工程风险等级",
+      "values": {
+        "safe_default": "推荐默认基线",
+        "tradeoff_required": "需显式权衡",
+        "red_flag": "生产红牌反模式"
+      }
+    }
+  },
+  "coverage_checklist": [
+    "sys-top-modular-monolith",
+    "sys-top-microservices-mesh",
+    "sys-top-bff-gateway",
+    "sys-top-hexagonal-ports",
+    "sys-top-strangler-fig",
+    "sys-top-sidecar-ambassador",
+    "sys-top-serverless-faas",
+    "sys-top-edge-cdn-compute",
+    "sys-top-cell-based-arch",
+    "sys-top-plugin-microkernel",
+    "sys-top-local-first-sync",
+    "sys-top-multi-tenant-silo",
+    "sys-dat-cache-aside",
+    "sys-dat-read-write-split",
+    "sys-dat-cqrs-projection",
+    "sys-dat-event-sourcing",
+    "sys-dat-transactional-outbox",
+    "sys-dat-saga-orchestration",
+    "sys-dat-sharding-consistent-hash",
+    "sys-dat-lsm-append-log",
+    "sys-dat-lambda-kappa-stream",
+    "sys-dat-vector-hybrid-rag",
+    "sys-dat-materialized-view",
+    "sys-dat-two-phase-commit",
+    "sys-res-circuit-breaker",
+    "sys-res-bulkhead-isolation",
+    "sys-res-token-bucket-rate-limit",
+    "sys-res-exponential-backoff-jitter",
+    "sys-res-load-shedding-priority",
+    "sys-res-queue-load-leveling",
+    "sys-res-idempotency-key",
+    "sys-res-graceful-degradation",
+    "sys-res-hedged-requests",
+    "sys-res-dead-letter-queue",
+    "sys-res-blue-green-canary",
+    "sys-res-active-active-multi-region",
+    "sys-ops-llm-gateway-router",
+    "sys-ops-semantic-cache",
+    "sys-ops-agent-tool-sandbox",
+    "sys-ops-async-eval-harness",
+    "sys-ops-streaming-sse-backpressure",
+    "sys-ops-distributed-tracing",
+    "sys-ops-red-golden-signals",
+    "sys-ops-structured-log-pipeline",
+    "sys-ops-feature-flag-killswitch",
+    "sys-ops-chaos-fault-injection",
+    "sys-ops-zero-trust-mtls",
+    "sys-ops-finops-token-quota",
+    "sys-trp-distributed-monolith",
+    "sys-trp-shared-database-coupling",
+    "sys-trp-retry-storm",
+    "sys-trp-cache-stampede",
+    "sys-trp-sync-chain-cascade",
+    "sys-trp-dual-write-inconsistency",
+    "sys-trp-hot-partition-skew",
+    "sys-trp-n-plus-one-query",
+    "sys-trp-unbounded-queue-oom",
+    "sys-trp-premature-microservices",
+    "sys-trp-missing-timeout-hang",
+    "sys-trp-silent-prompt-drift"
+  ]
+}

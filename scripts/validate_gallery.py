@@ -337,8 +337,16 @@ def main():
         allow_lineage_for_types=set(),
         catalog=catalog,
     )
+    sys_res = validate_module(
+        "system-and-architecture",
+        expected_dims=5,
+        renderer_files=[ROOT / "assets" / "js" / "sys-specimens.js"],
+        allow_pending=False,
+        allow_lineage_for_types=set(),
+        catalog=catalog,
+    )
 
-    all_results = (va_res, dp_res, ls_res, vid_res, ui_res, viz_res, dpf_res, biz_res, exp_res, spa_res)
+    all_results = (va_res, dp_res, ls_res, vid_res, ui_res, viz_res, dpf_res, biz_res, exp_res, spa_res, sys_res)
     for res in all_results:
         all_errors.extend(res[0])
         all_warnings.extend(res[1])
@@ -419,7 +427,13 @@ def main():
             {"contract": spa_res[3], "items": spa_res[4], "manifest": spa_res[5]},
             "Auto-generated from galleries/spatial-and-lighting/*.json for file:// fallback",
         )
-        print("[SYNC] Updated catalog-bundle.js and 10 active module data-bundle.js files")
+        write_bundle(
+            ROOT / "galleries" / "system-and-architecture" / "data-bundle.js",
+            "__SYS_GALLERY_DATA__",
+            {"contract": sys_res[3], "items": sys_res[4], "manifest": sys_res[5]},
+            "Auto-generated from galleries/system-and-architecture/*.json for file:// fallback",
+        )
+        print("[SYNC] Updated catalog-bundle.js and 11 active module data-bundle.js files")
 
     for res in all_results:
         st = res[2]

@@ -224,6 +224,27 @@ window.__CATALOG_DATA__ = {
       "ready_count": 60,
       "delivery_level": "complete",
       "summary": "v3.0 五大正交空间与布光本体、60 条 2D 俯视建筑平面图、布光光路图与人流动线 SVG 样本（每维度 12 条，100% 完整交付），覆盖深度工作台、三点/伦勃朗/书本光、单向回环展陈、一次反射声学与 12 大空间/布光反模式排雷，全量对照 >= 2、零搭配孤岛，支持 9㎡/20㎡/45㎡+ 尺幅试算、净距与视线隐患透视层及 8 套零冲突空间蓝图预设。"
+    },
+    {
+      "id": "system-and-architecture",
+      "name": "系统架构与工程模式",
+      "examples": [
+        "拓扑边界与服务拆分",
+        "数据流、存储与一致性",
+        "高可用、容错与流量治理",
+        "AI 工程管线与可观测性",
+        "架构反模式与故障排雷"
+      ],
+      "media": [
+        "svg",
+        "interactive"
+      ],
+      "status": "active",
+      "entry": "./system-and-architecture/index.html",
+      "item_count": 60,
+      "ready_count": 60,
+      "delivery_level": "complete",
+      "summary": "v3.0 五大正交系统架构本体、60 条 16:9 动态数据流拓扑 SVG 样本（每维度 12 条，100% 完整交付），覆盖模块化单体、Outbox+CDC、熔断/舱壁/令牌桶、LLM 路由网关、智能体沙箱与 12 大架构反模式排雷，全量对照 >= 2、零搭配孤岛，支持 100/10k/100k+ QPS 三档并发试算、故障注入透视层及 8 套零冲突架构蓝图预设。"
     }
   ]
 };

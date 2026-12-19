@@ -1,0 +1,3674 @@
+{
+  "module_id": "system-and-architecture",
+  "version": "3.0.0",
+  "item_count": 60,
+  "items": [
+    {
+      "id": "sys-top-modular-monolith",
+      "name": "模块化单体架构",
+      "aliases": [
+        "Modular Monolith",
+        "单进程强边界单体"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "monolith-modular",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "单体与模块化"
+      ],
+      "summary": "在单一部署进程内通过显式模块接口与独立 Schema 强制隔离业务域，兼顾零网络延迟调用与未来拆分弹性。",
+      "distinguishing_features": [
+        "单进程部署与原子发布，跨模块调用走进程内接口而非 RPC",
+        "按领域垂直切分代码包与数据库表前缀/Schema，禁止跨模块直查内部表",
+        "30 人以下团队交付效率最高，保留随时按边界拆出微服务的退路"
+      ],
+      "failure_note": "故障注入：若缺乏架构守护测试（ArchUnit/Lint）阻止跨模块偷读内部表，6 个月内会退化为「大泥球单体」；高并发下单一进程也无法独立为热点模块水平扩容。",
+      "facets": {
+        "scale_tier": "mvp_small",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Design a Modular Monolith architecture with strict in-process domain module boundaries, explicit public service interfaces, isolated database schemas per module, and automated boundary lint rules preventing cross-module table joins.",
+        "negative_guardrails": "Avoid premature microservices, shared mutable global state across modules, or undocumented cross-module SQL joins.",
+        "parameters": {
+          "deploy_units": 1,
+          "inter_module_rpc": "in-process",
+          "schema_isolation": "strict"
+        }
+      },
+      "asset_ref": "specimen-sys-top-modular-monolith",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-microservices-mesh",
+            "reason": "单体零网络延迟边界 vs 多进程独立部署网格",
+            "focus": "部署单元与运维税"
+          },
+          {
+            "target_id": "sys-trp-premature-microservices",
+            "reason": "先建强边界单体 vs 团队过小过早拆微服务",
+            "focus": "演进时机与认知负荷"
+          },
+          {
+            "target_id": "sys-trp-distributed-monolith",
+            "reason": "诚实的单进程模块化 vs 披着微服务壳的强耦合",
+            "focus": "部署独立性"
+          },
+          {
+            "target_id": "sys-top-hexagonal-ports",
+            "reason": "单服务内依赖倒置 vs 跨业务域垂直模块边界",
+            "focus": "隔离维度"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-cache-aside",
+          "sys-res-token-bucket-rate-limit",
+          "sys-ops-red-golden-signals",
+          "sys-trp-distributed-monolith",
+          "sys-trp-premature-microservices"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-microservices-mesh",
+      "name": "微服务与服务网格",
+      "aliases": [
+        "Microservices & Service Mesh",
+        "独立部署服务群"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "distributed-services",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "分布式与边界拆分"
+      ],
+      "summary": "将大型系统按业务限界上下文拆分为独立进程与独立数据库，并通过 Sidecar 服务网格统一治理流量、加密与观测。",
+      "distinguishing_features": [
+        "每个服务拥有独立代码库、发布流水线与私有数据存储（Database per Service）",
+        "服务间通信经由 Envoy 等数据面代理完成 mTLS、重试、熔断与追踪",
+        "支持异构技术栈与按热点服务独立弹性伸缩"
+      ],
+      "failure_note": "故障注入：网络分区与级联超时成为常态；若团队人数不足 30 人或缺少平台 SRE，维护网格控制面与分布式事务的认知税会拖垮业务迭代。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Architect a Microservices topology with strict database-per-service ownership, asynchronous domain events for cross-service workflows, and a Service Mesh data plane handling mTLS, retries, circuit breaking, and distributed tracing.",
+        "negative_guardrails": "Avoid shared databases across services, deep synchronous RPC call chains (>3 hops), or adopting a service mesh for small teams.",
+        "parameters": {
+          "db_ownership": "per_service",
+          "mesh_proxy": "sidecar_mtls",
+          "max_sync_hops": 3
+        }
+      },
+      "asset_ref": "specimen-sys-top-microservices-mesh",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-modular-monolith",
+            "reason": "单体零网络延迟边界 vs 多进程独立部署网格",
+            "focus": "部署单元与运维税"
+          },
+          {
+            "target_id": "sys-top-cell-based-arch",
+            "reason": "按业务域纵向切分 vs 按租户整栈细胞隔离",
+            "focus": "故障爆炸半径控制"
+          },
+          {
+            "target_id": "sys-trp-distributed-monolith",
+            "reason": "真正松耦合自治服务 vs 锁步发版分布式单体",
+            "focus": "独立发版能力"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-transactional-outbox",
+          "sys-res-circuit-breaker",
+          "sys-ops-distributed-tracing"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-bff-gateway",
+      "name": "BFF 与聚合 API 网关",
+      "aliases": [
+        "Backend for Frontend (BFF)",
+        "多端聚合网关"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "distributed-services",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "分布式与边界拆分"
+      ],
+      "summary": "为 Web、iOS、小程序等不同终端提供专属轻量聚合层，裁剪响应字段并收口鉴权、限流与下游并发扇出。",
+      "distinguishing_features": [
+        "移动端只收最小必要 JSON 载荷，避免通用 API 过度拉取（Over-fetching）",
+        "统一处理 OAuth/JWT 验签、CORS、版本路由与下游多服务并行聚合",
+        "隔离前端频繁 UI 改版与核心领域服务的接口稳定性"
+      ],
+      "failure_note": "故障注入：若把复杂核心业务逻辑写进 BFF，会导致 Web/App 两套 BFF 逻辑漂移；网关本身若无超时隔离，单个慢下游会打满网关连接池。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Design a Backend-for-Frontend (BFF) aggregation layer behind an API Gateway that handles auth, rate limiting, parallel fan-out aggregation, and client-specific payload shaping for Web and Mobile clients.",
+        "negative_guardrails": "Avoid embedding core domain write logic or direct database queries inside the BFF layer.",
+        "parameters": {
+          "clients": [
+            "web",
+            "mobile"
+          ],
+          "fanout": "parallel_with_timeout",
+          "auth": "jwt_edge"
+        }
+      },
+      "asset_ref": "specimen-sys-top-bff-gateway",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-edge-cdn-compute",
+            "reason": "中心多端聚合裁剪网关 vs 全球边缘节点下沉计算",
+            "focus": "物理距离与回源合并"
+          },
+          {
+            "target_id": "sys-trp-sync-chain-cascade",
+            "reason": "可控并行扇出聚合 vs 失控深层串行调用链",
+            "focus": "扇出深度与延迟"
+          },
+          {
+            "target_id": "sys-top-sidecar-ambassador",
+            "reason": "进程级本地伴生治理代理 vs 集群南北向入口聚合网关",
+            "focus": "代理部署位置"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-cache-aside",
+          "sys-res-token-bucket-rate-limit",
+          "sys-ops-zero-trust-mtls",
+          "sys-trp-sync-chain-cascade"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-hexagonal-ports",
+      "name": "六边形端口与适配器",
+      "aliases": [
+        "Hexagonal Architecture",
+        "Ports & Adapters / Clean Arch"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "monolith-modular",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "单体与模块化"
+      ],
+      "summary": "将核心业务领域置于内圈且零外部框架依赖，所有 HTTP、数据库、队列与 LLM API 均通过端口接口由外圈适配器注入。",
+      "distinguishing_features": [
+        "依赖方向严格由外向内，核心领域逻辑可脱离数据库与网络毫秒级单测",
+        "切换数据库（Postgres→SQLite）或模型供应商只需替换适配器实现",
+        "天然防御 ORM 注解与第三方 SDK 污染核心业务规则"
+      ],
+      "failure_note": "故障注入：在简单 CRUD 服务中强行套用多层 DTO 映射与抽象接口，会产生大量样板代码与跳转噪音，得不偿失。",
+      "facets": {
+        "scale_tier": "mvp_small",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Structure the application using Hexagonal Architecture (Ports and Adapters): keep pure domain entities and use cases at the core with zero framework imports, and inject HTTP, SQL, queue, and external API adapters via explicit interfaces.",
+        "negative_guardrails": "Avoid leaking ORM models into domain logic or over-abstracting trivial read-only CRUD endpoints.",
+        "parameters": {
+          "dependency_rule": "inward_only",
+          "core_external_deps": 0,
+          "test_speed": "in_memory_ms"
+        }
+      },
+      "asset_ref": "specimen-sys-top-hexagonal-ports",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-plugin-microkernel",
+            "reason": "内圈领域隔离外部框架 vs 极简内核托管第三方插件",
+            "focus": "扩展方向与生态边界"
+          },
+          {
+            "target_id": "sys-top-modular-monolith",
+            "reason": "单服务内依赖倒置 vs 跨业务域垂直模块边界",
+            "focus": "隔离维度"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-modular-monolith",
+          "sys-ops-async-eval-harness",
+          "sys-res-idempotency-key"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-strangler-fig",
+      "name": "绞杀者渐进迁移模式",
+      "aliases": [
+        "Strangler Fig Pattern",
+        "遗留系统无痛替换"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "distributed-services",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "分布式与边界拆分"
+      ],
+      "summary": "在遗留系统前方架设流量路由代理，按业务路径逐块把请求切向新服务，逐步替换旧系统直至安全下线。",
+      "distinguishing_features": [
+        "拒绝高风险「推倒重来 Big Bang 重写」，每条路径可独立灰度与秒级回滚",
+        "新旧系统共存期间通过反腐层（ACL）与双写/CDC 校验数据一致性",
+        "支持按 URL 前缀、租户白名单或百分比渐进切流"
+      ],
+      "failure_note": "故障注入：若迁移到一半停滞，系统会永久背负「两套架构 + 同步桥接」的双重运维债务；切流前必须做影子流量比对（Shadow Diff）。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Plan a Strangler Fig migration using an edge routing facade to incrementally shift traffic path-by-path from a legacy monolith to new services, backed by an Anti-Corruption Layer and shadow traffic parity checks.",
+        "negative_guardrails": "Avoid big-bang cutovers without instant route rollback or leaving half-migrated dual paths permanently unretired.",
+        "parameters": {
+          "routing_granularity": "path_and_tenant",
+          "verification": "shadow_diff",
+          "rollback": "instant_route_flip"
+        }
+      },
+      "asset_ref": "specimen-sys-top-strangler-fig",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-blue-green-canary",
+            "reason": "跨月遗留架构渐进替换 vs 单次发版渐进放量灰度",
+            "focus": "变更时间跨度"
+          },
+          {
+            "target_id": "sys-trp-premature-microservices",
+            "reason": "按路径验证渐进抽离 vs 拍脑袋一次性重拆",
+            "focus": "迁移风险控制"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-blue-green-canary",
+          "sys-dat-transactional-outbox",
+          "sys-ops-feature-flag-killswitch"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-sidecar-ambassador",
+      "name": "边车与大使代理模式",
+      "aliases": [
+        "Sidecar & Ambassador Pattern",
+        "同 Pod 伴生代理"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "distributed-services",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "分布式与边界拆分"
+      ],
+      "summary": "将日志采集、mTLS 加密、服务发现与连接池等横切能力下沉到与主容器同生命周期的本地伴生进程，解耦多语言 SDK。",
+      "distinguishing_features": [
+        "主业务容器通过 localhost 极低延迟与 Sidecar 通信，无需内置复杂治理库",
+        "跨 Go/Python/Rust/Java 异构服务实现统一的证书轮换与指标采集",
+        "基础设施升级可独立于业务代码镜像完成"
+      ],
+      "failure_note": "故障注入：每个 Pod 额外增加代理内存与 CPU 开销（大规模集群下可达 10–15% 算力税），且 Sidecar 崩溃或启动竞态会阻塞主容器网络就绪。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "medium",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Co-locate a lightweight Sidecar/Ambassador proxy alongside each service instance to offload mTLS, telemetry export, connection pooling, and outbound retry policies cleanly across polyglot runtimes.",
+        "negative_guardrails": "Avoid putting domain business logic inside the sidecar or ignoring sidecar startup ordering and memory overhead.",
+        "parameters": {
+          "ipc": "loopback_localhost",
+          "responsibilities": [
+            "mtls",
+            "telemetry",
+            "retries"
+          ],
+          "lifecycle": "co-scheduled"
+        }
+      },
+      "asset_ref": "specimen-sys-top-sidecar-ambassador",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-bff-gateway",
+            "reason": "进程级本地伴生治理代理 vs 集群南北向入口聚合网关",
+            "focus": "代理部署位置"
+          },
+          {
+            "target_id": "sys-ops-zero-trust-mtls",
+            "reason": "基础设施代理形态 vs 零信任双向身份安全模型",
+            "focus": "形态与安全目标"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-microservices-mesh",
+          "sys-ops-zero-trust-mtls",
+          "sys-ops-distributed-tracing"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-serverless-faas",
+      "name": "无服务器事件函数编排",
+      "aliases": [
+        "Serverless / FaaS Pipeline",
+        "按需弹缩函数流"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "distributed-services",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "分布式与边界拆分"
+      ],
+      "summary": "将突发异步任务（图片转码、Webhook、定时清洗）拆分为无状态事件触发函数，闲时缩容至零、峰时毫秒级并发。",
+      "distinguishing_features": [
+        "按实际执行毫秒数计费，零闲置服务器维护成本",
+        "天然适配对象存储上传、消息队列与定时触发等事件驱动场景",
+        "通过状态机（Step Functions/Workflow）编排多步失败重试"
+      ],
+      "failure_note": "故障注入：冷启动延迟（Cold Start）会击穿低延迟同步 API 的 P99 预算；高并发函数瞬时拉起 1000 实例时极易打爆下游关系型数据库连接数。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "low",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Design an event-driven Serverless FaaS pipeline triggered by object storage and message queues for bursty async workloads, with connection pooling proxy protection and bounded concurrency limits.",
+        "negative_guardrails": "Avoid opening direct unpooled SQL connections per function invocation or using cold-start-prone FaaS for strict <20ms sync APIs.",
+        "parameters": {
+          "billing": "per_invocation_ms",
+          "scale_to_zero": true,
+          "concurrency_cap": "enforced"
+        }
+      },
+      "asset_ref": "specimen-sys-top-serverless-faas",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-edge-cdn-compute",
+            "reason": "事件驱动按需缩容至零 vs 全球边缘低延迟常驻节点",
+            "focus": "冷启动与触发方式"
+          },
+          {
+            "target_id": "sys-res-queue-load-leveling",
+            "reason": "弹性无状态执行函数 vs 持久化异步削峰缓冲队列",
+            "focus": "执行层与缓冲层"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-queue-load-leveling",
+          "sys-res-dead-letter-queue",
+          "sys-res-idempotency-key"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-edge-cdn-compute",
+      "name": "边缘计算与 CDN 源站盾",
+      "aliases": [
+        "Edge Compute & Origin Shield",
+        "全球边缘节点下沉"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "distributed-services",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "分布式与边界拆分"
+      ],
+      "summary": "将静态资源、鉴权校验、A/B 分流与轻量 SSR 下沉至离用户最近的全球边缘节点，并用 Origin Shield 合并回源请求。",
+      "distinguishing_features": [
+        "首字节延迟（TTFB）从 300ms+ 压缩至 20–50ms，大幅卸载中心源站带宽",
+        "Origin Shield 汇聚多地边缘未命中回源，防止突发流量击穿中心集群",
+        "边缘拦截恶意爬虫、WAF 规则与无效 Token，不让脏流量进入核心内网"
+      ],
+      "failure_note": "故障注入：边缘节点缓存失效策略（TTL/Purge）设计不当会导致用户读到陈旧权限或错乱价格；边缘运行时受限，切忌在边缘做多次跨洋回源串行查询。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Deploy an Edge Compute and CDN Origin Shield tier to handle static assets, stale-while-revalidate caching, JWT verification, and bot mitigation at global PoPs while collapsing cache-miss requests before hitting the origin.",
+        "negative_guardrails": "Avoid caching personalized private responses without Vary/Cache-Control isolation or making multi-hop cross-region DB calls from edge workers.",
+        "parameters": {
+          "ttfb_target_ms": 40,
+          "origin_shield": true,
+          "cache_strategy": "stale-while-revalidate"
+        }
+      },
+      "asset_ref": "specimen-sys-top-edge-cdn-compute",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-bff-gateway",
+            "reason": "中心多端聚合裁剪网关 vs 全球边缘节点下沉计算",
+            "focus": "物理距离与回源合并"
+          },
+          {
+            "target_id": "sys-top-serverless-faas",
+            "reason": "事件驱动按需缩容至零 vs 全球边缘低延迟常驻节点",
+            "focus": "冷启动与触发方式"
+          },
+          {
+            "target_id": "sys-res-active-active-multi-region",
+            "reason": "无状态边缘缓存加速 vs 完整读写多活异地容灾",
+            "focus": "读写状态能力"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-cache-aside",
+          "sys-res-graceful-degradation",
+          "sys-top-bff-gateway"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-cell-based-arch",
+      "name": "单元化故障隔离架构",
+      "aliases": [
+        "Cell-Based Architecture",
+        "爆炸半径封顶单元"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "distributed-services",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "分布式与边界拆分"
+      ],
+      "summary": "将完整应用栈与数据存储打包为多个互不共享状态的独立「细胞单元」，通过薄路由层按租户哈希分流，将单点故障爆炸半径锁死在 1/N。",
+      "distinguishing_features": [
+        "每个 Cell 包含独立计算、缓存与数据库，Cell 间零同步依赖",
+        "最薄的 Cell Router 只做确定性哈希路由，自身极少变更且超高可用",
+        "灰度发布按单 Cell 推进，最坏故障仅影响单个单元内租户"
+      ],
+      "failure_note": "故障注入：跨 Cell 聚合查询与全局唯一索引实现成本极高；若 Cell Router 自身发生配置污染或单点故障，仍会导致全局路由中断。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Design a Cell-Based Architecture partitioning tenants across isolated full-stack cells behind a minimal stateless cell router, strictly bounding blast radius to 1/N cells with zero cross-cell synchronous calls.",
+        "negative_guardrails": "Avoid shared cross-cell databases or adding complex business logic to the thin cell router.",
+        "parameters": {
+          "blast_radius": "1/N_cells",
+          "cross_cell_sync": false,
+          "rollout": "cell_by_cell"
+        }
+      },
+      "asset_ref": "specimen-sys-top-cell-based-arch",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-microservices-mesh",
+            "reason": "按业务域纵向切分 vs 按租户整栈细胞隔离",
+            "focus": "故障爆炸半径控制"
+          },
+          {
+            "target_id": "sys-top-multi-tenant-silo",
+            "reason": "同构细胞水平封顶故障 vs 按客户层级分层隔离",
+            "focus": "隔离驱动力"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-active-active-multi-region",
+          "sys-res-bulkhead-isolation",
+          "sys-res-blue-green-canary"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-plugin-microkernel",
+      "name": "微内核与插件宿主架构",
+      "aliases": [
+        "Microkernel / Plugin Host",
+        "核心+扩展生态架构"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "monolith-modular",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "单体与模块化"
+      ],
+      "summary": "保持极简稳定的核心引擎（生命周期、事件总线、权限沙箱），将所有行业定制与第三方集成封装为可热插拔插件。",
+      "distinguishing_features": [
+        "核心内核极少改动，通过稳定 Extension Point 契约向插件暴露能力",
+        "典型代表如 VS Code、Obsidian、Figma 与 AI Skill 扩展体系",
+        "插件可独立版本化与按需加载，不污染核心代码库"
+      ],
+      "failure_note": "故障注入：若插件与内核运行在同一进程且无权限/资源沙箱，单个低质量插件的内存泄漏或死循环会直接拖垮整个宿主。",
+      "facets": {
+        "scale_tier": "mvp_small",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Architect a Microkernel host with a minimal stable core (lifecycle, typed event bus, capability permissions) and isolated pluggable extensions communicating strictly over versioned contracts.",
+        "negative_guardrails": "Avoid letting plugins mutate internal host state directly or running untrusted third-party plugins without resource/permission sandboxing.",
+        "parameters": {
+          "extension_contract": "versioned_api",
+          "isolation": "sandboxed_worker",
+          "hot_reload": true
+        }
+      },
+      "asset_ref": "specimen-sys-top-plugin-microkernel",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-hexagonal-ports",
+            "reason": "内圈领域隔离外部框架 vs 极简内核托管第三方插件",
+            "focus": "扩展方向与生态边界"
+          },
+          {
+            "target_id": "sys-ops-agent-tool-sandbox",
+            "reason": "宿主确定性插件扩展 vs 不可信 AI 工具容器隔离",
+            "focus": "信任边界"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-hexagonal-ports",
+          "sys-ops-agent-tool-sandbox",
+          "sys-ops-feature-flag-killswitch"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-local-first-sync",
+      "name": "本地优先与 CRDT 同步引擎",
+      "aliases": [
+        "Local-First & CRDT Sync",
+        "离线零延迟协同架构"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "monolith-modular",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "单体与模块化"
+      ],
+      "summary": "所有读写直接命中本地数据库（SQLite/IndexedDB）实现 0ms 响应，后台通过增量同步协议与 CRDT 无冲突合并多端离线修改。",
+      "distinguishing_features": [
+        "交互完全脱离网络 RTT，断网状态下依然可完整编辑与检索",
+        "使用 Yjs/Automerge 或状态向量增量同步，多端并发编辑自动收敛一致",
+        "极大削减云端读写算力成本，服务器退化为轻量同步中继与备份"
+      ],
+      "failure_note": "故障注入：历史操作日志（Tombstone）长期累积会导致本地存储膨胀；涉及强全局不变量（如余额扣款、唯一库存）的业务不可仅靠 CRDT 最终一致。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "medium",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Design a Local-First architecture where UI reads and writes hit a local embedded store (SQLite/IndexedDB) at 0ms latency while a background sync engine replicates deltas using CRDTs with periodic state compaction.",
+        "negative_guardrails": "Avoid using CRDTs for strict global invariants like financial ledger balances, and never omit tombstone garbage collection.",
+        "parameters": {
+          "local_latency_ms": 0,
+          "conflict_resolution": "crdt_auto_merge",
+          "offline_capable": true
+        }
+      },
+      "asset_ref": "specimen-sys-top-local-first-sync",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-two-phase-commit",
+            "reason": "本地 0ms 离线 CRDT 合并 vs 中心强一致分布式锁",
+            "focus": "CAP 权衡两极"
+          },
+          {
+            "target_id": "sys-dat-event-sourcing",
+            "reason": "端侧多主状态同步 vs 服务端不可变事实账本",
+            "focus": "写入主权位置"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-event-sourcing",
+          "sys-top-plugin-microkernel",
+          "sys-res-idempotency-key"
+        ]
+      }
+    },
+    {
+      "id": "sys-top-multi-tenant-silo",
+      "name": "多租户孤岛/桥接/池化模型",
+      "aliases": [
+        "Multi-Tenant Silo / Bridge / Pool",
+        "SaaS 租户隔离光谱"
+      ],
+      "dimension": "topology-boundaries",
+      "branch": "distributed-services",
+      "entity_type": "topology_pattern",
+      "taxonomy_basis": "structural_boundary",
+      "taxonomy_path": [
+        "拓扑边界与服务拆分",
+        "分布式与边界拆分"
+      ],
+      "summary": "针对 B2B SaaS 按客户付费层级与合规要求，在共享表池化（Pool）、独立 Schema（Bridge）与独立实例孤岛（Silo）间分层隔离。",
+      "distinguishing_features": [
+        "免费/中小客户走 Pool 共享库 + PostgreSQL RLS 行级安全，边际成本最低",
+        "大企业合规客户走 Silo 独立库/VPC，消除「吵闹邻居」与越权风险",
+        "上下文全链路强制携带 `tenant_id`，禁止无租户谓词的裸查询"
+      ],
+      "failure_note": "故障注入：池化模型下若 ORM 忘记强制注入 `tenant_id` 或 RLS 策略失效，会酿成致命的跨租户数据泄露；单个大租户慢查询也会拖慢全库。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "medium",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Design a tiered Multi-Tenant SaaS architecture supporting Pooled storage with database Row-Level Security (RLS) for SMB tenants and Silo isolated instances for enterprise compliance tiers, with mandatory tenant_id context propagation.",
+        "negative_guardrails": "Avoid relying solely on application-layer WHERE clauses without DB RLS enforcement, or letting one noisy tenant starve pooled resources.",
+        "parameters": {
+          "tiers": [
+            "pool_rls",
+            "bridge_schema",
+            "silo_dedicated"
+          ],
+          "tenant_isolation": "db_rls_enforced"
+        }
+      },
+      "asset_ref": "specimen-sys-top-multi-tenant-silo",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-cell-based-arch",
+            "reason": "同构细胞水平封顶故障 vs 按客户层级分层隔离",
+            "focus": "隔离驱动力"
+          },
+          {
+            "target_id": "sys-trp-shared-database-coupling",
+            "reason": "带 RLS/孤岛的受控租户隔离 vs 无主权多服务混连共享库",
+            "focus": "数据隔离与权限"
+          },
+          {
+            "target_id": "sys-trp-hot-partition-skew",
+            "reason": "单大租户打爆共享分片 vs 大租户独立孤岛隔离",
+            "focus": "吵闹邻居治理"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-bulkhead-isolation",
+          "sys-ops-finops-token-quota",
+          "sys-ops-zero-trust-mtls",
+          "sys-trp-shared-database-coupling"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-cache-aside",
+      "name": "旁路缓存模式",
+      "aliases": [
+        "Cache-Aside / Lazy Loading",
+        "先查缓存未命中回库"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "read-write-scaling",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "读写扩展与缓存"
+      ],
+      "summary": "读请求先查 Redis 缓存，未命中再回源数据库并回填缓存；写请求先更新数据库再删除（失效）对应缓存键。",
+      "distinguishing_features": [
+        "缓存只装载真实热数据，内存利用率高且缓存宕机时可自动回退数据库",
+        "更新时采用「更新 DB + 删除 Cache」而非「更新 Cache」，降低并发写乱序概率",
+        "配合短随机抖动 TTL 与 Singleflight 互斥锁可抵御击穿与雪崩"
+      ],
+      "failure_note": "故障注入：若高并发热键同时过期且无 Singleflight 合并回源，会瞬间演变为缓存击穿风暴；先删缓存再写库在并发读下易写入永久脏数据。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Implement Cache-Aside with read-through fallback, update-DB-then-invalidate-cache write ordering, jittered TTLs, and singleflight request coalescing for hot keys.",
+        "negative_guardrails": "Avoid updating cache before DB commit, using identical TTLs across keys, or omitting singleflight protection on hot keys.",
+        "parameters": {
+          "write_order": "update_db_then_delete_cache",
+          "ttl_jitter": "15%",
+          "hot_key_guard": "singleflight"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-cache-aside",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-trp-cache-stampede",
+            "reason": "带 Singleflight+抖动的安全旁路缓存 vs 热键齐失效打爆库",
+            "focus": "高并发失效防护"
+          },
+          {
+            "target_id": "sys-ops-semantic-cache",
+            "reason": "精确 Key 哈希命中 vs 高维向量语义相似度命中",
+            "focus": "匹配机制"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-modular-monolith",
+          "sys-dat-read-write-split",
+          "sys-res-graceful-degradation",
+          "sys-trp-cache-stampede"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-read-write-split",
+      "name": "读写分离与主从复制",
+      "aliases": [
+        "Read-Write Splitting",
+        "主库写从库读扩展"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "read-write-scaling",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "读写扩展与缓存"
+      ],
+      "summary": "所有写入事务路由至主库（Primary），高并发只读查询水平分散至多个只读副本（Read Replicas），突破单机读瓶颈。",
+      "distinguishing_features": [
+        "对业务透明扩容读吞吐，适合 80/20 以上读多写少的典型互联网应用",
+        "主库专注事务写入与 WAL 复制，分析型重查询路由至专用只读从库",
+        "支持结合写后读会话粘滞（Read-Your-Writes）保证当前用户即时可见"
+      ],
+      "failure_note": "故障注入：异步主从复制存在几十毫秒至数秒的复制延迟（Replication Lag）；若用户刚下单立刻查询从库，会看到「订单不存在」的幽灵状态。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Configure Read-Write Splitting routing writes to the primary DB and read queries across read replicas, with read-your-writes session pinning (primary fallback for N seconds after write) and replica lag monitoring.",
+        "negative_guardrails": "Avoid routing financial balance checks or immediate post-write reads to asynchronously lagging replicas.",
+        "parameters": {
+          "read_write_ratio": "85:15",
+          "post_write_pin_sec": 3,
+          "lag_alert_ms": 500
+        }
+      },
+      "asset_ref": "specimen-sys-dat-read-write-split",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-cqrs-projection",
+            "reason": "同构表主从物理复制 vs 异构模型读写分离投影",
+            "focus": "数据模型复杂度"
+          },
+          {
+            "target_id": "sys-dat-sharding-consistent-hash",
+            "reason": "单主库扩读副本 vs 多分片水平扩写吞吐",
+            "focus": "扩展读还是扩展写"
+          },
+          {
+            "target_id": "sys-dat-lsm-append-log",
+            "reason": "写优化顺序日志引擎 vs 读优化主从副本拓扑",
+            "focus": "读写优化方向"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-cache-aside",
+          "sys-res-load-shedding-priority",
+          "sys-ops-red-golden-signals"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-cqrs-projection",
+      "name": "命令查询职责分离（CQRS）",
+      "aliases": [
+        "CQRS & Read Projection",
+        "读写异构模型分离"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "event-consistency",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "事件流与一致性"
+      ],
+      "summary": "将强校验写模型（Command，如规范化关系表）与高频复杂查询模型（Query，如宽表/Elasticsearch 投影）物理分离，通过事件异步投影同步。",
+      "distinguishing_features": [
+        "写库保持范式化与事务完整性，读库按前端页面结构预聚合反范式宽表",
+        "同一份写事件可同时投影到搜索索引、报表宽表与图数据库",
+        "读写独立扩容，彻底消除复杂多表 JOIN 对核心交易写入的锁竞争"
+      ],
+      "failure_note": "故障注入：写成功与读视图可见之间存在异步投影延迟；若投影消费失败或乱序，读模型会与真实账本永久漂移，必须具备全量重建投影能力。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Implement CQRS separating a normalized transactional command store from denormalized read projections updated asynchronously via domain events, including an idempotent projection rebuilder.",
+        "negative_guardrails": "Avoid applying CQRS to simple CRUD modules or omitting projection lag metrics and rebuild scripts.",
+        "parameters": {
+          "write_store": "normalized_sql",
+          "read_store": "denormalized_projection",
+          "sync": "async_events"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-cqrs-projection",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-read-write-split",
+            "reason": "同构表主从物理复制 vs 异构模型读写分离投影",
+            "focus": "数据模型复杂度"
+          },
+          {
+            "target_id": "sys-dat-materialized-view",
+            "reason": "应用事件驱动跨库异构投影 vs 数据库/流引擎声明式物化表",
+            "focus": "维护机制与复杂度"
+          },
+          {
+            "target_id": "sys-dat-event-sourcing",
+            "reason": "读写模型分离模式 vs 状态仅存不可变事件日志",
+            "focus": "存储形态正交性"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-event-sourcing",
+          "sys-dat-transactional-outbox",
+          "sys-dat-materialized-view"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-event-sourcing",
+      "name": "事件溯源与状态重放",
+      "aliases": [
+        "Event Sourcing & Replay",
+        "不可变事件账本"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "event-consistency",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "事件流与一致性"
+      ],
+      "summary": "不直接覆盖更新当前状态，而是将每次业务变更作为不可变事实追加写入事件日志，当前状态由历史事件折叠（加定期快照）重建。",
+      "distinguishing_features": [
+        "自带 100% 完整审计轨迹与时间旅行调试能力（可重放到任意历史时刻）",
+        "天然适配金融账本、库存流水、协同编辑与合规审计系统",
+        "支持事后新增全新业务报表视图，只需从头重放历史事件流"
+      ],
+      "failure_note": "故障注入：事件 Schema 演进（Upcasting）和 GDPR 物理删除（加密碎纸）复杂度极高；若缺少定期快照（Snapshot），百万级事件聚合重建会拖垮延迟。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Build an Event Sourcing append-only event store with optimistic concurrency versioning, periodic state snapshots every N events, and explicit event schema upcasters.",
+        "negative_guardrails": "Avoid mutating committed events in place, omitting snapshots on long-lived aggregates, or using event sourcing where simple CRUD audit logs suffice.",
+        "parameters": {
+          "mutability": "append_only",
+          "snapshot_interval": 100,
+          "concurrency": "optimistic_version"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-event-sourcing",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-local-first-sync",
+            "reason": "端侧多主状态同步 vs 服务端不可变事实账本",
+            "focus": "写入主权位置"
+          },
+          {
+            "target_id": "sys-dat-cqrs-projection",
+            "reason": "读写模型分离模式 vs 状态仅存不可变事件日志",
+            "focus": "存储形态正交性"
+          },
+          {
+            "target_id": "sys-dat-lsm-append-log",
+            "reason": "业务领域不可变事件建模 vs 存储引擎底层顺序写结构",
+            "focus": "抽象层级"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-cqrs-projection",
+          "sys-dat-lsm-append-log",
+          "sys-top-local-first-sync"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-transactional-outbox",
+      "name": "事务性发件箱（Outbox + CDC）",
+      "aliases": [
+        "Transactional Outbox",
+        "可靠事件发布模式"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "event-consistency",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "事件流与一致性"
+      ],
+      "summary": "在同一个本地数据库事务中同时写入业务表与 `outbox` 事件表，再由后台轮询或 CDC（Debezium）可靠投递至消息队列，根治双写不一致。",
+      "distinguishing_features": [
+        "用单库 ACID 事务替代昂贵的分布式 2PC，确保「业务落库与事件发出」同生共死",
+        "消息队列短暂不可用时事件安全暂存本地表，恢复后自动断点续传",
+        "下游消费端配合幂等去重即可达成端到端「恰好一次（Effectively-Once）」语义"
+      ],
+      "failure_note": "故障注入：Outbox 模式提供的是「至少一次（At-Least-Once）」投递，若下游消费者未做幂等去重，网络抖动会导致重复扣款或重复发通知。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Implement the Transactional Outbox pattern: write domain mutations and outbox event rows inside one local DB transaction, relay events via CDC/Debezium to Kafka/SQS, and enforce consumer-side idempotency.",
+        "negative_guardrails": "Avoid publishing to a message broker directly inside or right after a DB transaction without an outbox table.",
+        "parameters": {
+          "delivery": "at_least_once_cdc",
+          "atomicity": "local_acid_tx",
+          "consumer_req": "idempotent"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-transactional-outbox",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-trp-dual-write-inconsistency",
+            "reason": "同事务落库+CDC 可靠投递 vs 应用层无保护跨资源双写",
+            "focus": "故障窗口原子性"
+          },
+          {
+            "target_id": "sys-dat-two-phase-commit",
+            "reason": "单库 ACID + 异步最终一致 vs 跨库强一致两阶段锁",
+            "focus": "吞吐与一致权衡"
+          },
+          {
+            "target_id": "sys-dat-saga-orchestration",
+            "reason": "多服务编排状态机 vs 单服务可靠事件发件箱",
+            "focus": "编排范围"
+          },
+          {
+            "target_id": "sys-res-idempotency-key",
+            "reason": "入口防客户端重放去重 vs 出口防事件丢失可靠投递",
+            "focus": "入口去重 vs 出口可靠"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-saga-orchestration",
+          "sys-res-idempotency-key",
+          "sys-top-microservices-mesh",
+          "sys-trp-dual-write-inconsistency"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-saga-orchestration",
+      "name": "分布式长事务编排（Saga）",
+      "aliases": [
+        "Saga Pattern & Compensation",
+        "正向步骤+逆向补偿"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "event-consistency",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "事件流与一致性"
+      ],
+      "summary": "将跨多微服务的长事务拆解为一系列本地短事务，每一步配对一个逆向补偿动作；任一步失败则按逆序自动执行补偿回滚。",
+      "distinguishing_features": [
+        "全程无跨服务长锁阻塞，支持跨分钟甚至跨天的异步履约流程（订票/扣款/发货）",
+        "编排器（Orchestrator，如 Temporal）集中可视化状态机，避免事件网状失控",
+        "明确区分「可重试步骤」「枢轴事务（Pivot）」与「必须成功的补偿步骤」"
+      ],
+      "failure_note": "故障注入：Saga 不具备隔离性（I），中间态可能被其他事务读到（脏读风险，需语义锁如「待确认」状态）；补偿动作自身必须绝对幂等且不能永久失败。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Design a Saga Orchestration workflow (e.g., Temporal/state machine) with explicit forward local transactions, semantic pending locks, and idempotent compensating actions executed in reverse order on failure.",
+        "negative_guardrails": "Avoid non-idempotent compensations or hiding multi-service sagas in undocumented peer-to-peer choreography chains.",
+        "parameters": {
+          "style": "orchestrated_state_machine",
+          "isolation": "semantic_lock",
+          "compensation": "idempotent_reverse"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-saga-orchestration",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-two-phase-commit",
+            "reason": "无锁长事务+逆向补偿 vs 短锁强一致原子提交",
+            "focus": "锁持有与隔离性"
+          },
+          {
+            "target_id": "sys-dat-transactional-outbox",
+            "reason": "多服务编排状态机 vs 单服务可靠事件发件箱",
+            "focus": "编排范围"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-transactional-outbox",
+          "sys-res-idempotency-key",
+          "sys-res-dead-letter-queue"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-sharding-consistent-hash",
+      "name": "一致性哈希与水平分片",
+      "aliases": [
+        "Consistent Hashing & Sharding",
+        "无共享水平分库"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "read-write-scaling",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "读写扩展与缓存"
+      ],
+      "summary": "按分片键（如 `tenant_id` / `user_id`）将数据水平切分至多台独立节点，并通过带虚拟节点的一致性哈希环将扩缩容数据迁移量降至最低。",
+      "distinguishing_features": [
+        "突破单机磁盘容量与写 IOPS 物理上限，实现近线性写吞吐扩展",
+        "虚拟节点（Virtual Nodes）消除哈希环分布不均，单节点增删仅迁移 1/N 数据",
+        "热点业务查询严格绑定分片键路由，单次直达目标分片"
+      ],
+      "failure_note": "故障注入：选错分片键（如按时间戳或大 V 账户）会引发严重热点倾斜；跨分片 JOIN 与跨分片分布式事务代价极高，务必先压榨单机与读写分离再分片。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Architect horizontal data sharding using consistent hashing with virtual nodes (vnodes >= 128 per physical node) keyed on a high-cardinality partition key to prevent hot shards and minimize rebalancing traffic.",
+        "negative_guardrails": "Avoid sharding on monotonic timestamps, low-cardinality enums, or before exhausting vertical scaling and read replicas.",
+        "parameters": {
+          "vnodes_per_node": 128,
+          "rebalance_ratio": "1/N",
+          "cross_shard_join": "disallowed"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-sharding-consistent-hash",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-read-write-split",
+            "reason": "单主库扩读副本 vs 多分片水平扩写吞吐",
+            "focus": "扩展读还是扩展写"
+          },
+          {
+            "target_id": "sys-trp-hot-partition-skew",
+            "reason": "高基数均匀分片与虚拟节点 vs 选错分片键致单节点打爆",
+            "focus": "负载均衡性"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-cell-based-arch",
+          "sys-dat-cache-aside",
+          "sys-ops-red-golden-signals",
+          "sys-trp-hot-partition-skew"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-lsm-append-log",
+      "name": "追加日志与 LSM-Tree 写入",
+      "aliases": [
+        "Append-Only Log & LSM-Tree",
+        "顺序写吞吐引擎"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "read-write-scaling",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "读写扩展与缓存"
+      ],
+      "summary": "将随机磁盘写入转化为内存 MemTable + 磁盘顺序 WAL 追加，后台异步归并压缩为只读 SSTable，实现极高写吞吐。",
+      "distinguishing_features": [
+        "把随机 I/O 变成纯顺序写，写入吞吐较传统 B-Tree 提升数倍至一个量级",
+        "配合布隆过滤器（Bloom Filter）快速跳过不存在键的 SSTable 读取",
+        "广泛应用于 RocksDB、Cassandra、Kafka 与时序指标库"
+      ],
+      "failure_note": "故障注入：后台多层级 Compaction 压缩会造成写放大与周期性 I/O 尖峰（拉高 P99 读延迟）；高更新频率场景必须限速 Compaction 带宽。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "medium",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Use an append-only WAL + LSM-Tree storage layout with Bloom filters and rate-limited background SSTable compaction for write-heavy telemetry, time-series, or event-log workloads.",
+        "negative_guardrails": "Avoid unthrottled compaction competing with foreground read IOPS or using LSM without Bloom filters on point-lookup-heavy workloads.",
+        "parameters": {
+          "write_pattern": "sequential_wal",
+          "read_accel": "bloom_filter",
+          "compaction": "rate_limited"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-lsm-append-log",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-event-sourcing",
+            "reason": "业务领域不可变事件建模 vs 存储引擎底层顺序写结构",
+            "focus": "抽象层级"
+          },
+          {
+            "target_id": "sys-dat-read-write-split",
+            "reason": "写优化顺序日志引擎 vs 读优化主从副本拓扑",
+            "focus": "读写优化方向"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-event-sourcing",
+          "sys-dat-lambda-kappa-stream",
+          "sys-ops-structured-log-pipeline"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-lambda-kappa-stream",
+      "name": "流批一体 Kappa 数据管道",
+      "aliases": [
+        "Kappa Streaming Pipeline",
+        "不可变日志流处理"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "event-consistency",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "事件流与一致性"
+      ],
+      "summary": "以可持久重放的消息日志（Kafka）为唯一数据源，所有实时计算与历史重算统一由同一套流处理作业（Flink）完成，淘汰双套代码。",
+      "distinguishing_features": [
+        "彻底消除 Lambda 架构中「实时流一套代码 + 离线批另一套代码」的逻辑漂移",
+        "算法升级时只需启动新版本流作业从历史 Offset 并行重放并原子切换读表",
+        "支持事件时间水位线（Watermark）正确处理乱序迟到数据"
+      ],
+      "failure_note": "故障注入：若水位线允许迟到窗口过短会丢弃慢端数据，过长又会撑爆流计算状态后端（RocksDB）内存；反压未治理会导致全链路消费延迟雪球式累积。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Architect a Kappa streaming pipeline using a durable replayable log (Kafka) feeding a single stream processor (Flink) with event-time watermarks, checkpointing, and parallel offset replay for schema/logic upgrades.",
+        "negative_guardrails": "Avoid maintaining duplicate batch and stream business logic (legacy Lambda drift) or ignoring backpressure and watermark skew.",
+        "parameters": {
+          "backbone": "replayable_log",
+          "time_semantics": "event_time_watermark",
+          "codebases": 1
+        }
+      },
+      "asset_ref": "specimen-sys-dat-lambda-kappa-stream",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-materialized-view",
+            "reason": "统一流处理重放管道 vs 预计算增量聚合读表",
+            "focus": "计算与存储职责"
+          },
+          {
+            "target_id": "sys-res-queue-load-leveling",
+            "reason": "持久化可重放事件流计算 vs 瞬时削峰缓冲任务队列",
+            "focus": "消息消费后是否保留"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-lsm-append-log",
+          "sys-dat-materialized-view",
+          "sys-res-dead-letter-queue"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-vector-hybrid-rag",
+      "name": "混合检索与向量 RAG 管线",
+      "aliases": [
+        "Hybrid Vector + BM25 RAG",
+        "双路召回重排管线"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "read-write-scaling",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "读写扩展与缓存"
+      ],
+      "summary": "并行执行稠密向量语义检索与 BM25 关键词精确检索，经 RRF 倒数排名融合与交叉编码器（Reranker）精排后注入 LLM 上下文。",
+      "distinguishing_features": [
+        "弥补纯向量检索对专有名词、错误码与精确型号召回不足的短板",
+        "元数据前置过滤（tenant_id/权限/时间）严格防止跨权限文档泄露",
+        "文档分块携带父子上下文与来源引用锚点，支持可核验生成"
+      ],
+      "failure_note": "故障注入：离线切片索引与源文档更新不同步会导致「过时事实幻觉」；若把 Reranker 召回 Top-K 设得过大，会直接推高首字延迟（TTFT）与 Token 账单。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Build a Hybrid RAG retrieval pipeline combining dense vector search and BM25 lexical search with pre-filtering by tenant ACL, Reciprocal Rank Fusion (RRF), cross-encoder reranking, and source citation grounding.",
+        "negative_guardrails": "Avoid pure vector search without keyword fallback, post-filtering ACLs after top-K retrieval, or unbounded context stuffing.",
+        "parameters": {
+          "retrieval": "vector+bm25",
+          "fusion": "rrf",
+          "rerank_top_k": 8,
+          "acl": "pre_filter"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-vector-hybrid-rag",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-ops-semantic-cache",
+            "reason": "多路召回重排注入上下文 vs 相似提问直接短路返回",
+            "focus": "查知识还是跳推理"
+          },
+          {
+            "target_id": "sys-trp-n-plus-one-query",
+            "reason": "批处理并行双路召回 vs 循环逐条查询放大",
+            "focus": "检索往返效率"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-llm-gateway-router",
+          "sys-ops-semantic-cache",
+          "sys-ops-async-eval-harness",
+          "sys-trp-n-plus-one-query"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-materialized-view",
+      "name": "增量物化视图",
+      "aliases": [
+        "Incremental Materialized View",
+        "预计算读加速视图"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "read-write-scaling",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "读写扩展与缓存"
+      ],
+      "summary": "将高频重聚合查询（看板指标、排行榜、多表统计）提前持久化为物化表，随底层变更增量刷新，把秒级查询压缩为毫秒级点查。",
+      "distinguishing_features": [
+        "将读时 O(N) 全表扫描均摊为写时 O(1) 增量维护",
+        "相比应用层手动拼装缓存，由数据库/流引擎声明式维护一致性更可靠",
+        "非常适合高并发仪表盘、漏斗统计与计费汇总"
+      ],
+      "failure_note": "故障注入：若采用定时全量 `REFRESH` 而非增量刷新，大表刷新期间会锁表或打满 CPU；高频写入表上挂过多物化视图会显著放大写延迟。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Use Incremental Materialized Views to pre-aggregate heavy multi-table dashboard queries into low-latency read tables updated incrementally on source deltas.",
+        "negative_guardrails": "Avoid full blocking REFRESH TABLE locks on hot production tables or stacking excessive views on write-saturated tables.",
+        "parameters": {
+          "refresh_mode": "incremental",
+          "read_complexity": "O(1)_lookup",
+          "lock_impact": "non_blocking"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-materialized-view",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-cqrs-projection",
+            "reason": "应用事件驱动跨库异构投影 vs 数据库/流引擎声明式物化表",
+            "focus": "维护机制与复杂度"
+          },
+          {
+            "target_id": "sys-dat-lambda-kappa-stream",
+            "reason": "统一流处理重放管道 vs 预计算增量聚合读表",
+            "focus": "计算与存储职责"
+          },
+          {
+            "target_id": "sys-trp-n-plus-one-query",
+            "reason": "写时预聚合 O(1) 点查 vs 读时循环百次往返",
+            "focus": "读延迟量级"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-cqrs-projection",
+          "sys-dat-lambda-kappa-stream",
+          "sys-ops-finops-token-quota"
+        ]
+      }
+    },
+    {
+      "id": "sys-dat-two-phase-commit",
+      "name": "两阶段强一致提交（2PC / 共识）",
+      "aliases": [
+        "Two-Phase Commit (2PC)",
+        "强一致原子提交协议"
+      ],
+      "dimension": "data-storage-flow",
+      "branch": "event-consistency",
+      "entity_type": "data_flow_pattern",
+      "taxonomy_basis": "data_consistency",
+      "taxonomy_path": [
+        "数据流、存储与一致性",
+        "事件流与一致性"
+      ],
+      "summary": "通过协调者在 Prepare（锁定预写）与 Commit（正式提交）两阶段达成跨节点原子一致性，保证绝不出现部分提交。",
+      "distinguishing_features": [
+        "严格满足跨分片/跨资源强一致性（ACID），无脏读与中间态暴露",
+        "现代 NewSQL（Spanner/CockroachDB）结合 Raft 共识消除单点协调者阻塞",
+        "仅应限定于核心金融账本、库存扣减与分布式元数据强一致场景"
+      ],
+      "failure_note": "故障注入：经典 2PC 是阻塞协议，协调者在 Prepare 后宕机会导致所有参与者长期持锁；跨地域多轮 RTT 会让吞吐断崖式下跌。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Restrict Two-Phase Commit / Raft-backed distributed transactions strictly to core invariant-critical operations (e.g., ledger transfers), keeping transaction duration minimal and avoiding cross-region synchronous locks on hot paths.",
+        "negative_guardrails": "Avoid holding 2PC locks across external HTTP/LLM calls or using 2PC for long-running cross-service workflows where Saga + Outbox fits better.",
+        "parameters": {
+          "consistency": "serializable_acid",
+          "lock_scope": "minimal_short_tx",
+          "coordinator": "raft_replicated"
+        }
+      },
+      "asset_ref": "specimen-sys-dat-two-phase-commit",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-local-first-sync",
+            "reason": "本地 0ms 离线 CRDT 合并 vs 中心强一致分布式锁",
+            "focus": "CAP 权衡两极"
+          },
+          {
+            "target_id": "sys-dat-transactional-outbox",
+            "reason": "单库 ACID + 异步最终一致 vs 跨库强一致两阶段锁",
+            "focus": "吞吐与一致权衡"
+          },
+          {
+            "target_id": "sys-dat-saga-orchestration",
+            "reason": "无锁长事务+逆向补偿 vs 短锁强一致原子提交",
+            "focus": "锁持有与隔离性"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-idempotency-key",
+          "sys-res-active-active-multi-region",
+          "sys-ops-red-golden-signals"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-circuit-breaker",
+      "name": "熔断器三态保护",
+      "aliases": [
+        "Circuit Breaker",
+        "闭合/断开/半开快速失败"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "protection-isolation",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "熔断与隔离"
+      ],
+      "summary": "持续监控下游错误率与超时率；一旦越过阈值立即跳闸「断开」并快速失败返回兜底，冷却后放行少量「半开」探针探测恢复。",
+      "distinguishing_features": [
+        "避免上游线程持续苦等已故障下游，毫秒级释放连接与工作线程",
+        "给濒临崩溃的下游宝贵的「喘息恢复窗口」，阻止级联雪崩",
+        "三态自动闭环（Closed → Open → Half-Open），无需人工半夜手动摘流"
+      ],
+      "failure_note": "故障注入：熔断阈值设得过敏感会在正常小抖动时误跳闸；若未配置合理的兜底降级（Fallback），跳闸后用户仍会看到大面积报错。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Wrap every remote dependency call in a 3-state Circuit Breaker (Closed/Open/Half-Open) tripping on sliding-window error/timeout rate, returning a deterministic fallback while open, and probing recovery with bounded half-open traffic.",
+        "negative_guardrails": "Avoid sharing one global circuit breaker across unrelated downstream endpoints or tripping on client-side 4xx validation errors.",
+        "parameters": {
+          "states": [
+            "closed",
+            "open",
+            "half_open"
+          ],
+          "error_threshold": "50%",
+          "cooldown_sec": 30
+        }
+      },
+      "asset_ref": "specimen-sys-res-circuit-breaker",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-bulkhead-isolation",
+            "reason": "故障后主动切断止损 vs 故障前物理分舱隔离",
+            "focus": "事前隔离 vs 事后止损"
+          },
+          {
+            "target_id": "sys-trp-missing-timeout-hang",
+            "reason": "显式超时+快速失败跳闸 vs 无超时无限挂起耗尽线程",
+            "focus": "失败速度"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-graceful-degradation",
+          "sys-res-bulkhead-isolation",
+          "sys-res-exponential-backoff-jitter",
+          "sys-trp-missing-timeout-hang"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-bulkhead-isolation",
+      "name": "舱壁资源隔离",
+      "aliases": [
+        "Bulkhead Isolation",
+        "线程池/连接池物理分舱"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "protection-isolation",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "熔断与隔离"
+      ],
+      "summary": "效仿船体水密隔舱，为不同下游依赖或租户等级分配独立线程池、连接池与信号量，确保单个慢接口只淹没自己的隔舱。",
+      "distinguishing_features": [
+        "核心支付链路与非核心推荐/统计链路物理隔舱，互不抢占线程与连接",
+        "付费大客户与免费用户分舱，彻底阻断「吵闹邻居」效应",
+        "即使某个下游完全挂起且未及时熔断，其余 90% 功能仍毫秒级正常"
+      ],
+      "failure_note": "故障注入：过度细分隔舱会导致资源碎片化与整体利用率下降；信号量隔离不提供独立超时中断能力，慢阻塞 I/O 需配独立池与显式超时。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Apply Bulkhead Isolation by assigning dedicated bounded thread/connection pools or concurrency semaphores per downstream dependency and tenant tier so a slow non-critical service cannot exhaust core request capacity.",
+        "negative_guardrails": "Avoid sharing a single unbounded HTTP/DB connection pool across both critical checkout and slow background analytics paths.",
+        "parameters": {
+          "isolation_unit": "per_dependency_pool",
+          "core_reserve": "60%",
+          "overflow_behavior": "fast_reject"
+        }
+      },
+      "asset_ref": "specimen-sys-res-bulkhead-isolation",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-circuit-breaker",
+            "reason": "故障后主动切断止损 vs 故障前物理分舱隔离",
+            "focus": "事前隔离 vs 事后止损"
+          },
+          {
+            "target_id": "sys-res-load-shedding-priority",
+            "reason": "静态资源分舱隔离 vs 过载时动态按优先级弃车保帅",
+            "focus": "容量保护机制"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-circuit-breaker",
+          "sys-res-load-shedding-priority",
+          "sys-top-multi-tenant-silo"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-token-bucket-rate-limit",
+      "name": "令牌桶与分级限流",
+      "aliases": [
+        "Token Bucket Rate Limiting",
+        "突发容忍平滑限流"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "throttling-recovery",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "限流与平滑恢复"
+      ],
+      "summary": "以固定速率向桶内注入令牌，请求消耗令牌放行；允许短时合理突发，同时在超限时返回标准 `429 + Retry-After` 保护后端。",
+      "distinguishing_features": [
+        "相比固定时间窗口（Fixed Window），消除窗口边界双倍流量突刺",
+        "支持按 IP、API Key、租户与单路由四层维度叠加限流",
+        "Redis Lua 原子脚本实现分布式集群毫秒级精准计数"
+      ],
+      "failure_note": "故障注入：若限流返回 429 却未附带 `Retry-After` 且客户端疯狂无退避重试，限流网关本身会被重试流量打满。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Enforce distributed Token Bucket rate limiting at the API gateway per tenant and route using atomic Redis Lua scripts, returning HTTP 429 with Retry-After and X-RateLimit-Remaining headers.",
+        "negative_guardrails": "Avoid naive fixed-window counters vulnerable to boundary bursts or silently dropping requests without 429 signaling.",
+        "parameters": {
+          "algorithm": "token_bucket_lua",
+          "burst_allowance": "2x_refill",
+          "response": "429_retry_after"
+        }
+      },
+      "asset_ref": "specimen-sys-res-token-bucket-rate-limit",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-load-shedding-priority",
+            "reason": "按配额/租户前置限速 vs 按系统饱和度入口自适应丢弃",
+            "focus": "触发依据"
+          },
+          {
+            "target_id": "sys-ops-finops-token-quota",
+            "reason": "保护后端 QPS 速率限制 vs 保护毛利的算力额度账本",
+            "focus": "限速 vs 限账单"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-bff-gateway",
+          "sys-res-exponential-backoff-jitter",
+          "sys-ops-finops-token-quota"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-exponential-backoff-jitter",
+      "name": "指数退避与随机抖动",
+      "aliases": [
+        "Exponential Backoff with Jitter",
+        "打散重试波峰"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "throttling-recovery",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "限流与平滑恢复"
+      ],
+      "summary": "遇到瞬时 5xx/网络超时按 $2^n$ 拉长重试间隔，并叠加随机 Full Jitter 与全局重试预算，彻底打散同步重试洪峰。",
+      "distinguishing_features": [
+        "随机抖动（Jitter）将成千上万客户端的对齐重试波峰平滑摊平为匀速微流",
+        "严格限定最大重试次数（如 3 次）与 Retry Budget（≤10% 总流量）",
+        "仅对幂等操作或携带幂等键的请求开启自动重试"
+      ],
+      "failure_note": "故障注入：多层微服务若每一层都独立配置 3 次重试，4 层调用链在底层抖动时会放大为 $3^4 = 81$ 倍流量，瞬间击穿系统。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Configure client retries using capped Exponential Backoff with Full Jitter, a strict max-attempts limit (<=3), a global retry budget (<=10% of active traffic), and retry-only-on-idempotent-or-transient-errors rules.",
+        "negative_guardrails": "Avoid fixed-interval retries without jitter, retrying non-idempotent POSTs without keys, or stacking retries at every hop of a deep call chain.",
+        "parameters": {
+          "backoff": "full_jitter_exp",
+          "max_attempts": 3,
+          "retry_budget": "10%"
+        }
+      },
+      "asset_ref": "specimen-sys-res-exponential-backoff-jitter",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-trp-retry-storm",
+            "reason": "带随机抖动与预算的退避 vs 固定间隔同步惊群重试",
+            "focus": "流量波峰形态"
+          },
+          {
+            "target_id": "sys-res-hedged-requests",
+            "reason": "报错后延迟再试 vs 未报错超 P95 提前竞速冗余",
+            "focus": "错误恢复 vs 降 P99"
+          },
+          {
+            "target_id": "sys-res-idempotency-key",
+            "reason": "重试安全的服务端基石 vs 重试节奏的客户端策略",
+            "focus": "协同前提"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-idempotency-key",
+          "sys-res-circuit-breaker",
+          "sys-res-token-bucket-rate-limit",
+          "sys-res-hedged-requests",
+          "sys-trp-retry-storm"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-load-shedding-priority",
+      "name": "分级过载丢弃（Load Shedding）",
+      "aliases": [
+        "Priority Load Shedding",
+        "弃车保帅过载保护"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "throttling-recovery",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "限流与平滑恢复"
+      ],
+      "summary": "当系统队列深度或 CPU/并发延迟逼近饱和拐点时，在入口按业务优先级（P0 支付 > P1 浏览 > P2 推荐）主动快速拒绝低优请求。",
+      "distinguishing_features": [
+        "避免系统陷入「所有请求都排队超时、有效吞吐跌至 0」的死亡悬崖",
+        "采用 CoDel / Little's Law 并发自适应算法，无需死板猜测静态 QPS 阈值",
+        "优先丢弃已超客户端截止时间（Deadline Exceeded）的无效请求"
+      ],
+      "failure_note": "故障注入：若无请求优先级标记而做盲目随机丢弃，会误杀登录、支付与健康检查等核心 P0 流量。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Implement priority-aware adaptive Load Shedding at service ingress based on queue latency/concurrency saturation, shedding P2/P3 traffic and expired-deadline requests early to preserve 100% P0 throughput.",
+        "negative_guardrails": "Avoid letting ingress queues grow unbounded until every request times out, or shedding P0 health/checkout traffic indiscriminately.",
+        "parameters": {
+          "priorities": [
+            "P0_critical",
+            "P1_core",
+            "P2_best_effort"
+          ],
+          "signal": "queue_sojourn_time"
+        }
+      },
+      "asset_ref": "specimen-sys-res-load-shedding-priority",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-bulkhead-isolation",
+            "reason": "静态资源分舱隔离 vs 过载时动态按优先级弃车保帅",
+            "focus": "容量保护机制"
+          },
+          {
+            "target_id": "sys-res-token-bucket-rate-limit",
+            "reason": "按配额/租户前置限速 vs 按系统饱和度入口自适应丢弃",
+            "focus": "触发依据"
+          },
+          {
+            "target_id": "sys-trp-unbounded-queue-oom",
+            "reason": "逼近拐点主动拒低优请求 vs 无上限排队直至 OOM 崩溃",
+            "focus": "过载生存策略"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-bulkhead-isolation",
+          "sys-res-graceful-degradation",
+          "sys-ops-red-golden-signals",
+          "sys-trp-unbounded-queue-oom"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-queue-load-leveling",
+      "name": "队列削峰填谷",
+      "aliases": [
+        "Queue-Based Load Leveling",
+        "异步缓冲平滑消费"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "throttling-recovery",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "限流与平滑恢复"
+      ],
+      "summary": "在突发写入入口与脆弱后端数据库之间插入持久化消息队列，将瞬时 10x 流量洪峰吸收为匀速平滑的后台消费流。",
+      "distinguishing_features": [
+        "入口只做轻量校验入队即刻返回 `202 Accepted`，吞吐提升一个量级",
+        "下游消费者按数据库最舒适的固定速率拉取，彻底消除峰值写锁争抢",
+        "天然适配秒杀下单、邮件/通知推送、文档解析与批量 AI 生成任务"
+      ],
+      "failure_note": "故障注入：必须为队列配置最大深度与消费积压告警（Consumer Lag）；若消费速度长期低于入队速度，队列会变成延迟数小时的「定时炸弹」。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Decouple bursty producers from capacity-bounded workers with a durable Queue-Based Load Leveling buffer, returning 202 Accepted on ingress while consumers pull at a steady rate with lag autoscaling.",
+        "negative_guardrails": "Avoid using synchronous blocking waits on heavy background jobs or leaving queue depth unmonitored without backpressure/DLQ.",
+        "parameters": {
+          "ingress_status": "202_accepted",
+          "consumer_rate": "steady_bounded",
+          "dlq_attached": true
+        }
+      },
+      "asset_ref": "specimen-sys-res-queue-load-leveling",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-serverless-faas",
+            "reason": "弹性无状态执行函数 vs 持久化异步削峰缓冲队列",
+            "focus": "执行层与缓冲层"
+          },
+          {
+            "target_id": "sys-dat-lambda-kappa-stream",
+            "reason": "持久化可重放事件流计算 vs 瞬时削峰缓冲任务队列",
+            "focus": "消息消费后是否保留"
+          },
+          {
+            "target_id": "sys-trp-unbounded-queue-oom",
+            "reason": "持久化外部队列+积压告警 vs 进程内无界内存队列",
+            "focus": "缓冲边界与持久化"
+          },
+          {
+            "target_id": "sys-res-dead-letter-queue",
+            "reason": "毒丸异常消息旁路隔离 vs 正常突发流量削峰缓冲",
+            "focus": "异常隔离 vs 常规缓冲"
+          },
+          {
+            "target_id": "sys-ops-streaming-sse-backpressure",
+            "reason": "实时逐 Token 流式直推 vs 异步队列离线削峰消费",
+            "focus": "实时流 vs 异步批"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-dead-letter-queue",
+          "sys-top-serverless-faas",
+          "sys-res-idempotency-key"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-idempotency-key",
+      "name": "幂等键防重放机制",
+      "aliases": [
+        "Idempotency Key & Deduplication",
+        "重试安全一次生效"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "protection-isolation",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "熔断与隔离"
+      ],
+      "summary": "客户端在写请求头携带唯一 `Idempotency-Key`；服务端通过原子锁记录执行结果，网络超时重试时直接回放原响应，杜绝重复扣款。",
+      "distinguishing_features": [
+        "支付、下单、发放优惠券等有副作用 POST 写接口的黄金底线",
+        "与业务状态变更置于同一本地事务写入幂等表，防止崩溃窗口重放",
+        "同时校验相同 Key 的请求体指纹（Payload Hash），防客户端误复用 Key"
+      ],
+      "failure_note": "故障注入：若仅靠内存 Map 做去重会在多实例集群失效；若幂等键 TTL 过短，延迟到达的重试队列仍可能触发二次扣款。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Enforce Idempotency-Key headers on all state-mutating APIs by storing key + payload hash + serialized response atomically alongside the business write in persistent storage (24h+ TTL).",
+        "negative_guardrails": "Avoid in-memory-only deduplication in multi-replica clusters or mutating state before acquiring the idempotency lock.",
+        "parameters": {
+          "header": "Idempotency-Key",
+          "storage": "atomic_db_table",
+          "ttl_hours": 24
+        }
+      },
+      "asset_ref": "specimen-sys-res-idempotency-key",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-transactional-outbox",
+            "reason": "入口防客户端重放去重 vs 出口防事件丢失可靠投递",
+            "focus": "入口去重 vs 出口可靠"
+          },
+          {
+            "target_id": "sys-res-exponential-backoff-jitter",
+            "reason": "重试安全的服务端基石 vs 重试节奏的客户端策略",
+            "focus": "协同前提"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-transactional-outbox",
+          "sys-res-exponential-backoff-jitter",
+          "sys-dat-saga-orchestration"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-graceful-degradation",
+      "name": "静态兜底与优雅降级",
+      "aliases": [
+        "Graceful Degradation & Fallback",
+        "核心保活非核心降级"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "protection-isolation",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "熔断与隔离"
+      ],
+      "summary": "当个性化推荐、复杂搜索或大模型润色等非核心依赖不可用时，自动切换至预计算静态缓存或基础规则路径，保证主流程可用。",
+      "distinguishing_features": [
+        "把页面拆分为「强依赖主骨架」与「可降级增强块」，局部故障不白屏",
+        "预置只读静态兜底快照（Stale-If-Error），用户几乎无感知度过抖动",
+        "支持通过特性开关在大促峰值手动一键关闭高耗能非核心特性"
+      ],
+      "failure_note": "故障注入：从未在演练中真实触发过的 Fallback 代码往往存在隐蔽 Bug，真正大故障切过去时反而引发二次崩溃。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Design Graceful Degradation tiers separating P0 core flows from optional enrichments, providing stale-if-error static snapshots and rule-based fallbacks continuously verified via chaos drills.",
+        "negative_guardrails": "Avoid letting non-critical recommendation/analytics failures cause HTTP 500 on core checkout or reading pages.",
+        "parameters": {
+          "fallback_source": "stale_if_error_snapshot",
+          "drill_tested": true
+        }
+      },
+      "asset_ref": "specimen-sys-res-graceful-degradation",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-ops-feature-flag-killswitch",
+            "reason": "故障时自动降级静态兜底 vs 人工/策略运行时一键急停",
+            "focus": "自动兜底 vs 主动开关"
+          },
+          {
+            "target_id": "sys-trp-sync-chain-cascade",
+            "reason": "非核心故障静态兜底保活 vs 末端故障连环拖死全站",
+            "focus": "故障传播边界"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-circuit-breaker",
+          "sys-ops-feature-flag-killswitch",
+          "sys-ops-chaos-fault-injection"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-hedged-requests",
+      "name": "对冲请求降长尾延迟",
+      "aliases": [
+        "Hedged Requests (Tail Latency)",
+        "P99 冗余竞速请求"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "throttling-recovery",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "限流与平滑恢复"
+      ],
+      "summary": "对无副作用只读请求，若超过 P95 预期耗时仍未返回，自动向另一健康副本发出第二份冗余请求并取先回结果，大幅削平 P99 长尾。",
+      "distinguishing_features": [
+        "Google《The Tail at Scale》经典模式：仅增加 ~5% 额外负载即可把 P99 延迟腰斩",
+        "仅在首请求延迟跨越 P95 阈值后才触发对冲，而非盲目并发双发",
+        "收到任一响应立即取消另一路在途请求，释放下游算力"
+      ],
+      "failure_note": "故障注入：若整个集群已处于 CPU 饱和过载态仍继续发对冲请求，会雪上加霜加速系统雪崩；必须绑定全局对冲配额预算（≤5%）。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "medium",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Implement Hedged Requests for idempotent read paths: dispatch a secondary request to another replica only after P95 latency elapses, cancel the slower in-flight call on first response, and cap hedging with a <=5% load budget.",
+        "negative_guardrails": "Avoid hedging non-idempotent mutations or firing hedged requests when the backend cluster is already saturated.",
+        "parameters": {
+          "trigger_delay": "p95_latency",
+          "budget_cap": "5%",
+          "read_only": true
+        }
+      },
+      "asset_ref": "specimen-sys-res-hedged-requests",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-exponential-backoff-jitter",
+            "reason": "报错后延迟再试 vs 未报错超 P95 提前竞速冗余",
+            "focus": "错误恢复 vs 降 P99"
+          },
+          {
+            "target_id": "sys-ops-llm-gateway-router",
+            "reason": "同质副本竞速降 P99 vs 异构模型分层路由与灾备",
+            "focus": "同构竞速 vs 异构路由"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-read-write-split",
+          "sys-ops-llm-gateway-router",
+          "sys-res-load-shedding-priority"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-dead-letter-queue",
+      "name": "死信队列与毒丸隔离",
+      "aliases": [
+        "Dead-Letter Queue (DLQ)",
+        "毒丸消息旁路重放"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "protection-isolation",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "熔断与隔离"
+      ],
+      "summary": "当某条异常格式或永久失败的「毒丸消息」重试超限后，自动移出主队列投入死信队列（DLQ），避免卡死整个消费分区。",
+      "distinguishing_features": [
+        "保护主异步流水线永不被单条坏数据无限重试阻塞",
+        "保留完整原始消息体、错误堆栈与重试次数元数据，便于事后根因排查",
+        "修复代码 Bug 后支持一键按批次将 DLQ 消息重放（Redrive）回主队列"
+      ],
+      "failure_note": "故障注入：把 DLQ 当成「无人看管的垃圾桶」是最常见失误——若无 DLQ 深度告警与定期重放演练，业务丢单数周都无人察觉。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Attach a Dead-Letter Queue (DLQ) to every asynchronous consumer with max-receive-count bounds, structured failure metadata, automated DLQ depth alerting, and a safe redrive script.",
+        "negative_guardrails": "Avoid infinite poison-pill retry loops blocking partitions or leaving DLQs unmonitored without alerting and redrive tooling.",
+        "parameters": {
+          "max_retries_before_dlq": 5,
+          "alert_on_depth": ">0",
+          "redrive_supported": true
+        }
+      },
+      "asset_ref": "specimen-sys-res-dead-letter-queue",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-queue-load-leveling",
+            "reason": "毒丸异常消息旁路隔离 vs 正常突发流量削峰缓冲",
+            "focus": "异常隔离 vs 常规缓冲"
+          },
+          {
+            "target_id": "sys-trp-retry-storm",
+            "reason": "超限即刻隔离防阻塞 vs 无限死循环重试拖垮消费",
+            "focus": "毒丸处置"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-queue-load-leveling",
+          "sys-dat-saga-orchestration",
+          "sys-ops-structured-log-pipeline"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-blue-green-canary",
+      "name": "蓝绿部署与金丝雀灰度",
+      "aliases": [
+        "Blue-Green & Canary Rollout",
+        "渐进放量秒级回滚"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "throttling-recovery",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "限流与平滑恢复"
+      ],
+      "summary": "先向 1%→5%→25% 金丝雀流量放行新版本并自动比对错误率/P99 延迟，指标健康再全量切流；异常则 10 秒内切回旧绿环境。",
+      "distinguishing_features": [
+        "将发布故障影响面锁定在极小比例流量，告别「全量上线即全站事故」",
+        "自动化灰度分析（Argo Rollouts/Flagger）基于 SLO 指标自动推进或中止回滚",
+        "要求数据库 Schema 变更严格遵循「先扩展后收缩（Expand & Contract）」向后兼容"
+      ],
+      "failure_note": "故障注入：若新版本直接执行破坏性删列 SQL 迁移，蓝绿切回旧代码版本会立刻因字段缺失全面报错，导致回滚彻底失效。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Implement progressive Canary / Blue-Green deployment (1% -> 5% -> 25% -> 100%) gated by automated error-rate and P99 latency checks, paired with backward-compatible Expand-and-Contract DB migrations.",
+        "negative_guardrails": "Avoid destructive DB column drops in the same release as code cutover, or rolling 100% traffic at once without instant rollback.",
+        "parameters": {
+          "stages": [
+            "1%",
+            "5%",
+            "25%",
+            "100%"
+          ],
+          "db_migration": "expand_and_contract",
+          "auto_rollback": true
+        }
+      },
+      "asset_ref": "specimen-sys-res-blue-green-canary",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-strangler-fig",
+            "reason": "跨月遗留架构渐进替换 vs 单次发版渐进放量灰度",
+            "focus": "变更时间跨度"
+          },
+          {
+            "target_id": "sys-ops-feature-flag-killswitch",
+            "reason": "进程版本流量比例切换 vs 同版本内代码分支动态开关",
+            "focus": "基础设施切流 vs 逻辑开关"
+          },
+          {
+            "target_id": "sys-ops-chaos-fault-injection",
+            "reason": "主动制造可控故障检验韧性 vs 渐进放量降低发布风险",
+            "focus": "主动压测 vs 谨慎发布"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-strangler-fig",
+          "sys-ops-feature-flag-killswitch",
+          "sys-ops-red-golden-signals"
+        ]
+      }
+    },
+    {
+      "id": "sys-res-active-active-multi-region",
+      "name": "多活异地灾备架构",
+      "aliases": [
+        "Active-Active Multi-Region",
+        "跨区域 RPO≈0 高可用"
+      ],
+      "dimension": "resilience-traffic",
+      "branch": "throttling-recovery",
+      "entity_type": "resilience_pattern",
+      "taxonomy_basis": "fault_tolerance",
+      "taxonomy_path": [
+        "高可用、容错与流量治理",
+        "限流与平滑恢复"
+      ],
+      "summary": "在两个及以上物理隔离地理区域同时承接生产读写流量，单个云区域整体断网或断电时通过全局 DNS/Anycast 秒级切流无损接管。",
+      "distinguishing_features": [
+        "就近路由降低全球用户物理光速延迟，同时消除「冷备机房从未演练用不起来」的假容灾",
+        "每个区域均预留接管故障区流量所需的容量余量（Headroom）",
+        "数据层采用用户归属地主写（Geo-Partitioning）或多主冲突收敛策略"
+      ],
+      "failure_note": "故障注入：跨洲强同步写会产生 100ms+ 物理光速 RTT 税；若双区域同时失联触发脑裂（Split-Brain）且无写冲突仲裁，数据合并会变成灾难。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Architect an Active-Active Multi-Region deployment with GeoDNS/Anycast routing, regional data home-partitioning, automated health-check failover, and pre-provisioned failover headroom.",
+        "negative_guardrails": "Avoid unpartitioned multi-master writes without conflict resolution, or synchronous cross-continent 2PC on latency-sensitive paths.",
+        "parameters": {
+          "rto_sec": 30,
+          "data_locality": "geo_partitioned",
+          "failover_headroom": "50%"
+        }
+      },
+      "asset_ref": "specimen-sys-res-active-active-multi-region",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-edge-cdn-compute",
+            "reason": "无状态边缘缓存加速 vs 完整读写多活异地容灾",
+            "focus": "读写状态能力"
+          },
+          {
+            "target_id": "sys-ops-chaos-fault-injection",
+            "reason": "跨区域双活容灾架构 vs 主动注错验证容灾真实有效",
+            "focus": "建设容灾 vs 验证容灾"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-cell-based-arch",
+          "sys-top-edge-cdn-compute",
+          "sys-ops-chaos-fault-injection"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-llm-gateway-router",
+      "name": "多模型智能路由网关",
+      "aliases": [
+        "LLM Gateway & Fallback Router",
+        "模型分层路由与灾备"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "llm-engineering",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "AI 网关、缓存与评测工程"
+      ],
+      "summary": "在应用与多家大模型 API 之间架设统一 AI 网关，按任务难度分层路由（小模型/旗舰模型）、自动跨供应商故障转移并统一计量 Token。",
+      "distinguishing_features": [
+        "80% 简单分类/抽取路由至低成本快速模型，20% 复杂推理路由至旗舰模型，降本 50–70%",
+        "主模型 API 触发 429 限流或 503 宕机时，毫秒级无感降级至备用供应商",
+        "集中收口 API Key 轮换、PII 敏感信息脱敏、审计日志与单租户预算熔断"
+      ],
+      "failure_note": "故障注入：不同模型的输出格式（JSON Schema 遵从度、Function Calling 细微差异）存在偏差，盲目跨厂商降级若无统一结构化校验会引发下游解析崩溃。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Deploy a unified LLM Gateway & Router providing complexity-based model tiering (fast/cheap vs frontier), automatic multi-provider failover on 429/5xx, PII redaction, and per-tenant token accounting.",
+        "negative_guardrails": "Avoid hardcoding a single model provider directly in business code or failing over across models without output schema validation.",
+        "parameters": {
+          "routing": "complexity_tiered",
+          "failover": "multi_provider_auto",
+          "pii_redaction": true
+        }
+      },
+      "asset_ref": "specimen-sys-ops-llm-gateway-router",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-hedged-requests",
+            "reason": "同质副本竞速降 P99 vs 异构模型分层路由与灾备",
+            "focus": "同构竞速 vs 异构路由"
+          },
+          {
+            "target_id": "sys-trp-silent-prompt-drift",
+            "reason": "统一版本路由与格式校验 vs 散落无版本调用静默漂移",
+            "focus": "可控治理"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-semantic-cache",
+          "sys-ops-finops-token-quota",
+          "sys-ops-streaming-sse-backpressure",
+          "sys-trp-silent-prompt-drift"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-semantic-cache",
+      "name": "语义向量缓存层",
+      "aliases": [
+        "Semantic Prompt Caching",
+        "高相似提问向量命中"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "llm-engineering",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "AI 网关、缓存与评测工程"
+      ],
+      "summary": "将用户提问编码为向量并在缓存中检索高相似度历史问答（如余弦相似度 ≥0.96），命中即 50ms 内零 Token 返回结果，并联动模型前缀缓存。",
+      "distinguishing_features": [
+        "对客服 FAQ、文档检索、常见代码问答可命中 30–60% 重复语义流量",
+        "结合 Provider Prompt Prefix Caching，长系统提示词与知识库前缀成本直降 75%+",
+        "按 `tenant_id + 知识库版本号` 严格分区，防止跨租户或旧版本污染"
+      ],
+      "failure_note": "故障注入：相似度阈值设得过低（如 0.85）会导致「问 A 答 B」的语义误命中（例如把「如何开通」错答成「如何注销」）；时间敏感查询必须禁用语义缓存。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "medium",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Add a tenant-scoped Semantic Cache layer ahead of LLM inference using strict similarity thresholds (>=0.96), versioned knowledge-base keys, and bypass rules for time-sensitive or personalized queries.",
+        "negative_guardrails": "Avoid loose similarity thresholds (<0.92), sharing cache namespaces across tenants, or caching real-time/transactional user queries.",
+        "parameters": {
+          "cosine_threshold": 0.96,
+          "namespace": "tenant_and_kb_ver",
+          "prefix_cache": true
+        }
+      },
+      "asset_ref": "specimen-sys-ops-semantic-cache",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-cache-aside",
+            "reason": "精确 Key 哈希命中 vs 高维向量语义相似度命中",
+            "focus": "匹配机制"
+          },
+          {
+            "target_id": "sys-dat-vector-hybrid-rag",
+            "reason": "多路召回重排注入上下文 vs 相似提问直接短路返回",
+            "focus": "查知识还是跳推理"
+          },
+          {
+            "target_id": "sys-ops-finops-token-quota",
+            "reason": "实时额度预扣与预算熔断 vs 向量命中直接省掉推理调用",
+            "focus": "计量封顶 vs 源头降本"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-llm-gateway-router",
+          "sys-dat-vector-hybrid-rag",
+          "sys-ops-finops-token-quota"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-agent-tool-sandbox",
+      "name": "智能体工具调用沙箱",
+      "aliases": [
+        "Agent Tool-Use Sandbox",
+        "最小权限执行与人工闸门"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "llm-engineering",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "AI 网关、缓存与评测工程"
+      ],
+      "summary": "将 AI Agent 的代码执行、终端命令与外部 API 调用隔离在短生命周期容器/微虚机沙箱内，并对写操作强制执行步数上限与人工审批闸门。",
+      "distinguishing_features": [
+        "计算在无持久化权限的短命微容器（Firecracker/gVisor）内执行，默认断网或白名单出网",
+        "区分只读工具（自动放行）与破坏性/对外写工具（Human-in-the-Loop 确认卡）",
+        "硬性限制最大循环步数（Max Steps）与单任务 Token 上限，防 Agent 陷入死循环烧钱"
+      ],
+      "failure_note": "故障注入：若将宿主环境密钥直接注入沙箱或未做 Prompt Injection 输入输出边界隔离，恶意网页/文档可诱导 Agent 窃取凭证或越权删库。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "high",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Isolate AI Agent tool and code execution inside ephemeral least-privilege sandboxes (no host credentials, egress allowlist), enforcing max-step/token budgets and human-approval gates for side-effecting writes.",
+        "negative_guardrails": "Avoid running LLM-generated code on the host OS, exposing root/prod DB secrets to agent tools, or omitting loop-step caps.",
+        "parameters": {
+          "isolation": "ephemeral_microvm",
+          "write_gate": "human_approval",
+          "max_steps": 15
+        }
+      },
+      "asset_ref": "specimen-sys-ops-agent-tool-sandbox",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-plugin-microkernel",
+            "reason": "宿主确定性插件扩展 vs 不可信 AI 工具容器隔离",
+            "focus": "信任边界"
+          },
+          {
+            "target_id": "sys-ops-zero-trust-mtls",
+            "reason": "不可信代码/工具容器隔离 vs 微服务间加密身份鉴权",
+            "focus": "执行沙箱 vs 网络身份"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-llm-gateway-router",
+          "sys-ops-zero-trust-mtls",
+          "sys-top-plugin-microkernel"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-async-eval-harness",
+      "name": "模型评测飞轮与影子回放",
+      "aliases": [
+        "LLM Eval Harness & Shadow Run",
+        "防退化回归评测体系"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "llm-engineering",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "AI 网关、缓存与评测工程"
+      ],
+      "summary": "将 Prompt、检索参数与模型版本纳入 CI 黄金测试集自动回归，线上通过异步 LLM-as-a-Judge 抽检与影子流量对比防止静默质量退化。",
+      "distinguishing_features": [
+        "每次修改 Prompt 或切换底层模型前，必须在百条级黄金用例上跑通断言与打分门禁",
+        "生产线上真实 Bad Case 一键回流沉淀进评测集，形成持续数据飞轮",
+        "影子回放（Shadow Eval）在不影响用户的前提下对比新旧模型延迟、成本与准确率"
+      ],
+      "failure_note": "故障注入：若只用同一个弱模型当裁判（LLM-as-a-Judge）而不定期做人工盲评校准，裁判偏差会放过格式正确但事实胡扯的幻觉。",
+      "facets": {
+        "scale_tier": "mvp_small",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Build an automated LLM Evaluation Harness gating every prompt/model change on a versioned golden dataset in CI, plus async production sampling and shadow replay calibrated against human rubrics.",
+        "negative_guardrails": "Avoid shipping prompt or model swaps based on 2-3 manual eyeball checks or trusting uncalibrated LLM-as-a-Judge scores blindly.",
+        "parameters": {
+          "ci_gate": "golden_dataset",
+          "prod_eval": "async_shadow_sampling",
+          "human_calibration": "weekly"
+        }
+      },
+      "asset_ref": "specimen-sys-ops-async-eval-harness",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-trp-silent-prompt-drift",
+            "reason": "黄金测试集 CI 门禁回归 vs 凭肉眼改 Prompt 静默退化",
+            "focus": "质量护栏"
+          },
+          {
+            "target_id": "sys-ops-chaos-fault-injection",
+            "reason": "验证 AI 语义质量不退化 vs 验证系统基础设施抗故障",
+            "focus": "语义评测 vs 韧性演练"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-vector-hybrid-rag",
+          "sys-res-blue-green-canary",
+          "sys-ops-distributed-tracing"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-streaming-sse-backpressure",
+      "name": "SSE 流式输出与背压控制",
+      "aliases": [
+        "Streaming SSE & Backpressure",
+        "逐 Token 低首字延迟流"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "llm-engineering",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "AI 网关、缓存与评测工程"
+      ],
+      "summary": "通过 Server-Sent Events（SSE）将长耗时 AI 生成逐 Token 实时推向前端，把感知延迟从 15s 降至 <1s，并在客户端断连时立即取消上游推理。",
+      "distinguishing_features": [
+        "基于标准 HTTP/2 复用连接，天然穿透企业代理与 CDN，比 WebSocket 更轻量",
+        "监听客户端 AbortSignal 及时中断上游模型生成，避免用户关闭页面后白烧 Token",
+        "反向代理（Nginx/ALB）显式关闭响应缓冲（`X-Accel-Buffering: no`）并发送心跳保活"
+      ],
+      "failure_note": "故障注入：若未配置断连取消或单用户并发流上限，恶意脚本或刷新重试会迅速占满网关长连接与上游 GPU 并发槽位。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Stream LLM responses over SSE with proxy buffering disabled, periodic keepalive comments, bounded per-user concurrent streams, and immediate upstream inference cancellation when the client disconnects.",
+        "negative_guardrails": "Avoid blocking HTTP responses until full completion or letting aborted client streams keep burning upstream LLM tokens.",
+        "parameters": {
+          "transport": "http2_sse",
+          "cancel_on_disconnect": true,
+          "proxy_buffering": "disabled"
+        }
+      },
+      "asset_ref": "specimen-sys-ops-streaming-sse-backpressure",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-trp-missing-timeout-hang",
+            "reason": "逐 Token 流式+断连即取消 vs 长耗时同步干等无超时",
+            "focus": "长耗时体验与资源释放"
+          },
+          {
+            "target_id": "sys-res-queue-load-leveling",
+            "reason": "实时逐 Token 流式直推 vs 异步队列离线削峰消费",
+            "focus": "实时流 vs 异步批"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-llm-gateway-router",
+          "sys-top-bff-gateway",
+          "sys-res-token-bucket-rate-limit"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-distributed-tracing",
+      "name": "分布式全链路追踪（OTel）",
+      "aliases": [
+        "OpenTelemetry Distributed Tracing",
+        "跨服务火焰图定位"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "observability-delivery",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "可观测性与交付"
+      ],
+      "summary": "在入口生成全局 `traceparent`（TraceID + SpanID）沿 HTTP、gRPC 与消息队列透传，自动拼出跨服务、缓存、SQL 与 LLM 调用的耗时瀑布图。",
+      "distinguishing_features": [
+        "秒级定位「究竟是哪一跳慢、哪里发生了 N+1 查询或重试放大」",
+        "采用 OpenTelemetry 开放标准，一次埋点可自由切换 Jaeger/Tempo/Datadog 后端",
+        "结合尾部采样（Tail Sampling）：100% 保留慢请求与报错链路，正常请求按 1% 采样省成本"
+      ],
+      "failure_note": "故障注入：异步消息队列消费端若忘记从 Header 还原 Trace Context，链路会在 MQ 处断成两截，丢失端到端因果视图。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Instrument all HTTP, RPC, DB, queue, and LLM boundaries with OpenTelemetry W3C TraceContext propagation and tail-based sampling that retains 100% of errors and high-latency traces.",
+        "negative_guardrails": "Avoid breaking trace context across async message queues or storing 100% verbose traces at high QPS without tail sampling.",
+        "parameters": {
+          "standard": "w3c_otel",
+          "sampling": "tail_100pct_errors",
+          "propagation": "sync_and_async"
+        }
+      },
+      "asset_ref": "specimen-sys-ops-distributed-tracing",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-ops-structured-log-pipeline",
+            "reason": "跨服务耗时因果火焰图 vs 单请求高基数结构化宽事件",
+            "focus": "拓扑耗时 vs 细节现场"
+          },
+          {
+            "target_id": "sys-trp-n-plus-one-query",
+            "reason": "全链路火焰图一眼定位慢跳 vs 盲目上线循环查询放大",
+            "focus": "排障可见性"
+          },
+          {
+            "target_id": "sys-ops-red-golden-signals",
+            "reason": "聚合宏观指标与 SLO 告警 vs 单次请求微观调用追踪",
+            "focus": "宏观告警 vs 微观定位"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-microservices-mesh",
+          "sys-ops-structured-log-pipeline",
+          "sys-ops-red-golden-signals"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-red-golden-signals",
+      "name": "黄金四信号与 SLO 误差预算",
+      "aliases": [
+        "Golden Signals & SLO Error Budget",
+        "延迟/流量/错误/饱和度"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "observability-delivery",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "可观测性与交付"
+      ],
+      "summary": "以延迟（P95/P99）、流量、错误率与饱和度四大黄金信号定义服务 SLO，用「误差预算消耗速率（Burn Rate）」驱动告警与发布节奏。",
+      "distinguishing_features": [
+        "告别只盯均值延迟与 CPU 80% 的噪音告警，直接衡量终端用户真实可用性",
+        "多窗口 Burn Rate 告警：既能分钟级捕获严重故障，也能发现缓慢恶化",
+        "误差预算充裕时加速迭代发布，预算耗尽时自动冻结需求优先还稳定性债"
+      ],
+      "failure_note": "故障注入：只看平均延迟（Mean）会完全掩盖 P99 长尾超时灾难；把 SLO 盲目定成 99.999% 而非业务合理的 99.9% 会让研发成本呈十倍飙升。",
+      "facets": {
+        "scale_tier": "mvp_small",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Define service observability around the Four Golden Signals (P95/P99 Latency, Traffic, Errors, Saturation) and multi-window SLO error-budget burn-rate alerts tied to release velocity policy.",
+        "negative_guardrails": "Avoid alerting on average latency or raw CPU spikes disconnected from user-facing SLO impact.",
+        "parameters": {
+          "signals": [
+            "p99_latency",
+            "traffic",
+            "errors",
+            "saturation"
+          ],
+          "alerting": "multi_window_burn_rate"
+        }
+      },
+      "asset_ref": "specimen-sys-ops-red-golden-signals",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-ops-distributed-tracing",
+            "reason": "聚合宏观指标与 SLO 告警 vs 单次请求微观调用追踪",
+            "focus": "宏观告警 vs 微观定位"
+          },
+          {
+            "target_id": "sys-ops-structured-log-pipeline",
+            "reason": "离散事件检索与排障现场 vs 连续时序聚合指标曲线",
+            "focus": "日志 vs 指标"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-distributed-tracing",
+          "sys-res-blue-green-canary",
+          "sys-top-modular-monolith"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-structured-log-pipeline",
+      "name": "结构化日志聚合与脱敏管线",
+      "aliases": [
+        "Structured Log Pipeline",
+        "宽事件 JSON 日志流"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "observability-delivery",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "可观测性与交付"
+      ],
+      "summary": "以单请求一条高基数「宽事件（Wide Event）」JSON 日志取代零散文本打印，经采集端 PII 脱敏后统一入库检索，关联 TraceID。",
+      "distinguishing_features": [
+        "一条宽事件携带 `trace_id / tenant_id / user_tier / latency_ms / error_code`，极大降低日志行数与存储账单",
+        "原生结构化字段支持秒级按租户与错误码聚合分析，告别低效正则 grep",
+        "管线层统一脱敏 Token、手机号、邮箱与银行卡号，杜绝敏感信息落盘"
+      ],
+      "failure_note": "故障注入：在高频循环内打 `INFO` 级别非结构化日志或把完整大对象/Prompt 原文无采样写入日志，会直接把磁盘 I/O 与日志账单打爆。",
+      "facets": {
+        "scale_tier": "mvp_small",
+        "consistency_model": "eventual_async",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Emit one canonical structured JSON Wide Event per request containing trace_id, tenant_id, route, status, and latency breakdowns, scrubbed of PII/secrets in the log collector pipeline.",
+        "negative_guardrails": "Avoid logging plaintext secrets/PII, unstructured multi-line print statements inside tight loops, or unbounded payload dumps.",
+        "parameters": {
+          "format": "canonical_json_wide_event",
+          "pii_scrubbing": "collector_pipeline",
+          "trace_linked": true
+        }
+      },
+      "asset_ref": "specimen-sys-ops-structured-log-pipeline",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-ops-distributed-tracing",
+            "reason": "跨服务耗时因果火焰图 vs 单请求高基数结构化宽事件",
+            "focus": "拓扑耗时 vs 细节现场"
+          },
+          {
+            "target_id": "sys-ops-red-golden-signals",
+            "reason": "离散事件检索与排障现场 vs 连续时序聚合指标曲线",
+            "focus": "日志 vs 指标"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-distributed-tracing",
+          "sys-res-dead-letter-queue",
+          "sys-dat-lsm-append-log"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-feature-flag-killswitch",
+      "name": "运行时特性开关与急停阀",
+      "aliases": [
+        "Feature Flag & Kill Switch",
+        "部署与发布解耦控制"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "observability-delivery",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "可观测性与交付"
+      ],
+      "summary": "将「代码上线部署」与「面向用户开启功能」彻底解耦，支持按租户/比例动态放量，以及故障时 1 秒内关闭高风险路径的急停阀。",
+      "distinguishing_features": [
+        "无需重新构建部署即可秒级止血故障功能或切回静态降级模式",
+        "SDK 本地缓存规则并定时增量拉取，开关控制面宕机时自动回退安全默认值",
+        "强制为临时发布开关设置过期清理日期（TTL），防止代码中堆满僵尸 if-else"
+      ],
+      "failure_note": "故障注入：若把临时发布开关长期留存且互相嵌套组合，会产生指数级不可测分支爆炸（著名 Knight Capital 4.4 亿美元事故根源之一）。",
+      "facets": {
+        "scale_tier": "mvp_small",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "low",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Decouple deployment from feature release using locally-cached Feature Flags and operational Kill Switches with safe offline defaults and mandatory expiration dates for short-lived release flags.",
+        "negative_guardrails": "Avoid remote synchronous flag lookups on every request or letting stale release flags accumulate permanently in core paths.",
+        "parameters": {
+          "evaluation": "local_in_memory_sdk",
+          "offline_default": "safe_closed",
+          "flag_ttl_days": 30
+        }
+      },
+      "asset_ref": "specimen-sys-ops-feature-flag-killswitch",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-graceful-degradation",
+            "reason": "故障时自动降级静态兜底 vs 人工/策略运行时一键急停",
+            "focus": "自动兜底 vs 主动开关"
+          },
+          {
+            "target_id": "sys-res-blue-green-canary",
+            "reason": "进程版本流量比例切换 vs 同版本内代码分支动态开关",
+            "focus": "基础设施切流 vs 逻辑开关"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-blue-green-canary",
+          "sys-res-graceful-degradation",
+          "sys-top-strangler-fig"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-chaos-fault-injection",
+      "name": "混沌工程与故障演练（GameDay）",
+      "aliases": [
+        "Chaos Engineering & Fault Injection",
+        "主动注错验证韧性"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "observability-delivery",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "可观测性与交付"
+      ],
+      "summary": "在可控爆炸半径内主动向测试或生产子集注入网络延迟、丢包、节点宕机与缓存失效，提前暴露未生效的熔断、降级与监控盲区。",
+      "distinguishing_features": [
+        "以「稳态假设（Steady State）」为基准，设定自动化紧急中止条件（Stop Button）",
+        "把「以为配好了超时和熔断」转化为「亲眼验证过真实生效」的工程确信",
+        "定期 GameDay 演练同时检验值班 Runbook、告警触达与跨团队排障默契"
+      ],
+      "failure_note": "故障注入：在连基本可观测性、备份恢复与急停按钮都尚未建好的系统上盲目跑生产混沌测试，不是混沌工程而是「人工制造事故」。",
+      "facets": {
+        "scale_tier": "hyperscale",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "high",
+        "risk_profile": "tradeoff_required"
+      },
+      "ai_invocation": {
+        "prompt": "Run scoped Chaos Engineering fault-injection experiments (latency, packet loss, dependency blackhole) anchored to a measurable steady-state hypothesis and an automated kill switch.",
+        "negative_guardrails": "Avoid injecting faults into production before observability, automated rollback, and minimal blast-radius scoping are verified.",
+        "parameters": {
+          "scope": "single_az_or_canary",
+          "abort_guard": "automated_slo_stop",
+          "cadence": "monthly_gameday"
+        }
+      },
+      "asset_ref": "specimen-sys-ops-chaos-fault-injection",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-active-active-multi-region",
+            "reason": "跨区域双活容灾架构 vs 主动注错验证容灾真实有效",
+            "focus": "建设容灾 vs 验证容灾"
+          },
+          {
+            "target_id": "sys-ops-async-eval-harness",
+            "reason": "验证 AI 语义质量不退化 vs 验证系统基础设施抗故障",
+            "focus": "语义评测 vs 韧性演练"
+          },
+          {
+            "target_id": "sys-res-blue-green-canary",
+            "reason": "主动制造可控故障检验韧性 vs 渐进放量降低发布风险",
+            "focus": "主动压测 vs 谨慎发布"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-graceful-degradation",
+          "sys-res-active-active-multi-region",
+          "sys-ops-red-golden-signals"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-zero-trust-mtls",
+      "name": "零信任身份与双向 mTLS",
+      "aliases": [
+        "Zero-Trust & Mutual TLS",
+        "永不信任始终校验"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "observability-delivery",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "可观测性与交付"
+      ],
+      "summary": "摒弃「内网即安全」的传统边界假设，要求每次服务间调用都携带短生命周期加密工作负载身份（SPIFFE/mTLS）并按最小权限鉴权。",
+      "distinguishing_features": [
+        "双向 mTLS 加密内网全流量，自动每小时轮换短命证书消除长效静态密钥泄露",
+        "细粒度服务间授权策略（如订单服务只能调支付服务，无权直连用户敏感表）",
+        "即使单个边缘容器被攻破，攻击者也无法在内网横向移动"
+      ],
+      "failure_note": "故障注入：若证书自动轮换控制面失效且未监控证书到期预警，到期瞬间会引发全集群服务间握手失败的雪崩级中断。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "resilience_guard",
+        "ops_complexity": "high",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Enforce Zero-Trust service-to-service security using SPIFFE/mTLS with automated short-lived certificate rotation and least-privilege identity-based authorization policies.",
+        "negative_guardrails": "Avoid relying solely on VPC IP allowlists or long-lived static shared API secrets across internal microservices.",
+        "parameters": {
+          "identity": "spiffe_mtls",
+          "cert_ttl_hours": 24,
+          "policy": "least_privilege"
+        }
+      },
+      "asset_ref": "specimen-sys-ops-zero-trust-mtls",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-sidecar-ambassador",
+            "reason": "基础设施代理形态 vs 零信任双向身份安全模型",
+            "focus": "形态与安全目标"
+          },
+          {
+            "target_id": "sys-ops-agent-tool-sandbox",
+            "reason": "不可信代码/工具容器隔离 vs 微服务间加密身份鉴权",
+            "focus": "执行沙箱 vs 网络身份"
+          },
+          {
+            "target_id": "sys-trp-shared-database-coupling",
+            "reason": "严格工作负载身份最小权限 vs 无鉴权多服务随意直连库",
+            "focus": "权限边界"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-sidecar-ambassador",
+          "sys-top-multi-tenant-silo",
+          "sys-ops-agent-tool-sandbox"
+        ]
+      }
+    },
+    {
+      "id": "sys-ops-finops-token-quota",
+      "name": "租户配额与算力 FinOps 计量",
+      "aliases": [
+        "Tenant Quota & Token FinOps",
+        "实时额度熔断与归因"
+      ],
+      "dimension": "ai-observability-ops",
+      "branch": "observability-delivery",
+      "entity_type": "ops_ai_pattern",
+      "taxonomy_basis": "operational_pipeline",
+      "taxonomy_path": [
+        "AI 工程管线与可观测性",
+        "可观测性与交付"
+      ],
+      "summary": "在网关与推理层实时采集每租户的 Token、GPU 秒数与存储消耗，写入计量账本并执行软告警与硬额度熔断，守住 AI 产品毛利底线。",
+      "distinguishing_features": [
+        "请求前预扣（Reserve）+ 完成后按实际用量结算（Reconcile），防止并发超额透支",
+        "支持按租户/功能/模型维度精细归因单位经济成本（Cost per Active User）",
+        "异常刷量或死循环 Agent 触达日预算阈值即刻自动限速或降级小模型"
+      ],
+      "failure_note": "故障注入：若仅靠次日离线账单统计成本，一个被攻破的 API Key 或失控循环脚本一夜之间就能烧光数万美元大模型额度。",
+      "facets": {
+        "scale_tier": "growth_mid",
+        "consistency_model": "strong_sync",
+        "ops_complexity": "medium",
+        "risk_profile": "safe_default"
+      },
+      "ai_invocation": {
+        "prompt": "Implement real-time Tenant Quota & Token FinOps metering using pre-request credit reservation, post-response token reconciliation, cost attribution tags, and hard daily spend circuit breakers.",
+        "negative_guardrails": "Avoid relying solely on next-day cloud billing alerts to detect runaway LLM token consumption or tenant abuse.",
+        "parameters": {
+          "accounting": "reserve_and_reconcile",
+          "hard_cap": "enforced_realtime",
+          "attribution": "tenant_feature_model"
+        }
+      },
+      "asset_ref": "specimen-sys-ops-finops-token-quota",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-token-bucket-rate-limit",
+            "reason": "保护后端 QPS 速率限制 vs 保护毛利的算力额度账本",
+            "focus": "限速 vs 限账单"
+          },
+          {
+            "target_id": "sys-ops-semantic-cache",
+            "reason": "实时额度预扣与预算熔断 vs 向量命中直接省掉推理调用",
+            "focus": "计量封顶 vs 源头降本"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-llm-gateway-router",
+          "sys-res-token-bucket-rate-limit",
+          "sys-top-multi-tenant-silo"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-distributed-monolith",
+      "name": "分布式单体陷阱",
+      "aliases": [
+        "Distributed Monolith",
+        "微服务壳+单体强耦合"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "structural-rot",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "结构腐化与耦合"
+      ],
+      "summary": "表面拆成了十几个微服务，但彼此紧密同步依赖、共享数据模型且必须「全员锁步一起发版」，同时承受单体的耦合与分布式的网络税。",
+      "distinguishing_features": [
+        "改一个字段要同时提 5 个仓库 PR 并按固定顺序依次上线",
+        "任何单个小服务重启都会导致整条核心链路不可用",
+        "正确替代方案：合并回「模块化单体」，或彻底按领域解耦异步事件与私有库"
+      ],
+      "failure_note": "反模式排雷：最昂贵的架构失败形态——没有任何独立部署收益，却凭空多出跨进程序列化、网络超时与分布式排障成本。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "high",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Audit the architecture to eliminate Distributed Monolith symptoms (lockstep deployments, cyclic sync RPCs, shared domain models) by either consolidating into a Modular Monolith or enforcing async event contracts.",
+        "negative_guardrails": "Never split code into separate network services that still require coordinated lockstep deployments.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "modular_monolith_or_async_boundary"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-distributed-monolith",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-modular-monolith",
+            "reason": "诚实的单进程模块化 vs 披着微服务壳的强耦合",
+            "focus": "部署独立性"
+          },
+          {
+            "target_id": "sys-top-microservices-mesh",
+            "reason": "真正松耦合自治服务 vs 锁步发版分布式单体",
+            "focus": "独立发版能力"
+          },
+          {
+            "target_id": "sys-trp-premature-microservices",
+            "reason": "拆分失败后的耦合烂摊子 vs 业务未稳时的盲目开拆",
+            "focus": "成因与结果"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-modular-monolith",
+          "sys-top-microservices-mesh",
+          "sys-dat-transactional-outbox"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-shared-database-coupling",
+      "name": "多服务直连共享数据库",
+      "aliases": [
+        "Shared Database Anti-Pattern",
+        "隐蔽跨服务表耦合"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "structural-rot",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "结构腐化与耦合"
+      ],
+      "summary": "多个独立微服务直接读写同一张数据库核心表，导致表结构变更牵一发而动全身、锁表争抢失控且数据所有权无人负责。",
+      "distinguishing_features": [
+        "A 服务改一个列名或索引，无声无息把 B/C 服务的线上查询全打挂",
+        "后台报表服务的慢查询直接锁死核心交易写入连接池",
+        "正确替代方案：强制一库一主权（API/Outbox 事件读取）或独立只读投影视图"
+      ],
+      "failure_note": "反模式排雷：把数据库当成隐式 IPC 集成总线会让整个系统陷入「谁都不敢改表结构」的演进僵化，且单库故障导致全服务团灭。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "medium",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Eliminate Shared Database anti-patterns by assigning single-service write ownership per table/schema and exposing cross-domain data strictly via APIs, Transactional Outbox events, or read replicas.",
+        "negative_guardrails": "Never let multiple independently deployed services mutate the same underlying database tables directly.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "single_owner_plus_outbox"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-shared-database-coupling",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-multi-tenant-silo",
+            "reason": "带 RLS/孤岛的受控租户隔离 vs 无主权多服务混连共享库",
+            "focus": "数据隔离与权限"
+          },
+          {
+            "target_id": "sys-ops-zero-trust-mtls",
+            "reason": "严格工作负载身份最小权限 vs 无鉴权多服务随意直连库",
+            "focus": "权限边界"
+          },
+          {
+            "target_id": "sys-trp-dual-write-inconsistency",
+            "reason": "强耦合共用一库 vs 无保护跨库双写漂移",
+            "focus": "耦合与一致性两极"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-microservices-mesh",
+          "sys-dat-transactional-outbox",
+          "sys-dat-cqrs-projection"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-retry-storm",
+      "name": "无抖动重试风暴（惊群效应）",
+      "aliases": [
+        "Retry Storm / Thundering Herd",
+        "同步重试自杀式放大"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "下游刚出现短暂抖动，成千上万客户端与多层中间服务按固定间隔立刻同步重试，瞬间把 1x 流量放大为 10x–80x 彻底压死正在恢复的后端。",
+      "distinguishing_features": [
+        "即使原始故障已经消失，系统也会被自身持续的同步重试波峰死死按在地上起不来",
+        "多层微服务叠加重试会导致指数级流量爆炸（Metastable Failure 亚稳态崩溃）",
+        "正确替代方案：指数退避 + 随机抖动（Full Jitter）+ 熔断器 + 全局 Retry Budget"
+      ],
+      "failure_note": "反模式排雷：最经典的「救命逻辑变成致命毒药」事故；绝不可在每一层调用栈都开启无上限固定间隔重试。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "low",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Prevent Retry Storms by replacing fixed-interval multi-hop retries with single-layer Exponential Backoff + Full Jitter, a strict <=10% retry budget, and upstream Circuit Breakers.",
+        "negative_guardrails": "Never configure unjittered immediate retries or stack retries across every layer of a microservice call graph.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "exp_backoff_jitter_plus_breaker"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-retry-storm",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-exponential-backoff-jitter",
+            "reason": "带随机抖动与预算的退避 vs 固定间隔同步惊群重试",
+            "focus": "流量波峰形态"
+          },
+          {
+            "target_id": "sys-res-dead-letter-queue",
+            "reason": "超限即刻隔离防阻塞 vs 无限死循环重试拖垮消费",
+            "focus": "毒丸处置"
+          },
+          {
+            "target_id": "sys-trp-sync-chain-cascade",
+            "reason": "重复发包放大流量雪崩 vs 多跳串行延迟可用性崩塌",
+            "focus": "雪崩放大机理"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-exponential-backoff-jitter",
+          "sys-res-circuit-breaker",
+          "sys-res-token-bucket-rate-limit"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-cache-stampede",
+      "name": "缓存击穿与雪崩（狗群效应）",
+      "aliases": [
+        "Cache Stampede / Dogpile",
+        "热键失效瞬间打爆数据库"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "某个极高并发热点缓存键到期（或整批缓存采用相同 TTL 同时失效），数千并发请求瞬间穿透缓存同时涌向数据库执行同一条重查询。",
+      "distinguishing_features": [
+        "平时 DB CPU 仅 15%，热键过期 1 秒内 DB CPU 飙至 100% 且连接池耗尽",
+        "重查超时又触发上游重试，形成「缓存空 → DB 死 → 永无法回填缓存」死循环",
+        "正确替代方案：Singleflight 请求合并 + 随机 TTL 抖动 + 逻辑过期异步刷新"
+      ],
+      "failure_note": "反模式排雷：热点首页、大促商品详情与配置中心最易中招；所有批量预热缓存必须加 ±15% 随机 TTL 抖动。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "low",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Eliminate Cache Stampede / Dogpile risk by adding randomized TTL jitter, singleflight request coalescing for hot-key misses, and stale-while-revalidate background refreshes.",
+        "negative_guardrails": "Never assign identical expiration timestamps to bulk-loaded cache keys or allow unbounded concurrent DB fallbacks on a single missing key.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "singleflight_plus_ttl_jitter"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-cache-stampede",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-cache-aside",
+            "reason": "带 Singleflight+抖动的安全旁路缓存 vs 热键齐失效打爆库",
+            "focus": "高并发失效防护"
+          },
+          {
+            "target_id": "sys-trp-hot-partition-skew",
+            "reason": "时间维度并发失效击穿 vs 空间维度单分片流量倾斜",
+            "focus": "时间尖峰 vs 空间倾斜"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-cache-aside",
+          "sys-res-graceful-degradation",
+          "sys-top-edge-cdn-compute"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-sync-chain-cascade",
+      "name": "长同步调用链级联雪崩",
+      "aliases": [
+        "Long Synchronous Call Chain",
+        "多跳串行可用性连乘崩塌"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "一次用户请求需要同步串行穿透 A→B→C→D→E 五层以上服务；根据概率连乘效应，哪怕每层可用性 99.9%，10 层串行可用性暴跌至 99.0%。",
+      "distinguishing_features": [
+        "端到端延迟等于所有串行环节 P99 之和，极易触发超时雪崩",
+        "最末端一个非关键推荐/积分服务抖动就能把最前端下单接口整条拖死",
+        "正确替代方案：异步事件解耦非核心步骤、并行扇出 + 舱壁隔离与静态降级"
+      ],
+      "failure_note": "反模式排雷：可用性连乘公式 $A_{total} = A^N$ 是分布式物理铁律；同步核心链路深度应严格控制在 ≤3 跳。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "medium",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Break Long Synchronous Call Chains (>3 hops) by converting non-blocking side effects to async Outbox events, parallelizing independent reads, and wrapping optional calls with circuit breakers.",
+        "negative_guardrails": "Never chain >3 synchronous blocking RPC hops in a user-facing request path.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "async_decouple_and_parallel_fanout"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-sync-chain-cascade",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-bff-gateway",
+            "reason": "可控并行扇出聚合 vs 失控深层串行调用链",
+            "focus": "扇出深度与延迟"
+          },
+          {
+            "target_id": "sys-res-graceful-degradation",
+            "reason": "非核心故障静态兜底保活 vs 末端故障连环拖死全站",
+            "focus": "故障传播边界"
+          },
+          {
+            "target_id": "sys-trp-retry-storm",
+            "reason": "重复发包放大流量雪崩 vs 多跳串行延迟可用性崩塌",
+            "focus": "雪崩放大机理"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-transactional-outbox",
+          "sys-res-bulkhead-isolation",
+          "sys-top-bff-gateway"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-dual-write-inconsistency",
+      "name": "跨库/库+MQ 无保护双写",
+      "aliases": [
+        "Unsafe Dual-Write",
+        "部分成功静默数据漂移"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "应用代码顺序执行「写数据库」再「发 Kafka / 写 ES / 写另一个库」，只要两步之间发生进程崩溃或网络抖动，两边数据便永久静默不一致。",
+      "distinguishing_features": [
+        "平时测试 99.9% 看似正常，上线后每周悄然产生几十笔「库里有、搜索/下游没有」的幽灵账",
+        "两个并发写请求以相反顺序到达库与缓存/索引，还会造成永久乱序覆盖",
+        "正确替代方案：采用「事务性发件箱（Transactional Outbox + CDC）」单点写入、下游衍生"
+      ],
+      "failure_note": "反模式排雷：在分布式系统中，没有任何应用层 `try/catch` 能保证跨越两个无共享事务资源的双写原子性。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "low",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Replace Unsafe Dual-Writes (DB + MQ/ES in application code) with single-source-of-truth local ACID commits plus Transactional Outbox / CDC streaming to downstream stores.",
+        "negative_guardrails": "Never perform unprotected dual writes to a database and a message broker or search index from application request handlers.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "transactional_outbox_cdc"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-dual-write-inconsistency",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-transactional-outbox",
+            "reason": "同事务落库+CDC 可靠投递 vs 应用层无保护跨资源双写",
+            "focus": "故障窗口原子性"
+          },
+          {
+            "target_id": "sys-trp-shared-database-coupling",
+            "reason": "强耦合共用一库 vs 无保护跨库双写漂移",
+            "focus": "耦合与一致性两极"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-transactional-outbox",
+          "sys-dat-cqrs-projection",
+          "sys-dat-two-phase-commit"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-hot-partition-skew",
+      "name": "分片热点倾斜（名人效应）",
+      "aliases": [
+        "Hot Partition / Key Skew",
+        "单分片打爆整体闲置"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "集群明明扩了 32 个分片，但 90% 流量全砸在某一个超级大 V、默认租户或当前日期分片上，导致单节点 CPU 100% 宕机而其余 31 个节点全闲置。",
+      "distinguishing_features": [
+        "集群平均负载仅 12%，但监控 P99 延迟爆表、单分片频繁 OOM 驱逐",
+        "盲目继续加机器扩容完全无效，因为热点 Key 依然哈希到同一节点",
+        "正确替代方案：热点 Key 加盐拆分（Key Salting）、多级本地缓存与高基数复合分片键"
+      ],
+      "failure_note": "反模式排雷：大促秒杀、头部网红直播间与按 `created_date` 分区的时序表是热点倾斜的重灾区。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "medium",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Mitigate Hot Partition / Key Skew by choosing high-cardinality composite shard keys, salting known celebrity keys across N sub-partitions, and absorbing hot reads in local/edge caches.",
+        "negative_guardrails": "Never partition high-write tables solely by current date/status or ignore per-shard P99 saturation metrics.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "high_cardinality_key_plus_salting"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-hot-partition-skew",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-sharding-consistent-hash",
+            "reason": "高基数均匀分片与虚拟节点 vs 选错分片键致单节点打爆",
+            "focus": "负载均衡性"
+          },
+          {
+            "target_id": "sys-trp-cache-stampede",
+            "reason": "时间维度并发失效击穿 vs 空间维度单分片流量倾斜",
+            "focus": "时间尖峰 vs 空间倾斜"
+          },
+          {
+            "target_id": "sys-top-multi-tenant-silo",
+            "reason": "单大租户打爆共享分片 vs 大租户独立孤岛隔离",
+            "focus": "吵闹邻居治理"
+          }
+        ],
+        "pairs_with": [
+          "sys-dat-sharding-consistent-hash",
+          "sys-dat-cache-aside",
+          "sys-top-cell-based-arch"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-n-plus-one-query",
+      "name": "N+1 循环查询放大",
+      "aliases": [
+        "N+1 Query Amplification",
+        "ORM 懒加载百倍往返"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "先查出 100 条主记录，再在循环里逐条发 100 次 SQL/RPC 查关联详情，把 1 次 5ms 查询硬生生放大成 101 次网络往返拖垮数据库。",
+      "distinguishing_features": [
+        "本地开发库只有 5 条假数据时丝滑流畅，上线 500 条真实数据瞬间超时",
+        "常见于 ORM 默认懒加载（Lazy Loading）与未配 DataLoader 的 GraphQL 解析器",
+        "正确替代方案：显式批量 `IN (...)` 预加载、JOIN 投影或请求级 DataLoader 批合并"
+      ],
+      "failure_note": "反模式排雷：在 CI 测试中开启 SQL 查询次数断言（Max Queries per Endpoint）和分布式链路火焰图可第一时间抓出 N+1。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "low",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Eliminate N+1 Query Amplification by replacing lazy loop queries with eager batch loading (IN queries / JOINs) or per-request DataLoader batching, enforced by query-count assertions in tests.",
+        "negative_guardrails": "Never execute database or RPC queries inside a per-item loop over collection results.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "eager_batch_or_dataloader"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-n-plus-one-query",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-dat-vector-hybrid-rag",
+            "reason": "批处理并行双路召回 vs 循环逐条查询放大",
+            "focus": "检索往返效率"
+          },
+          {
+            "target_id": "sys-dat-materialized-view",
+            "reason": "写时预聚合 O(1) 点查 vs 读时循环百次往返",
+            "focus": "读延迟量级"
+          },
+          {
+            "target_id": "sys-ops-distributed-tracing",
+            "reason": "全链路火焰图一眼定位慢跳 vs 盲目上线循环查询放大",
+            "focus": "排障可见性"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-distributed-tracing",
+          "sys-dat-materialized-view",
+          "sys-dat-cache-aside"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-unbounded-queue-oom",
+      "name": "无界队列与内存溢出崩溃",
+      "aliases": [
+        "Unbounded Queue / OOM Crash",
+        "缺少背压撑爆堆内存"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "服务内部使用无上限长度的内存队列/线程池缓冲请求，下游变慢时上游源源不断涌入堆积，最终触发 GC 停顿与 OOM Killer 强杀进程并丢光在途任务。",
+      "distinguishing_features": [
+        "表面看入口没有报错，实则内存曲线单调飙升直至容器反复 CrashLoopBackOff",
+        "重启后所有积压在内存中的未处理任务瞬间灰飞烟灭",
+        "正确替代方案：所有内存队列必须设为有界（Bounded）+ 满队快速拒绝或持久化外部 MQ + 过载丢弃"
+      ],
+      "failure_note": "反模式排雷：Java `LinkedBlockingQueue()` 默认无界、Go 无限制 `go handle()` 协程风暴是生产 OOM 崩溃头号元凶。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "low",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Replace all unbounded in-memory queues and goroutine/thread pools with strictly bounded capacities that propagate backpressure or shed load cleanly, offloading durable buffering to external queues.",
+        "negative_guardrails": "Never instantiate unbounded in-memory work queues or spawn uncapped concurrent worker routines per incoming request.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "bounded_queue_plus_load_shedding"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-unbounded-queue-oom",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-load-shedding-priority",
+            "reason": "逼近拐点主动拒低优请求 vs 无上限排队直至 OOM 崩溃",
+            "focus": "过载生存策略"
+          },
+          {
+            "target_id": "sys-res-queue-load-leveling",
+            "reason": "持久化外部队列+积压告警 vs 进程内无界内存队列",
+            "focus": "缓冲边界与持久化"
+          },
+          {
+            "target_id": "sys-trp-missing-timeout-hang",
+            "reason": "线程卡死等待耗尽连接 vs 内存队列无限膨胀 OOM",
+            "focus": "资源耗尽形态"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-load-shedding-priority",
+          "sys-res-queue-load-leveling",
+          "sys-res-bulkhead-isolation"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-premature-microservices",
+      "name": "小团队过早微服务化",
+      "aliases": [
+        "Premature Microservices",
+        "简历驱动过度架构"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "structural-rot",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "结构腐化与耦合"
+      ],
+      "summary": "5 人初创团队在业务边界尚未验证前就拆分 15 个微服务 + K8s + Service Mesh，把 80% 研发时间消耗在 CI/CD、契约同步与跨服务联调上。",
+      "distinguishing_features": [
+        "服务数量超过工程师人数，本地启动完整开发环境需要 32GB 内存与半小时",
+        "业务模型还在每周剧变，跨服务重构边界成本高出单体 10 倍",
+        "正确替代方案：先建「模块化单体」，等团队 >30 人或出现真实独立扩容瓶颈再按绞杀者模式拆分"
+      ],
+      "failure_note": "反模式排雷：微服务是组织规模扩展的解法而非免费的性能魔法；在 PMF 验证期搞重分布式等于主动给迭代绑上沙袋。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "high",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Avoid Premature Microservices for small teams (<25 engineers): start with a well-structured Modular Monolith and extract standalone services only when independent scaling or team autonomy bottlenecks are proven.",
+        "negative_guardrails": "Never adopt microservices and service meshes before domain boundaries stabilize and dedicated ops capacity exists.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "start_with_modular_monolith"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-premature-microservices",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-top-modular-monolith",
+            "reason": "先建强边界单体 vs 团队过小过早拆微服务",
+            "focus": "演进时机与认知负荷"
+          },
+          {
+            "target_id": "sys-top-strangler-fig",
+            "reason": "按路径验证渐进抽离 vs 拍脑袋一次性重拆",
+            "focus": "迁移风险控制"
+          },
+          {
+            "target_id": "sys-trp-distributed-monolith",
+            "reason": "拆分失败后的耦合烂摊子 vs 业务未稳时的盲目开拆",
+            "focus": "成因与结果"
+          }
+        ],
+        "pairs_with": [
+          "sys-top-modular-monolith",
+          "sys-top-strangler-fig",
+          "sys-top-hexagonal-ports"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-missing-timeout-hang",
+      "name": "缺失超时导致线程池耗尽",
+      "aliases": [
+        "Missing Timeout / Thread Exhaustion",
+        "无限挂起拖死全站"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "HTTP/DB/LLM 客户端使用默认「永不超时」配置；当下游发生 TCP 半开黑洞静默丢包时，所有工作线程永久卡死等待，整个服务假死不可用。",
+      "distinguishing_features": [
+        "CPU 几乎为 0%，但所有新请求全部卡在入口等待空闲线程直至网关 504",
+        "单个冷门第三方 Webhook 接口挂起就能拖垮核心主进程",
+        "正确替代方案：全链路显式设置 Connect/Read/Total 三级超时 + 截止时间传播（Deadline Propagation）+ 熔断"
+      ],
+      "failure_note": "反模式排雷：永远不要信任语言标准库 HTTP 客户端的默认超时（Python `requests`、Go `http.DefaultClient` 默认均无超时！）。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "low",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Mandate explicit connect, read, and end-to-end deadline timeouts on every outbound HTTP, DB, cache, and LLM client, paired with bulkhead pools and circuit breakers.",
+        "negative_guardrails": "Never use default HTTP/RPC clients with infinite timeouts or omit deadline propagation across hops.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "explicit_connect_read_deadline_timeouts"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-missing-timeout-hang",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-res-circuit-breaker",
+            "reason": "显式超时+快速失败跳闸 vs 无超时无限挂起耗尽线程",
+            "focus": "失败速度"
+          },
+          {
+            "target_id": "sys-ops-streaming-sse-backpressure",
+            "reason": "逐 Token 流式+断连即取消 vs 长耗时同步干等无超时",
+            "focus": "长耗时体验与资源释放"
+          },
+          {
+            "target_id": "sys-trp-unbounded-queue-oom",
+            "reason": "线程卡死等待耗尽连接 vs 内存队列无限膨胀 OOM",
+            "focus": "资源耗尽形态"
+          }
+        ],
+        "pairs_with": [
+          "sys-res-circuit-breaker",
+          "sys-res-bulkhead-isolation",
+          "sys-ops-streaming-sse-backpressure"
+        ]
+      }
+    },
+    {
+      "id": "sys-trp-silent-prompt-drift",
+      "name": "无版本评测的 Prompt 静默退化",
+      "aliases": [
+        "Silent Prompt / Model Drift",
+        "凭感觉改提示词引发回归"
+      ],
+      "dimension": "architecture-antipatterns",
+      "branch": "runtime-cascade",
+      "entity_type": "architecture_antipattern",
+      "taxonomy_basis": "failure_antipattern",
+      "taxonomy_path": [
+        "架构反模式与故障排雷",
+        "运行时雪崩与热点"
+      ],
+      "summary": "直接在生产后台修改 Prompt 或被模型厂商静默升级权重，却没有自动化评测集与输出 Schema 校验，导致格式崩坏、幻觉飙升数周才被用户投诉发现。",
+      "distinguishing_features": [
+        "为了修 1 个 Case 改了两句提示词，结果悄悄打坏了另外 30% 既有场景",
+        "绑定可变别名（如 `latest`）导致模型底层行为未经测试突然飘移",
+        "正确替代方案：锁定模型快照版本 + Prompt 版本化进 Git + CI 黄金评测集门禁 + 线上异步抽检"
+      ],
+      "failure_note": "反模式排雷：AI 系统的「编译错误」不会在构建时报错，只会以自然语言幻觉静默上线；没有 Eval Harness 就是在盲飞。",
+      "facets": {
+        "scale_tier": "anti_pattern",
+        "consistency_model": "hazard_mode",
+        "ops_complexity": "low",
+        "risk_profile": "red_flag"
+      },
+      "ai_invocation": {
+        "prompt": "Prevent Silent Prompt & Model Drift by pinning immutable model snapshot versions, versioning prompts in Git, validating structured outputs against JSON schemas, and gating releases with an automated Eval Harness.",
+        "negative_guardrails": "Never point production AI pipelines to floating 'latest' model aliases or edit prompts live without automated regression evals.",
+        "parameters": {
+          "antipattern": true,
+          "remediation": "pinned_versions_plus_eval_harness"
+        }
+      },
+      "asset_ref": "specimen-sys-trp-silent-prompt-drift",
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "sys-ops-llm-gateway-router",
+            "reason": "统一版本路由与格式校验 vs 散落无版本调用静默漂移",
+            "focus": "可控治理"
+          },
+          {
+            "target_id": "sys-ops-async-eval-harness",
+            "reason": "黄金测试集 CI 门禁回归 vs 凭肉眼改 Prompt 静默退化",
+            "focus": "质量护栏"
+          }
+        ],
+        "pairs_with": [
+          "sys-ops-async-eval-harness",
+          "sys-ops-llm-gateway-router",
+          "sys-ops-feature-flag-killswitch"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "module_id": "system-and-architecture",
+  "version": "3.0.0",
+  "assets": [
+    {
+      "asset_ref": "specimen-sys-top-modular-monolith",
+      "item_id": "sys-top-modular-monolith",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-microservices-mesh",
+      "item_id": "sys-top-microservices-mesh",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-bff-gateway",
+      "item_id": "sys-top-bff-gateway",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-hexagonal-ports",
+      "item_id": "sys-top-hexagonal-ports",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-strangler-fig",
+      "item_id": "sys-top-strangler-fig",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-sidecar-ambassador",
+      "item_id": "sys-top-sidecar-ambassador",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-serverless-faas",
+      "item_id": "sys-top-serverless-faas",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-edge-cdn-compute",
+      "item_id": "sys-top-edge-cdn-compute",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-cell-based-arch",
+      "item_id": "sys-top-cell-based-arch",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-plugin-microkernel",
+      "item_id": "sys-top-plugin-microkernel",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-local-first-sync",
+      "item_id": "sys-top-local-first-sync",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-top-multi-tenant-silo",
+      "item_id": "sys-top-multi-tenant-silo",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-cache-aside",
+      "item_id": "sys-dat-cache-aside",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-read-write-split",
+      "item_id": "sys-dat-read-write-split",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-cqrs-projection",
+      "item_id": "sys-dat-cqrs-projection",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-event-sourcing",
+      "item_id": "sys-dat-event-sourcing",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-transactional-outbox",
+      "item_id": "sys-dat-transactional-outbox",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-saga-orchestration",
+      "item_id": "sys-dat-saga-orchestration",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-sharding-consistent-hash",
+      "item_id": "sys-dat-sharding-consistent-hash",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-lsm-append-log",
+      "item_id": "sys-dat-lsm-append-log",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-lambda-kappa-stream",
+      "item_id": "sys-dat-lambda-kappa-stream",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-vector-hybrid-rag",
+      "item_id": "sys-dat-vector-hybrid-rag",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-materialized-view",
+      "item_id": "sys-dat-materialized-view",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-dat-two-phase-commit",
+      "item_id": "sys-dat-two-phase-commit",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-circuit-breaker",
+      "item_id": "sys-res-circuit-breaker",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-bulkhead-isolation",
+      "item_id": "sys-res-bulkhead-isolation",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-token-bucket-rate-limit",
+      "item_id": "sys-res-token-bucket-rate-limit",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-exponential-backoff-jitter",
+      "item_id": "sys-res-exponential-backoff-jitter",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-load-shedding-priority",
+      "item_id": "sys-res-load-shedding-priority",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-queue-load-leveling",
+      "item_id": "sys-res-queue-load-leveling",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-idempotency-key",
+      "item_id": "sys-res-idempotency-key",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-graceful-degradation",
+      "item_id": "sys-res-graceful-degradation",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-hedged-requests",
+      "item_id": "sys-res-hedged-requests",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-dead-letter-queue",
+      "item_id": "sys-res-dead-letter-queue",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-blue-green-canary",
+      "item_id": "sys-res-blue-green-canary",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-res-active-active-multi-region",
+      "item_id": "sys-res-active-active-multi-region",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-llm-gateway-router",
+      "item_id": "sys-ops-llm-gateway-router",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-semantic-cache",
+      "item_id": "sys-ops-semantic-cache",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-agent-tool-sandbox",
+      "item_id": "sys-ops-agent-tool-sandbox",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-async-eval-harness",
+      "item_id": "sys-ops-async-eval-harness",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-streaming-sse-backpressure",
+      "item_id": "sys-ops-streaming-sse-backpressure",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-distributed-tracing",
+      "item_id": "sys-ops-distributed-tracing",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-red-golden-signals",
+      "item_id": "sys-ops-red-golden-signals",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-structured-log-pipeline",
+      "item_id": "sys-ops-structured-log-pipeline",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-feature-flag-killswitch",
+      "item_id": "sys-ops-feature-flag-killswitch",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-chaos-fault-injection",
+      "item_id": "sys-ops-chaos-fault-injection",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-zero-trust-mtls",
+      "item_id": "sys-ops-zero-trust-mtls",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-ops-finops-token-quota",
+      "item_id": "sys-ops-finops-token-quota",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-distributed-monolith",
+      "item_id": "sys-trp-distributed-monolith",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-shared-database-coupling",
+      "item_id": "sys-trp-shared-database-coupling",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-retry-storm",
+      "item_id": "sys-trp-retry-storm",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-cache-stampede",
+      "item_id": "sys-trp-cache-stampede",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-sync-chain-cascade",
+      "item_id": "sys-trp-sync-chain-cascade",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-dual-write-inconsistency",
+      "item_id": "sys-trp-dual-write-inconsistency",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-hot-partition-skew",
+      "item_id": "sys-trp-hot-partition-skew",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-n-plus-one-query",
+      "item_id": "sys-trp-n-plus-one-query",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-unbounded-queue-oom",
+      "item_id": "sys-trp-unbounded-queue-oom",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-premature-microservices",
+      "item_id": "sys-trp-premature-microservices",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-missing-timeout-hang",
+      "item_id": "sys-trp-missing-timeout-hang",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    },
+    {
+      "asset_ref": "specimen-sys-trp-silent-prompt-drift",
+      "item_id": "sys-trp-silent-prompt-drift",
+      "medium": "interactive_svg",
+      "status": "ready",
+      "renderer": "assets/js/sys-specimens.js"
+    }
+  ]
+}
