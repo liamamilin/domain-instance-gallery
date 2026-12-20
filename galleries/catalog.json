@@ -112,10 +112,12 @@
       ],
       "status": "active",
       "entry": "./ui-and-interaction/index.html",
-      "item_count": 80,
-      "ready_count": 80,
+      "item_count": 112,
+      "ready_count": 112,
       "delivery_level": "complete",
-      "summary": "v3.0 五大界面与交互本体（风格/布局/导航/组件/交互反馈）、80 条实时微交互样本，含 AI 信任态、Liquid Glass、M3 Expressive、日期/令牌/批量操作与 9 套五维界面系统预设。"
+      "summary": "v3.0 七大界面与交互本体（风格/布局/导航/组件/交互反馈）、112 条实时微交互样本，含 AI 信任态、Liquid Glass、M3 Expressive、日期/令牌/批量操作与 9 套五维界面系统预设。",
+      "version": "4.0.0",
+      "dimensions": 7
     },
     {
       "id": "information-visualization",

@@ -291,7 +291,7 @@ def main():
     )
     ui_res = validate_module(
         "ui-and-interaction",
-        expected_dims=5,
+        expected_dims=7,
         renderer_files=[ROOT / "assets" / "js" / "ui-specimens.js"],
         allow_pending=False,
         allow_lineage_for_types=set(),

@@ -1,8 +1,8 @@
 {
   "gallery_id": "ui-and-interaction",
-  "version": "3.0.0",
-  "total_assets": 80,
-  "ready_count": 80,
+  "version": "4.0.0",
+  "total_assets": 112,
+  "ready_count": 112,
   "assets": [
     {
       "asset_ref": "specimen-ui-style-minimal-saas",
@@ -643,6 +643,262 @@
       "status": "ready",
       "renderer": "UISpecimens",
       "focus_note": "光标处半透明幽灵补全 + 原位红绿 Diff + Tab/Esc 极速采纳"
+    },
+    {
+      "asset_ref": "specimen-ui-agt-reasoning-trace",
+      "item_id": "ui-agt-reasoning-trace",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "可折叠工具调用摘要条 + 逐步耗时状态 + 结论与过程分层"
+    },
+    {
+      "asset_ref": "specimen-ui-agt-approval-card",
+      "item_id": "ui-agt-approval-card",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "副作用参数透明预览 + 批准/拒绝闸口 + 执行后固化回执"
+    },
+    {
+      "asset_ref": "specimen-ui-agt-artifact-canvas",
+      "item_id": "ui-agt-artifact-canvas",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "左指令流 + 右独立产物画布 + 版本切换与局部选区改写"
+    },
+    {
+      "asset_ref": "specimen-ui-agt-context-pills",
+      "item_id": "ui-agt-context-pills",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "@ 分类挂载对象胶囊 + 可视化作用域 + 上下文容量提示"
+    },
+    {
+      "asset_ref": "specimen-ui-agt-prompt-drawer",
+      "item_id": "ui-agt-prompt-drawer",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "可折叠参数侧抽屉 + 模板预设复用 + 非默认参数圆点提醒"
+    },
+    {
+      "asset_ref": "specimen-ui-agt-voice-multimodal",
+      "item_id": "ui-agt-voice-multimodal",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "实时音量波形 + 三态清晰切换 + 转写预览与硬件隐私红点"
+    },
+    {
+      "asset_ref": "specimen-ui-agt-background-queue",
+      "item_id": "ui-agt-background-queue",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "可折叠右下角任务托盘 + 多任务进度条 + 完成后直达结果"
+    },
+    {
+      "asset_ref": "specimen-ui-agt-handoff-fallback",
+      "item_id": "ui-agt-handoff-fallback",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "诚实标注缺失前提 + 保留上下文切换手工/人工接管出口"
+    },
+    {
+      "asset_ref": "specimen-ui-col-live-presence",
+      "item_id": "ui-col-live-presence",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "叠放头像栈 + 跟随视角 + 带自动淡隐姓名标的彩色光标"
+    },
+    {
+      "asset_ref": "specimen-ui-col-anchored-comments",
+      "item_id": "ui-col-anchored-comments",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "原文/画布坐标锚点联动 + 页边讨论串 + 一键解决归档"
+    },
+    {
+      "asset_ref": "specimen-ui-col-diff-merge",
+      "item_id": "ui-col-diff-merge",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "双栏/单栏切换 + 行级/词级红绿对比 + 冲突块一键裁决"
+    },
+    {
+      "asset_ref": "specimen-ui-col-share-permissions",
+      "item_id": "ui-col-share-permissions",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "成员角色下拉 + 通用链接访问分级隔离 + 一键复制链接"
+    },
+    {
+      "asset_ref": "specimen-ui-col-contextual-paywall",
+      "item_id": "ui-col-contextual-paywall",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "用量进度预警 + 场景化权益解释 + 体面可退出的升级门禁"
+    },
+    {
+      "asset_ref": "specimen-ui-col-permission-preprompt",
+      "item_id": "ui-col-permission-preprompt",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "原生弹窗前的价值解释卡 + 暂不拒绝不耗尽系统授权机会"
+    },
+    {
+      "asset_ref": "specimen-ui-col-audit-activity",
+      "item_id": "ui-col-audit-activity",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "谁/何时/何事完整留痕 + 里程碑快照预览 + 非破坏性回滚"
+    },
+    {
+      "asset_ref": "specimen-ui-col-readonly-banner",
+      "item_id": "ui-col-readonly-banner",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "明确只读/锁定原因 + 保留文本可复制 + 一键申请权限或另存副本"
+    },
+    {
+      "asset_ref": "specimen-ui-inp-filter-builder",
+      "item_id": "ui-inp-filter-builder",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "字段|运算符|值三段胶囊 + AND/OR 组合 + 保存常用视图"
+    },
+    {
+      "asset_ref": "specimen-ui-inp-slash-editor",
+      "item_id": "ui-inp-slash-editor",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "/ 原地插入块菜单 + 左侧拖拽手柄 + 划词悬浮格式气泡"
+    },
+    {
+      "asset_ref": "specimen-ui-inp-otp-secret",
+      "item_id": "ui-inp-otp-secret",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "6 格等宽自动跳格与整串粘贴 + 密钥等宽显隐与一键复制"
+    },
+    {
+      "asset_ref": "specimen-ui-inp-range-stepper",
+      "item_id": "ui-inp-range-stepper",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "双端点区间滑块配同步数字框 + 微型分布直方图 + 步进边界锁定"
+    },
+    {
+      "asset_ref": "specimen-ui-inp-color-swatch",
+      "item_id": "ui-inp-color-swatch",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "精选安全色板前置 + 可展开自定义取色 + 对比度实时校验"
+    },
+    {
+      "asset_ref": "specimen-ui-inp-autosave-form",
+      "item_id": "ui-inp-autosave-form",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "页头静默防抖保存态 + 意外刷新草稿恢复条 + 草稿与发布解耦"
+    },
+    {
+      "asset_ref": "specimen-ui-inp-cascading-select",
+      "item_id": "ui-inp-cascading-select",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "多列并排父子联动 + 完整路径回显 + 跨级关键词直搜"
+    },
+    {
+      "asset_ref": "specimen-ui-inp-mention-autocomplete",
+      "item_id": "ui-inp-mention-autocomplete",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "光标坐标锚定 + 多前缀符号分流 + 键盘零中断插入实体"
+    },
+    {
+      "asset_ref": "specimen-ui-med-lightbox-zoom",
+      "item_id": "ui-med-lightbox-zoom",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "暗底全屏沉浸查看 + 无级缩放平移 + 胶片缩略条与全键盘导航"
+    },
+    {
+      "asset_ref": "specimen-ui-med-media-scrubber",
+      "item_id": "ui-med-media-scrubber",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "分段章节时间轴 + 悬停帧缩略与章节预览 + 宽热区精准拖放"
+    },
+    {
+      "asset_ref": "specimen-ui-med-before-after",
+      "item_id": "ui-med-before-after",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "同构图 1:1 叠合 + 双向拖拽卷帘分割线 + 前后角标与键盘无障碍"
+    },
+    {
+      "asset_ref": "specimen-ui-med-pull-to-refresh",
+      "item_id": "ui-med-pull-to-refresh",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "阻尼下拉进度环 + 越阈值松手刷新 + 平滑回弹与更新数提示"
+    },
+    {
+      "asset_ref": "specimen-ui-med-longpress-peek",
+      "item_id": "ui-med-longpress-peek",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "长按卡片浮起 + 背景虚化预览 + 分组动作菜单与显性入口兜底"
+    },
+    {
+      "asset_ref": "specimen-ui-med-focus-skip-a11y",
+      "item_id": "ui-med-focus-skip-a11y",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "首 Tab 跳过导航 + :focus-visible 双层焦点环 + aria-live 播报"
+    },
+    {
+      "asset_ref": "specimen-ui-med-reduced-motion",
+      "item_id": "ui-med-reduced-motion",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "位移/视差自动降级淡变 + 应用内减动效开关 + 系统高对比兜底"
+    },
+    {
+      "asset_ref": "specimen-ui-med-responsive-table",
+      "item_id": "ui-med-responsive-table",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "桌面多列对账表 ↔ 窄屏键值摘要卡无缝重排 + 冻结首列备选"
     }
   ]
 }

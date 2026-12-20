@@ -9,6 +9,7 @@ from ui_data_part1 import UI_ITEMS_PART1
 from ui_data_part2 import UI_ITEMS_PART2, UI_CONTRAST_PAIRS
 from ui_data_v2_additions import UI_ITEMS_V2_ADDITIONS, UI_CONTRAST_PAIRS_V2
 from ui_data_v3_additions import UI_ITEMS_V3_ADDITIONS, UI_CONTRAST_PAIRS_V3, UI_EXTRA_PAIRS_V3
+from ui_data_v4_additions import UI_ITEMS_V4_ADDITIONS, UI_CONTRAST_PAIRS_V4, UI_EXTRA_PAIRS_V4
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "galleries" / "ui-and-interaction"
@@ -23,8 +24,8 @@ def main():
         for b in d["branches"]
     }
 
-    raw_items = UI_ITEMS_PART1 + UI_ITEMS_PART2 + UI_ITEMS_V2_ADDITIONS + UI_ITEMS_V3_ADDITIONS
-    all_contrast_pairs = UI_CONTRAST_PAIRS + UI_CONTRAST_PAIRS_V2 + UI_CONTRAST_PAIRS_V3
+    raw_items = UI_ITEMS_PART1 + UI_ITEMS_PART2 + UI_ITEMS_V2_ADDITIONS + UI_ITEMS_V3_ADDITIONS + UI_ITEMS_V4_ADDITIONS
+    all_contrast_pairs = UI_CONTRAST_PAIRS + UI_CONTRAST_PAIRS_V2 + UI_CONTRAST_PAIRS_V3 + UI_CONTRAST_PAIRS_V4
     by_id = {}
     items = []
     manifest_assets = []
@@ -51,7 +52,7 @@ def main():
             "ai_invocation": r["ai_invocation"],
             "relations": {
                 "contrasts_with": [],
-                "pairs_with": list(dict.fromkeys(list(r.get("pairs_with", [])) + UI_EXTRA_PAIRS_V3.get(iid, []))),
+                "pairs_with": list(dict.fromkeys(list(r.get("pairs_with", [])) + UI_EXTRA_PAIRS_V3.get(iid, []) + UI_EXTRA_PAIRS_V4.get(iid, []))),
             },
         }
         items.append(item)

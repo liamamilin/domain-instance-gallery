@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const SLOT_ORDER = ['style', 'layout', 'navigation', 'component', 'interaction'];
+  const SLOT_ORDER = ['style', 'layout', 'navigation', 'component', 'interaction', 'agentic-collab', 'input-media-a11y'];
 
   const UI_PRESETS = {
     'linear-saas': {
@@ -93,6 +93,32 @@
         navigation: 'ui-nav-tree-explorer',
         component: 'ui-comp-date-range-picker',
         interaction: 'ui-inter-offline-sync-banner',
+        'agentic-collab': 'ui-col-audit-activity',
+        'input-media-a11y': 'ui-med-focus-skip-a11y',
+      },
+    },
+    'agentic-studio': {
+      label: 'Agentic 协同画布',
+      slots: {
+        style: 'ui-style-dark-ambient',
+        layout: 'ui-layout-split-pane',
+        navigation: 'ui-nav-command-palette',
+        component: 'ui-comp-ai-prompt-bar',
+        interaction: 'ui-inter-streaming-response',
+        'agentic-collab': 'ui-agt-artifact-canvas',
+        'input-media-a11y': 'ui-inp-mention-autocomplete',
+      },
+    },
+    'multiplayer-docs': {
+      label: '多人协作文档',
+      slots: {
+        style: 'ui-style-warm-paper',
+        layout: 'ui-layout-centered-reading',
+        navigation: 'ui-nav-anchor-toc',
+        component: 'ui-comp-inline-edit',
+        interaction: 'ui-inter-offline-sync-banner',
+        'agentic-collab': 'ui-col-anchored-comments',
+        'input-media-a11y': 'ui-inp-slash-editor',
       },
     },
   };
@@ -116,6 +142,8 @@
       navigation: null,
       component: null,
       interaction: null,
+      'agentic-collab': null,
+      'input-media-a11y': null,
     },
     activeDetailId: null,
   };
@@ -237,7 +265,7 @@
     const allActive = !state.dimension && !state.branch;
     let html = `
       <button type="button" class="nav-item-btn ${allActive ? 'is-active' : ''}" data-nav-dim="" data-nav-branch="">
-        <span>全部五大界面本体</span>
+        <span>全部七大界面本体</span>
         <span class="nav-count">${baseMatches.length}/${state.items.length}</span>
       </button>
     `;
@@ -298,7 +326,7 @@
       ? `${dimObj.name} / ${branchObj.name}`
       : dimObj
       ? dimObj.name
-      : '全部五大界面与交互本体';
+      : '全部七大界面与交互本体';
 
     document.getElementById('result-meta').innerHTML = `
       当前视图：<strong>${escapeHtml(scopeLabel)}</strong> · 显示 <strong>${filteredCount}</strong> / ${state.items.length} 条实时微交互样本
@@ -372,7 +400,7 @@
                 <button type="button" class="card-btn ${inCompare ? 'is-selected' : ''}" data-toggle-compare="${item.id}">
                   ${inCompare ? '对比中 ✓' : '+ 对比'}
                 </button>
-                <button type="button" class="card-btn card-btn-scheme ${inRecipe ? 'is-in-scheme' : ''}" data-toggle-recipe="${item.id}" title="加入五维界面系统配方">
+                <button type="button" class="card-btn card-btn-scheme ${inRecipe ? 'is-in-scheme' : ''}" data-toggle-recipe="${item.id}" title="加入七维界面系统配方">
                   ${inRecipe ? '配方中 ✓' : '+ 配方'}
                 </button>
               </div>
@@ -645,7 +673,7 @@
 
   function updateRecipeButton() {
     const btn = document.getElementById('open-recipe-top');
-    if (btn) btn.textContent = `五维界面配方 (${countFilledSlots()}/5)`;
+    if (btn) btn.textContent = `七维界面配方 (${countFilledSlots()}/7)`;
   }
 
   function toggleRecipeSlot(itemId) {
@@ -673,6 +701,8 @@
   function analyzeRecipe(recipeObj = state.recipe) {
     const warnings = [];
     const { style, layout, navigation, component, interaction } = recipeObj;
+    const agenticCollab = recipeObj['agentic-collab'];
+    const inputMedia = recipeObj['input-media-a11y'];
     const desktopHeavyLayouts = new Set([
       'ui-layout-three-pane',
       'ui-layout-canvas-inspector',
@@ -725,19 +755,40 @@
       warnings.push('「多档对比定价页」旨在用清晰留白与单一视觉锚点促成转化，搭配「高密专业后台风 / 终端极客风 / 高密数据表」会削弱价格层级可读性，建议改用极简 SaaS 或品牌发布画报风。');
     }
 
+    if (
+      layout === 'ui-layout-mobile-app-shell' &&
+      (agenticCollab === 'ui-agt-artifact-canvas' || agenticCollab === 'ui-col-diff-merge' || inputMedia === 'ui-inp-filter-builder')
+    ) {
+      warnings.push('「移动端安全区应用壳层」横向宽度受限，直接塞入桌面双栏产物画布 / 双栏 Diff / 多条件筛选构建器会严重拥挤，建议移动端折叠为顶部双标签或底部抽屉筛选。');
+    }
+
+    if (
+      (inputMedia === 'ui-med-pull-to-refresh' || inputMedia === 'ui-med-longpress-peek') &&
+      desktopHeavyLayouts.has(layout)
+    ) {
+      warnings.push('「下拉刷新 / 长按预览」属于移动端原生触控手势，与桌面多栏工作台交互习惯冲突，桌面端建议改用显式刷新按钮与右键/悬停菜单。');
+    }
+
+    if (
+      inputMedia === 'ui-med-reduced-motion' &&
+      layout === 'ui-layout-sticky-scrollytelling'
+    ) {
+      warnings.push('「动态减弱偏好适配」与强依赖视差位移的「滚动画报叙事」存在动效张力，请确保在 prefers-reduced-motion 下降级为静态分节淡入排版。');
+    }
+
     return warnings;
   }
 
   function buildMasterPrompt(recipeObj = state.recipe) {
     const filled = SLOT_ORDER.map((k) => ({ dim: k, item: recipeObj[k] ? state.itemById.get(recipeObj[k]) : null })).filter((x) => x.item);
     if (filled.length === 0) {
-      return '// 请在左侧卡片点击「+ 配方」或选用顶部 9 套界面系统预设，系统将自动合成可直接投喂 AI 前端/设计生成器的五维总控规范指令。';
+      return '// 请在左侧卡片点击「+ 配方」或选用顶部 11 套界面系统预设，系统将自动合成可直接投喂 AI 前端/设计生成器的七维总控规范指令。';
     }
 
     const warnings = analyzeRecipe(recipeObj);
     const lines = [
-      '=== 5-DIMENSION UI & INTERACTION SYSTEM RECIPE ===',
-      `Slots Filled: ${filled.length}/5`,
+      '=== 7-DIMENSION UI & INTERACTION SYSTEM RECIPE ===',
+      `Slots Filled: ${filled.length}/7`,
       `Recipe IDs: ${filled.map((x) => `${x.dim}=${x.item.id}`).join(' | ')}`,
       '',
       '[SPECIFICATION BY DIMENSION]',
@@ -797,16 +848,16 @@
 
     const conflictHtml =
       filledCount < 2
-        ? `<div class="composer-conflicts is-clean"><strong>兼容性检查：</strong>当前已选 ${filledCount}/5 个维度。选择 2 个以上维度将自动检测平台端型、信息密度、风格调性与交互模态的冲突。</div>`
+        ? `<div class="composer-conflicts is-clean"><strong>兼容性检查：</strong>当前已选 ${filledCount}/7 个维度。选择 2 个以上维度将自动检测平台端型、信息密度、风格调性与交互模态的冲突。</div>`
         : warnings.length === 0
-        ? `<div class="composer-conflicts is-clean"><strong>兼容性检查通过（0 冲突）：</strong>当前 ${filledCount}/5 维度搭配协调，可直接复制总控前端/UI 规范 Prompt 投入生产。</div>`
+        ? `<div class="composer-conflicts is-clean"><strong>兼容性检查通过（0 冲突）：</strong>当前 ${filledCount}/7 维度搭配协调，可直接复制总控前端/UI 规范 Prompt 投入生产。</div>`
         : `<div class="composer-conflicts"><strong>检测到 ${warnings.length} 项搭配冲突提醒：</strong><ul>${warnings.map((w) => `<li>${escapeHtml(w)}</li>`).join('')}</ul></div>`;
 
     document.getElementById('recipe-modal').innerHTML = `
       <div class="detail-header">
         <div>
-          <h2 class="detail-title" style="font-size:20px;">五维界面系统配方组合器（${filledCount}/5）</h2>
-          <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">正交组合 UI 风格 × 页面布局 × 导航架构 × 核心组件 × 交互反馈，自动排查端型与密度冲突</div>
+          <h2 class="detail-title" style="font-size:20px;">七维界面系统配方组合器（${filledCount}/7）</h2>
+          <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">正交组合 7 大界面与交互本体（视觉 × 骨架 × 导航 × 组件 × 反馈 × 协同智能 × 输入与媒体），自动排查端型与密度冲突</div>
         </div>
         <div style="display:flex;gap:8px;align-items:center;">
           <button type="button" class="btn-outline" id="recipe-clear-all">清空配方</button>
@@ -823,7 +874,7 @@
           ${conflictHtml}
           <div class="detail-section invocation-panel" style="margin-top:0;">
             <h3>
-              <span>五维总控 AI 前端/UI 规范指令</span>
+              <span>七维总控 AI 前端/UI 规范指令</span>
               <div style="display:flex;gap:6px;">
                 <button type="button" class="btn-outline" id="recipe-export-json" style="padding:4px 9px;font-size:11.5px;">导出 JSON</button>
                 <button type="button" class="btn-accent" id="recipe-copy-master" style="padding:4px 10px;font-size:11.5px;">一键复制</button>
@@ -1017,11 +1068,11 @@
         updateRecipeButton();
         renderGrid();
         renderRecipeModal();
-        showToast('已清空五维界面配方');
+        showToast('已清空七维界面配方');
         return;
       }
       if (target.id === 'recipe-copy-master') {
-        copyText(buildMasterPrompt(state.recipe), '五维界面系统总控 AI Prompt');
+        copyText(buildMasterPrompt(state.recipe), '七维界面系统总控 AI Prompt');
         return;
       }
       if (target.id === 'recipe-export-json') {
