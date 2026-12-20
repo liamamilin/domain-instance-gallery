@@ -1,16 +1,16 @@
 {
   "gallery_id": "ui-and-interaction",
   "name": "界面与交互图鉴",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "delivery_status": "complete",
-  "delivery_note": "完整交付（v4.0）：覆盖 7 大正交界面与交互本体、14 个子分支、112 条规范实例（每维度 16 项、每分支 8 项，100% 原生 HTML/CSS 实时微交互样本 + 浅/暗色主题令牌预览 + 交互热区标注 + 11 套七维界面系统预设与 12 条架构冲突规则）。",
+  "delivery_note": "完整交付（v5.0）：覆盖 9 大正交界面与交互本体、18 个子分支、144 条规范实例（每维度 16 项、每分支 8 项，100% 原生 HTML/CSS 实时微交互样本 + 浅/暗色主题令牌预览 + 交互热区标注 + 13 套九维界面系统预设与 15 条架构冲突规则）。",
   "validation_boundary": "自动化校验仅确认数据结构、ID 唯一性、受控切面、双向对照对称性、资产清单与渲染器映射完整，不代表具体产品在真实业务数据、无障碍（WCAG）或极端屏幕分辨率下的可用性已通过人工验收。",
   "scope": {
     "core_object": "面向 AI 前端生成与产品交互设计的可感知、可体验、可对照、可组合、可调用的界面视觉范式、页面骨架、导航架构、核心组件与状态反馈原型。",
     "production_scenarios": [
       "向 AI 前端工具（v0 / Cursor / Claude / Gemini）精准下达界面风格、布局骨架与微交互规范",
       "产品经理与设计师快速辨别易混组件与导航模式（如模态框 vs 抽屉、乐观更新 vs 骨架屏）",
-      "跨维度组合七维界面配方（视觉范式 × 页面骨架 × 导航 × 核心组件 × 交互反馈 × AI 协同与多人协作 × 复杂输入、媒体与无障碍）"
+      "跨维度组合九维界面配方（视觉范式 × 页面骨架 × 导航 × 核心组件 × 交互反馈 × AI 协同与多人协作 × 复杂输入、媒体与无障碍 × 异常、边界与韧性状态 × 商业化与生命周期流）"
     ],
     "explicit_exclusions": [
       "React / Vue / CSS 框架语法教程与组件库 API 文档",
@@ -25,7 +25,9 @@
     "core_component": "核心组件",
     "interaction_feedback": "交互反馈",
     "agentic_collab": "协同智能",
-    "input_media_pattern": "输入与媒体"
+    "input_media_pattern": "输入与媒体",
+    "resilience_edge": "韧性与边界",
+    "growth_lifecycle": "增长与计费"
   },
   "dimensions": [
     {
@@ -137,6 +139,38 @@
         {
           "id": "media-gestures-a11y",
           "name": "媒体浏览、触控与无障碍"
+        }
+      ]
+    },
+    {
+      "id": "resilience-edge",
+      "order": 8,
+      "name": "异常、边界与韧性状态",
+      "entity_type": "resilience_edge",
+      "branches": [
+        {
+          "id": "errors-recovery",
+          "name": "错误恢复与降级"
+        },
+        {
+          "id": "content-stress",
+          "name": "极端内容与国际化边界"
+        }
+      ]
+    },
+    {
+      "id": "growth-lifecycle",
+      "order": 9,
+      "name": "商业化与生命周期流",
+      "entity_type": "growth_lifecycle",
+      "branches": [
+        {
+          "id": "onboarding-activation",
+          "name": "冷启动与价值激活"
+        },
+        {
+          "id": "billing-retention",
+          "name": "计费结算与留存闭环"
         }
       ]
     }
@@ -295,6 +329,38 @@
     "ui-med-longpress-peek",
     "ui-med-focus-skip-a11y",
     "ui-med-reduced-motion",
-    "ui-med-responsive-table"
+    "ui-med-responsive-table",
+    "ui-err-session-expired",
+    "ui-err-rate-limit",
+    "ui-err-partial-failure",
+    "ui-err-conflict-409",
+    "ui-err-maintenance-banner",
+    "ui-err-404-recovery",
+    "ui-err-403-access",
+    "ui-err-500-trace",
+    "ui-edg-zero-vs-empty",
+    "ui-edg-text-truncation",
+    "ui-edg-rtl-bidi",
+    "ui-edg-font-scale",
+    "ui-edg-image-fallback",
+    "ui-edg-undo-history",
+    "ui-edg-copy-feedback",
+    "ui-edg-stale-data",
+    "ui-grw-onboarding-checklist",
+    "ui-grw-template-gallery",
+    "ui-grw-account-setup",
+    "ui-grw-import-mapper",
+    "ui-grw-trial-banner",
+    "ui-grw-invite-team",
+    "ui-grw-whats-new",
+    "ui-grw-nps-feedback",
+    "ui-bil-checkout-split",
+    "ui-bil-plan-matrix",
+    "ui-bil-billing-cycle",
+    "ui-bil-invoice-history",
+    "ui-bil-payment-methods",
+    "ui-bil-usage-meter",
+    "ui-bil-cancel-retention",
+    "ui-bil-referral-modal"
   ]
 }

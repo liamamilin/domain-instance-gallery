@@ -104,7 +104,11 @@ window.__CATALOG_DATA__ = {
         "页面布局",
         "导航架构",
         "核心组件",
-        "交互反馈"
+        "交互反馈",
+        "AI 协同与多人协作",
+        "复杂输入与无障碍",
+        "异常边界与韧性",
+        "商业化与生命周期"
       ],
       "media": [
         "html",
@@ -113,12 +117,12 @@ window.__CATALOG_DATA__ = {
       ],
       "status": "active",
       "entry": "./ui-and-interaction/index.html",
-      "item_count": 112,
-      "ready_count": 112,
+      "item_count": 144,
+      "ready_count": 144,
       "delivery_level": "complete",
-      "summary": "v3.0 七大界面与交互本体（风格/布局/导航/组件/交互反馈）、112 条实时微交互样本，含 AI 信任态、Liquid Glass、M3 Expressive、日期/令牌/批量操作与 9 套五维界面系统预设。",
-      "version": "4.0.0",
-      "dimensions": 7
+      "summary": "v5.0 九大正交界面与交互本体（风格/布局/导航/组件/交互反馈/AI 协同与多人协作/复杂输入与无障碍/异常边界与韧性/商业化与生命周期）、144 条实时微交互样本，含 13 套九维界面系统预设与 15 条跨维架构冲突规则。",
+      "version": "5.0.0",
+      "dimensions": 9
     },
     {
       "id": "information-visualization",

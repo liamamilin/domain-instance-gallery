@@ -1,8 +1,8 @@
 {
   "gallery_id": "ui-and-interaction",
-  "version": "4.0.0",
-  "total_assets": 112,
-  "ready_count": 112,
+  "version": "5.0.0",
+  "total_assets": 144,
+  "ready_count": 144,
   "assets": [
     {
       "asset_ref": "specimen-ui-style-minimal-saas",
@@ -899,6 +899,262 @@
       "status": "ready",
       "renderer": "UISpecimens",
       "focus_note": "桌面多列对账表 ↔ 窄屏键值摘要卡无缝重排 + 冻结首列备选"
+    },
+    {
+      "asset_ref": "specimen-ui-err-session-expired",
+      "item_id": "ui-err-session-expired",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "原地锁定不跳页 + 保留表单草稿 + 验证后自动续发请求"
+    },
+    {
+      "asset_ref": "specimen-ui-err-rate-limit",
+      "item_id": "ui-err-rate-limit",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "实时冷却倒计时 + 防连点置灰 + 归零自动退避重试"
+    },
+    {
+      "asset_ref": "specimen-ui-err-partial-failure",
+      "item_id": "ui-err-partial-failure",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "成败计数拆分 + 仅置顶失败行原因 + 单独重试失败项"
+    },
+    {
+      "asset_ref": "specimen-ui-err-conflict-409",
+      "item_id": "ui-err-conflict-409",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "阻止静默覆盖 + 指明冲突修改人 + 对比/载入/另存三出口"
+    },
+    {
+      "asset_ref": "specimen-ui-err-maintenance-banner",
+      "item_id": "ui-err-maintenance-banner",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "严重度三色分级 + 标明影响边界 + 状态页直达入口"
+    },
+    {
+      "asset_ref": "specimen-ui-err-404-recovery",
+      "item_id": "ui-err-404-recovery",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "白话解释失效原因 + 内嵌搜索框 + 最近访问快捷返航"
+    },
+    {
+      "asset_ref": "specimen-ui-err-403-access",
+      "item_id": "ui-err-403-access",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "显露当前登录账号防登错 + 一键申请权限 + 不泄密受限内容"
+    },
+    {
+      "asset_ref": "specimen-ui-err-500-trace",
+      "item_id": "ui-err-500-trace",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "局部隔离防白屏 + 可复制 Trace ID + 折叠技术堆栈"
+    },
+    {
+      "asset_ref": "specimen-ui-edg-zero-vs-empty",
+      "item_id": "ui-edg-zero-vs-empty",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "严格区分首次空白与筛选归零，分别给新建 vs 清空筛选出口"
+    },
+    {
+      "asset_ref": "specimen-ui-edg-text-truncation",
+      "item_id": "ui-edg-text-truncation",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "单行/中间省略保后缀 + 3 行折叠展开 + min-width:0 防撑爆"
+    },
+    {
+      "asset_ref": "specimen-ui-edg-rtl-bidi",
+      "item_id": "ui-edg-rtl-bidi",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "CSS 逻辑属性对称镜像 + 方向箭头翻转 + bdi 保护数字与代码"
+    },
+    {
+      "asset_ref": "specimen-ui-edg-font-scale",
+      "item_id": "ui-edg-font-scale",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "rem 弹性容器 + min-height 不裁切 + 按钮组自动折行"
+    },
+    {
+      "asset_ref": "specimen-ui-edg-image-fallback",
+      "item_id": "ui-edg-image-fallback",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "三级头像降级链 + 固定宽高比防抖 + 优雅破图重试占位"
+    },
+    {
+      "asset_ref": "specimen-ui-edg-undo-history",
+      "item_id": "ui-edg-undo-history",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "动作语义撤销/重做 + 语义合并防碎片 + 历史游标下拉"
+    },
+    {
+      "asset_ref": "specimen-ui-edg-copy-feedback",
+      "item_id": "ui-edg-copy-feedback",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "视线原位变绿勾 + 固定宽度防抖动 + 失败自动选中兜底"
+    },
+    {
+      "asset_ref": "specimen-ui-edg-stale-data",
+      "item_id": "ui-edg-stale-data",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "显式数据新鲜度角标 + 后台刷新不清屏 + 点击强制重验"
+    },
+    {
+      "asset_ref": "specimen-ui-grw-onboarding-checklist",
+      "item_id": "ui-grw-onboarding-checklist",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "3-5 步核心里程碑 + 进度条激励 + 可随时折叠或跳过"
+    },
+    {
+      "asset_ref": "specimen-ui-grw-template-gallery",
+      "item_id": "ui-grw-template-gallery",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "首项空白兜底 + 分类可视化模板卡 + 一键克隆起步"
+    },
+    {
+      "asset_ref": "specimen-ui-grw-account-setup",
+      "item_id": "ui-grw-account-setup",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "单屏单问大卡点选 + 顶部细进度 + 随时可跳过直达产品"
+    },
+    {
+      "asset_ref": "specimen-ui-grw-import-mapper",
+      "item_id": "ui-grw-import-mapper",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "自动推荐列映射 + 行样本预览 + 导入前校验预警"
+    },
+    {
+      "asset_ref": "specimen-ui-grw-trial-banner",
+      "item_id": "ui-grw-trial-banner",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "柔和进度条倒计时 + 临期色阶切换 + 无偷扣安心提示"
+    },
+    {
+      "asset_ref": "specimen-ui-grw-invite-team",
+      "item_id": "ui-grw-invite-team",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "批量粘贴邮箱成胶囊 + 席位费用透明提示 + 免邮箱邀请链接"
+    },
+    {
+      "asset_ref": "specimen-ui-grw-whats-new",
+      "item_id": "ui-grw-whats-new",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "克制未读微圆点 + 标签化价值摘要 + 点击直达新功能"
+    },
+    {
+      "asset_ref": "specimen-ui-grw-nps-feedback",
+      "item_id": "ui-grw-nps-feedback",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "任务完成后轻浮现 + 两段式低门槛评分 + 随时可关闭"
+    },
+    {
+      "asset_ref": "specimen-ui-bil-checkout-split",
+      "item_id": "ui-bil-checkout-split",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "左表单右吸顶明细 + 等宽右对齐拆税费折扣 + 按钮显金额"
+    },
+    {
+      "asset_ref": "specimen-ui-bil-plan-matrix",
+      "item_id": "ui-bil-plan-matrix",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "吸顶套餐表头 + 分组权益勾稽 + 差异高亮开关"
+    },
+    {
+      "asset_ref": "specimen-ui-bil-billing-cycle",
+      "item_id": "ui-bil-billing-cycle",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "月/年平滑切换 + 真实折扣徽章 + 折合月价与年付总额双写"
+    },
+    {
+      "asset_ref": "specimen-ui-bil-invoice-history",
+      "item_id": "ui-bil-invoice-history",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "等宽金额右对齐 + 语义状态分级 + 一键 PDF 发票与重付"
+    },
+    {
+      "asset_ref": "specimen-ui-bil-payment-methods",
+      "item_id": "ui-bil-payment-methods",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "尾号掩码卡包 + 唯一默认标 + 临期自动琥珀预警"
+    },
+    {
+      "asset_ref": "specimen-ui-bil-usage-meter",
+      "item_id": "ui-bil-usage-meter",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "蓝/黄/红三段额度条 + 重置日期 + 消费封顶防天价账单"
+    },
+    {
+      "asset_ref": "specimen-ui-bil-cancel-retention",
+      "item_id": "ui-bil-cancel-retention",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "按原因匹配暂停/降级方案 + 标明到期日 + 绝不隐藏取消入口"
+    },
+    {
+      "asset_ref": "specimen-ui-bil-referral-modal",
+      "item_id": "ui-bil-referral-modal",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "双边对称奖励标题 + 专属短链复制微反馈 + 已赚奖励闭环统计"
     }
   ]
 }

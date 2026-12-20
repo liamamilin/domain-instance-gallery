@@ -1,4 +1,4 @@
-/* UI & Interaction Gallery — 112 Live Interactive Micro-UI Specimens */
+/* UI & Interaction Gallery — 144 Live Interactive Micro-UI Specimens */
 (function () {
   'use strict';
 
@@ -1943,6 +1943,529 @@
           </div>
         </div>`,
         'TABLE ↔ MOBILE CARD'
+      ),
+
+
+    // ==================== v5.0 (+32 specimens: 08. Resilience & Edge + 09. Growth & Lifecycle) ====================
+    'specimen-ui-err-session-expired': () =>
+      stage(
+        `<div class="um-shell" style="position:relative;padding:8px;background:rgba(15,23,42,0.28);align-items:center;justify-content:center;">
+          <div style="position:absolute;inset:6px;opacity:.25;display:flex;flex-direction:column;gap:4px;font-size:7px;">
+            <div style="height:14px;border-radius:4px;background:var(--u-surface);border:1px solid var(--u-border);"></div>
+            <div style="height:36px;border-radius:4px;background:var(--u-surface);border:1px solid var(--u-border);"></div>
+          </div>
+          <div class="ui-hot" style="position:relative;width:86%;background:var(--u-surface);border:1px solid var(--u-border);border-radius:8px;padding:8px 10px;box-shadow:0 8px 18px rgba(0,0,0,0.2);display:flex;flex-direction:column;gap:4px;font-size:7px;">
+            <strong style="font-size:8px;">Session expired · Draft safe</strong>
+            <div style="border:1px solid var(--u-border);border-radius:4px;padding:2px 6px;color:var(--u-muted);">alex@acme.io (locked)</div>
+            <div style="display:flex;justify-content:flex-end;gap:4px;">
+              <span class="um-btn" style="padding:2px 8px;font-size:7px;">Re-authenticate</span>
+            </div>
+          </div>
+        </div>`,
+        'IN-PLACE RE-AUTH · DRAFT KEPT'
+      ),
+
+    'specimen-ui-err-rate-limit': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 10px;justify-content:space-between;gap:5px;">
+          <div class="ui-hot" style="background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.45);border-radius:6px;padding:6px 8px;display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;justify-content:space-between;font-size:7.5px;font-weight:700;color:#B45309;">
+              <span>429 Rate Limit</span>
+              <span style="font-family:ui-monospace,monospace;">Resuming 12s</span>
+            </div>
+            <div style="height:4px;border-radius:99px;background:rgba(180,83,9,0.18);overflow:hidden;">
+              <div style="width:62%;height:100%;background:#D97706;"></div>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:7px;">
+            <span style="color:var(--u-accent);font-weight:700;">Upgrade quota →</span>
+            <span class="um-btn um-btn-ghost" style="padding:2px 7px;font-size:7px;opacity:.5;">Retry (12s)</span>
+          </div>
+        </div>`,
+        '429 COOLDOWN · AUTO-RETRY'
+      ),
+
+    'specimen-ui-err-partial-failure': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 9px;justify-content:space-between;gap:4px;font-size:7px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-weight:700;">
+            <span style="color:#059669;">✓ 17 succeeded</span>
+            <span style="color:#DC2626;">✕ 3 failed</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:3px;">
+            <div style="display:flex;justify-content:space-between;background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.3);border-radius:4px;padding:3px 6px;">
+              <span>bad@email · invalid</span><span style="color:var(--u-accent);font-weight:700;">Retry</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;background:rgba(220,38,38,0.08);border:1px solid rgba(220,38,38,0.3);border-radius:4px;padding:3px 6px;">
+              <span>row-42 · duplicate</span><span style="color:var(--u-muted);">Skip</span>
+            </div>
+          </div>
+          <div class="ui-hot" style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="color:var(--u-muted);">Export error CSV</span>
+            <span class="um-btn" style="padding:2px 7px;font-size:6.5px;">Retry Failed (3)</span>
+          </div>
+        </div>`,
+        'PARTIAL BATCH · ROW RETRY'
+      ),
+
+    'specimen-ui-err-conflict-409': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;overflow:hidden;">
+          <div class="ui-hot" style="padding:5px 8px;background:rgba(220,38,38,0.12);border-bottom:1px solid rgba(220,38,38,0.45);display:flex;justify-content:space-between;align-items:center;font-size:7px;font-weight:700;color:#B91C1C;">
+            <span>409 Conflict · Updated by Alex 2m ago</span>
+          </div>
+          <div style="flex:1;padding:7px 9px;display:flex;flex-direction:column;justify-content:space-between;font-size:7px;">
+            <div style="color:var(--u-muted);">Overwrite blocked to protect concurrent changes.</div>
+            <div style="display:flex;gap:4px;flex-wrap:wrap;">
+              <span class="um-btn" style="padding:2px 7px;font-size:6.5px;">Compare Diff</span>
+              <span class="um-btn um-btn-ghost" style="padding:2px 7px;font-size:6.5px;">Load Latest</span>
+              <span class="um-btn um-btn-ghost" style="padding:2px 7px;font-size:6.5px;">Save Copy</span>
+            </div>
+          </div>
+        </div>`,
+        'ETAG 409 · SAFE EXITS'
+      ),
+
+    'specimen-ui-err-maintenance-banner': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;overflow:hidden;">
+          <div class="ui-hot" style="padding:5px 8px;background:rgba(37,99,235,0.12);border-bottom:1px solid var(--u-accent);display:flex;justify-content:space-between;align-items:center;font-size:7px;font-weight:700;color:var(--u-accent);">
+            <span>ℹ PDF export delayed ~10m · Editing OK</span>
+            <span>Status →</span>
+          </div>
+          <div style="flex:1;padding:8px 10px;display:flex;flex-direction:column;gap:5px;justify-content:center;">
+            <div class="um-line um-line-strong" style="width:58%;"></div>
+            <div class="um-line" style="width:88%;"></div>
+            <div class="um-line" style="width:72%;"></div>
+          </div>
+        </div>`,
+        'INCIDENT STRIP · SCOPE CLEAR'
+      ),
+
+    'specimen-ui-err-404-recovery': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 11px;justify-content:center;align-items:center;text-align:center;gap:6px;">
+          <span style="font-family:ui-monospace,monospace;font-size:8px;color:var(--u-muted);font-weight:700;">404</span>
+          <strong style="font-size:9px;">We couldn't find that page</strong>
+          <div class="ui-hot" style="width:88%;border:1px solid var(--u-border);border-radius:5px;padding:3px 7px;font-size:7px;color:var(--u-muted);text-align:left;">🔍 Search docs &amp; projects…</div>
+          <div style="display:flex;gap:5px;font-size:6.5px;">
+            <span class="um-btn" style="padding:2px 8px;">Back Home</span>
+            <span class="um-btn um-btn-ghost" style="padding:2px 7px;">Recent</span>
+          </div>
+        </div>`,
+        '404 SEARCH + ESCAPE'
+      ),
+
+    'specimen-ui-err-403-access': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 11px;justify-content:center;align-items:center;text-align:center;gap:5px;">
+          <div style="font-size:8.5px;font-weight:800;">🔒 Access restricted (403)</div>
+          <span style="background:var(--u-surface-2);border:1px solid var(--u-border);border-radius:99px;padding:1px 7px;font-size:6.5px;font-family:ui-monospace,monospace;">Signed in: alex@personal.com</span>
+          <div class="ui-hot" style="display:flex;gap:5px;margin-top:2px;">
+            <span class="um-btn" style="padding:2px 8px;font-size:7px;">Request Access</span>
+            <span class="um-btn um-btn-ghost" style="padding:2px 7px;font-size:7px;">Switch</span>
+          </div>
+        </div>`,
+        'ACCOUNT HINT + REQUEST'
+      ),
+
+    'specimen-ui-err-500-trace': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 10px;justify-content:space-between;gap:5px;border:1px solid rgba(220,38,38,0.35);">
+          <div style="font-size:8px;font-weight:800;">Widget failed to load (500)</div>
+          <div class="ui-hot" style="display:flex;justify-content:space-between;align-items:center;background:var(--u-surface-2);border:1px solid var(--u-border);border-radius:4px;padding:3px 6px;font-family:ui-monospace,monospace;font-size:6.5px;">
+            <span>trace: trc_8f4a21c</span>
+            <span style="font-family:sans-serif;color:var(--u-accent);font-weight:700;">Copy</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:7px;">
+            <span style="color:var(--u-muted);">▸ Tech details</span>
+            <span class="um-btn" style="padding:2px 8px;font-size:7px;">Reload Widget</span>
+          </div>
+        </div>`,
+        'SCOPED BOUNDARY + TRACE'
+      ),
+
+    'specimen-ui-edg-zero-vs-empty': () =>
+      stage(
+        `<div class="um-shell" style="padding:7px;display:grid;grid-template-columns:1fr 1fr;gap:6px;text-align:center;">
+          <div style="border:1px dashed var(--u-border);border-radius:6px;padding:6px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+            <strong style="font-size:7.5px;">No data yet</strong>
+            <span style="font-size:6.5px;color:var(--u-muted);">First-use empty</span>
+            <span class="um-btn" style="padding:2px 5px;font-size:6.5px;">+ Create</span>
+          </div>
+          <div class="ui-hot" style="border:1px solid var(--u-accent);background:var(--u-accent-soft);border-radius:6px;padding:6px;display:flex;flex-direction:column;justify-content:center;gap:4px;">
+            <strong style="font-size:7.5px;">0 matches</strong>
+            <span style="font-size:6.5px;color:var(--u-muted);">"zzz" filtered</span>
+            <span class="um-btn um-btn-ghost" style="padding:2px 5px;font-size:6.5px;">Clear Filter</span>
+          </div>
+        </div>`,
+        'FIRST-USE VS ZERO-MATCH'
+      ),
+
+    'specimen-ui-edg-text-truncation': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 10px;justify-content:space-between;gap:5px;font-size:7.5px;">
+          <div style="display:flex;align-items:center;gap:5px;min-width:0;">
+            <span class="um-kbd" style="flex-shrink:0;">FILE</span>
+            <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:ui-monospace,monospace;">q4-finance-…-final.pdf</span>
+          </div>
+          <div class="ui-hot" style="border-top:1px solid var(--u-border);padding-top:5px;color:var(--u-muted);line-height:1.35;">
+            Clamped summary paragraph truncates neatly at 3 lines without blowing out card height… <strong style="color:var(--u-accent);">Show more</strong>
+          </div>
+        </div>`,
+        'ELLIPSIS · KEEP EXTENSION'
+      ),
+
+    'specimen-ui-edg-rtl-bidi': () =>
+      stage(
+        `<div class="um-shell" style="padding:7px;display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:7px;">
+          <div style="border:1px solid var(--u-border);border-radius:5px;padding:6px;display:flex;flex-direction:column;gap:4px;">
+            <span style="font-weight:700;color:var(--u-muted);">LTR</span>
+            <div style="display:flex;justify-content:space-between;"><span>Docs</span><span>›</span></div>
+            <div style="font-family:ui-monospace,monospace;font-size:6.5px;">v4.0 · $19</div>
+          </div>
+          <div class="ui-hot" dir="rtl" style="border:1px solid var(--u-accent);background:var(--u-accent-soft);border-radius:5px;padding:6px;display:flex;flex-direction:column;gap:4px;">
+            <span style="font-weight:700;color:var(--u-accent);">RTL</span>
+            <div style="display:flex;justify-content:space-between;"><span>المستندات</span><span>‹</span></div>
+            <bdi dir="ltr" style="font-family:ui-monospace,monospace;font-size:6.5px;text-align:right;">v4.0 · $19</bdi>
+          </div>
+        </div>`,
+        'LOGICAL CSS · <bdi> SAFE'
+      ),
+
+    'specimen-ui-edg-font-scale': () =>
+      stage(
+        `<div class="um-shell" style="padding:7px;display:grid;grid-template-columns:0.85fr 1.15fr;gap:6px;align-items:stretch;">
+          <div style="border:1px solid var(--u-border);border-radius:5px;padding:5px;display:flex;flex-direction:column;justify-content:center;gap:3px;font-size:7px;">
+            <span style="color:var(--u-muted);">100%</span>
+            <strong>Save</strong>
+            <span class="um-btn" style="padding:1px 4px;font-size:6.5px;">OK</span>
+          </div>
+          <div class="ui-hot" style="border:1px solid var(--u-accent);border-radius:5px;padding:5px;display:flex;flex-direction:column;justify-content:center;gap:4px;font-size:10px;">
+            <span style="font-size:7px;color:var(--u-accent);font-weight:700;">180% FLUID</span>
+            <strong>Save Changes</strong>
+            <span class="um-btn" style="padding:2px 6px;font-size:8.5px;white-space:normal;text-align:center;">Confirm</span>
+          </div>
+        </div>`,
+        'REM · MIN-HEIGHT · WRAP'
+      ),
+
+    'specimen-ui-edg-image-fallback': () =>
+      stage(
+        `<div class="um-shell" style="padding:8px 10px;flex-direction:column;justify-content:space-between;gap:6px;">
+          <div class="ui-hot" style="height:46px;border-radius:6px;border:1px dashed var(--u-border);background:var(--u-surface-2);display:flex;align-items:center;justify-content:center;gap:6px;font-size:7px;color:var(--u-muted);">
+            <span>Image unavailable</span>
+            <span style="color:var(--u-accent);font-weight:700;">Retry</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;justify-content:center;">
+            <span style="width:24px;height:24px;border-radius:50%;background:#2563EB;color:#FFF;font-size:8px;font-weight:800;display:flex;align-items:center;justify-content:center;">AL</span>
+            <span style="font-size:8px;color:var(--u-muted);">→</span>
+            <span style="width:24px;height:24px;border-radius:50%;background:#10B981;color:#FFF;font-size:8px;font-weight:800;display:flex;align-items:center;justify-content:center;">MK</span>
+            <span style="font-size:8px;color:var(--u-muted);">→</span>
+            <span style="width:24px;height:24px;border-radius:50%;background:var(--u-surface-2);border:1px solid var(--u-border);color:var(--u-muted);font-size:10px;display:flex;align-items:center;justify-content:center;">○</span>
+          </div>
+        </div>`,
+        '3-TIER FALLBACK · CLS 0'
+      ),
+
+    'specimen-ui-edg-undo-history': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:space-between;gap:4px;">
+          <div class="ui-hot" style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="display:flex;gap:4px;">
+              <span class="um-kbd">↶ Undo</span>
+              <span class="um-kbd" style="opacity:.45;">↷ Redo</span>
+            </span>
+            <span style="font-size:6.5px;font-family:ui-monospace,monospace;color:var(--u-muted);">⌘Z / ⌘⇧Z</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px;font-size:7px;">
+            <div style="background:var(--u-accent-soft);color:var(--u-accent);font-weight:700;padding:2px 6px;border-radius:4px;">● 3. Resize hero card (Now)</div>
+            <div style="color:var(--u-muted);padding:1px 6px;">2. Update accent token</div>
+            <div style="color:var(--u-muted);padding:1px 6px;">1. Add pricing row</div>
+          </div>
+        </div>`,
+        'MULTI-STEP HISTORY STACK'
+      ),
+
+    'specimen-ui-edg-copy-feedback': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:10px;justify-content:center;gap:8px;">
+          <div style="border:1px solid var(--u-border);border-radius:6px;padding:5px 8px;display:flex;justify-content:space-between;align-items:center;font-family:ui-monospace,monospace;font-size:7px;">
+            <span>npm i ui-kit</span>
+            <span class="um-kbd" style="min-width:52px;text-align:center;">Copy</span>
+          </div>
+          <div class="ui-hot" style="border:1px solid #10B981;background:rgba(16,185,129,0.08);border-radius:6px;padding:5px 8px;display:flex;justify-content:space-between;align-items:center;font-family:ui-monospace,monospace;font-size:7px;">
+            <span>npm i ui-kit</span>
+            <span style="min-width:52px;text-align:center;color:#059669;font-weight:800;font-family:sans-serif;">✓ Copied</span>
+          </div>
+        </div>`,
+        'IN-PLACE ✓ · ZERO SHIFT'
+      ),
+
+    'specimen-ui-edg-stale-data': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 10px;justify-content:space-between;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:7.5px;font-weight:700;">Active Users</span>
+            <span class="ui-hot" style="background:rgba(245,158,11,0.16);color:#B45309;border:1px solid rgba(245,158,11,0.45);border-radius:99px;padding:1px 6px;font-size:6.5px;font-weight:700;">↻ 18m ago</span>
+          </div>
+          <div style="font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;">42,918</div>
+          <div style="font-size:6.5px;color:var(--u-muted);">Revalidating in background · click pill to refresh</div>
+        </div>`,
+        'SWR FRESHNESS BADGE'
+      ),
+
+    'specimen-ui-grw-onboarding-checklist': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:space-between;font-size:7px;">
+          <div style="display:flex;flex-direction:column;gap:3px;">
+            <div style="display:flex;justify-content:space-between;font-weight:800;"><span>Get Started (2/4)</span><span style="color:var(--u-muted);">—</span></div>
+            <div style="height:4px;border-radius:99px;background:var(--u-surface-2);"><div style="width:50%;height:100%;background:var(--u-accent);border-radius:99px;"></div></div>
+          </div>
+          <div class="ui-hot" style="display:flex;flex-direction:column;gap:3px;">
+            <div style="color:#059669;text-decoration:line-through;">✓ Create workspace</div>
+            <div style="color:#059669;text-decoration:line-through;">✓ Pick a template</div>
+            <div style="font-weight:700;">○ Connect data source</div>
+            <div style="color:var(--u-muted);">○ Invite 1 teammate</div>
+          </div>
+        </div>`,
+        'ACTIVATION CHECKLIST 2/4'
+      ),
+
+    'specimen-ui-grw-template-gallery': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:7px 8px;gap:5px;">
+          <div style="display:flex;gap:4px;font-size:6.5px;">
+            <span class="um-pill is-on" style="padding:1px 5px;font-size:6.5px;">All</span>
+            <span class="um-pill" style="padding:1px 5px;font-size:6.5px;">Product</span>
+            <span class="um-pill" style="padding:1px 5px;font-size:6.5px;">Ops</span>
+          </div>
+          <div class="ui-hot" style="flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:5px;font-size:6.5px;text-align:center;">
+            <div style="border:1px dashed var(--u-muted);border-radius:5px;display:flex;align-items:center;justify-content:center;font-weight:700;">+ Blank</div>
+            <div style="border:1.5px solid var(--u-accent);background:var(--u-accent-soft);border-radius:5px;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--u-accent);">Roadmap</div>
+            <div style="border:1px solid var(--u-border);background:var(--u-surface-2);border-radius:5px;display:flex;align-items:center;justify-content:center;font-weight:700;">Sprint</div>
+          </div>
+        </div>`,
+        'BLANK + STARTER TEMPLATES'
+      ),
+
+    'specimen-ui-grw-account-setup': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:space-between;gap:5px;">
+          <div style="height:3px;border-radius:99px;background:var(--u-surface-2);"><div style="width:66%;height:100%;background:var(--u-accent);border-radius:99px;"></div></div>
+          <strong style="font-size:8px;">What best describes your role?</strong>
+          <div class="ui-hot" style="display:grid;grid-template-columns:1fr 1fr;gap:5px;font-size:7px;font-weight:700;text-align:center;">
+            <div style="border:1.5px solid var(--u-accent);background:var(--u-accent-soft);color:var(--u-accent);border-radius:5px;padding:6px 4px;">✦ Designer</div>
+            <div style="border:1px solid var(--u-border);border-radius:5px;padding:6px 4px;">⌘ Engineer</div>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:6.5px;color:var(--u-muted);"><span>Skip for now</span><span style="color:var(--u-accent);font-weight:700;">Continue →</span></div>
+        </div>`,
+        '1-QUESTION WIZARD + SKIP'
+      ),
+
+    'specimen-ui-grw-import-mapper': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:7px 9px;justify-content:space-between;font-size:7px;">
+          <div style="font-weight:800;display:flex;justify-content:space-between;"><span>Map CSV Columns</span><span style="color:#059669;">248 valid</span></div>
+          <div class="ui-hot" style="display:flex;flex-direction:column;gap:4px;">
+            <div style="display:grid;grid-template-columns:1fr auto 1fr;gap:4px;align-items:center;">
+              <span class="um-kbd">E-mail</span><span>→</span><span style="border:1px solid var(--u-accent);border-radius:4px;padding:1px 4px;color:var(--u-accent);font-weight:700;">email ✓</span>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr auto 1fr;gap:4px;align-items:center;">
+              <span class="um-kbd">Full Name</span><span>→</span><span style="border:1px solid var(--u-border);border-radius:4px;padding:1px 4px;">name ▾</span>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:flex-end;"><span class="um-btn" style="padding:2px 8px;font-size:6.5px;">Import Rows</span></div>
+        </div>`,
+        'CSV AUTO-MAP + PREVIEW'
+      ),
+
+    'specimen-ui-grw-trial-banner': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;overflow:hidden;">
+          <div class="ui-hot" style="padding:6px 9px;background:rgba(245,158,11,0.14);border-bottom:1px solid rgba(245,158,11,0.45);display:flex;justify-content:space-between;align-items:center;font-size:7px;">
+            <strong style="color:#B45309;">3 days left in Pro trial</strong>
+            <span class="um-btn" style="padding:1px 6px;font-size:6.5px;">Choose Plan</span>
+          </div>
+          <div style="flex:1;padding:8px 10px;display:flex;flex-direction:column;justify-content:center;gap:5px;">
+            <div style="height:5px;border-radius:99px;background:var(--u-surface-2);overflow:hidden;"><div style="width:79%;height:100%;background:#F59E0B;"></div></div>
+            <span style="font-size:6.5px;color:var(--u-muted);">Auto-reverts to Free · zero surprise charges.</span>
+          </div>
+        </div>`,
+        'TRIAL BAR · NO SURPRISE'
+      ),
+
+    'specimen-ui-grw-invite-team': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 9px;justify-content:space-between;font-size:7px;">
+          <div class="ui-hot" style="border:1px solid var(--u-accent);border-radius:5px;padding:4px 5px;display:flex;gap:3px;flex-wrap:wrap;align-items:center;">
+            <span style="background:var(--u-accent-soft);color:var(--u-accent);padding:1px 5px;border-radius:99px;font-weight:700;">lin@acme ×</span>
+            <span style="background:var(--u-surface-2);border:1px solid var(--u-border);padding:1px 5px;border-radius:99px;">sam@acme ×</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;color:var(--u-muted);font-size:6.5px;">
+            <span>Role: Member</span><span>Guests are free</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="color:var(--u-accent);font-weight:700;">Copy invite link</span>
+            <span class="um-btn" style="padding:2px 7px;font-size:6.5px;">Send 2 Invites</span>
+          </div>
+        </div>`,
+        'BULK INVITE + SEAT NOTE'
+      ),
+
+    'specimen-ui-grw-whats-new': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:7px 9px;justify-content:space-between;font-size:7px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--u-border);padding-bottom:3px;font-weight:800;">
+            <span>What's New <span style="color:#EF4444;">●</span></span><span style="color:var(--u-muted);font-weight:400;">Dec</span>
+          </div>
+          <div class="ui-hot" style="display:flex;flex-direction:column;gap:4px;">
+            <div><span style="background:var(--u-accent-soft);color:var(--u-accent);padding:0 4px;border-radius:3px;font-size:6px;font-weight:800;">NEW</span> <strong>v5 Resilience States</strong></div>
+            <div><span style="background:var(--u-surface-2);border:1px solid var(--u-border);padding:0 4px;border-radius:3px;font-size:6px;font-weight:700;">IMP</span> Faster offline sync</div>
+          </div>
+          <div style="color:var(--u-accent);font-weight:700;font-size:6.5px;">Full changelog →</div>
+        </div>`,
+        'CHANGELOG POPOVER + DOT'
+      ),
+
+    'specimen-ui-grw-nps-feedback': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 10px;justify-content:center;gap:6px;background:var(--u-bg);">
+          <div class="ui-hot" style="background:var(--u-surface);border:1px solid var(--u-border);border-radius:8px;padding:7px 8px;box-shadow:0 4px 12px rgba(0,0,0,0.08);display:flex;flex-direction:column;gap:5px;font-size:7px;">
+            <div style="display:flex;justify-content:space-between;font-weight:700;"><span>How likely to recommend?</span><span style="color:var(--u-muted);">×</span></div>
+            <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:3px;text-align:center;font-family:ui-monospace,monospace;">
+              <span class="um-kbd">0</span><span class="um-kbd">2</span><span class="um-kbd">4</span><span class="um-kbd">6</span>
+              <span class="um-kbd">8</span>
+              <span style="background:var(--u-accent);color:#FFF;border-radius:4px;padding:2px 0;font-weight:800;">10</span>
+            </div>
+          </div>
+        </div>`,
+        'CORNER PULSE NPS BAR'
+      ),
+
+    'specimen-ui-bil-checkout-split': () =>
+      stage(
+        `<div class="um-shell" style="overflow:hidden;font-size:7px;">
+          <div style="flex:1;padding:7px;display:flex;flex-direction:column;gap:4px;justify-content:center;">
+            <strong>Payment</strong>
+            <div style="border:1px solid var(--u-border);border-radius:4px;padding:3px 5px;color:var(--u-muted);">•••• 4242 · 08/29</div>
+            <div style="border:1px solid var(--u-border);border-radius:4px;padding:3px 5px;color:var(--u-muted);">Promo code</div>
+          </div>
+          <div class="ui-hot" style="width:46%;background:var(--u-surface-2);border-left:1px solid var(--u-border);padding:7px;display:flex;flex-direction:column;justify-content:space-between;">
+            <div style="display:flex;flex-direction:column;gap:2px;">
+              <div style="display:flex;justify-content:space-between;"><span>Pro (yr)</span><span style="font-family:monospace;">$228</span></div>
+              <div style="display:flex;justify-content:space-between;color:#059669;"><span>Tax</span><span style="font-family:monospace;">$0</span></div>
+            </div>
+            <span class="um-btn" style="padding:2px 5px;font-size:6.5px;text-align:center;">Pay $228.00</span>
+          </div>
+        </div>`,
+        'SPLIT CHECKOUT · TOTAL CTA'
+      ),
+
+    'specimen-ui-bil-plan-matrix': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;overflow:hidden;font-size:6.5px;">
+          <div class="ui-hot" style="display:grid;grid-template-columns:1.4fr 0.7fr 0.7fr 0.7fr;background:var(--u-surface-2);border-bottom:1px solid var(--u-border);padding:4px 6px;font-weight:800;">
+            <span>Feature</span><span>Free</span><span style="color:var(--u-accent);">Pro</span><span>Team</span>
+          </div>
+          <div style="display:grid;grid-template-columns:1.4fr 0.7fr 0.7fr 0.7fr;padding:4px 6px;border-bottom:1px solid var(--u-border);">
+            <span>SSO / SAML</span><span style="color:var(--u-muted);">—</span><span style="color:var(--u-muted);">—</span><span style="color:#059669;">✓</span>
+          </div>
+          <div style="display:grid;grid-template-columns:1.4fr 0.7fr 0.7fr 0.7fr;padding:4px 6px;border-bottom:1px solid var(--u-border);">
+            <span>Exports</span><span>5/mo</span><strong style="color:var(--u-accent);">Unlim</strong><span>Unlim</span>
+          </div>
+          <div style="display:grid;grid-template-columns:1.4fr 0.7fr 0.7fr 0.7fr;padding:4px 6px;">
+            <span>Diff view</span><span style="color:var(--u-muted);">—</span><span style="color:#059669;">✓</span><span style="color:#059669;">✓</span>
+          </div>
+        </div>`,
+        'STICKY FEATURE MATRIX'
+      ),
+
+    'specimen-ui-bil-billing-cycle': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px;justify-content:center;align-items:center;gap:7px;">
+          <div class="ui-hot" style="background:var(--u-surface-2);border:1px solid var(--u-border);border-radius:99px;padding:3px;display:inline-flex;align-items:center;gap:4px;font-size:7px;font-weight:700;">
+            <span style="padding:2px 8px;color:var(--u-muted);">Monthly</span>
+            <span style="padding:2px 8px;background:var(--u-surface);border-radius:99px;box-shadow:0 1px 3px rgba(0,0,0,0.12);">Annual <span style="color:#059669;">-20%</span></span>
+          </div>
+          <div style="font-size:15px;font-weight:800;font-variant-numeric:tabular-nums;">$19<span style="font-size:8px;color:var(--u-muted);font-weight:600;">/mo</span></div>
+          <div style="font-size:6.5px;color:var(--u-muted);">Billed $228 annually · switch anytime</div>
+        </div>`,
+        'BILLING TOGGLE · DUAL PRICE'
+      ),
+
+    'specimen-ui-bil-invoice-history': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:7px 8px;justify-content:space-between;font-size:6.8px;">
+          <div style="font-weight:800;border-bottom:1px solid var(--u-border);padding-bottom:3px;display:flex;justify-content:space-between;"><span>Invoices</span><span>2026</span></div>
+          <div class="ui-hot" style="display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;justify-content:space-between;background:rgba(220,38,38,0.08);padding:2px 4px;border-radius:3px;"><span>Dec · #INV-104</span><span style="color:#DC2626;font-weight:700;">Retry</span></div>
+            <div style="display:flex;justify-content:space-between;padding:1px 4px;"><span>Nov · $24.00</span><span style="color:var(--u-accent);font-weight:700;">PDF ↓</span></div>
+            <div style="display:flex;justify-content:space-between;padding:1px 4px;"><span>Oct · $24.00</span><span style="color:var(--u-accent);font-weight:700;">PDF ↓</span></div>
+          </div>
+        </div>`,
+        'INVOICE LEDGER + PDF'
+      ),
+
+    'specimen-ui-bil-payment-methods': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 9px;justify-content:space-between;gap:4px;font-size:7px;">
+          <div class="ui-hot" style="border:1.5px solid var(--u-accent);background:var(--u-accent-soft);border-radius:6px;padding:5px 7px;display:flex;justify-content:space-between;align-items:center;">
+            <span><strong>VISA •••• 4242</strong></span>
+            <span style="background:var(--u-accent);color:#FFF;padding:1px 5px;border-radius:99px;font-size:6px;font-weight:700;">Default</span>
+          </div>
+          <div style="border:1px solid var(--u-border);border-radius:6px;padding:5px 7px;display:flex;justify-content:space-between;align-items:center;">
+            <span>MC •••• 8810</span>
+            <span style="color:#B45309;font-size:6px;font-weight:700;">Exp soon</span>
+          </div>
+          <div style="color:var(--u-accent);font-weight:700;font-size:6.5px;">+ Add payment method</div>
+        </div>`,
+        'DEFAULT + EXPIRY WARN'
+      ),
+
+    'specimen-ui-bil-usage-meter': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:space-between;font-size:6.8px;">
+          <div style="display:flex;flex-direction:column;gap:2px;">
+            <div style="display:flex;justify-content:space-between;"><span>API Calls</span><span style="font-family:monospace;">42k / 100k</span></div>
+            <div style="height:4px;border-radius:99px;background:var(--u-surface-2);"><div style="width:42%;height:100%;background:var(--u-accent);border-radius:99px;"></div></div>
+          </div>
+          <div class="ui-hot" style="display:flex;flex-direction:column;gap:2px;">
+            <div style="display:flex;justify-content:space-between;color:#B45309;font-weight:700;"><span>AI Tokens</span><span style="font-family:monospace;">86k / 100k</span></div>
+            <div style="height:4px;border-radius:99px;background:var(--u-surface-2);"><div style="width:86%;height:100%;background:#F59E0B;border-radius:99px;"></div></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;color:var(--u-muted);font-size:6.3px;"><span>Resets Jan 1</span><span style="color:var(--u-accent);font-weight:700;">Spending cap</span></div>
+        </div>`,
+        'METERED QUOTA + CAP'
+      ),
+
+    'specimen-ui-bil-cancel-retention': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:space-between;font-size:7px;">
+          <strong style="font-size:7.8px;">Before you cancel…</strong>
+          <div class="ui-hot" style="background:var(--u-accent-soft);border:1px solid var(--u-accent);border-radius:5px;padding:5px 7px;display:flex;justify-content:space-between;align-items:center;">
+            <span>Pause 2 months instead?</span>
+            <span style="color:var(--u-accent);font-weight:800;">Pause</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:6.5px;">
+            <span style="color:var(--u-muted);">Active until Jan 15</span>
+            <span style="color:#DC2626;font-weight:700;">Confirm Cancel</span>
+          </div>
+        </div>`,
+        'ETHICAL PAUSE / CANCEL'
+      ),
+
+    'specimen-ui-bil-referral-modal': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:space-between;align-items:center;text-align:center;">
+          <strong style="font-size:8.5px;">Give $20, Get $20</strong>
+          <div class="ui-hot" style="width:94%;border:1px solid var(--u-border);border-radius:5px;padding:3px 5px;display:flex;justify-content:space-between;align-items:center;font-family:ui-monospace,monospace;font-size:6.5px;">
+            <span>app.io/r/lin84</span>
+            <span style="background:var(--u-accent);color:#FFF;padding:1px 5px;border-radius:3px;font-family:sans-serif;font-weight:700;">Copy</span>
+          </div>
+          <div style="font-size:6.5px;color:var(--u-muted);">3 friends joined · <strong style="color:#059669;">$60 earned</strong></div>
+        </div>`,
+        'GIVE/GET REFERRAL LOOP'
       ),
 
   };

@@ -1,7 +1,7 @@
 {
   "gallery_id": "ui-and-interaction",
-  "version": "4.0.0",
-  "total_items": 112,
+  "version": "5.0.0",
+  "total_items": 144,
   "items": [
     {
       "id": "ui-style-minimal-saas",
@@ -1123,6 +1123,11 @@
             "target_id": "ui-layout-pricing-tiers",
             "reason": "两者都通过并列卡片展示产品能力与卖点",
             "focus": "便当盒网格用来展示并行的多个功能亮点，彼此无互斥关系；多档定价页用于帮助用户在互斥套餐间快速决策，强调横向基线对齐与单一推荐高亮。"
+          },
+          {
+            "target_id": "ui-grw-template-gallery",
+            "reason": "两者在视觉呈现上都常采用规整多列卡片网格",
+            "focus": "便当盒网格是通用内容/特性展示布局；空白启动模板库是交互式新建入口，首项固定“从空白开始”，强调按场景筛选与一键克隆。"
           }
         ],
         "pairs_with": [
@@ -1809,6 +1814,11 @@
             "target_id": "ui-nav-floating-dock",
             "reason": "两者都常呈现为紧凑的胶囊状横向按钮组",
             "focus": "分段选项卡用于切换同一容器内的互斥视图或状态（如列表/看板）；悬浮胶囊工具坞脱离文档流浮于画布上方，承载画笔、选择、批注等高频创作工具。"
+          },
+          {
+            "target_id": "ui-bil-billing-cycle",
+            "reason": "两者在外观上都是互斥的胶囊分段切换器",
+            "focus": "分段标签栏用于切换同一对象的不同视图（看板/列表）；月付年付切换器是价格杠杆控件，附带省钱折扣角标并同步改写双价文案与结账周期。"
           }
         ],
         "pairs_with": [
@@ -1943,6 +1953,11 @@
             "target_id": "ui-nav-pagination-bar",
             "reason": "两者都呈现为带编号的横向进度/序号导航条",
             "focus": "分步向导引导用户按先后顺序完成多阶段表单提交；显式分页栏用于在大规模数据列表或搜索结果的不同切片之间自由跳转。"
+          },
+          {
+            "target_id": "ui-grw-account-setup",
+            "reason": "两者都把复杂流程拆成 2–4 个有明确进度条的步骤",
+            "focus": "通用分步向导用于交易、部署等不可随意跳过的严格事务；角色偏好初始化向导面向冷启动个性化，必须允许随时“跳过，直接进入”。"
           }
         ],
         "pairs_with": [
@@ -2184,6 +2199,11 @@
             "target_id": "ui-med-lightbox-zoom",
             "reason": "两者都以全屏遮罩层覆盖主页面聚焦单一对象",
             "focus": "模态对话框承载居中表单或文字决策确认；媒体灯箱专为高清图片与视觉资产设计，提供暗底沉浸画布、无级缩放平移、键盘切图与底部缩略胶片条。"
+          },
+          {
+            "target_id": "ui-bil-referral-modal",
+            "reason": "两者都是居中聚焦的模态弹窗容器",
+            "focus": "常规模态对话框是通用阻断确认容器；推荐有礼弹窗是专精增长组件，整合对称奖励话术、短链复制、多渠道分享与已邀数据闭环。"
           }
         ],
         "pairs_with": [
@@ -2567,6 +2587,11 @@
             "target_id": "ui-med-responsive-table",
             "reason": "两者展示的是同一份结构化业务数据记录",
             "focus": "高密交互数据表是桌面宽屏下的多列对齐、排序与批量操作形态；窄屏数据表卡片折叠是它在手机断点下的响应式重排形态，以键值摘要卡避免全局横滚。"
+          },
+          {
+            "target_id": "ui-bil-invoice-history",
+            "reason": "两者都以规整多列行结构呈现记录并支持右对齐金额",
+            "focus": "通用交互数据表支持多选、排序、批量操作等复杂管理能力；账单发票历史专为财务对账精简，重点突出失败重付置顶与 PDF 发票直链下载。"
           }
         ],
         "pairs_with": [
@@ -2840,12 +2865,24 @@
             "target_id": "ui-comp-split-button",
             "reason": "两者都是高信息密度的复合型微组件",
             "focus": "分裂按钮聚合主次触发动作以减少工具栏按钮堆砌；指标卡片聚合数值、环比与迷你走势线以加速数据状态读取。"
+          },
+          {
+            "target_id": "ui-bil-usage-meter",
+            "reason": "两者都常出现在工作台与管理看板顶部呈现核心数字",
+            "focus": "KPI 统计卡侧重结果指标（收入、活人）及环比趋势火花线；按量计费进度卡侧重配额余量、蓝/黄/红预警阈值与周期重置保护。"
+          },
+          {
+            "target_id": "ui-edg-stale-data",
+            "reason": "两者常搭配出现在经营看板与实时监控界面",
+            "focus": "KPI 统计卡负责展示当前核心数字与涨跌趋势；过期缓存角标贴在其旁或页头标明数据新鲜度与上次更新时间戳。"
           }
         ],
         "pairs_with": [
           "ui-layout-bento-grid",
           "ui-style-bento-modular",
-          "ui-comp-data-table"
+          "ui-comp-data-table",
+          "ui-edg-stale-data",
+          "ui-bil-usage-meter"
         ]
       }
     },
@@ -2917,12 +2954,18 @@
             "target_id": "ui-med-reduced-motion",
             "reason": "两者都涉及界面过渡与等待期间的微动效设计",
             "focus": "骨架屏微光通过扫光动画缓解加载等待感；动态减弱适配要求在用户开启 `prefers-reduced-motion` 时把扫光、视差与弹跳自动降级为温和静态或淡入淡出。"
+          },
+          {
+            "target_id": "ui-edg-image-fallback",
+            "reason": "两者都是为了避免图片加载过程中的突兀视觉体验",
+            "focus": "骨架屏微光用在“数据仍在加载中”的等待阶段；破图与首字母头像兜底用在“加载已失败或本就无图”的稳定降级态，并锁定比例防抖动。"
           }
         ],
         "pairs_with": [
           "ui-layout-masonry-feed",
           "ui-comp-bottom-sheet",
-          "ui-style-glassmorphism"
+          "ui-style-glassmorphism",
+          "ui-edg-image-fallback"
         ]
       }
     },
@@ -3004,13 +3047,24 @@
             "target_id": "ui-agt-background-queue",
             "reason": "两者都常浮现在视口右下角汇报异步执行状态",
             "focus": "Toast 轻提示仅承载 3–5 秒即逝的单次简短通知或撤销；后台任务队列托盘持续存活并跨页跟踪多项长耗时任务的进度百分比、失败重试与结果直达。"
+          },
+          {
+            "target_id": "ui-edg-undo-history",
+            "reason": "两者都允许用户反悔并撤回刚刚执行的误操作",
+            "focus": "Toast 撤销仅覆盖 3–5 秒内最后一次删除/归档；多步撤销重做历史栈是编辑器级时间轴，支持连续 `⌘Z / ⌘⇧Z` 与历史步骤游标跳转。"
+          },
+          {
+            "target_id": "ui-edg-copy-feedback",
+            "reason": "两者都负责向用户回报一次轻量操作已完成",
+            "focus": "Toast 适合需要跨位置提示或带“撤销”按钮的操作；剪贴板复制微反馈紧贴按钮原位把图标变成 `✓ 已复制`，更贴合当前视线焦点且不抖动。"
           }
         ],
         "pairs_with": [
           "ui-comp-data-table",
           "ui-comp-modal-dialog",
           "ui-inter-optimistic-ui",
-          "ui-agt-background-queue"
+          "ui-agt-background-queue",
+          "ui-edg-undo-history"
         ]
       }
     },
@@ -3139,6 +3193,11 @@
             "target_id": "ui-inter-coachmark-tour",
             "reason": "两者都用于降低新用户首次进入产品时的理解与冷启动门槛",
             "focus": "引导型空状态在数据为空时自然占据内容区给出创建入口；聚光灯新手引导悬浮在已有界面的真实控件之上，通过局部挖空高亮分步教会用户关键功能位置。"
+          },
+          {
+            "target_id": "ui-edg-zero-vs-empty",
+            "reason": "两者都展示在数据列表没有任何可渲染行的时候",
+            "focus": "常规空状态是通用的单个空白引导；首次无数据 vs 筛选零结果双态严格区分“从未创建数据”与“筛选条件过严”，防止老用户误以为数据丢失。"
           }
         ],
         "pairs_with": [
@@ -4035,6 +4094,11 @@
             "target_id": "ui-agt-background-queue",
             "reason": "两者都包含多任务进度条与取消/重试状态管理",
             "focus": "文件拖放上传区聚焦前端文件选择、校验与上传进度；后台任务队列托盘是全局悬浮容器，统一承载导出、渲染、深度调研等任意跨页长时异步任务。"
+          },
+          {
+            "target_id": "ui-grw-import-mapper",
+            "reason": "两者都是把外部文件带入系统的入口组件",
+            "focus": "文件拖放上传区负责选文件与传输进度；CSV 列映射导入向导在此基础上增加表头智能匹配、目标字段下拉、样本预览与异常预检。"
           }
         ],
         "pairs_with": [
@@ -4108,6 +4172,11 @@
             "target_id": "ui-col-audit-activity",
             "reason": "两者都按时间倒序排列系统或用户的操作轨迹",
             "focus": "常规活动时间线偏重轻量动态流与进度播报；合规审计日志抽屉面向企业安全与版本回滚，强调不可篡改留痕、精确时间戳、多维过滤、CSV 导出与非破坏性快照恢复。"
+          },
+          {
+            "target_id": "ui-grw-whats-new",
+            "reason": "两者都按时间倒序展示一串动态记录卡片",
+            "focus": "活动时间线记录的是用户自己的业务或协同进展；版本更新日志浮窗是产品方以轻量红点推送的迭代亮点与新功能直达入口。"
           }
         ],
         "pairs_with": [
@@ -4246,6 +4315,11 @@
             "target_id": "ui-agt-approval-card",
             "reason": "两者都在高风险操作执行前拦截并要求人类显式确认",
             "focus": "破坏性操作二次确认多为人类主动点击删除后弹出的输入确认弹窗；人机协同审批卡是 AI Agent 主动发起外部副作用动作时嵌入对话流的参数审阅闸口，执行后固化为审计回执。"
+          },
+          {
+            "target_id": "ui-bil-cancel-retention",
+            "reason": "两者都出现在用户决定终止或移除某项重要资源的最后关口",
+            "focus": "破坏性操作二次确认防范误删数据（常用输入名称解锁）；取消订阅挽留流尊重退出权，按原因提供暂停/降级温和选项且绝不隐藏确认取消。"
           }
         ],
         "pairs_with": [
@@ -4376,6 +4450,11 @@
             "target_id": "ui-med-focus-skip-a11y",
             "reason": "两者都服务于 WCAG 合规与全人群无障碍体验",
             "focus": "高对比无障碍专注风是一整套视觉风格范式（≥7:1 对比度、粗实线、三重编码）；焦点环/跳过导航/无障碍区是可叠加到任何视觉风格上的底层交互机制。"
+          },
+          {
+            "target_id": "ui-edg-font-scale",
+            "reason": "两者都服务于 WCAG 无障碍合规标准",
+            "focus": "高对比无障碍风格是一整套视觉色彩与描边规范（≥7:1 对比度）；200% 字号缩放防溢是可套用在任意风格上的弹性布局机制（rem + min-height）。"
           }
         ],
         "pairs_with": [
@@ -4768,6 +4847,16 @@
             "target_id": "ui-col-contextual-paywall",
             "reason": "两者都直接承载 SaaS 产品的商业转化与套餐升级",
             "focus": "多档对比定价页是独立营销页用于冷访客横向比选套餐；上下文额度与升级墙嵌入产品工作流内部，只在用户真正触达用量或高阶功能边界时就地说明价值并体面可退。"
+          },
+          {
+            "target_id": "ui-bil-checkout-split",
+            "reason": "两者分别承担 SaaS 商业漏斗中“选档”与“成交”两步",
+            "focus": "多档对比定价页帮用户横向比选哪个套餐适合自己；双栏订阅结算页锁定已选档位，右栏透明拆解税费/折扣/续费周期并完成支付。"
+          },
+          {
+            "target_id": "ui-bil-plan-matrix",
+            "reason": "两者共同组成定价页上下两屏的信息层级",
+            "focus": "多档定价卡用留白与视觉锚点快速促成初判；吸顶表头功能对比矩阵承接深度采购核对，按模块分组列出数十项细粒度权益与配额。"
           }
         ],
         "pairs_with": [
@@ -5234,6 +5323,11 @@
             "target_id": "ui-inter-toast-undo",
             "reason": "两者都常在屏幕底部居中以深色高对比悬浮胶囊形态出现",
             "focus": "轻提示与撤销 Toast 是操作完成后的短暂状态反馈（3–5 秒自动消失）；悬浮批量操作栏是操作前的主动工具条，持续停留直至用户执行批量动作或清空勾选。"
+          },
+          {
+            "target_id": "ui-err-partial-failure",
+            "reason": "两者共同构成高密列表批量操作的前后半程闭环",
+            "focus": "悬浮批量操作栏负责勾选多条记录并发起批处理动作；部分失败重试面板负责在部分成功、部分报错时置顶隔离失败行并支持仅重试失败项。"
           }
         ],
         "pairs_with": [
@@ -5375,6 +5469,16 @@
             "target_id": "ui-med-pull-to-refresh",
             "reason": "两者都用于刷新和同步前端与远端服务器的最新数据状态",
             "focus": "离线同步横幅是被动检测网络中断、提示本地暂存并提供重试的韧性状态条；下拉刷新是移动端用户在列表顶部主动拉取最新内容流的物理阻尼手势。"
+          },
+          {
+            "target_id": "ui-err-conflict-409",
+            "reason": "两者都属于数据未能顺利直接落库时的保护横幅",
+            "focus": "离线同步横幅应对的是本地断网、暂存待发；409 冲突提示条应对的是联网正常但远端已被同事抢先更新，必须防止静默覆盖。"
+          },
+          {
+            "target_id": "ui-edg-stale-data",
+            "reason": "两者都诚实告知用户当前视图与远端服务器存在同步差",
+            "focus": "离线同步横幅出现在完全断网期间，提示本地修改待上传；过期缓存角标贴在数据/图表旁提示“数据停留在 N 分钟前”，支持不刷新清屏的后台重验。"
           }
         ],
         "pairs_with": [
@@ -5382,7 +5486,10 @@
           "ui-layout-mobile-app-shell",
           "ui-inter-toast-undo",
           "ui-col-diff-merge",
-          "ui-inp-autosave-form"
+          "ui-inp-autosave-form",
+          "ui-err-rate-limit",
+          "ui-err-conflict-409",
+          "ui-edg-stale-data"
         ]
       }
     },
@@ -5444,6 +5551,11 @@
             "target_id": "ui-col-contextual-paywall",
             "reason": "两者都是在产品使用过程中主动浮现的引导卡片",
             "focus": "聚光灯新手引导聚焦教会用户使用已有免费功能；上下文升级墙聚焦在真实额度或付费边界处透明呈现用量与升级收益，绝不采用暗黑诱导。"
+          },
+          {
+            "target_id": "ui-grw-onboarding-checklist",
+            "reason": "两者都是引导新用户上手产品的经典冷启动模式",
+            "focus": "聚光灯新手引导是强顺序逐步遮罩气泡，易打断探索；渐进式冷启动清单卡驻留角落异步记录 3–5 个里程碑，用户可自由按自己节奏完成。"
           }
         ],
         "pairs_with": [
@@ -6142,6 +6254,11 @@
             "target_id": "ui-col-readonly-banner",
             "reason": "两者都常驻于协作文档顶部栏传达当前协作状态",
             "focus": "实时在线头像强调多人并发在场的协同热度与视角跟随；只读/锁定横幅明确告知当前不可编辑的权限或排他锁边界，并提供破局入口。"
+          },
+          {
+            "target_id": "ui-edg-image-fallback",
+            "reason": "两者都依赖清晰且高辨识度的用户头像表现",
+            "focus": "实时在线头像关注叠放上限、活跃色环与跟随视角；破图与头像兜底关注照片缺失时的“照片 → 确定色首字母 → 轮廓图标”三级平滑降级。"
           }
         ],
         "pairs_with": [
@@ -6271,6 +6388,11 @@
             "target_id": "ui-med-before-after",
             "reason": "两者都是面向差异检验的“对比”交互模式",
             "focus": "双栏版本对比用于文本、代码与结构化数据的行/词级增删裁决；前后对比卷帘用于视觉图像、设计与渲染画面的像素级无缝拉帘比对。"
+          },
+          {
+            "target_id": "ui-err-conflict-409",
+            "reason": "两者都用来处理多人并发编辑引发的版本不一致",
+            "focus": "并发写入冲突（409）提示条是保存瞬间拦截盲目覆写的顶部预警闸口；双栏版本对比与冲突合并是点击“对比差异”后逐行逐词裁决的具体审阅视图。"
           }
         ],
         "pairs_with": [
@@ -6333,6 +6455,16 @@
             "target_id": "ui-comp-modal-dialog",
             "reason": "两者都采用居中聚焦的模态弹窗承载关键决策",
             "focus": "常规模态对话框是通用阻断确认容器；协作分享弹窗是高度领域化的权限中枢，必须严格隔离“点名成员列表”与“通用链接公开范围”两层权限。"
+          },
+          {
+            "target_id": "ui-err-403-access",
+            "reason": "两者分别位于权限访问控制的两端",
+            "focus": "协作分享弹窗是拥有者用来授权与设置链接访问范围的控制台；403 无权限页是未获授权的访客撞墙时用来核对账号并发起申请的闸口。"
+          },
+          {
+            "target_id": "ui-grw-invite-team",
+            "reason": "两者都支持通过邮箱与链接让他人加入",
+            "focus": "协作分享弹窗授予的是单个文档/项目的访问权限；团队邀请流授予的是整个工作区/组织的成员席位与角色。"
           }
         ],
         "pairs_with": [
@@ -6395,12 +6527,24 @@
             "target_id": "ui-inter-coachmark-tour",
             "reason": "两者都是在产品使用过程中主动浮现的引导卡片",
             "focus": "聚光灯新手引导聚焦教会用户使用已有免费功能；上下文升级墙聚焦在真实额度或付费边界处透明呈现用量与升级收益，绝不采用暗黑诱导。"
+          },
+          {
+            "target_id": "ui-grw-trial-banner",
+            "reason": "两者都用于免费版向付费版的温和商业转化",
+            "focus": "上下文额度升级墙在用户撞到功能/用量门禁时原地弹出；试用期倒计时横幅常驻顶/侧栏提前预告时间窗口，避免到期突袭锁号。"
+          },
+          {
+            "target_id": "ui-bil-usage-meter",
+            "reason": "两者在按量计费与额度治理中前后衔接",
+            "focus": "按量计费进度卡让用户在日常控制台主动监控多维用量、重置日与消费封顶；上下文额度升级墙在用户真正触顶时就地提示解锁方案。"
           }
         ],
         "pairs_with": [
           "ui-layout-pricing-tiers",
           "ui-comp-modal-dialog",
-          "ui-col-share-permissions"
+          "ui-col-share-permissions",
+          "ui-grw-trial-banner",
+          "ui-bil-usage-meter"
         ]
       }
     },
@@ -6519,6 +6663,11 @@
             "target_id": "ui-comp-activity-timeline",
             "reason": "两者都按时间倒序排列系统或用户的操作轨迹",
             "focus": "常规活动时间线偏重轻量动态流与进度播报；合规审计日志抽屉面向企业安全与版本回滚，强调不可篡改留痕、精确时间戳、多维过滤、CSV 导出与非破坏性快照恢复。"
+          },
+          {
+            "target_id": "ui-edg-undo-history",
+            "reason": "两者都按顺序记录了系统或用户的历史操作步骤",
+            "focus": "撤销重做历史栈服务于单人当前编辑会话的即时高频回退；合规审计日志与版本历史抽屉服务于跨日跨人的安全留痕与里程碑快照恢复。"
           }
         ],
         "pairs_with": [
@@ -6581,6 +6730,11 @@
             "target_id": "ui-col-share-permissions",
             "reason": "两者分别位于协作权限管理的前端配置端与访客体验端",
             "focus": "协作分享弹窗面向文档所有者配置成员角色与公开链接策略；只读访客与锁定条面向受限访问者解释只读原因，并提供“申请编辑权 / 另存副本”出口。"
+          },
+          {
+            "target_id": "ui-err-maintenance-banner",
+            "reason": "两者都以顶栏轻量横幅形态告知当前可用性边界",
+            "focus": "只读访客/锁定条针对的是单个文档或用户的权限/锁边界；服务降级与维护横幅针对的是全站或区域级基础设施状态，并附带外部状态页链接。"
           }
         ],
         "pairs_with": [
@@ -6958,12 +7112,19 @@
             "target_id": "ui-inter-offline-sync-banner",
             "reason": "两者都保障内容编辑过程中的数据不丢失韧性",
             "focus": "离线同步横幅聚焦网络断开与重连队列异常；自动保存与草稿恢复聚焦常态长表单的防抖保存、意外关闭本地恢复以及“草稿 vs 正式发布”两层解耦。"
+          },
+          {
+            "target_id": "ui-err-session-expired",
+            "reason": "两者都在异常或中断情境下保护用户的长表单输入",
+            "focus": "自动保存草稿防范日常刷新或误关页面；会话过期就地重登防范 401 令牌失效时的强制跳页丢稿，验证通过后直接续发请求。"
           }
         ],
         "pairs_with": [
           "ui-layout-settings-split",
           "ui-inter-offline-sync-banner",
-          "ui-nav-stepper-wizard"
+          "ui-nav-stepper-wizard",
+          "ui-err-session-expired",
+          "ui-err-conflict-409"
         ]
       }
     },
@@ -7459,6 +7620,11 @@
             "target_id": "ui-style-high-contrast-a11y",
             "reason": "两者都服务于 WCAG 合规与全人群无障碍体验",
             "focus": "高对比无障碍专注风是一整套视觉风格范式（≥7:1 对比度、粗实线、三重编码）；焦点环/跳过导航/无障碍区是可叠加到任何视觉风格上的底层交互机制。"
+          },
+          {
+            "target_id": "ui-edg-rtl-bidi",
+            "reason": "两者都是全球化与全人群包容性（Inclusive UI）的底层支撑",
+            "focus": "RTL 与双向混排面向不同书写方向语言用户的视觉与阅读秩序；焦点环与跳过导航面向全键盘与读屏用户的可操作性。"
           }
         ],
         "pairs_with": [
@@ -7583,12 +7749,2051 @@
             "target_id": "ui-layout-mobile-app-shell",
             "reason": "两者共同决定复杂 B2B/SaaS 产品在手机上的可用性",
             "focus": "移动端安全区应用壳层解决整页视口、安全区与底部拇指导航框架；窄屏数据表卡片折叠解决页面内部多列数据表的响应式信息降维与可读性。"
+          },
+          {
+            "target_id": "ui-bil-plan-matrix",
+            "reason": "两者都面临宽屏多列表格在窄屏上的可读性挑战",
+            "focus": "功能对比矩阵聚焦纵向吸顶套餐名与差异高亮；窄屏数据表折叠是通用的响应式重排模式（业务表格转为移动端摘要卡）。"
           }
         ],
         "pairs_with": [
           "ui-comp-data-table",
           "ui-layout-mobile-app-shell",
           "ui-layout-dashboard-grid"
+        ]
+      }
+    },
+    {
+      "id": "ui-err-session-expired",
+      "name": "会话过期就地重登弹窗",
+      "aliases": [
+        "In-Place Session Re-Auth Modal",
+        "Draft-Preserving Login Gate"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "errors-recovery",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "错误恢复与降级"
+      ],
+      "summary": "当用户正在填长表单或编辑文档时登录态突然失效，在当前页面原位弹出轻量重登框而不是粗暴跳走 `/login` 清空上下文，验证通过后立即原地恢复刚才未完成的提交。",
+      "distinguishing_features": [
+        "背景保留用户刚刚填写的内容与滚动位置，只用半透明遮罩锁住交互等待二次认证",
+        "自动预填当前账号邮箱并把焦点直接放进密码/SSO/Passkey 按钮，减少重复输入",
+        "认证成功后原地关闭弹窗并自动续发失败请求，附带轻量“已恢复登录状态”提示"
+      ],
+      "production_use_cases": [
+        "企业 ERP、金融后台与长表单填报系统的超时续期",
+        "多人协作文档与编辑器跨夜唤醒后的安全重验",
+        "高安全控制台执行敏感操作前的 Step-up 二次鉴权"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "modal_focus",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-err-session-expired",
+      "ai_invocation": {
+        "prompt": "Build an In-Place Session Re-Auth Modal that locks the current workspace without redirecting or wiping unsaved form state, pre-fills the active user email, offers Passkey / Password / SSO quick re-login, and automatically replays the paused request once authenticated.",
+        "negative_guardrails": "禁止在 API 返回 401 时无预警强制 `window.location = '/login'` 直接丢弃用户已填写的表单草稿。",
+        "parameters": {
+          "preserve_state": "Keep DOM & draft intact",
+          "prefill": "Locked email / avatar",
+          "replay": "Auto-retry paused request on 200"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-403-access",
+            "reason": "两者都与用户访问权限及身份状态受阻有关",
+            "focus": "会话过期就地重登是原本有权访问但登录令牌失效，原地保草稿重验即可恢复；403 无权限是当前账号本身缺少角色权限，需申请访问或切换账号。"
+          },
+          {
+            "target_id": "ui-inp-autosave-form",
+            "reason": "两者都在异常或中断情境下保护用户的长表单输入",
+            "focus": "自动保存草稿防范日常刷新或误关页面；会话过期就地重登防范 401 令牌失效时的强制跳页丢稿，验证通过后直接续发请求。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inp-autosave-form",
+          "ui-comp-modal-dialog",
+          "ui-inp-otp-secret"
+        ]
+      }
+    },
+    {
+      "id": "ui-err-rate-limit",
+      "name": "限流 429 倒计时重试条",
+      "aliases": [
+        "Rate-Limit 429 Countdown Banner",
+        "Exponential Backoff Retry UI"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "errors-recovery",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "错误恢复与降级"
+      ],
+      "summary": "在触发 API 频控（HTTP 429）或 AI 并发额度拥塞时，以明确冷却倒计时条取代笼统的“请求失败”报错，清晰告知何时恢复、禁用疯狂连点，并支持到期自动重试。",
+      "distinguishing_features": [
+        "精确读取 `Retry-After` 秒数展示动态倒计时与递减细进度条，消除未知等待焦虑",
+        "冷却期内自动置灰“立即重试”主按钮防止用户连点加剧限流雪崩，同时保留“查看额度 / 升级”出口",
+        "倒计时归零后自动发起单次退避重试，并向读屏器广播状态变化"
+      ],
+      "production_use_cases": [
+        "AI 对话/图像生成工具的高峰期并发排队与限流提示",
+        "开发者 API 调试台、批量导出与外部 Webhook 同步界面",
+        "短信验证码重发倒计时与高频查询防抖保护"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "contextual",
+        "complexity": "atomic",
+        "scenario_fit": "ai_workflow"
+      },
+      "asset_ref": "specimen-ui-err-rate-limit",
+      "ai_invocation": {
+        "prompt": "Build a Rate-Limit 429 Countdown Banner displaying a human-readable message, live ticking Retry-After countdown ('Resuming in 12s'), shrinking progress bar, temporarily disabled Retry button to prevent spam clicks, and optional 'Upgrade quota' link.",
+        "negative_guardrails": "禁止只弹红色报错“Something went wrong”而不告知需要等待多久或允许用户反复狂点触发更长封禁。",
+        "parameters": {
+          "countdown": "Ticking Retry-After timer",
+          "button_state": "Disabled until 0s",
+          "recovery": "Single auto-retry on expiry"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-500-trace",
+            "reason": "两者都是 API 调用失败时的可恢复异常界面",
+            "focus": "限流 429 是暂时性配额拥塞，核心在精确倒计时冷却与防连点自动退避重试；500 崩溃兜底是服务端或组件异常，核心在局部隔离防白屏与可复制 Trace ID 报障。"
+          },
+          {
+            "target_id": "ui-bil-usage-meter",
+            "reason": "两者都直接围绕产品调用额度与并发限制展开",
+            "focus": "按量计费进度卡是平时主动查看的周期配额与消费封顶面板；限流 429 倒计时条是瞬间触发频控后弹出的即时恢复提示。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-offline-sync-banner",
+          "ui-col-contextual-paywall",
+          "ui-agt-background-queue"
+        ]
+      }
+    },
+    {
+      "id": "ui-err-partial-failure",
+      "name": "批量操作部分失败重试面板",
+      "aliases": [
+        "Partial-Failure Row Retry Panel",
+        "Batch Operation Summary"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "errors-recovery",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "错误恢复与降级"
+      ],
+      "summary": "当批量导入、群发、删除或同步 20 条记录中有 17 条成功、3 条失败时，拒绝“全盘回滚”或只弹一条笼统错误，而是清晰汇总成败数字并支持仅对失败行逐条查看原因与一键重试。",
+      "distinguishing_features": [
+        "顶部摘要条明确切分“17 成功 · 3 失败”，用绿色/红色微图标双编码避免混淆",
+        "失败项单独置顶展开具体原因（如“邮箱格式无效 / 权限不足”）与单行 `重试` / `跳过` 按钮",
+        "提供“一键重试全部失败项”与“下载失败明细 CSV”，方便业务人员线下修正后再传"
+      ],
+      "production_use_cases": [
+        "批量邀请成员、批量发券与数据导入后台",
+        "多文件云盘上传/同步与跨系统工单推送",
+        "自动化任务批处理控制台"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "web_desktop",
+        "interruption": "contextual",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-err-partial-failure",
+      "ai_invocation": {
+        "prompt": "Build a Partial-Failure Batch Operation Summary panel: header ratio bar showing succeeded vs failed counts ('17 succeeded · 3 failed'), expandable list isolating only failed rows with concise error reasons, per-row Retry/Skip actions, 'Retry all failed' button, and 'Export error CSV' action.",
+        "negative_guardrails": "禁止把 95% 成功的批处理任务因 1 条坏数据渲染成整屏红色失败；也禁止隐藏究竟哪几条失败了。",
+        "parameters": {
+          "summary": "Succeeded / Failed ratio bar",
+          "isolation": "Pin failed rows with reason",
+          "bulk_action": "Retry failed only + Export CSV"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-comp-bulk-action-bar",
+            "reason": "两者共同构成高密列表批量操作的前后半程闭环",
+            "focus": "悬浮批量操作栏负责勾选多条记录并发起批处理动作；部分失败重试面板负责在部分成功、部分报错时置顶隔离失败行并支持仅重试失败项。"
+          },
+          {
+            "target_id": "ui-grw-import-mapper",
+            "reason": "两者都频繁出现在大规模 CSV / 表格数据迁移流程中",
+            "focus": "列映射导入向导在数据入库前做字段匹配与预检；部分失败重试面板在真正提交执行后精准回收错误行并提供失败明细导出。"
+          }
+        ],
+        "pairs_with": [
+          "ui-comp-bulk-action-bar",
+          "ui-comp-file-dropzone",
+          "ui-grw-import-mapper"
+        ]
+      }
+    },
+    {
+      "id": "ui-err-conflict-409",
+      "name": "并发写入冲突（409）提示条",
+      "aliases": [
+        "Optimistic Locking 409 Banner",
+        "Stale-Edit Conflict Strip"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "errors-recovery",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "错误恢复与降级"
+      ],
+      "summary": "当用户提交保存时服务端发现该记录已被他人抢先更新（HTTP 409 / ETag 失配），原位亮起醒目冲突条阻止盲目覆盖，并引导用户一键“对比差异 / 保留我的副本 / 载入最新版”。",
+      "distinguishing_features": [
+        "显式标明冲突来源（“Alex 于 2 分钟前更新了此条记录”），避免用户怀疑系统丢数据",
+        "提供三种安全出口：并排查看 Diff、载入远端最新内容、强制覆盖（高风险二次确认）",
+        "冲突解除前暂存本地未保存改动，绝不悄悄刷新页面擦除用户输入"
+      ],
+      "production_use_cases": [
+        "多人编辑 CRM 客户资料、配置项与工单状态",
+        "CMS 文章发布与后台规则表协同维护",
+        "离线重连后本地版本与云端版本不一致的同步场景"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "contextual",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-err-conflict-409",
+      "ai_invocation": {
+        "prompt": "Build an Optimistic-Locking 409 Conflict Banner pinned above the editor: states who updated the record and when, freezes silent overwrite, keeps the user's draft intact, and provides clear actions ('Compare changes', 'Load latest', 'Save as copy').",
+        "negative_guardrails": "禁止采用 Last-Write-Wins 静默覆盖另一位同事刚刚保存的修改而毫无提示。",
+        "parameters": {
+          "actor_meta": "Modifier name + timestamp",
+          "safe_exits": "Compare / Load latest / Copy",
+          "draft": "Local edits preserved"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-col-diff-merge",
+            "reason": "两者都用来处理多人并发编辑引发的版本不一致",
+            "focus": "并发写入冲突（409）提示条是保存瞬间拦截盲目覆写的顶部预警闸口；双栏版本对比与冲突合并是点击“对比差异”后逐行逐词裁决的具体审阅视图。"
+          },
+          {
+            "target_id": "ui-inter-offline-sync-banner",
+            "reason": "两者都属于数据未能顺利直接落库时的保护横幅",
+            "focus": "离线同步横幅应对的是本地断网、暂存待发；409 冲突提示条应对的是联网正常但远端已被同事抢先更新，必须防止静默覆盖。"
+          }
+        ],
+        "pairs_with": [
+          "ui-col-diff-merge",
+          "ui-inter-offline-sync-banner",
+          "ui-inp-autosave-form"
+        ]
+      }
+    },
+    {
+      "id": "ui-err-maintenance-banner",
+      "name": "服务降级与维护窗口横幅",
+      "aliases": [
+        "Degraded Service & Maintenance Banner",
+        "Global Incident Strip"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "errors-recovery",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "错误恢复与降级"
+      ],
+      "summary": "当外部依赖抖动、部分功能只读降级或计划内维护即将开始时，在全站最顶部常驻一条克制的状态通告条，同步受影响范围、预计恢复时间与外部状态页入口。",
+      "distinguishing_features": [
+        "按严重程度区分色彩语义：计划维护（信息蓝）、局部降级（琥珀黄）、全面中断（警示红）",
+        "写清“什么不可用 + 什么仍然正常可用”（如“导出队列延迟约 10 分钟，阅读与编辑不受影响”）",
+        "右侧附带直达状态页（Status Page）链接，降低用户反复刷新或涌入客服的焦虑"
+      ],
+      "production_use_cases": [
+        "SaaS 云平台区域故障通告与数据库升级维护预告",
+        "支付渠道或第三方 LLM 接口限流时的局部降级提示",
+        "企业内部系统割接期间的全局公告栏"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-err-maintenance-banner",
+      "ai_invocation": {
+        "prompt": "Build a Global Degraded-Service & Maintenance Banner fixed above app navigation: severity-coded tint (info blue / degraded amber / outage red), crisp scope statement ('PDF export delayed ~10m · Editing unaffected'), optional ETA timestamp, and 'View Status Page →' link.",
+        "negative_guardrails": "禁止用无法关闭的全屏弹窗遮挡整个产品，尤其当核心只读/编辑功能仍然正常可用时。",
+        "parameters": {
+          "severity": "Maintenance / Degraded / Outage",
+          "scope": "Impacted vs unaffected features",
+          "link": "Status page URL"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-col-readonly-banner",
+            "reason": "两者都以顶栏轻量横幅形态告知当前可用性边界",
+            "focus": "只读访客/锁定条针对的是单个文档或用户的权限/锁边界；服务降级与维护横幅针对的是全站或区域级基础设施状态，并附带外部状态页链接。"
+          },
+          {
+            "target_id": "ui-edg-stale-data",
+            "reason": "两者都在后台服务异常或延迟时诚实提示用户",
+            "focus": "维护降级横幅通报服务整体故障范围与 ETA；过期缓存角标贴在具体指标/列表旁标示当前读取的是多久前的快照，并支持手动强刷。"
+          },
+          {
+            "target_id": "ui-grw-trial-banner",
+            "reason": "两者都是常驻在应用顶部的全局状态横幅",
+            "focus": "服务降级与维护横幅传递系统故障或维护窗口；试用期倒计时横幅传递商业试用进度与到期安抚，提醒用户按需选定方案。"
+          }
+        ],
+        "pairs_with": [
+          "ui-col-readonly-banner",
+          "ui-inter-offline-sync-banner",
+          "ui-err-500-trace"
+        ]
+      }
+    },
+    {
+      "id": "ui-err-404-recovery",
+      "name": "404 未找到与返航引导页",
+      "aliases": [
+        "404 Not-Found Recovery Page",
+        "Helpful Dead-End Escape"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "errors-recovery",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "错误恢复与降级"
+      ],
+      "summary": "当用户访问了已删除链接、拼错路径或失效分享码时，用结构清爽的引导页替代冰冷白屏“404 Not Found”，就地提供全站搜索框、返回工作台与最近访问快捷链接。",
+      "distinguishing_features": [
+        "弱化吓人错误码，主标题用白话解释可能原因（链接已失效、内容已移动或网址有误）",
+        "内嵌一个可直接使用的搜索框，让用户不必退回首页重新找目标内容",
+        "附带 2–3 条高价值快捷入口（返回首页 / 上一页 / 最近打开项目）保持任务连续性"
+      ],
+      "production_use_cases": [
+        "文档站、SaaS 应用、电商商品下架与博客失效 URL",
+        "被归档或改名后的项目深链接跳转兜底",
+        "分享口令过期后的友好引导落地页"
+      ],
+      "facets": {
+        "density": "spacious",
+        "platform": "responsive",
+        "interruption": "modal_focus",
+        "complexity": "composite",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-err-404-recovery",
+      "ai_invocation": {
+        "prompt": "Build a helpful 404 Not-Found Recovery page: calm centered layout, clear plain-language heading ('We couldn't find that page'), inline global search input to jump right back to content, primary 'Back to Home' button, and 2–3 recent/popular quick links.",
+        "negative_guardrails": "禁止只摆一句冷冰冰的 '404' 加一张卖萌插画却不提供搜索框、返回按钮或下一步出口。",
+        "parameters": {
+          "copy": "Plain-language cause",
+          "escape": "Inline search + Home CTA",
+          "links": "2–3 recent or popular links"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-403-access",
+            "reason": "两者都是路由级拦截页面且常带插图与返回动作",
+            "focus": "404 意味着路径不存在或内容已删，核心破局是内嵌搜索框和最近链接返航；403 意味着资源存在但无权查看，核心破局是显示当前账号与申请访问。"
+          },
+          {
+            "target_id": "ui-err-500-trace",
+            "reason": "两者都是常规用户会遭遇的经典 HTTP 异常页面",
+            "focus": "404 是客户端地址失效或已归档（可引导搜索自救）；500 是系统自身故障（需局部隔离、提供 Trace ID 报障并支持刷新重试）。"
+          }
+        ],
+        "pairs_with": [
+          "ui-err-403-access",
+          "ui-inter-empty-state",
+          "ui-layout-centered-reading"
+        ]
+      }
+    },
+    {
+      "id": "ui-err-403-access",
+      "name": "403 无权限与申请访问页",
+      "aliases": [
+        "403 Access-Denied Request Gate",
+        "Permission Escalation Page"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "errors-recovery",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "错误恢复与降级"
+      ],
+      "summary": "当已登录用户打开无权查看的文档、项目或管理后台路由时，清晰展示当前登录账号与所需角色，并提供“一键申请访问（附留言）”与“切换账号”两个立即可用的破局动作。",
+      "distinguishing_features": [
+        "显式展示“当前登录：`alex@personal.com`”，第一时间帮多账号用户发现是不是登错了工作号",
+        "内嵌轻量“向管理员申请访问”表单（可选填 1 句说明），点击后原地变成“已发送申请 · 等待审批”",
+        "隐藏敏感资源标题与正文内容（防止信息泄露），仅保留安全边界内的权限提示"
+      ],
+      "production_use_cases": [
+        "Google Docs / Notion / Figma 等协作空间的受限文件访问页",
+        "B2B SaaS 企业版子菜单与管理员专属配置路由",
+        "多租户系统切换组织后仍留在旧链接的拦截页"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "modal_focus",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-err-403-access",
+      "ai_invocation": {
+        "prompt": "Build a 403 Access-Denied Request Gate: displays current signed-in account pill (to catch wrong-account logins), clear lock icon and role requirement, optional 1-line note input with primary 'Request Access' button (turning into 'Request Sent' confirmation), and 'Switch Account' secondary link.",
+        "negative_guardrails": "禁止在 403 页面泄露受保护文档的真实标题或数据摘要；禁止不显示当前登录账号导致多号用户反复懵圈。",
+        "parameters": {
+          "account_hint": "Show active signed-in email",
+          "action": "1-click Request Access + note",
+          "privacy": "Redact protected resource title"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-session-expired",
+            "reason": "两者都与用户访问权限及身份状态受阻有关",
+            "focus": "会话过期就地重登是原本有权访问但登录令牌失效，原地保草稿重验即可恢复；403 无权限是当前账号本身缺少角色权限，需申请访问或切换账号。"
+          },
+          {
+            "target_id": "ui-err-404-recovery",
+            "reason": "两者都是路由级拦截页面且常带插图与返回动作",
+            "focus": "404 意味着路径不存在或内容已删，核心破局是内嵌搜索框和最近链接返航；403 意味着资源存在但无权查看，核心破局是显示当前账号与申请访问。"
+          },
+          {
+            "target_id": "ui-col-share-permissions",
+            "reason": "两者分别位于权限访问控制的两端",
+            "focus": "协作分享弹窗是拥有者用来授权与设置链接访问范围的控制台；403 无权限页是未获授权的访客撞墙时用来核对账号并发起申请的闸口。"
+          }
+        ],
+        "pairs_with": [
+          "ui-col-share-permissions",
+          "ui-col-readonly-banner",
+          "ui-err-404-recovery"
+        ]
+      }
+    },
+    {
+      "id": "ui-err-500-trace",
+      "name": "500 崩溃兜底与报障卡",
+      "aliases": [
+        "Error Boundary & Trace-ID Card",
+        "Actionable Crash Recovery"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "errors-recovery",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "错误恢复与降级"
+      ],
+      "summary": "捕获前端组件异常或服务端 500 故障的局部 Error Boundary 兜底卡：不让单个小组件报错拖垮整页白屏，同时附带可一键复制的 Trace ID、刷新重试与提交诊断入口。",
+      "distinguishing_features": [
+        "优先采用局部卡片级错误边界隔离故障（如侧栏图表挂了，主列表仍可正常浏览）",
+        "暴露等宽 `Trace ID / Incident Code` 与一键复制按钮，帮助用户秒级向技术支持精准定位日志",
+        "隐藏原始堆栈 Trace 给普通用户看，仅在折叠“技术详情 ▾”或开发环境内展开"
+      ],
+      "production_use_cases": [
+        "数据看板单张图表加载崩溃时的局部隔离兜底",
+        "全局 React Error Boundary 故障恢复页",
+        "企业 SaaS 支付/导出接口 500 报错诊断卡"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "contextual",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-err-500-trace",
+      "ai_invocation": {
+        "prompt": "Build a scoped Error Boundary & 500 Trace-ID card: neutral card surface isolating the broken widget without crashing the page, plain-language apology, monospace Trace ID pill with copy button, 'Reload widget' primary action, 'Report issue' secondary link, and collapsed technical details toggle.",
+        "negative_guardrails": "禁止把未处理的 JS `TypeError: Cannot read properties of undefined` 裸栈直接甩给最终用户，也禁止让局部卡片异常引发整站白屏。",
+        "parameters": {
+          "isolation": "Widget-scoped boundary preferred",
+          "trace": "Copyable monospace Trace ID",
+          "stack": "Hidden behind collapsed toggle"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-rate-limit",
+            "reason": "两者都是 API 调用失败时的可恢复异常界面",
+            "focus": "限流 429 是暂时性配额拥塞，核心在精确倒计时冷却与防连点自动退避重试；500 崩溃兜底是服务端或组件异常，核心在局部隔离防白屏与可复制 Trace ID 报障。"
+          },
+          {
+            "target_id": "ui-err-404-recovery",
+            "reason": "两者都是常规用户会遭遇的经典 HTTP 异常页面",
+            "focus": "404 是客户端地址失效或已归档（可引导搜索自救）；500 是系统自身故障（需局部隔离、提供 Trace ID 报障并支持刷新重试）。"
+          },
+          {
+            "target_id": "ui-edg-copy-feedback",
+            "reason": "两者在故障诊断场景下紧密配合",
+            "focus": "500 崩溃兜底卡负责隔离局部错误并暴露 Trace ID；剪贴板复制微反馈控件让用户一键拷走 Trace ID 时立刻在原位看到绿勾确认。"
+          }
+        ],
+        "pairs_with": [
+          "ui-err-maintenance-banner",
+          "ui-edg-copy-feedback",
+          "ui-err-404-recovery"
+        ]
+      }
+    },
+    {
+      "id": "ui-edg-zero-vs-empty",
+      "name": "首次无数据 vs 筛选零结果双态",
+      "aliases": [
+        "First-Use Empty vs Filtered Zero-Results",
+        "Dual Empty-State Pattern"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "content-stress",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "极端内容与国际化边界"
+      ],
+      "summary": "明确区分“这个工作区从没创建过任何数据（First-Use）”与“有数据但当前搜索/筛选条件太严没命中（Zero-Results）”两种截然不同的状态，并给出完全不同的下一步主按钮。",
+      "distinguishing_features": [
+        "首次无数据态：引导价值与冷启动（“创建第一个项目 / 从模板导入”），配轻量结构示例",
+        "筛选零结果态：回显当前命中 0 条的关键词/芯片，主按钮固定为“清空筛选条件”，绝不误导用户重复新建",
+        "文案精炼直接，一眼消除“我原来的数据是不是丢了？”的恐慌"
+      ],
+      "production_use_cases": [
+        "CRM、任务列表、报表库与知识库的检索/列表视图",
+        "电商搜索无匹配商品时的放宽条件引导",
+        "新用户首登与老用户日常筛选共存的所有 SaaS 表格"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-edg-zero-vs-empty",
+      "ai_invocation": {
+        "prompt": "Build a Dual Empty-State comparison component: Left/Mode A for First-Use (no records exist yet → 'Create first item' + 'Use template' CTA), Right/Mode B for Filtered Zero-Results (records exist but filters match 0 → shows active query badge + 'Clear all filters' primary CTA).",
+        "negative_guardrails": "禁止在搜索返回 0 条时仍展示“欢迎使用！快创建你的第一个项目吧”——这会让老用户误以为历史数据被清空。",
+        "parameters": {
+          "mode_a": "First-use → Create / Import",
+          "mode_b": "Zero-results → Clear filters",
+          "anxiety_fix": "Reassure data still exists"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-inter-empty-state",
+            "reason": "两者都展示在数据列表没有任何可渲染行的时候",
+            "focus": "常规空状态是通用的单个空白引导；首次无数据 vs 筛选零结果双态严格区分“从未创建数据”与“筛选条件过严”，防止老用户误以为数据丢失。"
+          },
+          {
+            "target_id": "ui-grw-template-gallery",
+            "reason": "两者都在用户面对空白工作区时提供前进路径",
+            "focus": "首次无数据态先解释为何为空并给核心入口；模板库选择器则用可视化模板网格消除“面对白纸不知如何搭骨架”的创作阻力。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-empty-state",
+          "ui-inp-filter-builder",
+          "ui-grw-template-gallery"
+        ]
+      }
+    },
+    {
+      "id": "ui-edg-text-truncation",
+      "name": "超长文本截断与展开兜底",
+      "aliases": [
+        "Overflow Truncation & Expand Pattern",
+        "Line-Clamp & Ellipsis Strategy"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "content-stress",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "极端内容与国际化边界"
+      ],
+      "summary": "针对不可控的用户输入（无空格长 URL、德语长复合词、超长文件/项目名）提供系统级防撑破策略：单行截断配 Hover 完整气泡、多行 `line-clamp` 配“展开/收起”开关，以及 `min-width: 0` 弹性保护。",
+      "distinguishing_features": [
+        "表格窄列与标题行采用单行省略（`text-overflow: ellipsis`）并配合悬停气泡显示完整文本",
+        "长描述/评论默认限制 3 行（`line-clamp: 3`），仅在确实溢出时渲染“展开全文”按钮",
+        "遇到超长 hash/URL 使用 `overflow-wrap: anywhere` 或中间省略（`prefix…suffix.pdf`），保留关键后缀名"
+      ],
+      "production_use_cases": [
+        "文件管理器、云盘附件列表与日志 ID 表格",
+        "多语言 SaaS 卡片标题与导航侧栏适配",
+        "评论流、AI 摘要卡片与工单列表"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-edg-text-truncation",
+      "ai_invocation": {
+        "prompt": "Build an Overflow Truncation & Expand stress-test pattern demonstrating: (1) Flex child with min-width:0 single-line ellipsis + tooltip, (2) Middle-ellipsis filename preserving extension ('very-long-report-…-v4.pdf'), and (3) 3-line clamped paragraph with conditional 'Show more / less' toggle.",
+        "negative_guardrails": "禁止让超长无空格文件名或德语单词把整个 Flex/Grid 卡片横向撑爆导致右侧按钮被挤出屏幕；文件名尽量保留扩展名。",
+        "parameters": {
+          "single_line": "min-width:0 + ellipsis + tooltip",
+          "filename": "Middle ellipsis keeping ext",
+          "multiline": "line-clamp:3 + Show more"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-edg-font-scale",
+            "reason": "两者都围绕极端文本长度与布局防溢出展开",
+            "focus": "超长文本截断用省略号、中间省略和 line-clamp 消化不可控的异常长字符串；200% 字号缩放确保在用户主动放大全局字号时容器弹性增高换行而不裁切。"
+          },
+          {
+            "target_id": "ui-edg-rtl-bidi",
+            "reason": "两者都属于国际化（i18n）与多语言排版边界",
+            "focus": "超长截断解决德语长词/长 URL 撑爆卡片宽度的问题；RTL 镜像与双向混排解决阿拉伯语/中英数混排时的方向翻转与括号错位问题。"
+          }
+        ],
+        "pairs_with": [
+          "ui-comp-data-table",
+          "ui-edg-rtl-bidi",
+          "ui-edg-font-scale"
+        ]
+      }
+    },
+    {
+      "id": "ui-edg-rtl-bidi",
+      "name": "RTL 镜像与双向混排布局",
+      "aliases": [
+        "RTL Mirroring & Bidi Text Layout",
+        "Logical CSS Properties Pattern"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "content-stress",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "极端内容与国际化边界"
+      ],
+      "summary": "面向阿拉伯语、希伯来语等右到左（RTL）语言及中英混排场景的国际化布局模式：全面采用 CSS 逻辑属性（`margin-inline-start` / `border-inline-end`），确保侧栏、箭头与对齐自然镜像，而数字、邮箱与代码片段保持 LTR 正确可读。",
+      "distinguishing_features": [
+        "导航方向、前进/返回箭头、进度条填充方向与图标间距在 `dir='rtl'` 下对称翻转",
+        "通过 `<bdi>` 与 `dir='ltr'` 隔离版本号、金额、手机号与网址，防止括号错位或字符倒序",
+        "完全避免硬编码 `left/right`、`ml-`/`mr-`，一套 CSS 同时支撑全球多语言站点"
+      ],
+      "production_use_cases": [
+        "面向中东/全球市场的国际化 SaaS 与电商应用",
+        "多语言知识库、客服工单与文档阅读器",
+        "含大量英文/代码/数学公式混排的中文界面"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "system_shell",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-edg-rtl-bidi",
+      "ai_invocation": {
+        "prompt": "Build an RTL Mirroring & Bidi layout comparison showing side-by-side LTR vs dir='rtl' mirroring using logical CSS properties (inline-start/inline-end), flipped directional chevrons, and <bdi dir='ltr'> isolation keeping numbers, emails, and code snippets readable.",
+        "negative_guardrails": "禁止在国际化界面中硬编码 `text-align: left`、`padding-left` 或把播放键/时钟/品牌 Logo 错误镜像翻转。",
+        "parameters": {
+          "css": "Logical properties (inline-start/end)",
+          "bidi": "<bdi dir='ltr'> for code/IDs/URLs",
+          "icons": "Flip directional arrows only"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-edg-text-truncation",
+            "reason": "两者都属于国际化（i18n）与多语言排版边界",
+            "focus": "超长截断解决德语长词/长 URL 撑爆卡片宽度的问题；RTL 镜像与双向混排解决阿拉伯语/中英数混排时的方向翻转与括号错位问题。"
+          },
+          {
+            "target_id": "ui-med-focus-skip-a11y",
+            "reason": "两者都是全球化与全人群包容性（Inclusive UI）的底层支撑",
+            "focus": "RTL 与双向混排面向不同书写方向语言用户的视觉与阅读秩序；焦点环与跳过导航面向全键盘与读屏用户的可操作性。"
+          }
+        ],
+        "pairs_with": [
+          "ui-edg-text-truncation",
+          "ui-edg-font-scale",
+          "ui-med-focus-skip-a11y"
+        ]
+      }
+    },
+    {
+      "id": "ui-edg-font-scale",
+      "name": "200% 字号缩放防溢布局",
+      "aliases": [
+        "200% Text-Resize Resilience",
+        "Fluid Dynamic Type Pattern"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "content-stress",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "极端内容与国际化边界"
+      ],
+      "summary": "遵循 WCAG 1.4.4 要求，当用户在浏览器或系统中将字号放大到 150%–200% 时，按钮、卡片、导航栏仍能优雅换行与弹性增高，绝不发生文字裁切、重叠或按钮飞出容器。",
+      "distinguishing_features": [
+        "全面使用 `rem` / `em` 与 `min-height` 替代写死的像素高度（如 `height: 36px; overflow: hidden`）",
+        "横向按钮组与工具栏配置 `flex-wrap: wrap`，字号变大时自动折行而非相互挤压重叠",
+        "关键金额与徽章保持充足内边距和行高比例，确保中文与英文混排在 200% 缩放下依然清晰"
+      ],
+      "production_use_cases": [
+        "需满足 WCAG AA 无障碍合规的企业与政务 Web 产品",
+        "面向中老年群体的医疗、金融与社区服务 App",
+        "支持系统 Dynamic Type 字号调节的移动端应用"
+      ],
+      "facets": {
+        "density": "spacious",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "system_shell",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-edg-font-scale",
+      "ai_invocation": {
+        "prompt": "Build a 200% Text-Resize Resilience specimen comparing 100% vs 180% root font-size on the same card component: uses rem units, min-height instead of fixed pixel height, and flex-wrap on button groups so text wraps cleanly with zero clipping or overlap.",
+        "negative_guardrails": "禁止对含文字的卡片或按钮写死固定 `height` 加 `overflow: hidden`，也禁止用 `user-scalable=no` 锁死用户缩放。",
+        "parameters": {
+          "units": "rem/em + min-height",
+          "wrap": "flex-wrap on actions/tags",
+          "wcag": "WCAG 1.4.4 (200% text resize)"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-edg-text-truncation",
+            "reason": "两者都围绕极端文本长度与布局防溢出展开",
+            "focus": "超长文本截断用省略号、中间省略和 line-clamp 消化不可控的异常长字符串；200% 字号缩放确保在用户主动放大全局字号时容器弹性增高换行而不裁切。"
+          },
+          {
+            "target_id": "ui-style-high-contrast-a11y",
+            "reason": "两者都服务于 WCAG 无障碍合规标准",
+            "focus": "高对比无障碍风格是一整套视觉色彩与描边规范（≥7:1 对比度）；200% 字号缩放防溢是可套用在任意风格上的弹性布局机制（rem + min-height）。"
+          }
+        ],
+        "pairs_with": [
+          "ui-med-focus-skip-a11y",
+          "ui-style-high-contrast-a11y",
+          "ui-edg-text-truncation"
+        ]
+      }
+    },
+    {
+      "id": "ui-edg-image-fallback",
+      "name": "破图占位与首字母头像兜底",
+      "aliases": [
+        "Graceful Media & Avatar Fallback",
+        "Broken-Image Resilience"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "content-stress",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "极端内容与国际化边界"
+      ],
+      "summary": "当外链图片 404、加载超时或用户尚未上传头像时，绝不暴露难看的浏览器默认裂开小图标，而是平滑切换为等比占位框、基于姓名哈希生成的稳定首字母色块头像与可选重试按钮。",
+      "distinguishing_features": [
+        "严格锁定容器 `aspect-ratio`，保证图片慢加载或加载失败时布局零抖动（CLS = 0）",
+        "头像采用“真实照片 → 姓名首字母确定性色块 → 通用轮廓图标”三级降级链，多人列表色彩自然区分",
+        "内容图破图时提供极简图标 + 简短提示 + 轻点重试，保持与周围卡片统一的边框美学"
+      ],
+      "production_use_cases": [
+        "社交动态、成员列表、头像栈与用户资料卡",
+        "电商商品流、新闻封面与第三方外链书签预览",
+        "AI 图生图结果加载失败或审查拦截时的体面占位"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-edg-image-fallback",
+      "ai_invocation": {
+        "prompt": "Build a Graceful Media & Avatar Fallback specimen demonstrating the 3-tier fallback chain: Photo → Deterministic hashed-color initials avatar → Neutral user silhouette, plus a fixed aspect-ratio broken-image card placeholder with subtle icon and Retry action (zero CLS).",
+        "negative_guardrails": "禁止让浏览器原生裂图 icon 与生硬 alt 文本直接撑破卡片高度；同一用户的首字母头像背景色必须确定且稳定。",
+        "parameters": {
+          "ratio": "Locked aspect-ratio (CLS 0)",
+          "avatar_chain": "Photo → Initials → Icon",
+          "media_fallback": "Muted frame + Retry"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-inter-skeleton-shimmer",
+            "reason": "两者都是为了避免图片加载过程中的突兀视觉体验",
+            "focus": "骨架屏微光用在“数据仍在加载中”的等待阶段；破图与首字母头像兜底用在“加载已失败或本就无图”的稳定降级态，并锁定比例防抖动。"
+          },
+          {
+            "target_id": "ui-col-live-presence",
+            "reason": "两者都依赖清晰且高辨识度的用户头像表现",
+            "focus": "实时在线头像关注叠放上限、活跃色环与跟随视角；破图与头像兜底关注照片缺失时的“照片 → 确定色首字母 → 轮廓图标”三级平滑降级。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-skeleton-shimmer",
+          "ui-col-live-presence",
+          "ui-med-lightbox-zoom"
+        ]
+      }
+    },
+    {
+      "id": "ui-edg-undo-history",
+      "name": "多步撤销重做历史栈",
+      "aliases": [
+        "Undo/Redo History Stack",
+        "Multi-Step Command Revert"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "content-stress",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "极端内容与国际化边界"
+      ],
+      "summary": "超越单次 Toast “撤销”的编辑器级时间胶囊：在工具栏呈现可点击的 `↶ / ↷` 按钮与快捷键提示（`⌘Z / ⌘⇧Z`），并可展开近期操作步列表实现一键回退到指定一步。",
+      "distinguishing_features": [
+        "空栈时清晰置灰 `↶` 或 `↷` 防止无效点击；悬停按钮直接显示“撤销：移动卡片”等具体动作名",
+        "将高频微操作（如连续打字或连续拖拽像素）自动合并为有意义的语义快照，避免按 50 次 `⌘Z`",
+        "展开历史下拉可一目了然看到当前游标位置与前后数步操作，支持非破坏性来回试错"
+      ],
+      "production_use_cases": [
+        "白板画布、图形/UI 设计器与演示文稿编辑器",
+        "复杂表格批量改写、低代码流程编排与视频时间轴",
+        "AI 文档改写多轮迭代后的安全回退机制"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "web_desktop",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-edg-undo-history",
+      "ai_invocation": {
+        "prompt": "Build an Undo/Redo History Stack toolbar control: paired Undo (⌘Z) / Redo (⌘⇧Z) buttons with disabled empty-stack states, descriptive action labels ('Undo: Resize card'), and an optional dropdown listing the recent 5–6 command steps with the active cursor highlighted.",
+        "negative_guardrails": "禁止把连续键盘输入逐字符塞满撤销栈导致一次撤销只删一个字母；无可用历史时按钮应明确 disabled。",
+        "parameters": {
+          "shortcuts": "⌘Z / ⌘⇧Z (Ctrl+Z / Ctrl+Y)",
+          "coalescing": "Group rapid edits into steps",
+          "cursor": "Visual active history pointer"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-inter-toast-undo",
+            "reason": "两者都允许用户反悔并撤回刚刚执行的误操作",
+            "focus": "Toast 撤销仅覆盖 3–5 秒内最后一次删除/归档；多步撤销重做历史栈是编辑器级时间轴，支持连续 `⌘Z / ⌘⇧Z` 与历史步骤游标跳转。"
+          },
+          {
+            "target_id": "ui-col-audit-activity",
+            "reason": "两者都按顺序记录了系统或用户的历史操作步骤",
+            "focus": "撤销重做历史栈服务于单人当前编辑会话的即时高频回退；合规审计日志与版本历史抽屉服务于跨日跨人的安全留痕与里程碑快照恢复。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-toast-undo",
+          "ui-col-audit-activity",
+          "ui-layout-canvas-inspector"
+        ]
+      }
+    },
+    {
+      "id": "ui-edg-copy-feedback",
+      "name": "剪贴板复制微反馈控件",
+      "aliases": [
+        "Copy-to-Clipboard Micro-Feedback",
+        "Inline Copied State"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "content-stress",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "极端内容与国际化边界"
+      ],
+      "summary": "高频出现在代码块、API Key、命令行与分享链接上的轻量微交互：点击瞬间图标原地变形为 `✓ 已复制`（绿色保持 1.6s 后平滑还原），同时在非 HTTPS 或权限受限环境优雅降级为选中文本提示。",
+      "distinguishing_features": [
+        "就地替换图标和文案比把反馈弹到屏幕远角 Toast 更符合用户当下视线焦点",
+        "固定按钮最小宽度（`min-width`）防止从 `Copy` 变成 `Copied ✓` 时整行文字左右抖动",
+        "同步通过 `aria-live='polite'` 轻声通知读屏软件，且在失败时自动全选文本引导手动 `⌘C`"
+      ],
+      "production_use_cases": [
+        "技术文档代码块、CLI 安装命令与 SQL 结果导出",
+        "分享链接、邀请码、Trace ID 与 API Token 复制按钮",
+        "AI 对话结果与 Prompt 模板的一键复制动作"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-edg-copy-feedback",
+      "ai_invocation": {
+        "prompt": "Build a Copy-to-Clipboard Micro-Feedback button inside a code/token bar: fixed min-width to prevent layout shift, transitions smoothly from Copy icon → green '✓ Copied' state for 1600ms before resetting, announces via aria-live='polite', and falls back to selecting text if clipboard API fails.",
+        "negative_guardrails": "禁止复制成功后毫无视觉变化，也不应因为文案变长导致周围按钮或图标发生左右跳动。",
+        "parameters": {
+          "duration": "1.5–2s green check state",
+          "cls_fix": "Fixed min-width on button",
+          "fallback": "Select text + manual ⌘C hint"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-500-trace",
+            "reason": "两者在故障诊断场景下紧密配合",
+            "focus": "500 崩溃兜底卡负责隔离局部错误并暴露 Trace ID；剪贴板复制微反馈控件让用户一键拷走 Trace ID 时立刻在原位看到绿勾确认。"
+          },
+          {
+            "target_id": "ui-inter-toast-undo",
+            "reason": "两者都负责向用户回报一次轻量操作已完成",
+            "focus": "Toast 适合需要跨位置提示或带“撤销”按钮的操作；剪贴板复制微反馈紧贴按钮原位把图标变成 `✓ 已复制`，更贴合当前视线焦点且不抖动。"
+          },
+          {
+            "target_id": "ui-bil-referral-modal",
+            "reason": "两者在推荐裂变场景下高度联动",
+            "focus": "推荐有礼弹窗承载 Give/Get 对称激励规则、专属短链与奖励统计；剪贴板复制微反馈确保用户点击复制链接时立刻收到原位确认。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inp-otp-secret",
+          "ui-err-500-trace",
+          "ui-inter-toast-undo"
+        ]
+      }
+    },
+    {
+      "id": "ui-edg-stale-data",
+      "name": "过期缓存提示与重验角标",
+      "aliases": [
+        "Stale-While-Revalidate Badge",
+        "Data Freshness Indicator"
+      ],
+      "entity_type": "resilience_edge",
+      "dimension": "resilience-edge",
+      "branch": "content-stress",
+      "taxonomy_path": [
+        "异常、边界与韧性状态",
+        "极端内容与国际化边界"
+      ],
+      "summary": "在分析看板、行情页与离线优先应用中明确标示当前数字的“新鲜度”（如“数据更新于 12 分钟前 · 正在后台刷新”），并在网络慢或缓存过旧时提供手动强制重验按钮，杜绝拿着旧数做错误决策。",
+      "distinguishing_features": [
+        "平时以低调等宽微角标呈现绝对/相对更新时间，超阈值（如 >30m）自动切换柔和琥珀提示",
+        "后台静默重验（Revalidate）时只旋转极小刷新图标，不清空或用全屏骨架屏覆盖已有可读数据",
+        "点击角标即可手动强制拉取最新快照，满足金融、运维、BI 对数据时效性的严格信任要求"
+      ],
+      "production_use_cases": [
+        "BI 经营看板、监控告警屏与实时库存/订单页",
+        "Local-First 笔记/CRM 工具的跨设备同步状态条",
+        "电商价格、汇率与航班状态缓存展示"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-edg-stale-data",
+      "ai_invocation": {
+        "prompt": "Build a Data Freshness / Stale-While-Revalidate indicator badge: compact pill showing 'Updated 14m ago' with a subtle amber tint when stale, spinning inline refresh icon during silent background fetch (keeping existing numbers visible), and click-to-revalidate manual trigger.",
+        "negative_guardrails": "禁止在后台例行刷新时清空用户正在阅读的表格数据并重播整屏骨架屏；过期数小时的业务数据不可伪装成“实时”。",
+        "parameters": {
+          "freshness": "Timestamp + stale amber threshold",
+          "behavior": "Keep data visible while refetching",
+          "action": "Click pill to force refresh"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-maintenance-banner",
+            "reason": "两者都在后台服务异常或延迟时诚实提示用户",
+            "focus": "维护降级横幅通报服务整体故障范围与 ETA；过期缓存角标贴在具体指标/列表旁标示当前读取的是多久前的快照，并支持手动强刷。"
+          },
+          {
+            "target_id": "ui-inter-offline-sync-banner",
+            "reason": "两者都诚实告知用户当前视图与远端服务器存在同步差",
+            "focus": "离线同步横幅出现在完全断网期间，提示本地修改待上传；过期缓存角标贴在数据/图表旁提示“数据停留在 N 分钟前”，支持不刷新清屏的后台重验。"
+          },
+          {
+            "target_id": "ui-comp-kpi-stat-card",
+            "reason": "两者常搭配出现在经营看板与实时监控界面",
+            "focus": "KPI 统计卡负责展示当前核心数字与涨跌趋势；过期缓存角标贴在其旁或页头标明数据新鲜度与上次更新时间戳。"
+          }
+        ],
+        "pairs_with": [
+          "ui-layout-dashboard-grid",
+          "ui-inter-offline-sync-banner",
+          "ui-comp-kpi-stat-card"
+        ]
+      }
+    },
+    {
+      "id": "ui-grw-onboarding-checklist",
+      "name": "渐进式冷启动任务清单卡",
+      "aliases": [
+        "Onboarding Activation Checklist",
+        "Getting-Started Progress Card"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "onboarding-activation",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "冷启动与价值激活"
+      ],
+      "summary": "新用户首次进入工作台时驻留在侧栏或角落的可折叠激活清单（3–5 个关键起步动作 + 进度条），用划掉已完成的成就感引导用户抵达首次核心价值（Aha Moment），并随时允许折叠隐藏。",
+      "distinguishing_features": [
+        "严格控制在 3–5 步高价值里程碑（如“创建首个项目 / 连接数据源 / 邀请 1 位成员”），可预勾选 1 步（如“创建账号”）降低启动阻力",
+        "每一步点击直达对应真实功能页并自动检测完成状态，全部完成后呈现轻量庆祝并自动收起",
+        "支持最小化为底角进度小胶囊（`2/4`）或彻底“跳过引导”，绝不强迫老手一直看着"
+      ],
+      "production_use_cases": [
+        "PLG SaaS 产品新注册用户的首周激活路径",
+        "开发者平台（创建 API Key → 跑通首个请求）上手清单",
+        "AI 工作区首次引导用户挂载知识库与运行示例任务"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-grw-onboarding-checklist",
+      "ai_invocation": {
+        "prompt": "Build a collapsible Onboarding Activation Checklist card: progress bar header ('2 of 4 complete'), 4 crisp actionable rows with checkmarks (1 pre-completed for momentum), estimated time tags ('1 min'), click-to-jump links, and a discreet 'Minimize / Dismiss' control.",
+        "negative_guardrails": "禁止塞入 12 个繁琐杂项变成考卷；禁止隐藏关闭/跳过按钮强制新用户走完所有步骤才能正常使用。",
+        "parameters": {
+          "steps": "3–5 high-value milestones",
+          "momentum": "Pre-check 1 easy step",
+          "dismiss": "Minimize pill or Dismiss"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-inter-coachmark-tour",
+            "reason": "两者都是引导新用户上手产品的经典冷启动模式",
+            "focus": "聚光灯新手引导是强顺序逐步遮罩气泡，易打断探索；渐进式冷启动清单卡驻留角落异步记录 3–5 个里程碑，用户可自由按自己节奏完成。"
+          },
+          {
+            "target_id": "ui-grw-account-setup",
+            "reason": "两者共同组成新用户从注册到激活的两段衔接",
+            "focus": "角色偏好初始化向导发生在使用前（2–3 步单屏点选配置环境）；冷启动任务清单发生在使用中（侧栏持续跟踪关键起步动作完成度）。"
+          },
+          {
+            "target_id": "ui-grw-whats-new",
+            "reason": "两者都以轻量浮层或角落卡向用户传达产品功能价值",
+            "focus": "冷启动任务清单引导新用户完成核心上手步骤；版本更新日志浮窗面向老用户按时间呈现近期新特性与改进亮点。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-coachmark-tour",
+          "ui-grw-template-gallery",
+          "ui-grw-account-setup"
+        ]
+      }
+    },
+    {
+      "id": "ui-grw-template-gallery",
+      "name": "空白启动模板库选择器",
+      "aliases": [
+        "Starter Template Gallery",
+        "Quick-Start Picker Modal"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "onboarding-activation",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "冷启动与价值激活"
+      ],
+      "summary": "在用户新建项目、文档、看板或自动化流时，用带分类筛选与预览缩略图的精选模板库消除“面对白纸不知从何下手”的恐惧，让用户 1 次点击获得可直接改造的优质骨架。",
+      "distinguishing_features": [
+        "首项固定提供“从空白开始”，紧随 5–8 个覆盖主流场景的高频模板缩略卡并支持行业/用途标签过滤",
+        "每张模板卡清楚标明包含结构（如“3 列看板 · 含示例任务”）与预期上手时长",
+        "点击支持先快速预览内部结构，再点“使用此模板”零成本克隆到个人工作区"
+      ],
+      "production_use_cases": [
+        "Notion / Airtable / Linear / Figma 的新建文档与项目入口",
+        "AI Agent、自动化工作流与 Prompt 模板商店",
+        "演示文稿、简历与营销落地页编辑器起步页"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "contextual",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-grw-template-gallery",
+      "ai_invocation": {
+        "prompt": "Build a Starter Template Gallery picker: category filter pills, 'Start from blank' first card followed by a clean grid of visual template preview cards with title, concise use-case tag, and hover 'Preview / Use template' actions.",
+        "negative_guardrails": "禁止一上来堆砌 50 张毫无分类和预览图的文字框；必须始终保留明显的“从空白开始”选项。",
+        "parameters": {
+          "first_card": "Always include Blank option",
+          "filters": "Role / Use-case chips",
+          "cta": "Preview + 1-click Use"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-edg-zero-vs-empty",
+            "reason": "两者都在用户面对空白工作区时提供前进路径",
+            "focus": "首次无数据态先解释为何为空并给核心入口；模板库选择器则用可视化模板网格消除“面对白纸不知如何搭骨架”的创作阻力。"
+          },
+          {
+            "target_id": "ui-layout-bento-grid",
+            "reason": "两者在视觉呈现上都常采用规整多列卡片网格",
+            "focus": "便当盒网格是通用内容/特性展示布局；空白启动模板库是交互式新建入口，首项固定“从空白开始”，强调按场景筛选与一键克隆。"
+          }
+        ],
+        "pairs_with": [
+          "ui-edg-zero-vs-empty",
+          "ui-grw-onboarding-checklist",
+          "ui-layout-bento-grid"
+        ]
+      }
+    },
+    {
+      "id": "ui-grw-account-setup",
+      "name": "角色偏好分步初始化向导",
+      "aliases": [
+        "Role & Preference Setup Wizard",
+        "Personalized Onboarding Flow"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "onboarding-activation",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "冷启动与价值激活"
+      ],
+      "summary": "注册后的轻量 2–3 步个性化问卷壳层（选择角色、团队规模、首要目标），用于动态裁剪默认模板与界面视图；每步保持单屏单问、大卡点选与清晰进度条。",
+      "distinguishing_features": [
+        "采用视觉化大选项卡片（图标 + 短标题）替代枯燥的下拉表单，单手或键盘均可秒选",
+        "顶部细进度条配合“返回上一步”与“跳过，直接进入”，严守 30 秒内完成黄金法则",
+        "右侧或底部可实时微预览“已为你定制：研发团队看板 + API 模板”，让用户感知填了真有用"
+      ],
+      "production_use_cases": [
+        "多角色通用 SaaS 平台首次进入工作区配置",
+        "教育、健身与 AI 写作助手的个性化目标设定",
+        "新建组织/工作区的命名、域名与默认模块勾选"
+      ],
+      "facets": {
+        "density": "spacious",
+        "platform": "responsive",
+        "interruption": "modal_focus",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-grw-account-setup",
+      "ai_invocation": {
+        "prompt": "Build a clean 3-step Role & Preference Setup Wizard: slim top progress bar, single focused question per screen, selectable visual option cards (icon + concise label), clear 'Back' and 'Skip for now' exits, and a live badge showing how the workspace will be tailored.",
+        "negative_guardrails": "禁止把注册初始化拉长成 8 步强制填公司税号、电话与来源的审讯表；每步应支持跳过。",
+        "parameters": {
+          "length": "Max 2–3 focused steps",
+          "inputs": "Large visual choice cards",
+          "skip": "Always allow Skip to app"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-grw-onboarding-checklist",
+            "reason": "两者共同组成新用户从注册到激活的两段衔接",
+            "focus": "角色偏好初始化向导发生在使用前（2–3 步单屏点选配置环境）；冷启动任务清单发生在使用中（侧栏持续跟踪关键起步动作完成度）。"
+          },
+          {
+            "target_id": "ui-nav-stepper-wizard",
+            "reason": "两者都把复杂流程拆成 2–4 个有明确进度条的步骤",
+            "focus": "通用分步向导用于交易、部署等不可随意跳过的严格事务；角色偏好初始化向导面向冷启动个性化，必须允许随时“跳过，直接进入”。"
+          }
+        ],
+        "pairs_with": [
+          "ui-nav-stepper-wizard",
+          "ui-grw-onboarding-checklist",
+          "ui-grw-invite-team"
+        ]
+      }
+    },
+    {
+      "id": "ui-grw-import-mapper",
+      "name": "CSV 表格列映射导入向导",
+      "aliases": [
+        "CSV Column-Mapping Importer",
+        "Smart Data Import Wizard"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "onboarding-activation",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "冷启动与价值激活"
+      ],
+      "summary": "帮用户把现有 Excel / CSV 数据无痛迁移进新系统的关键激活界面：上传后自动识别表头并推荐字段映射关系，实时预览前 3 行转换结果与校验异常行，确认后再正式入库。",
+      "distinguishing_features": [
+        "左右成对展示“CSV 源列名 → 目标系统字段下拉”，自动模糊匹配常用名（如 `E-mail` → `Email`）并允许忽略不需要的列",
+        "右侧或下方即时呈现 2–3 行数据样本与类型校验徽章（绿色有效 / 红色格式待修）",
+        "提交后衔接“仅重试失败行”能力，彻底消除老系统数据搬家时的试错恐惧"
+      ],
+      "production_use_cases": [
+        "CRM 客户导入、项目管理工具迁移（Jira/Trello CSV）",
+        "财务/电商商品批量上架与用户名单导入",
+        "数据分析工具上传本地表格建库"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "web_desktop",
+        "interruption": "modal_focus",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-grw-import-mapper",
+      "ai_invocation": {
+        "prompt": "Build a CSV Column-Mapping Importer step: source-column to destination-field dropdown mapping rows with auto-matched badges, sample data preview column, 'Ignore column' toggle, validation summary ('248 valid · 2 warnings'), and 'Import Rows' CTA.",
+        "negative_guardrails": "禁止要求用户必须把 CSV 表头手工改成完全一致的英文字段名否则直接报错拒绝导入。",
+        "parameters": {
+          "auto_match": "Fuzzy header mapping",
+          "preview": "2–3 sample rows per column",
+          "validation": "Flag invalid rows before commit"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-partial-failure",
+            "reason": "两者都频繁出现在大规模 CSV / 表格数据迁移流程中",
+            "focus": "列映射导入向导在数据入库前做字段匹配与预检；部分失败重试面板在真正提交执行后精准回收错误行并提供失败明细导出。"
+          },
+          {
+            "target_id": "ui-comp-file-dropzone",
+            "reason": "两者都是把外部文件带入系统的入口组件",
+            "focus": "文件拖放上传区负责选文件与传输进度；CSV 列映射导入向导在此基础上增加表头智能匹配、目标字段下拉、样本预览与异常预检。"
+          }
+        ],
+        "pairs_with": [
+          "ui-comp-file-dropzone",
+          "ui-err-partial-failure",
+          "ui-nav-stepper-wizard"
+        ]
+      }
+    },
+    {
+      "id": "ui-grw-trial-banner",
+      "name": "试用期倒计时与进度横幅",
+      "aliases": [
+        "Trial Countdown & Status Banner",
+        "Subtle Upgrade Nudge Strip"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "onboarding-activation",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "冷启动与价值激活"
+      ],
+      "summary": "在免费试用期间常驻于顶栏或侧栏底部的克制进度提示：用“剩余 5 天”进度条透明传达时间窗口，并在临近到期时柔和切换色调提醒“绑定方案以保留高级特性”，避免到期突袭锁号。",
+      "distinguishing_features": [
+        "前中期保持平静中性色调；最后 3 天平滑转为琥珀提示色并附带“查看方案”直达入口",
+        "写清试用期结束后会发生什么（如“自动切回免费版，数据安全保留”），消除扣费恐慌",
+        "侧栏紧凑版本与顶栏横条版本皆可无干扰共存，不遮挡核心工作区"
+      ],
+      "production_use_cases": [
+        "14 天免费试用 B2B SaaS 与创意软件工作台",
+        "新发布 AI Pro 功能的限时体验期横幅",
+        "团队席位扩容试用过渡期提醒"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-grw-trial-banner",
+      "ai_invocation": {
+        "prompt": "Build a Trial Countdown Status Banner: slim top or sidebar card showing '5 days left in Pro trial', horizontal progress bar shifting from calm accent to amber in final 3 days, reassuring note ('Auto-reverts to Free · no surprise charge'), and compact 'Choose Plan' button.",
+        "negative_guardrails": "禁止使用恐吓式倒计时闪烁红灯或制造“到期立刻删除全部数据”的虚假紧迫感。",
+        "parameters": {
+          "urgency_shift": "Neutral → Amber at <=3d",
+          "reassurance": "No surprise charge note",
+          "cta": "Choose / Compare Plans"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-col-contextual-paywall",
+            "reason": "两者都用于免费版向付费版的温和商业转化",
+            "focus": "上下文额度升级墙在用户撞到功能/用量门禁时原地弹出；试用期倒计时横幅常驻顶/侧栏提前预告时间窗口，避免到期突袭锁号。"
+          },
+          {
+            "target_id": "ui-err-maintenance-banner",
+            "reason": "两者都是常驻在应用顶部的全局状态横幅",
+            "focus": "服务降级与维护横幅传递系统故障或维护窗口；试用期倒计时横幅传递商业试用进度与到期安抚，提醒用户按需选定方案。"
+          }
+        ],
+        "pairs_with": [
+          "ui-col-contextual-paywall",
+          "ui-bil-plan-matrix",
+          "ui-grw-onboarding-checklist"
+        ]
+      }
+    },
+    {
+      "id": "ui-grw-invite-team",
+      "name": "团队邀请与角色发放流",
+      "aliases": [
+        "Team Invite & Role Dispatch Flow",
+        "Seat Expansion Modal"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "onboarding-activation",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "冷启动与价值激活"
+      ],
+      "summary": "专注协作产品自然裂变与扩容的邀请面板：支持批量粘贴邮箱拆分为令牌胶囊、统一或逐一指定角色，并同步给出“一键复制团队邀请链接”免填邮箱快速拉人。",
+      "distinguishing_features": [
+        "粘贴逗号/换行分隔的多人邮箱自动转化为独立胶囊并即时校验域名合规性",
+        "明确标注付费席位影响（如“新增 2 名可编辑成员将按比例计费，访客免费”），建立价格透明信任",
+        "下方常驻可设有效期/限制企业域名的邀请链接区，适合直接丢进 Slack/飞书群"
+      ],
+      "production_use_cases": [
+        "SaaS 团队协作工具的新人拉新与成员管理页",
+        "初始化向导中的“邀请同事一起用”环节",
+        "项目立项时一次性拉齐产研设核心成员"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "contextual",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-grw-invite-team",
+      "ai_invocation": {
+        "prompt": "Build a Team Invite & Role Dispatch panel: multi-email token input supporting bulk paste, per-invite or batch role selector (Member / Admin / Guest), transparent seat-billing note ('Guests are free'), primary 'Send 3 Invites' button, and bottom 'Copy invite link' shortcut.",
+        "negative_guardrails": "禁止偷偷默认勾选“向通讯录全员发送邀请”或隐藏新增成员会产生多少额外席位费用。",
+        "parameters": {
+          "input": "Bulk paste → email pills",
+          "transparency": "Explicit paid seat vs free guest",
+          "alt_flow": "Copyable domain-scoped link"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-bil-referral-modal",
+            "reason": "两者都涉及邀请外部用户加入产品并复制邀请链接",
+            "focus": "团队邀请流针对同组织协作扩容（关注角色分配与席位费用透明）；推荐有礼弹窗针对跨组织口碑裂变（关注双边 Give/Get 奖励统计）。"
+          },
+          {
+            "target_id": "ui-col-share-permissions",
+            "reason": "两者都支持通过邮箱与链接让他人加入",
+            "focus": "协作分享弹窗授予的是单个文档/项目的访问权限；团队邀请流授予的是整个工作区/组织的成员席位与角色。"
+          }
+        ],
+        "pairs_with": [
+          "ui-comp-token-tag-input",
+          "ui-col-share-permissions",
+          "ui-bil-referral-modal"
+        ]
+      }
+    },
+    {
+      "id": "ui-grw-whats-new",
+      "name": "版本更新日志浮窗",
+      "aliases": [
+        "What's New Changelog Popover",
+        "Product Update Feed"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "onboarding-activation",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "冷启动与价值激活"
+      ],
+      "summary": "挂在顶栏礼盒/微红点图标下的产品更新日志浮窗：以时间倒序展示最近 2–3 条高价值新功能卡片（配小标签 `NEW / IMPROVED` 与 1 句核心收益），让老用户持续感知产品演进而不靠全屏弹窗打扰。",
+      "distinguishing_features": [
+        "未读时仅在触发图标上亮起 6px 小圆点，点击打开后自动消点，克制优雅",
+        "每条日志控制在“标签 + 标题 + 2 行白话收益 + 体验直达链接”，可配极简微缩图",
+        "底部附带“查看全部更新记录 →”链接，保持浮窗本身轻快不臃肿"
+      ],
+      "production_use_cases": [
+        "SaaS 产品新功能发布公告与双周迭代汇总",
+        "开发者工具/IDE 变更日志侧栏与版本速览",
+        "AI 模型能力升级与新模板上线提醒"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "contextual",
+        "complexity": "atomic",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-grw-whats-new",
+      "ai_invocation": {
+        "prompt": "Build a What's New Changelog Popover anchored to a header gift/bell icon with a subtle unread dot: displays 3 concise release cards each with date, semantic tag (NEW / IMPROVED), 1-sentence user benefit, optional 'Try it →' link, and footer 'Full changelog'.",
+        "negative_guardrails": "禁止每次发布一个小补丁就用全屏模态弹窗强行打断用户手头工作；不要把工程 Git Commit 原文直接粘进用户更新日志。",
+        "parameters": {
+          "unread": "Subtle 6px dot (no loud badge)",
+          "items": "2–3 recent highlights",
+          "tone": "User-benefit language"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-comp-activity-timeline",
+            "reason": "两者都按时间倒序展示一串动态记录卡片",
+            "focus": "活动时间线记录的是用户自己的业务或协同进展；版本更新日志浮窗是产品方以轻量红点推送的迭代亮点与新功能直达入口。"
+          },
+          {
+            "target_id": "ui-grw-onboarding-checklist",
+            "reason": "两者都以轻量浮层或角落卡向用户传达产品功能价值",
+            "focus": "冷启动任务清单引导新用户完成核心上手步骤；版本更新日志浮窗面向老用户按时间呈现近期新特性与改进亮点。"
+          },
+          {
+            "target_id": "ui-grw-nps-feedback",
+            "reason": "两者都是产品生命周期中与用户保持轻沟通的非阻断组件",
+            "focus": "版本更新日志是产品方向用户“播报新变化”；NPS 评分与反馈条是用户向产品方“回传满意度与痛点”。"
+          }
+        ],
+        "pairs_with": [
+          "ui-comp-popover-menu",
+          "ui-comp-activity-timeline",
+          "ui-grw-nps-feedback"
+        ]
+      }
+    },
+    {
+      "id": "ui-grw-nps-feedback",
+      "name": "轻量 NPS 评分与反馈条",
+      "aliases": [
+        "In-App NPS & Micro-Feedback Bar",
+        "Contextual Pulse Survey"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "onboarding-activation",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "冷启动与价值激活"
+      ],
+      "summary": "在用户刚刚顺利完成某个关键任务（如成功导出报告、完成部署）后底部滑入的极轻反馈采集条：一行 `0–10` 评分格或 👍/👎，选中后原地展开可选 1 句原因输入框，全程不打断主视图。",
+      "distinguishing_features": [
+        "严格采用非阻断角落浮条，且内置清晰的 `×` 关闭钮与冷却期控制（绝不天天弹）",
+        "两段式低门槛设计：先只需点 1 下数字/大拇指，点击后再温和展开选填文本框",
+        "对高分（9–10）可顺势引导分享或评价，对低分（0–6）立即表达跟进并收下具体痛点"
+      ],
+      "production_use_cases": [
+        "SaaS 季度用户满意度调研与新功能体验打分",
+        "AI 回复质量反馈（👍/👎 + 选择不准确/太啰嗦标签）",
+        "电商订单完成与客服结单后的即时脉搏调研"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-grw-nps-feedback",
+      "ai_invocation": {
+        "prompt": "Build an In-App NPS & Micro-Feedback floating bar pinned bottom-right: concise question ('How likely are you to recommend us?'), crisp 0–10 selectable score pills (or compact thumbs toggle), conditional follow-up text input after click, clear dismiss × button, and instant 'Thanks!' confirmation state.",
+        "negative_guardrails": "禁止在用户遇到报错崩溃或刚打开首屏 3 秒就弹满意度评分弹窗；禁止要求用户先填完 5 道必选题才能提交。",
+        "parameters": {
+          "placement": "Bottom-right non-blocking card",
+          "steps": "1-click score → optional note",
+          "frequency": "Cooldown after dismiss/submit"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-bil-cancel-retention",
+            "reason": "两者都会向用户采集产品评价与改进原因",
+            "focus": "轻量 NPS 反馈条在任务顺利完成后无打扰采集满意度脉搏；取消订阅挽留流在退订关键节点按原因动态推荐暂停或降级方案。"
+          },
+          {
+            "target_id": "ui-grw-whats-new",
+            "reason": "两者都是产品生命周期中与用户保持轻沟通的非阻断组件",
+            "focus": "版本更新日志是产品方向用户“播报新变化”；NPS 评分与反馈条是用户向产品方“回传满意度与痛点”。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-toast-undo",
+          "ui-grw-whats-new",
+          "ui-bil-cancel-retention"
+        ]
+      }
+    },
+    {
+      "id": "ui-bil-checkout-split",
+      "name": "双栏订阅结算与价格摘要",
+      "aliases": [
+        "Split-Column Checkout Summary",
+        "Transparent Order Review"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "billing-retention",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "计费结算与留存闭环"
+      ],
+      "summary": "转化率与信任度最高的经典双栏结算布局：左侧专注填写账单信息与支付方式，右侧常驻吸顶的订单明细卡（套餐、席位、优惠码、税费与应付总额），让每一分钱都清清楚楚。",
+      "distinguishing_features": [
+        "右侧摘要区用等宽数字右对齐逐项拆解“小计 / 年付折扣 / 优惠券 / 税费 / 今日实付”，零隐藏费用",
+        "清晰注明续费周期与取消政策（如“按年扣款 · 随时可一键取消”），大幅降低付款临门犹豫",
+        "主支付按钮直接回显最终金额（如 `Pay $228.00`）并附带安全加密微标识，窄屏自动折叠明细至顶部"
+      ],
+      "production_use_cases": [
+        "SaaS 套餐升级与席位加购结算页（Stripe Checkout 范式）",
+        "电商结账页与数字商品购买收银台",
+        "企业按年合同在线信用卡/对公转账下单页"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "modal_focus",
+        "complexity": "system_shell",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-bil-checkout-split",
+      "ai_invocation": {
+        "prompt": "Build a Split-Column Checkout Summary layout: left column holds clean billing email, promo/tax fields, and payment method form; right sticky summary column displays selected plan, seat count stepper, itemized subtotal/discount/tax/total with tabular-nums, renewal terms note, and 'Pay $228.00' CTA.",
+        "negative_guardrails": "禁止在最后一步才突然叠加未事先告知的强制手续费；付款按钮文案需清晰写出实际扣款金额与周期。",
+        "parameters": {
+          "layout": "Form left / Sticky summary right",
+          "math": "Tabular-nums itemized breakdown",
+          "cta": "Explicit amount on Pay button"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-layout-pricing-tiers",
+            "reason": "两者分别承担 SaaS 商业漏斗中“选档”与“成交”两步",
+            "focus": "多档对比定价页帮用户横向比选哪个套餐适合自己；双栏订阅结算页锁定已选档位，右栏透明拆解税费/折扣/续费周期并完成支付。"
+          },
+          {
+            "target_id": "ui-bil-payment-methods",
+            "reason": "两者都围绕支付卡片与安全扣款信息展开",
+            "focus": "双栏结算页是单次下单收银台（强调实时总价与支付按钮）；支付方式卡包是设置中心长期维护已存卡片、默认扣款卡与临期提醒的资产列表。"
+          }
+        ],
+        "pairs_with": [
+          "ui-layout-pricing-tiers",
+          "ui-bil-payment-methods",
+          "ui-bil-billing-cycle"
+        ]
+      }
+    },
+    {
+      "id": "ui-bil-plan-matrix",
+      "name": "吸顶表头功能对比矩阵",
+      "aliases": [
+        "Sticky-Header Plan Feature Matrix",
+        "Deep Tier Comparison Table"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "billing-retention",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "计费结算与留存闭环"
+      ],
+      "summary": "承接三栏定价卡片下方的深度对比表：将 20–40 项细分权益按“核心能力 / 安全合规 / 支持服务”分组展开，顶部套餐名与升级按钮随滚动吸顶锁定，方便企业采购逐项核对勾稽。",
+      "distinguishing_features": [
+        "套餐名称、价格与 CTA 按钮随纵向滚动保持吸顶（Sticky Header），读到第 30 行仍知对应哪个档位",
+        "清晰使用 `✓`、精确数值配额（`100 GB` / `无限`）与浅灰 `—` 三态编码，并支持“仅看差异项”过滤开关",
+        "推荐档位整列辅以极淡品牌底色贯通，移动端改为单档切换器或首列冻结横滑"
+      ],
+      "production_use_cases": [
+        "B2B SaaS 定价页下半屏详细权益矩阵",
+        "云服务、开发者工具与企业安全版本差异对照",
+        "会员体系权益阶梯总览表"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-bil-plan-matrix",
+      "ai_invocation": {
+        "prompt": "Build a Sticky-Header Plan Feature Matrix table: grouped feature sections (Core, Security, Support), sticky top header keeping tier names/prices/CTAs visible during scroll, crisp checkmarks / numeric limits / em-dash encoding, subtle highlight band on the recommended column, and optional 'Highlight differences' toggle.",
+        "negative_guardrails": "禁止把 30 行权益对比全塞进首屏定价小卡片里导致页面拉长失衡；不要省略吸顶表头让用户滚动后对不上列。",
+        "parameters": {
+          "sticky": "Tier name + price + CTA header",
+          "encoding": "✓ / Exact quota / —",
+          "filter": "Differences-only toggle"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-layout-pricing-tiers",
+            "reason": "两者共同组成定价页上下两屏的信息层级",
+            "focus": "多档定价卡用留白与视觉锚点快速促成初判；吸顶表头功能对比矩阵承接深度采购核对，按模块分组列出数十项细粒度权益与配额。"
+          },
+          {
+            "target_id": "ui-med-responsive-table",
+            "reason": "两者都面临宽屏多列表格在窄屏上的可读性挑战",
+            "focus": "功能对比矩阵聚焦纵向吸顶套餐名与差异高亮；窄屏数据表折叠是通用的响应式重排模式（业务表格转为移动端摘要卡）。"
+          },
+          {
+            "target_id": "ui-bil-billing-cycle",
+            "reason": "两者联动驱动订阅定价页面的实时价格展示",
+            "focus": "月付年付切换器是控制计费周期的全局开关；功能对比矩阵展示各档位的细分权益与具体限额。"
+          }
+        ],
+        "pairs_with": [
+          "ui-layout-pricing-tiers",
+          "ui-bil-billing-cycle",
+          "ui-med-responsive-table"
+        ]
+      }
+    },
+    {
+      "id": "ui-bil-billing-cycle",
+      "name": "月付年付切换与折扣角标",
+      "aliases": [
+        "Monthly/Annual Billing Toggle",
+        "Savings Anchor Switch"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "billing-retention",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "计费结算与留存闭环"
+      ],
+      "summary": "定价页顶部的核心转化杠杆控件：在 `月付 / 年付` 之间平滑切换并醒目附带 `省 20%` 胶囊徽章，同时明确切换后展示的“折合每月单价”与“按年一次实付总额”，做到诚实透明。",
+      "distinguishing_features": [
+        "切换瞬间价格数字采用平滑滚跳或快速交叉淡入，并同步更新下方所有档位的结账参数",
+        "在折合月价旁诚实标注小字“$19/月（按年计费 $228/年）”，防止结算时出现心理落差",
+        "将年付作为清晰可感的省钱高亮态，同时保留一键切回月付的零阻力操控"
+      ],
+      "production_use_cases": [
+        "所有订阅制 SaaS、AI 会员与效率工具定价页",
+        "套餐升级弹窗与结账摘要页中的周期重选",
+        "企业按季/按年续约报价对比组件"
+      ],
+      "facets": {
+        "density": "spacious",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-bil-billing-cycle",
+      "ai_invocation": {
+        "prompt": "Build a Monthly/Annual Billing Cycle toggle switch: pill segmented control with a crisp 'Save 20%' badge on Annual, updating displayed tier prices immediately with honest dual caption ('$19/mo · billed $228/yr') and matching checkout period.",
+        "negative_guardrails": "禁止大字写 `$19/月` 却在结算页毫无预告直接扣 `$228` 而不标明按年计费；折扣百分比必须与实际差价精确一致。",
+        "parameters": {
+          "badge": "Accurate % savings pill",
+          "caption": "Show both /mo & annual total",
+          "motion": "Subtle numeric transition"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-nav-segmented-tabs",
+            "reason": "两者在外观上都是互斥的胶囊分段切换器",
+            "focus": "分段标签栏用于切换同一对象的不同视图（看板/列表）；月付年付切换器是价格杠杆控件，附带省钱折扣角标并同步改写双价文案与结账周期。"
+          },
+          {
+            "target_id": "ui-bil-plan-matrix",
+            "reason": "两者联动驱动订阅定价页面的实时价格展示",
+            "focus": "月付年付切换器是控制计费周期的全局开关；功能对比矩阵展示各档位的细分权益与具体限额。"
+          }
+        ],
+        "pairs_with": [
+          "ui-layout-pricing-tiers",
+          "ui-bil-plan-matrix",
+          "ui-nav-segmented-tabs"
+        ]
+      }
+    },
+    {
+      "id": "ui-bil-invoice-history",
+      "name": "账单发票历史与下载表",
+      "aliases": [
+        "Invoice History & Receipt Table",
+        "Billing Ledger Panel"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "billing-retention",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "计费结算与留存闭环"
+      ],
+      "summary": "设置在账户计费中心的透明对账列表：逐笔记录日期、账单编号、金额、语义状态（已付/待付/失败/已退款），并在行尾提供一键下载 PDF 发票收据与重试扣款入口。",
+      "distinguishing_features": [
+        "金额严格等宽右对齐（`tabular-nums`），状态采用“圆点 + 文字”清晰语义编码",
+        "扣款失败（Past Due）记录自动置顶高亮并提供“更新卡并重付”主动作，防止服务意外停机",
+        "支持按年份筛选、补充公司税号/抬头（Billing Address）以及批量导出报销单据"
+      ],
+      "production_use_cases": [
+        "SaaS 团队设置中心的 Billing / Invoices 账单页",
+        "云服务按月出账明细与财务报销凭证下载",
+        "数字订阅与企业年度采购收据归档"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-bil-invoice-history",
+      "ai_invocation": {
+        "prompt": "Build an Invoice History & Receipt Table: clean rows listing invoice date, monospace invoice ID, right-aligned tabular-nums amount, semantic status badge (Paid / Past due / Refunded), and direct 'PDF ↓' download action (plus 'Retry payment' on failed rows).",
+        "negative_guardrails": "禁止把“已付款”和“扣款失败”做成相同灰色小字；下载发票按钮需能直观看出是 PDF 收据下载。",
+        "parameters": {
+          "columns": "Date · ID · Amount · Status · PDF",
+          "failed_row": "Highlight + Retry payment",
+          "tax_info": "Editable billing/tax ID link"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-bil-payment-methods",
+            "reason": "两者是账户计费中心（Billing Settings）最核心的上下双面板",
+            "focus": "支付方式卡包管理“用哪张卡付”；账单发票历史记录“过去付了多少、是否成功、下载哪张 PDF 收据报销”。"
+          },
+          {
+            "target_id": "ui-comp-data-table",
+            "reason": "两者都以规整多列行结构呈现记录并支持右对齐金额",
+            "focus": "通用交互数据表支持多选、排序、批量操作等复杂管理能力；账单发票历史专为财务对账精简，重点突出失败重付置顶与 PDF 发票直链下载。"
+          }
+        ],
+        "pairs_with": [
+          "ui-comp-data-table",
+          "ui-bil-payment-methods",
+          "ui-layout-settings-split"
+        ]
+      }
+    },
+    {
+      "id": "ui-bil-payment-methods",
+      "name": "支付方式卡包与默认卡",
+      "aliases": [
+        "Payment Method Wallet & Default Card",
+        "Saved Cards Manager"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "billing-retention",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "计费结算与留存闭环"
+      ],
+      "summary": "管理账户已绑定支付方式（信用卡、Apple Pay、对公转账）的卡片清单：清晰标明品牌图标、尾号与过期日期，醒目高亮“默认扣款卡”，并在临期（到期前 30 天）主动提醒更换。",
+      "distinguishing_features": [
+        "仅显示掩码卡号后 4 位（`•••• 4242`）与有效期，配合卡片品牌微标提升识别速度与安全感",
+        "显式标出唯一一张 `Default` 徽章，支持零跳页将备用卡设为默认或删除旧卡（若为唯一默认卡需提示先添新卡）",
+        "卡面即将过期时在有效期旁亮起琥珀 `Expiring soon` 提醒，降低非意愿流失（Involuntary Churn）"
+      ],
+      "production_use_cases": [
+        "订阅制软件计费中心的支付方式维护模块",
+        "电商多地址/多银行卡快捷收银管理",
+        "企业主账户与备用扣款通道管理"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-bil-payment-methods",
+      "ai_invocation": {
+        "prompt": "Build a Payment Method Wallet card list: saved cards displaying brand badge, masked last-4 digits, expiry date (with amber 'Expiring soon' warning if near), explicit 'Default' pill, 'Set default / Remove' actions, and '+ Add payment method' button.",
+        "negative_guardrails": "禁止允许用户直接删除正在支撑活跃订阅的唯一默认卡而不给出补充新卡提示；绝不明文展示完整卡号或 CVV。",
+        "parameters": {
+          "mask": "Brand + •••• 4242 + MM/YY",
+          "expiry_warn": "Amber tag <= 30d to expiry",
+          "guard": "Block deleting sole active card"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-bil-checkout-split",
+            "reason": "两者都围绕支付卡片与安全扣款信息展开",
+            "focus": "双栏结算页是单次下单收银台（强调实时总价与支付按钮）；支付方式卡包是设置中心长期维护已存卡片、默认扣款卡与临期提醒的资产列表。"
+          },
+          {
+            "target_id": "ui-bil-invoice-history",
+            "reason": "两者是账户计费中心（Billing Settings）最核心的上下双面板",
+            "focus": "支付方式卡包管理“用哪张卡付”；账单发票历史记录“过去付了多少、是否成功、下载哪张 PDF 收据报销”。"
+          }
+        ],
+        "pairs_with": [
+          "ui-bil-checkout-split",
+          "ui-bil-invoice-history",
+          "ui-layout-settings-split"
+        ]
+      }
+    },
+    {
+      "id": "ui-bil-usage-meter",
+      "name": "按量计费进度与超额预警卡",
+      "aliases": [
+        "Usage-Based Billing Meter",
+        "Metered Quota Dashboard Card"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "billing-retention",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "计费结算与留存闭环"
+      ],
+      "summary": "面向 AI Token、API 调用、存储空间与流量计费产品的用量透视卡：将多维配额可视化为带预警色阶的水平进度条，明确展示本周期已用、上限、重置日期与按量预估账单。",
+      "distinguishing_features": [
+        "三段语义色阶：正常（品牌蓝 <75%）、逼近上限（琥珀黄 75%–95%）、触顶/超额（警示红 ≥95%）",
+        "清晰注明重置时间（如“12 天后重置 · 2027-01-01”）以及是否开启“超额自动按量扣费 / 触顶硬停”保护",
+        "搭配消费封顶开关（Spending Cap）让开发者安心试用 API，彻底告别天价意外账单恐惧"
+      ],
+      "production_use_cases": [
+        "LLM API 平台、云存储、CDN 与邮件发信服务的用量控制台",
+        "团队协作产品的多席位与自动化执行次数监控",
+        "消费级 AI 工具每月积分/额度余量卡"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "composite",
+        "scenario_fit": "ai_workflow"
+      },
+      "asset_ref": "specimen-ui-bil-usage-meter",
+      "ai_invocation": {
+        "prompt": "Build a Usage-Based Billing Meter card: multiple horizontal quota bars (API calls, Storage, AI Tokens) shifting blue → amber → red near limit, exact tabular-nums 'used / limit' readouts, cycle reset date, estimated overage cost, and a subtle 'Set spending cap' control.",
+        "negative_guardrails": "禁止只画一根光秃秃的百分比条而不写明具体单位、上限数字、以及本月何时清零重置。",
+        "parameters": {
+          "thresholds": "<75% blue · 75-95% amber · >=95% red",
+          "meta": "Exact used/limit + reset date",
+          "safety": "Spending cap / hard-stop link"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-err-rate-limit",
+            "reason": "两者都直接围绕产品调用额度与并发限制展开",
+            "focus": "按量计费进度卡是平时主动查看的周期配额与消费封顶面板；限流 429 倒计时条是瞬间触发频控后弹出的即时恢复提示。"
+          },
+          {
+            "target_id": "ui-col-contextual-paywall",
+            "reason": "两者在按量计费与额度治理中前后衔接",
+            "focus": "按量计费进度卡让用户在日常控制台主动监控多维用量、重置日与消费封顶；上下文额度升级墙在用户真正触顶时就地提示解锁方案。"
+          },
+          {
+            "target_id": "ui-comp-kpi-stat-card",
+            "reason": "两者都常出现在工作台与管理看板顶部呈现核心数字",
+            "focus": "KPI 统计卡侧重结果指标（收入、活人）及环比趋势火花线；按量计费进度卡侧重配额余量、蓝/黄/红预警阈值与周期重置保护。"
+          }
+        ],
+        "pairs_with": [
+          "ui-col-contextual-paywall",
+          "ui-comp-kpi-stat-card",
+          "ui-layout-dashboard-grid"
+        ]
+      }
+    },
+    {
+      "id": "ui-bil-cancel-retention",
+      "name": "取消订阅挽留与暂停流",
+      "aliases": [
+        "Cancel-Subscription Retention Flow",
+        "Ethical Offboarding Modal"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "billing-retention",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "计费结算与留存闭环"
+      ],
+      "summary": "尊重用户自主权的高情商退订流程：先礼貌询问 1 个核心原因，再按原因精准匹配替代方案（如“暂时不用 → 暂停 2 个月”、“太贵 → 切到轻量档/限时折扣”），同时始终保留清晰可见的“确认取消”出口。",
+      "distinguishing_features": [
+        "单选原因列表（暂时不用 / 价格偏高 / 缺少功能 / 迁往竞品），根据选择动态给出 1 张针对性温和挽留卡",
+        "明确告知取消后权益仍有效至当前周期结束（“可使用至 1 月 15 日，数据保留 90 天”），减少焦虑与客诉",
+        "绝不隐藏或伪装真正的取消按钮（避免“罗奇旅馆”暗黑模式），维持品牌长期口碑"
+      ],
+      "production_use_cases": [
+        "SaaS 会员与订阅产品的自助取消管理流程",
+        "流媒体、新闻订阅与云工具的 Pause Subscription 挽留",
+        "企业客户降级席位前的温和原因收集"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "modal_focus",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-bil-cancel-retention",
+      "ai_invocation": {
+        "prompt": "Build an ethical Cancel-Subscription Retention modal: Step 1 asks a single concise reason radio group; Step 2 shows a tailored alternative (e.g., 'Pause for 2 months' or 'Switch to Starter') alongside a clearly visible 'Confirm Cancellation' button and reassuring note ('Access continues until Jan 15').",
+        "negative_guardrails": "禁止强迫用户必须打电话或发邮件才能取消在线订阅；禁止把确认取消按钮藏成不可见的浅灰小字或使用羞辱文案。",
+        "parameters": {
+          "tailoring": "Reason-matched Pause/Downgrade",
+          "ethics": "Clear Cancel button always visible",
+          "continuity": "State exact end-of-access date"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-grw-nps-feedback",
+            "reason": "两者都会向用户采集产品评价与改进原因",
+            "focus": "轻量 NPS 反馈条在任务顺利完成后无打扰采集满意度脉搏；取消订阅挽留流在退订关键节点按原因动态推荐暂停或降级方案。"
+          },
+          {
+            "target_id": "ui-inter-destructive-confirm",
+            "reason": "两者都出现在用户决定终止或移除某项重要资源的最后关口",
+            "focus": "破坏性操作二次确认防范误删数据（常用输入名称解锁）；取消订阅挽留流尊重退出权，按原因提供暂停/降级温和选项且绝不隐藏确认取消。"
+          }
+        ],
+        "pairs_with": [
+          "ui-grw-nps-feedback",
+          "ui-inter-destructive-confirm",
+          "ui-col-contextual-paywall"
+        ]
+      }
+    },
+    {
+      "id": "ui-bil-referral-modal",
+      "name": "推荐有礼与专属邀请弹窗",
+      "aliases": [
+        "Referral Rewards Share Modal",
+        "Dual-Sided Give-Get Dialog"
+      ],
+      "entity_type": "growth_lifecycle",
+      "dimension": "growth-lifecycle",
+      "branch": "billing-retention",
+      "taxonomy_path": [
+        "商业化与生命周期流",
+        "计费结算与留存闭环"
+      ],
+      "summary": "承载“双方各得奖励（Give $20, Get $20）”裂变机制的精致分享弹窗：将收益规则浓缩成一句醒目标题，核心居中放带一键复制的专属短链与社交分享图标，下方直观汇报已成功邀请与累积奖励。",
+      "distinguishing_features": [
+        "开宗明义展示双方对称收益（好友得 14 天 Pro，你得 1 个月抵扣），让用户分享时觉得是在送礼而非打广告",
+        "专属短链配内嵌 `复制链接` 主按钮（带原位绿勾反馈）与邮件邀请输入双轨并行",
+        "底部轻量统计“已邀请 3 位 · 已到账 $40”，把口碑转化形成可感正向闭环"
+      ],
+      "production_use_cases": [
+        "消费级 AI 工具、笔记与云盘的“邀请得额度”增长弹窗",
+        "SaaS 产品设置页与侧栏常驻的口碑裂变入口",
+        "电商与会员制应用的双边推荐奖励中心"
+      ],
+      "facets": {
+        "density": "spacious",
+        "platform": "responsive",
+        "interruption": "modal_focus",
+        "complexity": "composite",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-bil-referral-modal",
+      "ai_invocation": {
+        "prompt": "Build a Dual-Sided Referral Rewards modal: bold Give/Get headline ('Give 1 month, Get 1 month'), concise 1-line rule, copyable unique short-link input with inline green '✓ Copied' feedback, quick email/share row, and compact bottom stats bar ('3 joined · $60 earned').",
+        "negative_guardrails": "禁止把奖励生效条件藏在五层条款弹窗里；不要默认自动替用户向外部好友群发未经预览的营销消息。",
+        "parameters": {
+          "value_prop": "Clear symmetric Give/Get copy",
+          "link": "Unique short URL + copy check",
+          "stats": "Joined count & reward earned"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-grw-invite-team",
+            "reason": "两者都涉及邀请外部用户加入产品并复制邀请链接",
+            "focus": "团队邀请流针对同组织协作扩容（关注角色分配与席位费用透明）；推荐有礼弹窗针对跨组织口碑裂变（关注双边 Give/Get 奖励统计）。"
+          },
+          {
+            "target_id": "ui-edg-copy-feedback",
+            "reason": "两者在推荐裂变场景下高度联动",
+            "focus": "推荐有礼弹窗承载 Give/Get 对称激励规则、专属短链与奖励统计；剪贴板复制微反馈确保用户点击复制链接时立刻收到原位确认。"
+          },
+          {
+            "target_id": "ui-comp-modal-dialog",
+            "reason": "两者都是居中聚焦的模态弹窗容器",
+            "focus": "常规模态对话框是通用阻断确认容器；推荐有礼弹窗是专精增长组件，整合对称奖励话术、短链复制、多渠道分享与已邀数据闭环。"
+          }
+        ],
+        "pairs_with": [
+          "ui-edg-copy-feedback",
+          "ui-grw-invite-team",
+          "ui-comp-modal-dialog"
         ]
       }
     }
