@@ -1,4 +1,4 @@
-/* UI & Interaction Gallery — 144 Live Interactive Micro-UI Specimens */
+/* UI & Interaction Gallery — 160 Live Interactive Micro-UI Specimens */
 (function () {
   'use strict';
 
@@ -2466,6 +2466,247 @@
           <div style="font-size:6.5px;color:var(--u-muted);">3 friends joined · <strong style="color:#059669;">$60 earned</strong></div>
         </div>`,
         'GIVE/GET REFERRAL LOOP'
+      ),
+
+
+    // ==================== v6.0 (+16 specimens: 10. Motion & Choreography) ====================
+    'specimen-ui-mot-spring-vs-bezier': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:9px 10px;justify-content:space-between;gap:6px;font-size:7px;">
+          <div class="ui-hot" style="display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;justify-content:space-between;"><strong>Spring</strong><span style="font-family:monospace;color:var(--u-accent);">k=380 d=30</span></div>
+            <svg viewBox="0 0 180 22" style="width:100%;height:20px;"><path d="M2,19 C32,19 42,2 68,2 C82,2 90,9 106,6 C120,4 140,6 178,6" fill="none" stroke="#2563EB" stroke-width="2"/></svg>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;justify-content:space-between;"><strong>Ease-Out</strong><span style="font-family:monospace;color:var(--u-muted);">(.22,1,.36,1)</span></div>
+            <svg viewBox="0 0 180 22" style="width:100%;height:20px;"><path d="M2,19 C30,19 52,5 178,5" fill="none" stroke="#10B981" stroke-width="2"/></svg>
+          </div>
+        </div>`,
+        'SPRING VS BEZIER CURVE'
+      ),
+
+    'specimen-ui-mot-exit-faster': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:10px;justify-content:center;gap:9px;font-size:7.2px;">
+          <div style="display:flex;flex-direction:column;gap:3px;">
+            <div style="display:flex;justify-content:space-between;"><strong>Enter (ease-out)</strong><span style="font-family:monospace;color:var(--u-accent);">240ms</span></div>
+            <div style="height:8px;border-radius:99px;background:var(--u-surface-2);overflow:hidden;"><div style="width:82%;height:100%;background:var(--u-accent);border-radius:99px;"></div></div>
+          </div>
+          <div class="ui-hot" style="display:flex;flex-direction:column;gap:3px;">
+            <div style="display:flex;justify-content:space-between;"><strong>Exit (ease-in)</strong><span style="font-family:monospace;color:#059669;">140ms (-42%)</span></div>
+            <div style="height:8px;border-radius:99px;background:var(--u-surface-2);overflow:hidden;"><div style="width:48%;height:100%;background:#10B981;border-radius:99px;"></div></div>
+          </div>
+        </div>`,
+        'ENTER 240ms · EXIT 140ms'
+      ),
+
+    'specimen-ui-mot-shared-element': () =>
+      stage(
+        `<div class="um-shell" style="padding:8px 10px;align-items:center;justify-content:space-between;gap:6px;">
+          <div style="width:44px;height:44px;border-radius:8px;background:var(--u-accent-soft);border:1.5px solid var(--u-accent);display:flex;align-items:center;justify-content:center;font-size:7px;font-weight:700;color:var(--u-accent);">Card</div>
+          <div style="display:flex;align-items:center;gap:2px;font-size:9px;color:var(--u-accent);font-weight:800;">⋯ ⟶</div>
+          <div class="ui-hot" style="flex:1;height:86px;border-radius:12px;background:var(--u-accent-soft);border:1.5px solid var(--u-accent);padding:6px;display:flex;flex-direction:column;justify-content:space-between;font-size:7px;">
+            <strong style="color:var(--u-accent);">Expanded Detail</strong>
+            <div class="um-line" style="width:85%;"></div>
+            <div class="um-line" style="width:65%;"></div>
+          </div>
+        </div>`,
+        'SHARED layoutId MORPH'
+      ),
+
+    'specimen-ui-mot-tab-indicator': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:12px 10px;justify-content:center;gap:12px;">
+          <div class="ui-hot" style="position:relative;display:grid;grid-template-columns:repeat(3,1fr);background:var(--u-surface-2);padding:3px;border-radius:8px;border:1px solid var(--u-border);text-align:center;font-size:7.5px;font-weight:700;">
+            <span style="padding:4px 0;color:var(--u-muted);">Day</span>
+            <span style="padding:4px 0;background:var(--u-surface);border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,0.12);color:var(--u-accent);">Week ⇄</span>
+            <span style="padding:4px 0;color:var(--u-muted);">Month</span>
+          </div>
+          <div style="display:flex;gap:14px;border-bottom:1px solid var(--u-border);padding:0 6px;font-size:7.5px;font-weight:700;">
+            <span style="color:var(--u-muted);padding-bottom:4px;">Info</span>
+            <span style="color:var(--u-accent);border-bottom:2px solid var(--u-accent);padding-bottom:4px;">Motion</span>
+            <span style="color:var(--u-muted);padding-bottom:4px;">Tokens</span>
+          </div>
+        </div>`,
+        'SLIDING PILL INDICATOR'
+      ),
+
+    'specimen-ui-mot-accordion-height': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:center;gap:5px;font-size:7.2px;">
+          <div style="border:1px solid var(--u-border);border-radius:5px;padding:5px 7px;display:flex;justify-content:space-between;color:var(--u-muted);">
+            <span>01. Collapsed row (0fr)</span><span>▸</span>
+          </div>
+          <div class="ui-hot" style="border:1px solid var(--u-accent);background:var(--u-accent-soft);border-radius:5px;padding:5px 7px;display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;justify-content:space-between;font-weight:700;color:var(--u-accent);"><span>02. Smooth expand (1fr)</span><span>▾</span></div>
+            <div style="font-size:6.6px;color:var(--u-ink);">Uses grid-template-rows 0fr → 1fr for exact height interpolation.</div>
+          </div>
+        </div>`,
+        'GRID 0fr ↔ 1fr HEIGHT'
+      ),
+
+    'specimen-ui-mot-skeleton-crossfade': () =>
+      stage(
+        `<div class="um-shell" style="padding:8px;align-items:center;gap:6px;">
+          <div style="flex:1;border:1px solid var(--u-border);border-radius:6px;padding:6px;display:flex;flex-direction:column;gap:5px;">
+            <div class="ui-shimmer-bar" style="height:8px;width:70%;"></div>
+            <div class="ui-shimmer-bar" style="height:7px;width:95%;"></div>
+            <div class="ui-shimmer-bar" style="height:7px;width:55%;"></div>
+          </div>
+          <span style="font-size:9px;color:var(--u-accent);font-weight:800;">⇄</span>
+          <div class="ui-hot" style="flex:1;border:1px solid var(--u-accent);border-radius:6px;padding:6px;display:flex;flex-direction:column;gap:4px;font-size:7px;">
+            <strong>Revenue</strong>
+            <span style="font-size:11px;font-weight:800;">$84,210</span>
+            <span style="color:#059669;font-size:6.5px;">CLS = 0 · 220ms</span>
+          </div>
+        </div>`,
+        '1:1 ZERO-CLS CROSSFADE'
+      ),
+
+    'specimen-ui-mot-view-transition': () =>
+      stage(
+        `<div class="um-shell" style="overflow:hidden;">
+          <div style="width:24%;background:var(--u-surface-2);border-right:1px solid var(--u-border);padding:6px;font-size:6.5px;display:flex;flex-direction:column;gap:4px;font-weight:700;">
+            <span style="color:var(--u-muted);">Static</span>
+            <span style="color:var(--u-accent);">● View B</span>
+            <span style="color:var(--u-muted);">○ View C</span>
+          </div>
+          <div class="ui-hot" style="flex:1;position:relative;padding:8px;display:flex;align-items:center;justify-content:center;">
+            <div style="position:absolute;left:10px;top:16px;right:24px;bottom:16px;border:1px dashed var(--u-border);border-radius:6px;opacity:.45;font-size:6.5px;padding:4px;">Old A (out)</div>
+            <div style="position:relative;width:78%;height:68%;background:var(--u-surface);border:1.5px solid var(--u-accent);border-radius:6px;padding:6px;font-size:7px;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,0.08);">New B (+8px in)</div>
+          </div>
+        </div>`,
+        'STATIC CHROME · 8px SHIFT'
+      ),
+
+    'specimen-ui-mot-drawer-push-overlay': () =>
+      stage(
+        `<div class="um-shell" style="padding:7px;display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:6.5px;">
+          <div style="border:1px solid var(--u-border);border-radius:5px;display:flex;overflow:hidden;position:relative;">
+            <div style="flex:1;background:rgba(15,23,42,0.28);padding:4px;">Main</div>
+            <div style="width:48%;background:var(--u-surface);border-left:1px solid var(--u-border);padding:4px;font-weight:700;box-shadow:-3px 0 8px rgba(0,0,0,0.12);">Overlay</div>
+          </div>
+          <div class="ui-hot" style="border:1px solid var(--u-accent);border-radius:5px;display:flex;overflow:hidden;">
+            <div style="flex:1;padding:4px;font-weight:600;">Reflow</div>
+            <div style="width:44%;background:var(--u-accent-soft);border-left:1px solid var(--u-accent);padding:4px;font-weight:700;color:var(--u-accent);">Push</div>
+          </div>
+        </div>`,
+        'OVERLAY SCRIM VS PUSH'
+      ),
+
+    'specimen-ui-mot-stagger-list': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:8px 10px;justify-content:center;gap:5px;font-size:6.8px;">
+          <div style="display:flex;justify-content:space-between;padding:4px 7px;border-radius:4px;background:var(--u-surface-2);border:1px solid var(--u-border);"><span>Card 01</span><span style="font-family:monospace;color:var(--u-accent);">0ms</span></div>
+          <div style="display:flex;justify-content:space-between;padding:4px 7px;border-radius:4px;background:var(--u-surface-2);border:1px solid var(--u-border);margin-left:6px;opacity:.92;"><span>Card 02</span><span style="font-family:monospace;color:var(--u-accent);">+35ms</span></div>
+          <div class="ui-hot" style="display:flex;justify-content:space-between;padding:4px 7px;border-radius:4px;background:var(--u-accent-soft);border:1px solid var(--u-accent);margin-left:12px;"><strong>Card 03</strong><span style="font-family:monospace;color:var(--u-accent);">+70ms</span></div>
+          <div style="display:flex;justify-content:space-between;padding:4px 7px;border-radius:4px;background:var(--u-surface-2);border:1px solid var(--u-border);margin-left:18px;opacity:.75;"><span>Card 04</span><span style="font-family:monospace;color:var(--u-muted);">cap @8</span></div>
+        </div>`,
+        'STAGGER 35ms · CAP 8'
+      ),
+
+    'specimen-ui-mot-scroll-header': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;overflow:hidden;">
+          <div class="ui-hot" style="height:28px;padding:0 9px;background:var(--u-surface-2);border-bottom:1px solid var(--u-border);display:flex;justify-content:space-between;align-items:center;font-size:7.5px;font-weight:800;">
+            <span>Compact Title</span><span style="font-size:6.5px;color:var(--u-accent);">48px sticky</span>
+          </div>
+          <div style="flex:1;padding:7px 9px;display:flex;flex-direction:column;gap:4px;justify-content:center;">
+            <span style="font-size:6.5px;color:var(--u-muted);">↓ scrolled past 40px (from 76px open header)</span>
+            <div class="um-line" style="width:92%;"></div>
+            <div class="um-line" style="width:78%;"></div>
+          </div>
+        </div>`,
+        '76px → 48px COMPACT'
+      ),
+
+    'specimen-ui-mot-toast-stack': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:10px;justify-content:flex-end;align-items:center;background:var(--u-bg);position:relative;">
+          <div style="width:72%;height:24px;border-radius:6px;background:var(--u-surface-2);border:1px solid var(--u-border);margin-bottom:-18px;opacity:.65;"></div>
+          <div style="width:82%;height:26px;border-radius:6px;background:var(--u-surface-2);border:1px solid var(--u-border);margin-bottom:-18px;opacity:.85;"></div>
+          <div class="ui-hot ui-lock-theme" style="width:92%;padding:6px 9px;border-radius:7px;background:#111827;color:#F8FAFC;display:flex;justify-content:space-between;align-items:center;font-size:7px;box-shadow:0 6px 14px rgba(0,0,0,0.25);">
+            <span>✓ Saved 3 files</span><span style="color:#60A5FA;font-weight:700;">Hover to fan</span>
+          </div>
+        </div>`,
+        'DEPTH STACK · MAX 3'
+      ),
+
+    'specimen-ui-mot-success-morph': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;padding:10px;justify-content:center;align-items:center;gap:6px;font-size:7.2px;">
+          <div style="display:flex;align-items:center;gap:5px;">
+            <span class="um-btn" style="min-width:60px;padding:3px 8px;text-align:center;font-size:7px;">Save</span>
+            <span>→</span>
+            <span class="um-btn" style="min-width:60px;padding:3px 8px;text-align:center;font-size:7px;opacity:.75;">◌ Saving</span>
+            <span>→</span>
+            <span class="ui-hot" style="min-width:60px;padding:3px 8px;border-radius:6px;background:#10B981;color:#FFF;font-weight:700;text-align:center;font-size:7px;">✓ Saved</span>
+          </div>
+          <span style="font-size:6.5px;color:var(--u-muted);">Locked pointer while loading · fixed min-width</span>
+        </div>`,
+        'IDLE → SPIN → CHECK'
+      ),
+
+    'specimen-ui-mot-backdrop-scrim': () =>
+      stage(
+        `<div class="um-shell" style="background:rgba(15,23,42,0.42);align-items:center;justify-content:center;padding:8px;position:relative;">
+          <div style="position:absolute;inset:8px;transform:scale(0.95);border-radius:8px;background:var(--u-surface);opacity:.38;border:1px solid var(--u-border);"></div>
+          <div class="ui-hot" style="position:relative;width:78%;background:var(--u-surface);border-radius:10px;padding:9px;text-align:center;box-shadow:0 12px 24px rgba(0,0,0,0.3);font-size:7.5px;">
+            <strong>Focused Sheet</strong>
+            <div style="font-size:6.5px;color:var(--u-muted);margin-top:2px;">Background scale(0.97) + scrim</div>
+          </div>
+        </div>`,
+        'SCRIM + SCALE(0.97)'
+      ),
+
+    'specimen-ui-mot-sticky-progress': () =>
+      stage(
+        `<div class="um-shell" style="flex-direction:column;overflow:hidden;">
+          <div style="height:22px;padding:0 9px;display:flex;justify-content:space-between;align-items:center;font-size:7px;font-weight:700;">
+            <span>Article Header</span><span style="color:var(--u-accent);">64% read</span>
+          </div>
+          <div class="ui-hot" style="height:3px;width:100%;background:var(--u-surface-2);">
+            <div style="height:100%;width:64%;background:var(--u-accent);"></div>
+          </div>
+          <div style="flex:1;padding:9px 10px;display:flex;flex-direction:column;gap:5px;justify-content:center;">
+            <div class="um-line um-line-strong" style="width:62%;"></div>
+            <div class="um-line" style="width:94%;"></div>
+            <div class="um-line" style="width:82%;"></div>
+          </div>
+        </div>`,
+        '2px GPU scaleX() LINE'
+      ),
+
+    'specimen-ui-mot-press-tactile': () =>
+      stage(
+        `<div class="um-shell" style="padding:10px;justify-content:center;align-items:center;gap:14px;font-size:7px;">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:4px;">
+            <span class="um-btn" style="padding:6px 14px;font-size:8px;">Rest (1.0)</span>
+            <span style="color:var(--u-muted);">Default</span>
+          </div>
+          <span style="color:var(--u-accent);font-weight:800;">→</span>
+          <div class="ui-hot" style="display:flex;flex-direction:column;align-items:center;gap:4px;">
+            <span class="um-btn" style="padding:6px 14px;font-size:8px;transform:scale(0.93);box-shadow:inset 0 2px 4px rgba(0,0,0,0.22);">Press (0.97)</span>
+            <span style="color:var(--u-accent);font-weight:700;">:active 80ms</span>
+          </div>
+        </div>`,
+        'TACTILE :active 0.97'
+      ),
+
+    'specimen-ui-mot-swipe-velocity': () =>
+      stage(
+        `<div style="width:152px;height:146px;border:2px solid var(--u-border);border-radius:16px;background:var(--u-bg);padding:9px;display:flex;flex-direction:column;justify-content:center;gap:6px;">
+          <div class="ui-hot" style="background:var(--u-surface);border:1.5px solid var(--u-accent);border-radius:8px;padding:7px 8px;display:flex;justify-content:space-between;align-items:center;font-size:7px;font-weight:700;transform:translateX(8px);">
+            <span>Card Slide</span><span style="color:var(--u-accent);">v &gt; 0.5 →</span>
+          </div>
+          <div style="display:flex;justify-content:center;gap:4px;">
+            <span style="width:14px;height:4px;border-radius:99px;background:var(--u-accent);"></span>
+            <span style="width:5px;height:4px;border-radius:99px;background:var(--u-border);"></span>
+            <span style="width:5px;height:4px;border-radius:99px;background:var(--u-border);"></span>
+          </div>
+          <div style="font-size:6.3px;text-align:center;color:var(--u-muted);">Dist &gt;40% OR velocity snap</div>
+        </div>`,
+        'DISTANCE + VELOCITY SNAP'
       ),
 
   };

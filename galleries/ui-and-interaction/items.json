@@ -1,7 +1,7 @@
 {
   "gallery_id": "ui-and-interaction",
-  "version": "5.0.0",
-  "total_items": 144,
+  "version": "6.0.0",
+  "total_items": 160,
   "items": [
     {
       "id": "ui-style-minimal-saas",
@@ -552,13 +552,19 @@
             "target_id": "ui-style-m3-expressive",
             "reason": "两者都在追求按钮与容器的物理触感反馈",
             "focus": "柔和触感新拟态依靠同色系凹凸双阴影容易牺牲对比度；弹性表现力系统风依靠高区分度色调容器与圆角形变传递触感，可读性与无障碍性远高于新拟态。"
+          },
+          {
+            "target_id": "ui-mot-press-tactile",
+            "reason": "两者都旨在为数字界面注入实体按键般的触感",
+            "focus": "软浮雕触感风是一整套光影视觉风格；按压微缩是可叠加在任何风格按钮上的 `:active` 瞬时缩放反馈。"
           }
         ],
         "pairs_with": [
           "ui-nav-segmented-tabs",
           "ui-comp-kpi-stat-card",
           "ui-inter-optimistic-ui",
-          "ui-style-m3-expressive"
+          "ui-style-m3-expressive",
+          "ui-mot-press-tactile"
         ]
       }
     },
@@ -1128,6 +1134,11 @@
             "target_id": "ui-grw-template-gallery",
             "reason": "两者在视觉呈现上都常采用规整多列卡片网格",
             "focus": "便当盒网格是通用内容/特性展示布局；空白启动模板库是交互式新建入口，首项固定“从空白开始”，强调按场景筛选与一键克隆。"
+          },
+          {
+            "target_id": "ui-mot-stagger-list",
+            "reason": "两者在现代产品展示页首屏经常组合亮相",
+            "focus": "便当盒网格是静态跨列空间布局；列表交错入场赋予它在首屏载入时按阅读秩序依次轻盈落位的节奏。"
           }
         ],
         "pairs_with": [
@@ -1259,13 +1270,19 @@
             "target_id": "ui-layout-hero-funnel",
             "reason": "两者都用于产品官网发布页与深度品牌故事讲述",
             "focus": "吸顶叙事分栏以左右联动方式连续推进单一故事线；首屏英雄区落地页以纵向多模块漏斗（Hero→背书→卖点→定价→CTA）直奔注册与购买转化。"
+          },
+          {
+            "target_id": "ui-mot-scroll-header",
+            "reason": "两者都是基于滚动位置驱动界面变化的交互手法",
+            "focus": "滚动画报叙事用滚动驱动整屏内容步骤切换；吸顶压缩顶栏仅把顶部导航温和收窄以把空间让给正文。"
           }
         ],
         "pairs_with": [
           "ui-style-editorial-commerce",
           "ui-inter-progressive-disclosure",
           "ui-comp-kpi-stat-card",
-          "ui-med-reduced-motion"
+          "ui-med-reduced-motion",
+          "ui-mot-scroll-header"
         ]
       }
     },
@@ -1819,12 +1836,18 @@
             "target_id": "ui-bil-billing-cycle",
             "reason": "两者在外观上都是互斥的胶囊分段切换器",
             "focus": "分段标签栏用于切换同一对象的不同视图（看板/列表）；月付年付切换器是价格杠杆控件，附带省钱折扣角标并同步改写双价文案与结账周期。"
+          },
+          {
+            "target_id": "ui-mot-tab-indicator",
+            "reason": "两者直接配对组成现代分段切换控件",
+            "focus": "分段标签栏定义互斥视图导航的信息架构；滑动高亮指示器赋予它在切换瞬间连续位移的精致物理反馈。"
           }
         ],
         "pairs_with": [
           "ui-style-soft-tactile",
           "ui-comp-data-table",
-          "ui-comp-kanban-board"
+          "ui-comp-kanban-board",
+          "ui-mot-tab-indicator"
         ]
       }
     },
@@ -2020,12 +2043,18 @@
             "target_id": "ui-nav-stepper-wizard",
             "reason": "两者都能让用户一眼看到完整流程或内容的全貌进度",
             "focus": "右侧目录用于自由跳读已存在的静态长文；分步向导用于拆解必须按序填写提交的多阶段任务表单。"
+          },
+          {
+            "target_id": "ui-mot-sticky-progress",
+            "reason": "两者共同为长文档提供空间定位与终点预期",
+            "focus": "锚点目录回答“我正在读哪一节、可跳去哪一节”；2px 阅读进度条用连续线条直观呈现“全文还剩多少”。"
           }
         ],
         "pairs_with": [
           "ui-layout-holy-grail",
           "ui-style-swiss-editorial",
-          "ui-style-warm-paper"
+          "ui-style-warm-paper",
+          "ui-mot-sticky-progress"
         ]
       }
     },
@@ -2212,7 +2241,9 @@
           "ui-style-minimal-saas",
           "ui-inter-destructive-confirm",
           "ui-col-share-permissions",
-          "ui-col-permission-preprompt"
+          "ui-col-permission-preprompt",
+          "ui-mot-exit-faster",
+          "ui-mot-backdrop-scrim"
         ]
       }
     },
@@ -2279,6 +2310,11 @@
             "target_id": "ui-agt-prompt-drawer",
             "reason": "两者都是从屏幕右侧滑出的非阻断式表单/配置抽屉",
             "focus": "右侧抽屉面板是通用容器组件，用于编辑任意列表记录详情；提示词与模型参数抽屉是 AI 工作台专精模式，聚焦模型路由、温度/思维深度调节、预设模板与非默认参数提醒点。"
+          },
+          {
+            "target_id": "ui-mot-drawer-push-overlay",
+            "reason": "两者共同界定侧边面板的完整行为规范",
+            "focus": "抽屉面板定义内部表单结构与关闭规则；推挤 vs 覆盖定义它与主画布之间的动态空间挤压或悬浮关系。"
           }
         ],
         "pairs_with": [
@@ -2286,7 +2322,8 @@
           "ui-inter-streaming-response",
           "ui-style-dark-ambient",
           "ui-agt-prompt-drawer",
-          "ui-col-audit-activity"
+          "ui-col-audit-activity",
+          "ui-mot-drawer-push-overlay"
         ]
       }
     },
@@ -2515,6 +2552,11 @@
             "target_id": "ui-comp-slide-drawer",
             "reason": "两者都是从屏幕边缘滑出的非居中抽屉容器",
             "focus": "侧滑抽屉从桌面端右侧水平滑出，适配宽屏横向空间；底部上拉面板从移动端底缘垂直滑出，适配竖屏单手握持手势。"
+          },
+          {
+            "target_id": "ui-mot-backdrop-scrim",
+            "reason": "两者在移动端模态抽屉体验中高度绑定",
+            "focus": "底部抽屉定义手势抓手与停靠档位；聚焦暗幕景深在抽屉滑出时把底层主界面微缩至 0.97 压暗确立前后层级。"
           }
         ],
         "pairs_with": [
@@ -2959,13 +3001,19 @@
             "target_id": "ui-edg-image-fallback",
             "reason": "两者都是为了避免图片加载过程中的突兀视觉体验",
             "focus": "骨架屏微光用在“数据仍在加载中”的等待阶段；破图与首字母头像兜底用在“加载已失败或本就无图”的稳定降级态，并锁定比例防抖动。"
+          },
+          {
+            "target_id": "ui-mot-skeleton-crossfade",
+            "reason": "两者分别覆盖加载流程的“等待中”与“到达瞬间”",
+            "focus": "骨架屏微光解决等待时的扫光反馈；骨架屏淡入衔接解决数据返回时如何避免硬切闪烁（CLS = 0）。"
           }
         ],
         "pairs_with": [
           "ui-layout-masonry-feed",
           "ui-comp-bottom-sheet",
           "ui-style-glassmorphism",
-          "ui-edg-image-fallback"
+          "ui-edg-image-fallback",
+          "ui-mot-skeleton-crossfade"
         ]
       }
     },
@@ -3057,6 +3105,11 @@
             "target_id": "ui-edg-copy-feedback",
             "reason": "两者都负责向用户回报一次轻量操作已完成",
             "focus": "Toast 适合需要跨位置提示或带“撤销”按钮的操作；剪贴板复制微反馈紧贴按钮原位把图标变成 `✓ 已复制`，更贴合当前视线焦点且不抖动。"
+          },
+          {
+            "target_id": "ui-mot-toast-stack",
+            "reason": "两者共同构成现代通知系统的完整交互闭环",
+            "focus": "Toast 轻提示定义单条消息与“撤销”动作内容；多条通知堆叠弹入解决短时间并发 2–4 条时的扑克牌叠放与悬停展开。"
           }
         ],
         "pairs_with": [
@@ -3064,7 +3117,8 @@
           "ui-comp-modal-dialog",
           "ui-inter-optimistic-ui",
           "ui-agt-background-queue",
-          "ui-edg-undo-history"
+          "ui-edg-undo-history",
+          "ui-mot-toast-stack"
         ]
       }
     },
@@ -3126,6 +3180,11 @@
             "target_id": "ui-inter-offline-sync-banner",
             "reason": "两者共同构成现代本地优先（Local-First）应用的体验闭环",
             "focus": "乐观更新解决的是“点击瞬间零等待”的响应速度；离线同步横幅解决的是“网络异常或写入失败时诚实兜底、不丢数据”的信任保障。"
+          },
+          {
+            "target_id": "ui-mot-success-morph",
+            "reason": "两者都在用户点击提交后立刻消除无反馈等待焦虑",
+            "focus": "乐观更新直接把界面改成已完成（适合低风险点赞/勾选）；提交按钮变形适用于支付/重要表单，锁定等待后再切绿勾确保事务稳妥。"
           }
         ],
         "pairs_with": [
@@ -3411,12 +3470,18 @@
             "target_id": "ui-agt-prompt-drawer",
             "reason": "两者都用分层收纳避免专业选项把主界面淹没",
             "focus": "渐进式信息披露常在表单原位以“展开高级选项 ▾”就地伸展；参数抽屉将成组的模型配置与可复用模板收纳到独立侧栏，适合高频反复调参的创作者工作台。"
+          },
+          {
+            "target_id": "ui-mot-accordion-height",
+            "reason": "两者共同承担折叠隐藏与按需展开的界面职责",
+            "focus": "渐进式披露是信息架构策略（藏起低频高级项）；手风琴平滑高度是实现它时避免生硬瞬移的 `grid 0fr→1fr` 动效方案。"
           }
         ],
         "pairs_with": [
           "ui-nav-stepper-wizard",
           "ui-style-editorial-commerce",
-          "ui-inter-streaming-response"
+          "ui-inter-streaming-response",
+          "ui-mot-accordion-height"
         ]
       }
     },
@@ -4246,6 +4311,11 @@
             "target_id": "ui-med-longpress-peek",
             "reason": "两者都是移动端高频列表项的原生触控快捷操作手势",
             "focus": "左滑操作适合 1–2 个极高频单步动作（归档/删除）一划即成；长按上下文菜单适合先快速偷看内容预览（Peek）再从 4–6 个分组动作中从容选择。"
+          },
+          {
+            "target_id": "ui-mot-swipe-velocity",
+            "reason": "两者在移动端列表左滑操作中前后衔接",
+            "focus": "移动端左滑操作定义露出的动作按钮（归档/删除）；惯性滑动吸附负责确保轻甩也能果断展开、未达阈值弹性回正。"
           }
         ],
         "pairs_with": [
@@ -4253,7 +4323,8 @@
           "ui-nav-bottom-tab-bar",
           "ui-inter-toast-undo",
           "ui-med-pull-to-refresh",
-          "ui-med-longpress-peek"
+          "ui-med-longpress-peek",
+          "ui-mot-swipe-velocity"
         ]
       }
     },
@@ -5758,6 +5829,11 @@
             "target_id": "ui-comp-activity-timeline",
             "reason": "两者都以纵向时间轴展示一连串有序步骤与耗时",
             "focus": "活动时间线多用于业务工单、订单物流或人类协作历史记录；Agent 轨迹卡专为多步推理与工具调用设计，强调默认折叠摘要头、原始入参展开与运行态脉冲。"
+          },
+          {
+            "target_id": "ui-mot-accordion-height",
+            "reason": "两者都依赖可折叠面板的流畅开关体验",
+            "focus": "推理轨迹卡是 AI 专精的内容结构；平滑高度展开确保多步工具日志在自动收起和手动展开时丝滑不跳动。"
           }
         ],
         "pairs_with": [
@@ -7315,7 +7391,8 @@
         "pairs_with": [
           "ui-layout-masonry-feed",
           "ui-comp-modal-dialog",
-          "ui-med-before-after"
+          "ui-med-before-after",
+          "ui-mot-shared-element"
         ]
       }
     },
@@ -7496,12 +7573,18 @@
             "target_id": "ui-inter-offline-sync-banner",
             "reason": "两者都用于刷新和同步前端与远端服务器的最新数据状态",
             "focus": "离线同步横幅是被动检测网络中断、提示本地暂存并提供重试的韧性状态条；下拉刷新是移动端用户在列表顶部主动拉取最新内容流的物理阻尼手势。"
+          },
+          {
+            "target_id": "ui-mot-swipe-velocity",
+            "reason": "两者都是基于手指物理惯性的移动端原生手势模式",
+            "focus": "下拉刷新专注于列表顶部越阈值拉取最新动态；惯性滑动吸附专注于轮播、抽屉和列表左滑的距离+速度双判定触发。"
           }
         ],
         "pairs_with": [
           "ui-layout-mobile-app-shell",
           "ui-style-mobile-native",
-          "ui-inter-swipe-actions"
+          "ui-inter-swipe-actions",
+          "ui-mot-swipe-velocity"
         ]
       }
     },
@@ -7687,12 +7770,20 @@
             "target_id": "ui-inter-skeleton-shimmer",
             "reason": "两者都涉及界面过渡与等待期间的微动效设计",
             "focus": "骨架屏微光通过扫光动画缓解加载等待感；动态减弱适配要求在用户开启 `prefers-reduced-motion` 时把扫光、视差与弹跳自动降级为温和静态或淡入淡出。"
+          },
+          {
+            "target_id": "ui-mot-view-transition",
+            "reason": "两者共同确保路由切换既流畅又不造成眩晕不适",
+            "focus": "跨视图过渡定义默认情况下的 8px 微方向切换；动态减弱适配在系统开启偏好时自动剥离位移降级为轻淡变或瞬切。"
           }
         ],
         "pairs_with": [
           "ui-med-focus-skip-a11y",
           "ui-style-high-contrast-a11y",
-          "ui-layout-sticky-scrollytelling"
+          "ui-layout-sticky-scrollytelling",
+          "ui-mot-spring-vs-bezier",
+          "ui-mot-view-transition",
+          "ui-mot-stagger-list"
         ]
       }
     },
@@ -8704,12 +8795,18 @@
             "target_id": "ui-bil-referral-modal",
             "reason": "两者在推荐裂变场景下高度联动",
             "focus": "推荐有礼弹窗承载 Give/Get 对称激励规则、专属短链与奖励统计；剪贴板复制微反馈确保用户点击复制链接时立刻收到原位确认。"
+          },
+          {
+            "target_id": "ui-mot-success-morph",
+            "reason": "两者都在操作触发原位完成状态反馈而不跳走视线",
+            "focus": "剪贴板复制微反馈专为轻复制动作提供 1.6s 绿勾还原；提交按钮变形覆盖“待机 → 加载锁定 → 成功”完整异步事务防连点。"
           }
         ],
         "pairs_with": [
           "ui-inp-otp-secret",
           "ui-err-500-trace",
-          "ui-inter-toast-undo"
+          "ui-inter-toast-undo",
+          "ui-mot-success-morph"
         ]
       }
     },
@@ -9794,6 +9891,998 @@
           "ui-edg-copy-feedback",
           "ui-grw-invite-team",
           "ui-comp-modal-dialog"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-spring-vs-bezier",
+      "name": "弹性物理 vs 贝塞尔缓动",
+      "aliases": [
+        "Spring Physics vs Cubic-Bezier",
+        "Motion Curve Token Spec"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "physics-transitions",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "缓动曲线与过渡物理"
+      ],
+      "summary": "明确界面微交互的底层时间曲线选型：面向直接拖拽、弹窗与切换胶囊使用可被打断的阻尼弹簧（Spring）；面向淡入淡出、颜色变化与轻量提示使用精准的减速贝塞尔（Ease-out）。",
+      "distinguishing_features": [
+        "直接操控（拖拽/松手/抽屉）优先选物理弹簧（如 `stiffness: 380, damping: 30`），随时反向打断不跳帧",
+        "状态显隐与文字渐显选 `cubic-bezier(0.22, 1, 0.36, 1)` 快速起步、柔和刹停，绝不用生硬 `linear`",
+        "全站收敛为 3–4 枚语义动效令牌，杜绝不同页面各自拍脑袋写 15 种杂乱时长与曲线"
+      ],
+      "production_use_cases": [
+        "设计系统（Design System）动效令牌规范",
+        "移动端原生抽屉、气泡菜单与开关切换",
+        "AI 前端生成时约束不乱加浮夸弹跳动画"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-spring-vs-bezier",
+      "ai_invocation": {
+        "prompt": "Define UI motion curve tokens comparing Spring physics (interruptible drag/drawer/toggle: stiffness 380, damping 30) vs Ease-out cubic-bezier(0.22, 1, 0.36, 1) for fades and micro-transitions. Never use linear for spatial movement.",
+        "negative_guardrails": "禁止给严肃 B2B 后台按钮添加夸张的弹性果冻过冲；禁止用 `linear` 做位移滑出动画。",
+        "parameters": {
+          "spring": "stiffness 380, damping 30",
+          "ease_out": "cubic-bezier(0.22,1,0.36,1)",
+          "avoid": "No linear spatial slides"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-exit-faster",
+            "reason": "两者都是定义界面动效基础手感的核心令牌规范",
+            "focus": "弹性 vs 贝塞尔解决的是“用什么曲线运动”；进慢出快解决的是“入场与退场时长如何非对称分配”。"
+          },
+          {
+            "target_id": "ui-mot-press-tactile",
+            "reason": "两者都直接影响交互控件的即时物理反馈质感",
+            "focus": "曲线规范是全站底层动效系统；按压微缩是 `:active` 态下 0.97 瞬时确认的具体微交互实现。"
+          }
+        ],
+        "pairs_with": [
+          "ui-mot-exit-faster",
+          "ui-mot-press-tactile",
+          "ui-med-reduced-motion"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-exit-faster",
+      "name": "进慢出快非对称时长",
+      "aliases": [
+        "Asymmetric Enter/Exit Timing",
+        "Fast-Dismiss Transition Rule"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "physics-transitions",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "缓动曲线与过渡物理"
+      ],
+      "summary": "专业界面动效的黄金节奏法则：元素入场时给足 220–300ms 让眼睛看清来源与层级；退场关闭时压缩到 120–160ms 利落让位，绝不拖泥带水挡住下一步操作。",
+      "distinguishing_features": [
+        "入场采用柔和减速曲线（Ease-out）从容抵达焦点；退场采用略加速曲线（Ease-in）干脆离场",
+        "弹窗/菜单关闭时长始终比打开快 30%–45%，高频重复操作时体感显著更跟手",
+        "严格把控交互动效总时长上限在 350ms 内，避免华丽慢动作拖慢效率工具"
+      ],
+      "production_use_cases": [
+        "模态框、抽屉面板与下拉菜单开关动画",
+        "Toast 通知出现与自动消失节奏",
+        "搜索浮层与命令面板（⌘K）闪现闪退"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-exit-faster",
+      "ai_invocation": {
+        "prompt": "Apply asymmetric enter/exit timing to overlays: enter 240ms ease-out (clear spatial origin) and exit 140ms ease-in (crisp dismissal). Cap routine UI transitions under 320ms.",
+        "negative_guardrails": "禁止给关闭弹窗写 600ms 缓慢淡出动画，这会让键盘效率用户觉得界面卡顿。",
+        "parameters": {
+          "enter": "220–300ms ease-out",
+          "exit": "120–160ms ease-in",
+          "ratio": "Exit ~35–45% faster"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-spring-vs-bezier",
+            "reason": "两者都是定义界面动效基础手感的核心令牌规范",
+            "focus": "弹性 vs 贝塞尔解决的是“用什么曲线运动”；进慢出快解决的是“入场与退场时长如何非对称分配”。"
+          },
+          {
+            "target_id": "ui-mot-toast-stack",
+            "reason": "两者共同决定轻量浮层的开关响应效率",
+            "focus": "进慢出快定义单个浮层“开 240ms / 关 140ms”的节奏规则；通知堆叠编排处理多条 Toast 并发时的景深叠放与悬停展开。"
+          }
+        ],
+        "pairs_with": [
+          "ui-mot-spring-vs-bezier",
+          "ui-comp-modal-dialog",
+          "ui-nav-command-palette"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-shared-element",
+      "name": "共享元素形变过渡",
+      "aliases": [
+        "Shared-Element Morph (layoutId)",
+        "Hero Continuity Transition"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "physics-transitions",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "缓动曲线与过渡物理"
+      ],
+      "summary": "在列表卡片与详情页、缩略图与灯箱之间建立连续物理映射：点击瞬间同一元素平滑缩放位移到新位置并同步展开细节，消除生硬切页带来的空间迷失。",
+      "distinguishing_features": [
+        "利用 View Transitions API 或 `layoutId` 自动插值位置、尺寸与圆角，保持视觉锚点不断裂",
+        "非共享的次级内容采用延迟 60ms 交叉淡入，确保眼睛优先追踪主对象变形路径",
+        "返回时沿原路逆向收拢回对应卡片，强化“我只是把它放大了”的空间心理模型"
+      ],
+      "production_use_cases": [
+        "相册缩略图点击平滑展开全屏灯箱",
+        "看板/列表卡片平滑展开为详情模态面板",
+        "电商商品图从列表无缝飞入详情页头图"
+      ],
+      "facets": {
+        "density": "spacious",
+        "platform": "responsive",
+        "interruption": "contextual",
+        "complexity": "composite",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-mot-shared-element",
+      "ai_invocation": {
+        "prompt": "Build a Shared-Element Morph transition between a card thumbnail and its expanded detail view: interpolate position, size, and border-radius smoothly (~280ms spring) while fading secondary detail text in slightly delayed.",
+        "negative_guardrails": "禁止在缩放变形过程中把文字生硬拉伸变形（只过渡容器与媒体，文字单独淡入淡出）。",
+        "parameters": {
+          "mechanism": "View Transitions / FLIP / layoutId",
+          "duration": "260–340ms spring",
+          "text_rule": "Cross-fade text, never stretch"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-view-transition",
+            "reason": "两者都用于缓解页面或状态切换时的视觉割裂感",
+            "focus": "跨视图淡入缩放对整块内容区执行克制交叉渐变；共享元素形变把前后两页同一个物理对象（如缩略图→大图）连续放大过渡。"
+          },
+          {
+            "target_id": "ui-mot-tab-indicator",
+            "reason": "两者底层都依赖共享对象位置插值（FLIP / layoutId）",
+            "focus": "滑动标签指示器专注一维轨道上的高亮胶囊/底线滑行；共享元素过渡用于二维跨页面大对象（卡片→详情）连续形变。"
+          }
+        ],
+        "pairs_with": [
+          "ui-mot-view-transition",
+          "ui-med-lightbox-zoom",
+          "ui-mot-tab-indicator"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-tab-indicator",
+      "name": "滑动高亮标签指示器",
+      "aliases": [
+        "Sliding Active Tab Indicator",
+        "Shared Pill Highlight"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "physics-transitions",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "缓动曲线与过渡物理"
+      ],
+      "summary": "切换分段标签（Segmented Control）或顶部导航栏时，底线或高亮胶囊沿着水平轨道丝滑滑动并自动适配目标文字宽度，用一条连续位移清晰告知用户“状态从哪来、到哪去”。",
+      "distinguishing_features": [
+        "高亮滑块独立于文字按钮图层存在，动态读取目标项的 `offsetLeft` 与 `offsetWidth` 平滑过渡",
+        "文字颜色在滑块经过时同步平滑切换为高对比前景，无闪烁跳跃感",
+        "极度轻量克制（180–240ms），几乎零认知成本却瞬间拉升产品精致度"
+      ],
+      "production_use_cases": [
+        "分段切换栏（日/周/月、看板/列表）",
+        "导航栏激活下划线与筛选视图切换",
+        "定价页月付/年付胶囊开关"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-tab-indicator",
+      "ai_invocation": {
+        "prompt": "Build a Sliding Active Tab Indicator: render a single background pill or bottom underline that glides horizontally across tabs to match the active button's exact X offset and width using a crisp 200ms spring/ease-out transition.",
+        "negative_guardrails": "禁止让每个 Tab 各自硬切背景色而丢失连续滑行感；快速连续点击时必须无缝中断并滑向最新目标。",
+        "parameters": {
+          "geometry": "Track offsetLeft + offsetWidth",
+          "duration": "180–240ms",
+          "interrupt": "Seamless retargeting"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-shared-element",
+            "reason": "两者底层都依赖共享对象位置插值（FLIP / layoutId）",
+            "focus": "滑动标签指示器专注一维轨道上的高亮胶囊/底线滑行；共享元素过渡用于二维跨页面大对象（卡片→详情）连续形变。"
+          },
+          {
+            "target_id": "ui-nav-segmented-tabs",
+            "reason": "两者直接配对组成现代分段切换控件",
+            "focus": "分段标签栏定义互斥视图导航的信息架构；滑动高亮指示器赋予它在切换瞬间连续位移的精致物理反馈。"
+          }
+        ],
+        "pairs_with": [
+          "ui-nav-segmented-tabs",
+          "ui-bil-billing-cycle",
+          "ui-mot-shared-element"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-accordion-height",
+      "name": "手风琴平滑高度展开",
+      "aliases": [
+        "Smooth Accordion Height Collapse",
+        "CSS Grid 0fr-to-1fr Reveal"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "physics-transitions",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "缓动曲线与过渡物理"
+      ],
+      "summary": "使用现代 CSS `grid-template-rows: 0fr → 1fr` 或测量高度技术平滑展开/收起折叠面板、FAQ 与推理轨迹卡，同时伴随右侧 `▾` 箭头 180° 精准旋转，彻底告别生硬瞬移。",
+      "distinguishing_features": [
+        "利用 `grid-template-rows` 无需硬编码 `max-height: 999px`（消除收起时前半段无响应的延迟感）",
+        "内容层同步叠加轻透明度渐变与 `overflow: hidden`，展开流畅不露半截字",
+        "触发头右侧箭头旋转与高度过渡共用同一时长令牌，动作高度统一"
+      ],
+      "production_use_cases": [
+        "FAQ 折叠列表与设置中心高级参数折叠区",
+        "AI 思考与工具调用轨迹卡的展开收起",
+        "筛选侧栏多组折叠切面"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-accordion-height",
+      "ai_invocation": {
+        "prompt": "Build a Smooth Accordion Height Collapse using CSS grid-template-rows: 0fr -> 1fr (with inner min-height: 0 overflow: hidden) paired with a synchronized 220ms chevron 180deg rotation and subtle opacity fade.",
+        "negative_guardrails": "禁止使用 `max-height: 2000px` 假动画导致短内容收起时出现明显延迟和卡顿感。",
+        "parameters": {
+          "technique": "grid-template-rows 0fr ↔ 1fr",
+          "duration": "200–240ms ease-out",
+          "sync": "Chevron rotate(180deg)"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-inter-progressive-disclosure",
+            "reason": "两者共同承担折叠隐藏与按需展开的界面职责",
+            "focus": "渐进式披露是信息架构策略（藏起低频高级项）；手风琴平滑高度是实现它时避免生硬瞬移的 `grid 0fr→1fr` 动效方案。"
+          },
+          {
+            "target_id": "ui-agt-reasoning-trace",
+            "reason": "两者都依赖可折叠面板的流畅开关体验",
+            "focus": "推理轨迹卡是 AI 专精的内容结构；平滑高度展开确保多步工具日志在自动收起和手动展开时丝滑不跳动。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-progressive-disclosure",
+          "ui-agt-reasoning-trace",
+          "ui-mot-exit-faster"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-skeleton-crossfade",
+      "name": "骨架屏至内容淡入衔接",
+      "aliases": [
+        "Skeleton-to-Content Crossfade",
+        "Zero-CLS Load Reveal"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "physics-transitions",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "缓动曲线与过渡物理"
+      ],
+      "summary": "消除数据到达瞬间骨架屏被硬切闪烁的问题：让骨架占位块与真实内容在完全相同的尺寸盒子内完成 180–260ms 交叉淡入，保持布局零抖动（CLS = 0）且视觉呼吸感柔和。",
+      "distinguishing_features": [
+        "骨架与真实 DOM 严格共用相同宽高比例与网格轨道，切换时周围元素纹丝不动",
+        "对极快响应（<150ms）可跳过骨架避免一闪而过造成“闪屏”焦虑",
+        "真实内容入场仅做轻微 opacity 淡入（可选 4px 上浮），不抢阅读注意力"
+      ],
+      "production_use_cases": [
+        "看板 KPI 卡片、信息流列表与搜索结果加载",
+        "详情弹窗异步拉取关联数据",
+        "AI 产物画布初次渲染占位衔接"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-skeleton-crossfade",
+      "ai_invocation": {
+        "prompt": "Build a Skeleton-to-Content Crossfade transition: match skeleton dimensions 1:1 with real content (CLS=0), skip skeleton entirely if load completes <150ms, and crossfade real content in over 220ms ease-out.",
+        "negative_guardrails": "禁止骨架屏高度 120px 而加载后真实卡片变成 240px 导致整页剧烈跳动。",
+        "parameters": {
+          "duration": "180–260ms fade",
+          "delay_gate": "Skip skeleton if <150ms",
+          "cls": "Exact 1:1 box match"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-stagger-list",
+            "reason": "两者都作用于列表或卡片数据到达后的视觉亮相阶段",
+            "focus": "骨架屏淡入衔接关注单个占位框到真实内容的 1:1 零抖动替换；列表交错入场关注多张真实卡片按 30-40ms 节奏依次亮相。"
+          },
+          {
+            "target_id": "ui-inter-skeleton-shimmer",
+            "reason": "两者分别覆盖加载流程的“等待中”与“到达瞬间”",
+            "focus": "骨架屏微光解决等待时的扫光反馈；骨架屏淡入衔接解决数据返回时如何避免硬切闪烁（CLS = 0）。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-skeleton-shimmer",
+          "ui-edg-image-fallback",
+          "ui-mot-stagger-list"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-view-transition",
+      "name": "跨视图交叉淡入缩放",
+      "aliases": [
+        "View Transition Crossfade & Scale",
+        "Route Change Choreography"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "physics-transitions",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "缓动曲线与过渡物理"
+      ],
+      "summary": "多页应用或 SPA 路由切换时的克制空间转场：旧视图轻微退后淡出、新视图平滑淡入并带微弱纵向方向提示（如向前微推 8px / 返回微退 8px），既流畅又绝不头晕。",
+      "distinguishing_features": [
+        "顶栏与侧边固定导航保持稳如磐石，只对 `<main>` 内容区域执行过渡动画",
+        "位移幅度控制在克制的 6–12px（Micro-slide）而非整屏 100vw 大滑入，兼顾优雅与阅读效率",
+        "自动尊重 `prefers-reduced-motion` 偏好，关闭位移仅保留即时或轻淡入"
+      ],
+      "production_use_cases": [
+        "SaaS 左侧菜单切页与设置子标签切换",
+        "移动端层级钻取（Forward push / Back pop）",
+        "多步骤向导步骤 1 → 步骤 2 衔接"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "system_shell",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-view-transition",
+      "ai_invocation": {
+        "prompt": "Build a subtle View Transition for route/tab changes: keep persistent chrome (header/sidebar) static while transitioning only the main content pane with a 200ms crossfade + subtle 8px directional shift, gracefully falling back under prefers-reduced-motion.",
+        "negative_guardrails": "禁止让整个侧边栏和顶栏跟着一起横向滑走闪烁；禁止在桌面效率后台做夸张的 3D 翻页旋转。",
+        "parameters": {
+          "scope": "Content pane only (chrome static)",
+          "shift": "6–12px micro-directional",
+          "duration": "180–240ms"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-shared-element",
+            "reason": "两者都用于缓解页面或状态切换时的视觉割裂感",
+            "focus": "跨视图淡入缩放对整块内容区执行克制交叉渐变；共享元素形变把前后两页同一个物理对象（如缩略图→大图）连续放大过渡。"
+          },
+          {
+            "target_id": "ui-med-reduced-motion",
+            "reason": "两者共同确保路由切换既流畅又不造成眩晕不适",
+            "focus": "跨视图过渡定义默认情况下的 8px 微方向切换；动态减弱适配在系统开启偏好时自动剥离位移降级为轻淡变或瞬切。"
+          }
+        ],
+        "pairs_with": [
+          "ui-mot-shared-element",
+          "ui-nav-stepper-wizard",
+          "ui-med-reduced-motion"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-drawer-push-overlay",
+      "name": "推挤式 vs 覆盖式抽屉",
+      "aliases": [
+        "Push vs Overlay Drawer Choreography",
+        "Side Panel Reflow Mode"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "physics-transitions",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "缓动曲线与过渡物理"
+      ],
+      "summary": "明确区分两种侧边抽屉的物理空间关系：覆盖式（Overlay）悬浮于主画布之上并压暗背景，适合临时编辑；推挤式（Push）与主内容共享平面并平滑挤压腾出宽度，适合双栏常驻对比。",
+      "distinguishing_features": [
+        "覆盖式带轻量暗幕与阴影突出 Z 轴层级，关闭后主视图布局 0 变化",
+        "推挤式无暗幕、主区同步收缩（`flex` / `margin-inline-end` 过渡），两边可同时交互查看",
+        "窄屏移动端自动将推挤式降级为覆盖式全宽抽屉，防止主内容被挤成细条"
+      ],
+      "production_use_cases": [
+        "覆盖式：详情快编弹窗、移动端菜单",
+        "推挤式：AI 助手侧栏、评论批注栏、文档属性面板",
+        "设计器与代码编辑器辅助侧栏切换"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "web_desktop",
+        "interruption": "contextual",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-drawer-push-overlay",
+      "ai_invocation": {
+        "prompt": "Document and animate Push vs Overlay side drawers: Overlay floats above with dim scrim and shadow (temporary focus); Push resizes/reflows main canvas smoothly without scrim so both panes stay interactive side-by-side (collapsing to Overlay on mobile).",
+        "negative_guardrails": "禁止在 1024px 以下窄屏强制使用推挤式侧栏把正文压缩到不足 300px。",
+        "parameters": {
+          "overlay": "Z-axis float + scrim (temp)",
+          "push": "Co-planar reflow, no scrim (paired)",
+          "mobile": "Auto-fallback to Overlay"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-backdrop-scrim",
+            "reason": "两者都围绕侧边面板或浮层开启时的 Z 轴层级表达",
+            "focus": "聚焦暗幕景深是覆盖式浮层专用的背景微缩压暗手法；推挤式 vs 覆盖式明确何时应该压暗、何时应该同层并排挤压。"
+          },
+          {
+            "target_id": "ui-comp-slide-drawer",
+            "reason": "两者共同界定侧边面板的完整行为规范",
+            "focus": "抽屉面板定义内部表单结构与关闭规则；推挤 vs 覆盖定义它与主画布之间的动态空间挤压或悬浮关系。"
+          }
+        ],
+        "pairs_with": [
+          "ui-comp-slide-drawer",
+          "ui-mot-backdrop-scrim",
+          "ui-agt-prompt-drawer"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-stagger-list",
+      "name": "列表交错入场编排",
+      "aliases": [
+        "Staggered List Entrance",
+        "Cascading Item Reveal"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "spatial-choreography",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "空间编排与微反馈动效"
+      ],
+      "summary": "首屏卡片网格或结果列表入场时，按 25–45ms 递增延迟依次轻盈淡入上浮，建立清晰的阅读顺序与节奏感，同时设定总时长封顶避免第 20 张卡迟迟才露面。",
+      "distinguishing_features": [
+        "单条偏移延迟控制在 25–45ms，且通常只对视口前 6–8 项执行交错，其余直接显现",
+        "每项微动幅度仅 `translateY(8px) → 0` 与 `opacity: 0 → 1`，干脆不拖沓",
+        "仅在首次挂载或主动切换大分类时播放，翻页滚动回看时不反复重播"
+      ],
+      "production_use_cases": [
+        "产品目录网格、仪表盘卡片组与图鉴首屏亮相",
+        "搜索结果重新排序或筛选切换反馈",
+        "AI 推荐方案卡片逐张呈现"
+      ],
+      "facets": {
+        "density": "balanced",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "composite",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-mot-stagger-list",
+      "ai_invocation": {
+        "prompt": "Build a Staggered List Entrance animation: first 6–8 visible items animate from opacity 0 / translateY(8px) to settled with 30–40ms stagger delay (total cap <= 500ms); items beyond index 8 appear immediately without delayed wait.",
+        "negative_guardrails": "禁止给 50 条列表每条叠加 80ms 延迟导致最后一条要等 4 秒才看得见。",
+        "parameters": {
+          "delay": "25–45ms per item",
+          "cap": "First 6–8 items only",
+          "offset": "6–10px translateY"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-skeleton-crossfade",
+            "reason": "两者都作用于列表或卡片数据到达后的视觉亮相阶段",
+            "focus": "骨架屏淡入衔接关注单个占位框到真实内容的 1:1 零抖动替换；列表交错入场关注多张真实卡片按 30-40ms 节奏依次亮相。"
+          },
+          {
+            "target_id": "ui-layout-bento-grid",
+            "reason": "两者在现代产品展示页首屏经常组合亮相",
+            "focus": "便当盒网格是静态跨列空间布局；列表交错入场赋予它在首屏载入时按阅读秩序依次轻盈落位的节奏。"
+          }
+        ],
+        "pairs_with": [
+          "ui-mot-skeleton-crossfade",
+          "ui-layout-bento-grid",
+          "ui-med-reduced-motion"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-scroll-header",
+      "name": "滚动联动吸顶压缩顶栏",
+      "aliases": [
+        "Scroll-Linked Collapsing Header",
+        "Compact Sticky Nav Transition"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "spatial-choreography",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "空间编排与微反馈动效"
+      ],
+      "summary": "页面在顶部时展示舒朗大气的大标题与宽松内边距；向下滚动越过阈值后，顶栏平滑收缩为紧凑单行高度并浮出细底边与轻毛玻璃背衬，把宝贵的垂直视口还给正文。",
+      "distinguishing_features": [
+        "高度、字号与模糊背衬随滚动状态平滑过渡（如 `76px → 48px`），无跳变闪烁",
+        "在滚动前不额外加死黑分隔线；开始滚动后才浮现 1px 细底边区分悬浮层级",
+        "移动端阅读长文时可配合“下滚隐藏、上滚秒现”，进一步扩大可读面积"
+      ],
+      "production_use_cases": [
+        "iOS/Web 大标题应用页与文档知识库",
+        "品牌官网与产品发布长页导航栏",
+        "电商分类页与个人主页吸顶头部"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "system_shell",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-mot-scroll-header",
+      "ai_invocation": {
+        "prompt": "Build a Scroll-Linked Collapsing Header: starts spacious at scrollY=0 (transparent border), smoothly compacts after 40px scroll into a slim 48px sticky bar with crisp 1px bottom border and subtle translucent backdrop blur.",
+        "negative_guardrails": "禁止在滚动过程中不断修改页面文档流高度导致正文产生抖动（可用 sticky/transform 或固定占位高度）。",
+        "parameters": {
+          "threshold": "scrollY > 40px",
+          "height": "76px → 48px compact",
+          "border": "Borderless top → 1px scrolled"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-sticky-progress",
+            "reason": "两者都直接响应纵向滚动事件并紧贴视口顶部",
+            "focus": "吸顶压缩顶栏负责节省高度并切换毛玻璃细边；阅读进度条负责在顶栏下沿用 2px GPU `scaleX` 实时回报阅读进度。"
+          },
+          {
+            "target_id": "ui-layout-sticky-scrollytelling",
+            "reason": "两者都是基于滚动位置驱动界面变化的交互手法",
+            "focus": "滚动画报叙事用滚动驱动整屏内容步骤切换；吸顶压缩顶栏仅把顶部导航温和收窄以把空间让给正文。"
+          }
+        ],
+        "pairs_with": [
+          "ui-mot-sticky-progress",
+          "ui-style-liquid-glass",
+          "ui-layout-sticky-scrollytelling"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-toast-stack",
+      "name": "多条通知堆叠弹入",
+      "aliases": [
+        "Stacked Toast Queue Motion",
+        "Sonner-Style Deck Expansion"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "spatial-choreography",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "空间编排与微反馈动效"
+      ],
+      "summary": "当短时间内连续触发 2–4 条通知时，采用类似 Sonner 的卡片扑克牌堆叠动画：最新一条在前完整清晰，旧通知按比例轻微缩小后移，鼠标悬停整组时丝滑扇形展开全部可读。",
+      "distinguishing_features": [
+        "常态最多折叠露出 3 张边缘层叠感，绝不竖向堆成 10 条高墙挡住半个屏幕",
+        "悬停或聚焦任意一条通知时，整组自动暂停倒计时并平滑垂直展开方便逐条阅读与操作",
+        "支持向左/右滑动抛掷快速清除单条通知，其余卡片弹性补位"
+      ],
+      "production_use_cases": [
+        "高并发后台任务状态提示（保存/同步/复制/导出）",
+        "协同编辑通知流与上传队列反馈",
+        "开发者平台与效率工具现代 Toast 体系"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "composite",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-toast-stack",
+      "ai_invocation": {
+        "prompt": "Build a Sonner-style Stacked Toast Queue: up to 3 visible notifications stacked in depth (scale 0.94/0.88 + vertical peek offset) at bottom-right; hovering smoothly fans them into a vertical stack and pauses auto-dismiss timers.",
+        "negative_guardrails": "禁止一次性同时弹出 8 条全宽通知横幅从底部一直顶到浏览器标签栏。",
+        "parameters": {
+          "max_visible": "3 stacked depth cards",
+          "hover": "Fan out + pause timers",
+          "dismiss": "Swipe or click ×"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-exit-faster",
+            "reason": "两者共同决定轻量浮层的开关响应效率",
+            "focus": "进慢出快定义单个浮层“开 240ms / 关 140ms”的节奏规则；通知堆叠编排处理多条 Toast 并发时的景深叠放与悬停展开。"
+          },
+          {
+            "target_id": "ui-inter-toast-undo",
+            "reason": "两者共同构成现代通知系统的完整交互闭环",
+            "focus": "Toast 轻提示定义单条消息与“撤销”动作内容；多条通知堆叠弹入解决短时间并发 2–4 条时的扑克牌叠放与悬停展开。"
+          }
+        ],
+        "pairs_with": [
+          "ui-inter-toast-undo",
+          "ui-agt-background-queue",
+          "ui-mot-exit-faster"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-success-morph",
+      "name": "提交按钮原地变形成功态",
+      "aliases": [
+        "Inline Submit-to-Success Morph",
+        "State-Locked Action Button"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "spatial-choreography",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "空间编排与微反馈动效"
+      ],
+      "summary": "按钮点击后原地依次平滑过渡为“提交中（微旋转环）→ 已完成（绿底对勾弹出）”并保持锁定防连点，把操作反馈牢牢锁死在用户视线聚焦的那一平方厘米里。",
+      "distinguishing_features": [
+        "固定最小宽度或平滑宽度插值，杜绝从 `Save` → `Saving…` → `✓ Saved` 时按钮左右跳动",
+        "提交中自动禁用二次点击（防重复扣款或重复创建记录），且对勾采用清爽 SVG 描边动画",
+        "非永久动作可在 1.8s 后温柔还原默认态，让按钮可随时再次触发"
+      ],
+      "production_use_cases": [
+        "支付结账、表单提交与设置保存按钮",
+        "邀请发送、邮件发出与订阅切换按钮",
+        "复制链接与点赞收藏微交互"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-success-morph",
+      "ai_invocation": {
+        "prompt": "Build an Inline Submit-to-Success Morph button: smooth transition across Idle ('Save Changes') → Loading (inline spinner + locked pointer) → Success (green tint + animated checkmark 'Saved'), with fixed min-width to prevent horizontal shift.",
+        "negative_guardrails": "禁止点击提交后毫无反馈导致用户连点 4 次发出 4 笔重复请求。",
+        "parameters": {
+          "states": "Idle → Loading → Success",
+          "lock": "Disable clicks while loading",
+          "cls": "Preserve button width"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-edg-copy-feedback",
+            "reason": "两者都在操作触发原位完成状态反馈而不跳走视线",
+            "focus": "剪贴板复制微反馈专为轻复制动作提供 1.6s 绿勾还原；提交按钮变形覆盖“待机 → 加载锁定 → 成功”完整异步事务防连点。"
+          },
+          {
+            "target_id": "ui-inter-optimistic-ui",
+            "reason": "两者都在用户点击提交后立刻消除无反馈等待焦虑",
+            "focus": "乐观更新直接把界面改成已完成（适合低风险点赞/勾选）；提交按钮变形适用于支付/重要表单，锁定等待后再切绿勾确保事务稳妥。"
+          }
+        ],
+        "pairs_with": [
+          "ui-edg-copy-feedback",
+          "ui-inter-optimistic-ui",
+          "ui-bil-checkout-split"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-backdrop-scrim",
+      "name": "聚焦暗幕与背景景深",
+      "aliases": [
+        "Modal Backdrop Scrim & Depth Scale",
+        "Focus-Isolation Transition"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "spatial-choreography",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "空间编排与微反馈动效"
+      ],
+      "summary": "当全屏抽屉、确认弹窗或移动端 Sheet 弹起时，底层页面同步轻微缩小（如 `scale(0.97)`）并覆盖柔和半透明暗幕与轻模糊，瞬间确立“当前焦点在前台”的物理空间层级。",
+      "distinguishing_features": [
+        "底层仅缩至 `0.96–0.98` 并微调圆角（移动端 Sheet 经典景深），既立体又不过度炫技",
+        "暗幕淡入与前景弹出同步起止，点击暗幕或按 `Esc` 反向平滑复原",
+        "同步锁定 `body` 滚动，防止滚轮穿透带动底层页面误滚"
+      ],
+      "production_use_cases": [
+        "iOS/Vaul 风格移动端底部抽屉（Bottom Sheet）",
+        "高聚焦确认弹窗与媒体灯箱查看器",
+        "全局命令面板与聚焦编辑器"
+      ],
+      "facets": {
+        "density": "spacious",
+        "platform": "responsive",
+        "interruption": "modal_focus",
+        "complexity": "atomic",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-mot-backdrop-scrim",
+      "ai_invocation": {
+        "prompt": "Build a Focus-Isolation Backdrop Scrim & Depth Scale transition: when a dialog or bottom sheet opens, fade in a subtle translucent scrim while gently scaling the background page shell to 0.97 (rounded corners on mobile) and locking background scroll.",
+        "negative_guardrails": "禁止使用纯黑 `rgba(0,0,0,0.85)` 粗暴死遮挡让用户完全丧失当前位置感。",
+        "parameters": {
+          "scrim": "rgba(15,23,42,0.36) + optional blur",
+          "bg_scale": "0.96–0.98 subtle depth",
+          "scroll_lock": "Lock background body scroll"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-drawer-push-overlay",
+            "reason": "两者都围绕侧边面板或浮层开启时的 Z 轴层级表达",
+            "focus": "聚焦暗幕景深是覆盖式浮层专用的背景微缩压暗手法；推挤式 vs 覆盖式明确何时应该压暗、何时应该同层并排挤压。"
+          },
+          {
+            "target_id": "ui-comp-bottom-sheet",
+            "reason": "两者在移动端模态抽屉体验中高度绑定",
+            "focus": "底部抽屉定义手势抓手与停靠档位；聚焦暗幕景深在抽屉滑出时把底层主界面微缩至 0.97 压暗确立前后层级。"
+          }
+        ],
+        "pairs_with": [
+          "ui-comp-bottom-sheet",
+          "ui-comp-modal-dialog",
+          "ui-mot-drawer-push-overlay"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-sticky-progress",
+      "name": "阅读进度条与章节联动",
+      "aliases": [
+        "Reading Progress Bar & Scroll Sync",
+        "Scroll-Linked Meter"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "spatial-choreography",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "空间编排与微反馈动效"
+      ],
+      "summary": "在长文档、技术规范与教程顶部边缘贴合一条 2px 极细实时进度条，宽度直接随滚动百分比 `scaleX` 硬件加速平滑推进，并与右侧目录锚点同步点亮。",
+      "distinguishing_features": [
+        "使用 `transform: scaleX()` 与 `transform-origin: left`（GPU 合成层，60fps 零重排）",
+        "仅 2–3px 高度紧贴吸顶导航下沿，不额外抢夺正文一像素空间",
+        "适合搭配“预计剩余阅读 4 分钟”小徽章，给长文阅读提供明确终点感"
+      ],
+      "production_use_cases": [
+        "长篇博客、技术文档站与深度研报阅读器",
+        "多步骤申请表单顶部整体完成度条",
+        "在线课程图文章节与帮助中心"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-mot-sticky-progress",
+      "ai_invocation": {
+        "prompt": "Build a GPU-accelerated Reading Progress Bar pinned along the bottom edge of the sticky header: 2px accent line animated smoothly via transform: scaleX(progress) with transform-origin: left, optionally paired with a subtle active section label.",
+        "negative_guardrails": "禁止用 JS 高频改写 `width: XX%` 触发频繁 Layout 重排；不要把装饰性进度条做得像粗大警告条一样抢眼。",
+        "parameters": {
+          "property": "transform: scaleX() (GPU)",
+          "thickness": "2–3px hairline",
+          "sync": "Pairs with anchor TOC"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-scroll-header",
+            "reason": "两者都直接响应纵向滚动事件并紧贴视口顶部",
+            "focus": "吸顶压缩顶栏负责节省高度并切换毛玻璃细边；阅读进度条负责在顶栏下沿用 2px GPU `scaleX` 实时回报阅读进度。"
+          },
+          {
+            "target_id": "ui-nav-anchor-toc",
+            "reason": "两者共同为长文档提供空间定位与终点预期",
+            "focus": "锚点目录回答“我正在读哪一节、可跳去哪一节”；2px 阅读进度条用连续线条直观呈现“全文还剩多少”。"
+          }
+        ],
+        "pairs_with": [
+          "ui-mot-scroll-header",
+          "ui-nav-anchor-toc",
+          "ui-layout-centered-reading"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-press-tactile",
+      "name": "按压微缩与触觉反馈",
+      "aliases": [
+        "Tactile Press Scale (:active)",
+        "Micro-Detent Interaction"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "spatial-choreography",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "空间编排与微反馈动效"
+      ],
+      "summary": "为所有可点击按钮、卡片与开关注入瞬时物理回弹：按下瞬间轻缩至 `scale(0.97)`（80ms），松手弹性回正，赋予纯平面像素软件近似实体按键的确认手感。",
+      "distinguishing_features": [
+        "缩放比例严格克制在 `0.96–0.985`（卡片更小、主按钮略明显），既跟手又绝不晃眼",
+        "按下即时（60–90ms）、松开柔和（160ms），在触屏与鼠标端同样灵敏",
+        "在禁用态（`:disabled`）自动关闭按压缩放，防止给用户“点了有效”的错误暗示"
+      ],
+      "production_use_cases": [
+        "主操作按钮、图标工具栏与快捷标签胶囊",
+        "移动端可点卡片、底部导航项与数字键盘",
+        "游戏化打卡与高频效率工具操作区"
+      ],
+      "facets": {
+        "density": "compact",
+        "platform": "responsive",
+        "interruption": "ambient",
+        "complexity": "atomic",
+        "scenario_fit": "saas_tool"
+      },
+      "asset_ref": "specimen-ui-mot-press-tactile",
+      "ai_invocation": {
+        "prompt": "Apply subtle Tactile Press Scale micro-feedback to interactive buttons and cards: transition transform over 90ms ease-out down to scale(0.97) on :active (0.985 for large cards), restoring smoothly on release. Disable on :disabled states.",
+        "negative_guardrails": "禁止让大号表单容器或整行数据表一点击就大幅度缩放抖动；禁止给不可点击的装饰卡片加 `:active` 缩放。",
+        "parameters": {
+          "button_scale": "0.97 on :active",
+          "card_scale": "0.985 on :active",
+          "timing": "80ms down / 160ms up"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-mot-spring-vs-bezier",
+            "reason": "两者都直接影响交互控件的即时物理反馈质感",
+            "focus": "曲线规范是全站底层动效系统；按压微缩是 `:active` 态下 0.97 瞬时确认的具体微交互实现。"
+          },
+          {
+            "target_id": "ui-style-soft-tactile",
+            "reason": "两者都旨在为数字界面注入实体按键般的触感",
+            "focus": "软浮雕触感风是一整套光影视觉风格；按压微缩是可叠加在任何风格按钮上的 `:active` 瞬时缩放反馈。"
+          }
+        ],
+        "pairs_with": [
+          "ui-mot-spring-vs-bezier",
+          "ui-mot-success-morph",
+          "ui-style-soft-tactile"
+        ]
+      }
+    },
+    {
+      "id": "ui-mot-swipe-velocity",
+      "name": "惯性滑动速度吸附",
+      "aliases": [
+        "Velocity-Aware Swipe Snap",
+        "Momentum Sheet & Carousel"
+      ],
+      "entity_type": "motion_choreography",
+      "dimension": "motion-choreography",
+      "branch": "spatial-choreography",
+      "taxonomy_path": [
+        "UI 动效与过渡编排",
+        "空间编排与微反馈动效"
+      ],
+      "summary": "让拖拽轮播、底部抽屉关闭与左滑删除同时响应“拖拽距离”和“甩手速度”：即便只拖动 20% 但速度够快，也能果断触发翻页或收起，并用橡胶阻尼处理越界拖拽。",
+      "distinguishing_features": [
+        "结合位移阈值（如 >40%）与初速度阈值（如 >0.5px/ms），还原原生 iOS/Android 顺滑手感",
+        "越过列表头尾或最大展开高度时施加平滑橡皮筋阻尼阻力，而非撞到空气墙死停",
+        "未达阈值松手时用弹性曲线稳稳吸回最近锚点（Snap Point），绝不半吊子悬停"
+      ],
+      "production_use_cases": [
+        "移动端 Bottom Sheet 上下多档吸附与下拉关闭",
+        "卡片轮播图（Carousel）与引导页左右滑动",
+        "左滑归档/删除列表项的惯性回弹"
+      ],
+      "facets": {
+        "density": "spacious",
+        "platform": "mobile_first",
+        "interruption": "contextual",
+        "complexity": "composite",
+        "scenario_fit": "content_brand"
+      },
+      "asset_ref": "specimen-ui-mot-swipe-velocity",
+      "ai_invocation": {
+        "prompt": "Build Velocity-Aware Swipe Snap mechanics: evaluate both drag distance (>40%) and release velocity (>0.5px/ms) to commit sheet dismiss or slide advance; apply rubber-band damping past bounds and spring-snap cleanly back to the nearest anchor.",
+        "negative_guardrails": "禁止只判断拖动像素超过 50% 忽略快速轻甩手势，那样会让移动端用户觉得抽屉“非常沉、拉不动”。",
+        "parameters": {
+          "commit_rule": "Distance >40% OR velocity >0.5px/ms",
+          "overscroll": "Rubber-band damping",
+          "settle": "Spring snap to nearest point"
+        }
+      },
+      "relations": {
+        "contrasts_with": [
+          {
+            "target_id": "ui-med-pull-to-refresh",
+            "reason": "两者都是基于手指物理惯性的移动端原生手势模式",
+            "focus": "下拉刷新专注于列表顶部越阈值拉取最新动态；惯性滑动吸附专注于轮播、抽屉和列表左滑的距离+速度双判定触发。"
+          },
+          {
+            "target_id": "ui-inter-swipe-actions",
+            "reason": "两者在移动端列表左滑操作中前后衔接",
+            "focus": "移动端左滑操作定义露出的动作按钮（归档/删除）；惯性滑动吸附负责确保轻甩也能果断展开、未达阈值弹性回正。"
+          }
+        ],
+        "pairs_with": [
+          "ui-med-pull-to-refresh",
+          "ui-inter-swipe-actions",
+          "ui-comp-bottom-sheet"
         ]
       }
     }

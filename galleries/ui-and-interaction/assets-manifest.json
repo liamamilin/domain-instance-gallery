@@ -1,8 +1,8 @@
 {
   "gallery_id": "ui-and-interaction",
-  "version": "5.0.0",
-  "total_assets": 144,
-  "ready_count": 144,
+  "version": "6.0.0",
+  "total_assets": 160,
+  "ready_count": 160,
   "assets": [
     {
       "asset_ref": "specimen-ui-style-minimal-saas",
@@ -1155,6 +1155,134 @@
       "status": "ready",
       "renderer": "UISpecimens",
       "focus_note": "双边对称奖励标题 + 专属短链复制微反馈 + 已赚奖励闭环统计"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-spring-vs-bezier",
+      "item_id": "ui-mot-spring-vs-bezier",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "可打断物理弹簧 vs 快速起步柔和刹停贝塞尔"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-exit-faster",
+      "item_id": "ui-mot-exit-faster",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "入场 240ms 看清来源 + 退场 140ms 干脆让位"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-shared-element",
+      "item_id": "ui-mot-shared-element",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "同元素尺寸/圆角连续插值 + 文字淡入防拉伸"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-tab-indicator",
+      "item_id": "ui-mot-tab-indicator",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "单滑块动态追踪宽度位移 + 可随时中断改向"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-accordion-height",
+      "item_id": "ui-mot-accordion-height",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "grid 0fr→1fr 真实高度过渡 + 箭头同步旋转"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-skeleton-crossfade",
+      "item_id": "ui-mot-skeleton-crossfade",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "1:1 同尺寸零跳动交叉淡入 + 快响应跳过闪烁"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-view-transition",
+      "item_id": "ui-mot-view-transition",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "壳层固定只转内容区 + 8px 克制方向感位移"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-drawer-push-overlay",
+      "item_id": "ui-mot-drawer-push-overlay",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "覆盖式暗幕聚焦 vs 推挤式同层并排互动"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-stagger-list",
+      "item_id": "ui-mot-stagger-list",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "30-40ms 柔和递增延迟 + 前 6-8 项封顶防拖延"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-scroll-header",
+      "item_id": "ui-mot-scroll-header",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "滚前舒朗无边 + 滚后紧凑吸顶配细边毛玻璃"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-toast-stack",
+      "item_id": "ui-mot-toast-stack",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "扑克牌景深叠放防刷屏 + 悬停平滑展开暂停倒计时"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-success-morph",
+      "item_id": "ui-mot-success-morph",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "原地三态变形防连点 + 固定宽度零跳动"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-backdrop-scrim",
+      "item_id": "ui-mot-backdrop-scrim",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "半透暗幕 + 底层 0.97 微缩景深确立 Z 轴焦点"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-sticky-progress",
+      "item_id": "ui-mot-sticky-progress",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "2px 极细 GPU scaleX 进度线 + 同步目录章节"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-press-tactile",
+      "item_id": "ui-mot-press-tactile",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "0.97 瞬时按压微缩 + 禁用态自动关闭防误导"
+    },
+    {
+      "asset_ref": "specimen-ui-mot-swipe-velocity",
+      "item_id": "ui-mot-swipe-velocity",
+      "media_type": "interactive",
+      "status": "ready",
+      "renderer": "UISpecimens",
+      "focus_note": "距离+速度双判定触发 + 越界阻尼 + 弹性锚点吸附"
     }
   ]
 }

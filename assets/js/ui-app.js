@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const SLOT_ORDER = ['style', 'layout', 'navigation', 'component', 'interaction', 'agentic-collab', 'input-media-a11y', 'resilience-edge', 'growth-lifecycle'];
+  const SLOT_ORDER = ['style', 'layout', 'navigation', 'component', 'interaction', 'agentic-collab', 'input-media-a11y', 'resilience-edge', 'growth-lifecycle', 'motion-choreography'];
 
   const UI_PRESETS = {
     'linear-saas': {
@@ -149,6 +149,22 @@
         'input-media-a11y': 'ui-med-focus-skip-a11y',
         'resilience-edge': 'ui-edg-zero-vs-empty',
         'growth-lifecycle': 'ui-bil-checkout-split',
+        'motion-choreography': 'ui-mot-success-morph',
+      },
+    },
+    'editorial-motion-showcase': {
+      label: '叙事画报动效展示',
+      slots: {
+        style: 'ui-style-editorial-commerce',
+        layout: 'ui-layout-sticky-scrollytelling',
+        navigation: 'ui-nav-anchor-toc',
+        component: 'ui-comp-kpi-stat-card',
+        interaction: 'ui-inter-progressive-disclosure',
+        'agentic-collab': 'ui-col-contextual-paywall',
+        'input-media-a11y': 'ui-med-before-after',
+        'resilience-edge': 'ui-edg-image-fallback',
+        'growth-lifecycle': 'ui-bil-billing-cycle',
+        'motion-choreography': 'ui-mot-scroll-header',
       },
     },
   };
@@ -176,6 +192,7 @@
       'input-media-a11y': null,
       'resilience-edge': null,
       'growth-lifecycle': null,
+      'motion-choreography': null,
     },
     activeDetailId: null,
   };
@@ -297,7 +314,7 @@
     const allActive = !state.dimension && !state.branch;
     let html = `
       <button type="button" class="nav-item-btn ${allActive ? 'is-active' : ''}" data-nav-dim="" data-nav-branch="">
-        <span>全部九大界面本体</span>
+        <span>全部十大界面本体</span>
         <span class="nav-count">${baseMatches.length}/${state.items.length}</span>
       </button>
     `;
@@ -358,7 +375,7 @@
       ? `${dimObj.name} / ${branchObj.name}`
       : dimObj
       ? dimObj.name
-      : '全部九大界面与交互本体';
+      : '全部十大界面与交互本体';
 
     document.getElementById('result-meta').innerHTML = `
       当前视图：<strong>${escapeHtml(scopeLabel)}</strong> · 显示 <strong>${filteredCount}</strong> / ${state.items.length} 条实时微交互样本
@@ -432,7 +449,7 @@
                 <button type="button" class="card-btn ${inCompare ? 'is-selected' : ''}" data-toggle-compare="${item.id}">
                   ${inCompare ? '对比中 ✓' : '+ 对比'}
                 </button>
-                <button type="button" class="card-btn card-btn-scheme ${inRecipe ? 'is-in-scheme' : ''}" data-toggle-recipe="${item.id}" title="加入九维界面系统配方">
+                <button type="button" class="card-btn card-btn-scheme ${inRecipe ? 'is-in-scheme' : ''}" data-toggle-recipe="${item.id}" title="加入十维界面系统配方">
                   ${inRecipe ? '配方中 ✓' : '+ 配方'}
                 </button>
               </div>
@@ -705,7 +722,7 @@
 
   function updateRecipeButton() {
     const btn = document.getElementById('open-recipe-top');
-    if (btn) btn.textContent = `九维界面配方 (${countFilledSlots()}/9)`;
+    if (btn) btn.textContent = `十维界面配方 (${countFilledSlots()}/10)`;
   }
 
   function toggleRecipeSlot(itemId) {
@@ -832,19 +849,33 @@
       warnings.push('「新粗野主义」强对比粗黑边框在「订阅结算收银台 / 会话过期重登」等需高安全信任感的事务页可能引发焦虑，建议收银与鉴权态收敛为克制中性边框。');
     }
 
+    const motionChoreo = recipeObj['motion-choreography'];
+    if (
+      inputMedia === 'ui-med-reduced-motion' &&
+      (motionChoreo === 'ui-mot-shared-element' || motionChoreo === 'ui-mot-stagger-list' || motionChoreo === 'ui-mot-swipe-velocity')
+    ) {
+      warnings.push('「动态减弱偏好适配」与强位移类的「共享元素形变 / 列表交错 / 惯性滑动」存在动效张力，请确保在 prefers-reduced-motion 下自动降级为轻淡变或瞬切。');
+    }
+    if (
+      style === 'ui-style-dense-pro' &&
+      (motionChoreo === 'ui-mot-stagger-list' || motionChoreo === 'ui-mot-shared-element')
+    ) {
+      warnings.push('「高密专业工具风」追求高频操作的即时零延迟反馈，叠加「交错入场 / 跨页形变」易拖慢操作节奏，建议改用「进慢出快」或「按压微缩」。');
+    }
+
     return warnings;
   }
 
   function buildMasterPrompt(recipeObj = state.recipe) {
     const filled = SLOT_ORDER.map((k) => ({ dim: k, item: recipeObj[k] ? state.itemById.get(recipeObj[k]) : null })).filter((x) => x.item);
     if (filled.length === 0) {
-      return '// 请在左侧卡片点击「+ 配方」或选用顶部 13 套界面系统预设，系统将自动合成可直接投喂 AI 前端/设计生成器的九维总控规范指令。';
+      return '// 请在左侧卡片点击「+ 配方」或选用顶部 14 套界面系统预设，系统将自动合成可直接投喂 AI 前端/设计生成器的十维总控规范指令。';
     }
 
     const warnings = analyzeRecipe(recipeObj);
     const lines = [
-      '=== 9-DIMENSION UI & INTERACTION SYSTEM RECIPE ===',
-      `Slots Filled: ${filled.length}/9`,
+      '=== 10-DIMENSION UI & INTERACTION SYSTEM RECIPE ===',
+      `Slots Filled: ${filled.length}/10`,
       `Recipe IDs: ${filled.map((x) => `${x.dim}=${x.item.id}`).join(' | ')}`,
       '',
       '[SPECIFICATION BY DIMENSION]',
@@ -904,16 +935,16 @@
 
     const conflictHtml =
       filledCount < 2
-        ? `<div class="composer-conflicts is-clean"><strong>兼容性检查：</strong>当前已选 ${filledCount}/9 个维度。选择 2 个以上维度将自动检测平台端型、信息密度、风格调性与交互模态的冲突。</div>`
+        ? `<div class="composer-conflicts is-clean"><strong>兼容性检查：</strong>当前已选 ${filledCount}/10 个维度。选择 2 个以上维度将自动检测平台端型、信息密度、风格调性与交互模态的冲突。</div>`
         : warnings.length === 0
-        ? `<div class="composer-conflicts is-clean"><strong>兼容性检查通过（0 冲突）：</strong>当前 ${filledCount}/9 维度搭配协调，可直接复制总控前端/UI 规范 Prompt 投入生产。</div>`
+        ? `<div class="composer-conflicts is-clean"><strong>兼容性检查通过（0 冲突）：</strong>当前 ${filledCount}/10 维度搭配协调，可直接复制总控前端/UI 规范 Prompt 投入生产。</div>`
         : `<div class="composer-conflicts"><strong>检测到 ${warnings.length} 项搭配冲突提醒：</strong><ul>${warnings.map((w) => `<li>${escapeHtml(w)}</li>`).join('')}</ul></div>`;
 
     document.getElementById('recipe-modal').innerHTML = `
       <div class="detail-header">
         <div>
-          <h2 class="detail-title" style="font-size:20px;">九维界面系统配方组合器（${filledCount}/9）</h2>
-          <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">正交组合 9 大界面与交互本体（视觉 × 骨架 × 导航 × 组件 × 反馈 × 协同智能 × 输入与媒体 × 韧性与边界 × 增长与计费），自动排查端型与密度冲突</div>
+          <h2 class="detail-title" style="font-size:20px;">十维界面系统配方组合器（${filledCount}/10）</h2>
+          <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">正交组合 10 大界面与交互本体（视觉 × 骨架 × 导航 × 组件 × 反馈 × 协同智能 × 输入与媒体 × 韧性与边界 × 增长与计费 × 动效与编排），自动排查端型与密度冲突</div>
         </div>
         <div style="display:flex;gap:8px;align-items:center;">
           <button type="button" class="btn-outline" id="recipe-clear-all">清空配方</button>
@@ -930,7 +961,7 @@
           ${conflictHtml}
           <div class="detail-section invocation-panel" style="margin-top:0;">
             <h3>
-              <span>九维总控 AI 前端/UI 规范指令</span>
+              <span>十维总控 AI 前端/UI 规范指令</span>
               <div style="display:flex;gap:6px;">
                 <button type="button" class="btn-outline" id="recipe-export-json" style="padding:4px 9px;font-size:11.5px;">导出 JSON</button>
                 <button type="button" class="btn-accent" id="recipe-copy-master" style="padding:4px 10px;font-size:11.5px;">一键复制</button>
@@ -1124,11 +1155,11 @@
         updateRecipeButton();
         renderGrid();
         renderRecipeModal();
-        showToast('已清空九维界面配方');
+        showToast('已清空十维界面配方');
         return;
       }
       if (target.id === 'recipe-copy-master') {
-        copyText(buildMasterPrompt(state.recipe), '九维界面系统总控 AI Prompt');
+        copyText(buildMasterPrompt(state.recipe), '十维界面系统总控 AI Prompt');
         return;
       }
       if (target.id === 'recipe-export-json') {
