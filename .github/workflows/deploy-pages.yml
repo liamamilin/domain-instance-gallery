@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate all 7 gallery modules
+      - name: Validate gallery modules
         run: python3 scripts/validate_gallery.py
 
       - name: Stage static site artifact
@@ -42,6 +42,12 @@ jobs:
             ui-and-interaction \
             information-visualization \
             digital-product-forms \
+            business-and-growth \
+            experimentation-and-evidence \
+            spatial-and-lighting \
+            system-and-architecture \
+            collaboration-and-rituals \
+            studio \
             _site/
 
       - name: Setup Pages
