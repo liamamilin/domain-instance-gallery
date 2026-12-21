@@ -12,6 +12,11 @@
         navigation: 'ui-nav-command-palette',
         component: 'ui-comp-kanban-board',
         interaction: 'ui-inter-optimistic-ui',
+        'agentic-collab': 'ui-agt-background-queue',
+        'input-media-a11y': 'ui-inp-mention-autocomplete',
+        'resilience-edge': 'ui-edg-undo-history',
+        'growth-lifecycle': 'ui-grw-onboarding-checklist',
+        'motion-choreography': 'ui-mot-exit-faster',
       },
     },
     'ai-workspace': {
@@ -22,6 +27,11 @@
         navigation: 'ui-nav-collapsible-rail',
         component: 'ui-comp-slide-drawer',
         interaction: 'ui-inter-streaming-response',
+        'agentic-collab': 'ui-agt-reasoning-trace',
+        'input-media-a11y': 'ui-inp-mention-autocomplete',
+        'resilience-edge': 'ui-err-rate-limit',
+        'growth-lifecycle': 'ui-bil-usage-meter',
+        'motion-choreography': 'ui-mot-tab-indicator',
       },
     },
     'docs-knowledge': {
@@ -32,6 +42,11 @@
         navigation: 'ui-nav-anchor-toc',
         component: 'ui-comp-inline-edit',
         interaction: 'ui-inter-keyboard-shortcuts',
+        'agentic-collab': 'ui-col-anchored-comments',
+        'input-media-a11y': 'ui-med-focus-skip-a11y',
+        'resilience-edge': 'ui-err-404-recovery',
+        'growth-lifecycle': 'ui-grw-template-gallery',
+        'motion-choreography': 'ui-mot-sticky-progress',
       },
     },
     'editorial-launch': {
@@ -42,6 +57,11 @@
         navigation: 'ui-nav-top-mega-menu',
         component: 'ui-comp-kpi-stat-card',
         interaction: 'ui-inter-progressive-disclosure',
+        'agentic-collab': 'ui-col-contextual-paywall',
+        'input-media-a11y': 'ui-med-before-after',
+        'resilience-edge': 'ui-edg-image-fallback',
+        'growth-lifecycle': 'ui-grw-whats-new',
+        'motion-choreography': 'ui-mot-scroll-header',
       },
     },
     'pro-console': {
@@ -52,6 +72,11 @@
         navigation: 'ui-nav-filter-chips',
         component: 'ui-comp-data-table',
         interaction: 'ui-inter-toast-undo',
+        'agentic-collab': 'ui-col-audit-activity',
+        'input-media-a11y': 'ui-inp-filter-builder',
+        'resilience-edge': 'ui-edg-stale-data',
+        'growth-lifecycle': 'ui-bil-invoice-history',
+        'motion-choreography': 'ui-mot-press-tactile',
       },
     },
     'mobile-consumer': {
@@ -62,6 +87,11 @@
         navigation: 'ui-nav-bottom-tab-bar',
         component: 'ui-comp-bottom-sheet',
         interaction: 'ui-inter-swipe-actions',
+        'agentic-collab': 'ui-col-permission-preprompt',
+        'input-media-a11y': 'ui-med-pull-to-refresh',
+        'resilience-edge': 'ui-edg-image-fallback',
+        'growth-lifecycle': 'ui-grw-account-setup',
+        'motion-choreography': 'ui-mot-swipe-velocity',
       },
     },
     'dev-cli': {
@@ -72,6 +102,11 @@
         navigation: 'ui-nav-command-palette',
         component: 'ui-comp-activity-timeline',
         interaction: 'ui-inter-keyboard-shortcuts',
+        'agentic-collab': 'ui-agt-background-queue',
+        'input-media-a11y': 'ui-inp-otp-secret',
+        'resilience-edge': 'ui-err-500-trace',
+        'growth-lifecycle': 'ui-bil-usage-meter',
+        'motion-choreography': 'ui-mot-exit-faster',
       },
     },
 
@@ -83,6 +118,11 @@
         navigation: 'ui-nav-command-palette',
         component: 'ui-comp-ai-prompt-bar',
         interaction: 'ui-inter-ai-citation-trust',
+        'agentic-collab': 'ui-agt-approval-card',
+        'input-media-a11y': 'ui-inp-mention-autocomplete',
+        'resilience-edge': 'ui-err-rate-limit',
+        'growth-lifecycle': 'ui-grw-nps-feedback',
+        'motion-choreography': 'ui-mot-skeleton-crossfade',
       },
     },
     'enterprise-form-ops': {
@@ -95,6 +135,9 @@
         interaction: 'ui-inter-offline-sync-banner',
         'agentic-collab': 'ui-col-audit-activity',
         'input-media-a11y': 'ui-med-focus-skip-a11y',
+        'resilience-edge': 'ui-err-session-expired',
+        'growth-lifecycle': 'ui-bil-payment-methods',
+        'motion-choreography': 'ui-mot-accordion-height',
       },
     },
     'agentic-studio': {
@@ -107,6 +150,9 @@
         interaction: 'ui-inter-streaming-response',
         'agentic-collab': 'ui-agt-artifact-canvas',
         'input-media-a11y': 'ui-inp-mention-autocomplete',
+        'resilience-edge': 'ui-edg-undo-history',
+        'growth-lifecycle': 'ui-bil-usage-meter',
+        'motion-choreography': 'ui-mot-view-transition',
       },
     },
     'multiplayer-docs': {
@@ -121,6 +167,7 @@
         'input-media-a11y': 'ui-inp-slash-editor',
         'resilience-edge': 'ui-err-conflict-409',
         'growth-lifecycle': 'ui-grw-invite-team',
+        'motion-choreography': 'ui-mot-backdrop-scrim',
       },
     },
     'resilient-enterprise': {
@@ -135,6 +182,7 @@
         'input-media-a11y': 'ui-inp-filter-builder',
         'resilience-edge': 'ui-err-partial-failure',
         'growth-lifecycle': 'ui-bil-invoice-history',
+        'motion-choreography': 'ui-mot-exit-faster',
       },
     },
     'saas-growth-funnel': {
@@ -271,10 +319,14 @@
   function applyPreviewSettings() {
     document.body.classList.toggle('ui-dark-preview', state.darkPreview);
     document.querySelectorAll('[data-preview-theme]').forEach((btn) => {
-      btn.classList.toggle('is-active', (btn.dataset.previewTheme === 'dark') === state.darkPreview);
+      const active = (btn.dataset.previewTheme === 'dark') === state.darkPreview;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
     document.querySelectorAll('[data-specs-overlay]').forEach((btn) => {
-      btn.classList.toggle('is-active', (btn.dataset.specsOverlay === 'on') === state.showSpecs);
+      const active = (btn.dataset.specsOverlay === 'on') === state.showSpecs;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
   }
 
@@ -313,7 +365,7 @@
     const baseMatches = state.items.filter(matchesSearchAndFacets);
     const allActive = !state.dimension && !state.branch;
     let html = `
-      <button type="button" class="nav-item-btn ${allActive ? 'is-active' : ''}" data-nav-dim="" data-nav-branch="">
+      <button type="button" class="nav-item-btn ${allActive ? 'is-active' : ''}" data-nav-dim="" data-nav-branch=""${allActive ? ' aria-current="true"' : ''}>
         <span>全部十大界面本体</span>
         <span class="nav-count">${baseMatches.length}/${state.items.length}</span>
       </button>
@@ -325,7 +377,7 @@
       const isDimActive = state.dimension === dim.id && !state.branch;
       const num = String(dim.order || '').padStart(2, '0');
       html += `
-        <button type="button" class="nav-item-btn ${isDimActive ? 'is-active' : ''} ${dimMatches.length === 0 ? 'is-dimmed' : ''}" data-nav-dim="${dim.id}" data-nav-branch="">
+        <button type="button" class="nav-item-btn ${isDimActive ? 'is-active' : ''} ${dimMatches.length === 0 ? 'is-dimmed' : ''}" data-nav-dim="${dim.id}" data-nav-branch=""${isDimActive ? ' aria-current="true"' : ''}>
           <span>${num}. ${escapeHtml(dim.name)}</span>
           <span class="nav-count">${dimMatches.length}/${dimTotal}</span>
         </button>
@@ -335,7 +387,7 @@
               const bMatches = dimMatches.filter((x) => x.branch === b.id).length;
               const isBActive = state.dimension === dim.id && state.branch === b.id;
               return `
-                <button type="button" class="nav-branch-btn ${isBActive ? 'is-active' : ''} ${bMatches === 0 ? 'is-dimmed' : ''}" data-nav-dim="${dim.id}" data-nav-branch="${b.id}">
+                <button type="button" class="nav-branch-btn ${isBActive ? 'is-active' : ''} ${bMatches === 0 ? 'is-dimmed' : ''}" data-nav-dim="${dim.id}" data-nav-branch="${b.id}"${isBActive ? ' aria-current="true"' : ''}>
                   <span>${escapeHtml(b.name)}</span>
                   <span class="nav-count">${bMatches}</span>
                 </button>
@@ -355,7 +407,7 @@
       const pills = Object.entries(fdef.values)
         .map(([val, label]) => {
           const active = state.facets[fkey] === val;
-          return `<button type="button" class="facet-pill ${active ? 'is-active' : ''}" data-facet-key="${fkey}" data-facet-val="${val}">${escapeHtml(label)}</button>`;
+          return `<button type="button" class="facet-pill ${active ? 'is-active' : ''}" data-facet-key="${fkey}" data-facet-val="${val}" aria-pressed="${active ? 'true' : 'false'}">${escapeHtml(label)}</button>`;
         })
         .join('');
       html += `
@@ -432,7 +484,7 @@
 
         return `
           <article class="item-card" data-item-id="${item.id}">
-            <div class="item-card-stage ui-stage-override" data-open-detail="${item.id}">
+            <div class="item-card-stage ui-stage-override" role="button" tabindex="0" aria-label="查看「${escapeHtml(item.name)}」详情与实时样本" data-open-detail="${item.id}">
               ${window.UISpecimens.render(item.asset_ref)}
             </div>
             <div class="item-card-body">
@@ -446,10 +498,10 @@
               <div class="item-card-facets">${facetTags}</div>
               <div class="item-card-actions">
                 <button type="button" class="card-btn card-btn-primary" data-open-detail="${item.id}">详情与调用</button>
-                <button type="button" class="card-btn ${inCompare ? 'is-selected' : ''}" data-toggle-compare="${item.id}">
+                <button type="button" class="card-btn ${inCompare ? 'is-selected' : ''}" data-toggle-compare="${item.id}" aria-pressed="${inCompare ? 'true' : 'false'}">
                   ${inCompare ? '对比中 ✓' : '+ 对比'}
                 </button>
-                <button type="button" class="card-btn card-btn-scheme ${inRecipe ? 'is-in-scheme' : ''}" data-toggle-recipe="${item.id}" title="加入十维界面系统配方">
+                <button type="button" class="card-btn card-btn-scheme ${inRecipe ? 'is-in-scheme' : ''}" data-toggle-recipe="${item.id}" aria-pressed="${inRecipe ? 'true' : 'false'}" title="加入十维界面系统配方">
                   ${inRecipe ? '配方中 ✓' : '+ 配方'}
                 </button>
               </div>
@@ -460,6 +512,31 @@
       .join('');
   }
 
+  const modalTriggers = new WeakMap();
+
+  function getOpenModal() {
+    const openModals = document.querySelectorAll('.modal-backdrop.open');
+    return openModals[openModals.length - 1];
+  }
+
+  function setModalState(backdropId, modalId, isOpen) {
+    const backdrop = document.getElementById(backdropId);
+    if (!backdrop) return;
+    if (isOpen) {
+      if (!backdrop.classList.contains('open')) {
+        modalTriggers.set(backdrop, document.activeElement);
+      }
+      backdrop.classList.add('open');
+      backdrop.setAttribute('aria-hidden', 'false');
+      document.querySelector(`#${modalId} .detail-close`)?.focus();
+    } else if (backdrop.classList.contains('open')) {
+      backdrop.classList.remove('open');
+      backdrop.setAttribute('aria-hidden', 'true');
+      modalTriggers.get(backdrop)?.focus();
+      modalTriggers.delete(backdrop);
+    }
+  }
+
   /* ==================== Detail Modal ==================== */
   function openDetail(itemId, updateHash = true) {
     const item = state.itemById.get(itemId);
@@ -467,12 +544,12 @@
     state.activeDetailId = itemId;
     if (updateHash) history.replaceState(null, '', `#item=${encodeURIComponent(itemId)}`);
     renderDetailModal(item);
-    document.getElementById('detail-backdrop').classList.add('open');
+    setModalState('detail-backdrop', 'detail-modal', true);
   }
 
   function closeDetail() {
     state.activeDetailId = null;
-    document.getElementById('detail-backdrop').classList.remove('open');
+    setModalState('detail-backdrop', 'detail-modal', false);
     if (location.hash.startsWith('#item=')) {
       history.replaceState(null, '', location.pathname + location.search);
     }
@@ -708,14 +785,14 @@
       ${curatedNotes.length > 0 ? `<div class="compare-curated-note">${curatedNotes.join('')}</div>` : ''}
       <div class="compare-grid">${colsHtml}</div>
     `;
-    document.getElementById('compare-backdrop').classList.add('open');
+    setModalState('compare-backdrop', 'compare-modal', true);
   }
 
   function closeCompareModal() {
-    document.getElementById('compare-backdrop').classList.remove('open');
+    setModalState('compare-backdrop', 'compare-modal', false);
   }
 
-  /* ==================== 5-Slot UI System Recipe Composer ==================== */
+  /* ==================== 10-Slot UI System Recipe Composer ==================== */
   function countFilledSlots(recipeObj = state.recipe) {
     return SLOT_ORDER.filter((k) => Boolean(recipeObj[k])).length;
   }
@@ -886,6 +963,10 @@
       lines.push(`- ${dimLabel} — ${item.name} (${item.aliases[0] || item.id}):`);
       lines.push(`  Prompt: ${item.ai_invocation.prompt}`);
       lines.push(`  Guardrail: ${item.ai_invocation.negative_guardrails}`);
+      const paramEntries = Object.entries(item.ai_invocation.parameters || {});
+      if (paramEntries.length > 0) {
+        lines.push(`  Params: ${paramEntries.map(([k, v]) => `${k}=${v}`).join('; ')}`);
+      }
     }
 
     if (warnings.length > 0) {
@@ -976,11 +1057,11 @@
 
   function openRecipeModal() {
     renderRecipeModal();
-    document.getElementById('recipe-backdrop').classList.add('open');
+    setModalState('recipe-backdrop', 'recipe-modal', true);
   }
 
   function closeRecipeModal() {
-    document.getElementById('recipe-backdrop').classList.remove('open');
+    setModalState('recipe-backdrop', 'recipe-modal', false);
   }
 
   /* ==================== Events ==================== */
@@ -1044,7 +1125,11 @@
       if (target.dataset.uiPreset) {
         const preset = UI_PRESETS[target.dataset.uiPreset];
         if (preset) {
-          state.recipe = { ...preset.slots };
+          const normalized = {};
+          SLOT_ORDER.forEach((k) => {
+            normalized[k] = preset.slots[k] || null;
+          });
+          state.recipe = normalized;
           updateRecipeButton();
           renderGrid();
           openRecipeModal();
@@ -1206,10 +1291,26 @@
     });
 
     document.addEventListener('keydown', (e) => {
+      const openModal = getOpenModal();
       if (e.key === 'Escape') {
-        closeRecipeModal();
-        closeCompareModal();
-        closeDetail();
+        if (openModal?.id === 'recipe-backdrop') closeRecipeModal();
+        if (openModal?.id === 'compare-backdrop') closeCompareModal();
+        if (openModal?.id === 'detail-backdrop') closeDetail();
+        return;
+      }
+      if (e.key === 'Tab' && openModal) {
+        const focusable = Array.from(openModal.querySelectorAll('button, a[href], input, select, textarea, [tabindex]'))
+          .filter((element) => element.tabIndex >= 0 && !element.matches(':disabled') && element.getClientRects().length);
+        const edge = e.shiftKey ? focusable[0] : focusable[focusable.length - 1];
+        if (!openModal.contains(document.activeElement) || document.activeElement === edge) {
+          e.preventDefault();
+          (e.shiftKey ? focusable[focusable.length - 1] : focusable[0])?.focus();
+        }
+        return;
+      }
+      if ((e.key === 'Enter' || e.key === ' ') && e.target && e.target.getAttribute && e.target.getAttribute('role') === 'button' && e.target.dataset && e.target.dataset.openDetail) {
+        e.preventDefault();
+        openDetail(e.target.dataset.openDetail);
       }
     });
 

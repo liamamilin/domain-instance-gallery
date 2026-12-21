@@ -24,6 +24,7 @@
           id="search-input"
           class="va-search-input"
           type="search"
+          aria-label="搜索 UI 风格、布局、导航、组件或交互反馈"
           placeholder="搜索 UI 风格、布局、导航、组件或交互反馈（如 便当盒 / 命令面板 / 三栏 / 骨架屏 / 乐观更新 / 流式输出）..."
           autocomplete="off"
         />
@@ -62,15 +63,15 @@
         <div class="toolbar-group">
           <span class="toolbar-label">样本主题</span>
           <div class="pill-seg-group">
-            <button type="button" class="pill-seg is-active" data-preview-theme="light">浅色 Light</button>
-            <button type="button" class="pill-seg" data-preview-theme="dark">暗色 Dark</button>
+            <button type="button" class="pill-seg is-active" data-preview-theme="light" aria-pressed="true">浅色 Light</button>
+            <button type="button" class="pill-seg" data-preview-theme="dark" aria-pressed="false">暗色 Dark</button>
           </div>
         </div>
         <div class="toolbar-group">
           <span class="toolbar-label">规格透视</span>
           <div class="pill-seg-group">
-            <button type="button" class="pill-seg is-active" data-specs-overlay="off">纯净体验</button>
-            <button type="button" class="pill-seg" data-specs-overlay="on">标注交互热区</button>
+            <button type="button" class="pill-seg is-active" data-specs-overlay="off" aria-pressed="true">纯净体验</button>
+            <button type="button" class="pill-seg" data-specs-overlay="on" aria-pressed="false">标注交互热区</button>
           </div>
         </div>
         <div class="toolbar-group">
@@ -106,17 +107,17 @@
   </footer>
 
   <!-- Detail Modal -->
-  <div id="detail-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="界面与交互实例详情">
+  <div id="detail-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="界面与交互实例详情">
     <div id="detail-modal" class="detail-modal"></div>
   </div>
 
   <!-- Compare Modal -->
-  <div id="compare-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="实时并列对比">
+  <div id="compare-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="实时并列对比">
     <div id="compare-modal" class="compare-modal"></div>
   </div>
 
   <!-- 10-Slot UI System Recipe Composer Modal -->
-  <div id="recipe-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="十维界面系统配方组合器">
+  <div id="recipe-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-label="十维界面系统配方组合器">
     <div id="recipe-modal" class="composer-modal"></div>
   </div>
 

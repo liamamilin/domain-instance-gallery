@@ -319,3 +319,32 @@
 .ui-dark-preview .ui-mini:not(.ui-lock-theme) [style*="color:#64748B"] {
   color: var(--u-muted) !important;
 }
+
+/* Module 05 Accessibility: visible keyboard focus & reduced-motion support */
+.va-topbar a:focus-visible,
+.va-topbar button:focus-visible,
+.va-topbar input:focus-visible,
+.va-sidebar button:focus-visible,
+.va-v2-toolbar button:focus-visible,
+.item-card-stage:focus-visible,
+.item-card button:focus-visible,
+.modal-backdrop button:focus-visible,
+.compare-dock button:focus-visible {
+  outline: 2px solid var(--accent, #2563eb);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-mini *,
+  .ui-mini *::before,
+  .ui-mini *::after,
+  .item-card,
+  .modal-backdrop,
+  .toast,
+  .compare-dock {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

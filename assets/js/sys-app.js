@@ -534,12 +534,16 @@
             <div class="item-card-facets" style="margin-top:12px;">${facetsHtml}</div>
           </div>
 
-          <div class="detail-section">
+          ${
+            Array.isArray(item.production_use_cases) && item.production_use_cases.length > 0
+              ? `<div class="detail-section">
             <h3>典型生产落地场景</h3>
             <ul class="feature-list">
               ${item.production_use_cases.map((u) => `<li>${escapeHtml(u)}</li>`).join('')}
             </ul>
-          </div>
+          </div>`
+              : ''
+          }
         </div>
 
         <div>

@@ -127,8 +127,10 @@ def main():
     contract_path = LS_DIR / "contract.json"
     contract = json.loads(contract_path.read_text(encoding="utf-8"))
     contract["version"] = "3.0.0"
+    dimensions = contract["dimensions"]
+    branch_count = sum(len(dimension["branches"]) for dimension in dimensions)
     contract["delivery_note"] = (
-        f"完整交付（v3.0）：覆盖 5 大正交语言本体、10 个子分支、{len(built_items)} 条规范实例"
+        f"完整交付（v3.0）：覆盖 {len(dimensions)} 大正交语言本体、{branch_count} 个子分支、{len(built_items)} 条规范实例"
         f"（{len(built_items) * 2} 份双母题控制变量文本样本 + 全量对照 >= 2、零搭配孤岛 + 8 套零冲突黄金写作配方），100% 本地实时可用。"
     )
     contract["coverage_checklist"] = [x["id"] for x in built_items]
